@@ -10,9 +10,11 @@ import {
   htmlLang,
   htmlText,
   isUnsafePathname,
+  joinSentences,
   linkedSentence,
   localeAutonym,
   localeDir,
+  nextSentence,
   pickerLocales,
   PORTAL_ORIGIN,
   requestMethod,
@@ -83,7 +85,7 @@ const transparencyLeadDownload = () => t('account.portal.downloadbelowcarrieseac
 const transparencyLeadSignedOut = () => t('account.portal.onceyousigninthispagelists');
 // Only what Article 8 and bylaws Article III commit sits under their sentence. What Stripe holds and
 // the network address we keep are facts about this service, stated before it, never covenants.
-const transparencyIntro = (lead) => `<p class="intro" style="margin-bottom:12px">${lead} ${htmlText('account.portal.weneverholdareadablecopyofyourjournalandwedont')} <a href="https://solpbc.org/privacy#billing">${htmlText('account.portal.privacypolicy')}</a> ${htmlText('account.portal.sayswhoelsecanseethemthereandwhy')}</p>
+const transparencyIntro = (lead) => `<p class="intro" style="margin-bottom:12px">${joinSentences(lead, htmlText('account.portal.weneverholdareadablecopyofyourjournalandwedont'))} <a href="https://solpbc.org/privacy#billing">${htmlText('account.portal.privacypolicy')}</a> ${htmlText('account.portal.sayswhoelsecanseethemthereandwhy')}</p>
 <p class="intro">${htmlText('account.portal.noanalyticsnobehavioraldatanothirdpartytrackin')} <a href="https://solpbc.org/articles#s8-3">${htmlText('account.portal.article8ofourarticlesofincorporation')}</a> ${linkedSentence(htmlText('account.portal.restated20260501and'), `<a href="https://solpbc.org/bylaws#art-3">${htmlText('account.portal.articleiiiofthebylaws')}</a>`)}</p>`;
 
 function brandbar() {
@@ -448,11 +450,12 @@ function turnOnLead(service, instance = '') {
 // caveat on paid services, the terms link (always /terms, never a redirecting
 // alias), and the privacy-policy anchor for what sol pbc keeps.
 function turnOnFooter({ paid, policyAnchor }) {
-  const subscriptionClause = paid ? t('account.portal.turningitoffdoesntcancelasubscription') : '';
+  // This message brings the space beside it, before or after, as its language orders the sentences.
+  const subscriptionClause = paid
+    ? t('account.portal.turningitoffdoesntcancelasubscription').replaceAll(/^\u2068? \u2069?|\u2068? \u2069?$/g, '') : '';
   const policy = policySentence('account.portal.whatsolpbckeepsisinthe.v2', policyAnchor);
-  // Japanese and Chinese sentences follow each other without a space.
-  const space = ['ja', 'zh-Hans'].includes(accountLocale()) ? '' : ' ';
-  return `<p class="disclosure">${htmlText('account.portal.youcanturnitofffromthejournalanytime')}${subscriptionClause}${space}${termsText('account.portal.byturningthisonyouagreetothe.v2', ['<a href="/terms">', '</a>'])}${policy}</p>`;
+  const lead = joinSentences(htmlText('account.portal.youcanturnitofffromthejournalanytime'), subscriptionClause);
+  return `<p class="disclosure">${joinSentences(lead, termsText('account.portal.byturningthisonyouagreetothe.v2', ['<a href="/terms">', '</a>']))}${policy}</p>`;
 }
 
 function policySentence(lead, policyAnchor) {
@@ -578,7 +581,7 @@ function purchaseEmailCard({ tag, email = '', receiptOnly = false, canFix = fals
     : problem ? htmlText('account.pay.youremailwasntchanged') : '';
   return `<div class="card" data-purchase-email>
   ${moved ? `<p class="notice" role="status">${htmlText('account.pay.emailchanged')}</p>` : ''}${pending ? `<p class="notice" role="status">${htmlText('account.pay.emailstillchanging')}</p>` : ''}${declined ? `<p class="notice" role="status">${htmlText('account.pay.emailcantchangehere')}</p>` : ''}
-  <p>${t('account.pay.yourconfirmationgoesto', { email: shownEmail(email) })} ${tag === 'spb' ? htmlText('account.pay.yousigninwiththatemailbackup') : htmlText('account.pay.yousigninwiththatemail')}</p>${canFix ? `
+  <p>${joinSentences(t('account.pay.yourconfirmationgoesto', { email: shownEmail(email) }), tag === 'spb' ? htmlText('account.pay.yousigninwiththatemailbackup') : htmlText('account.pay.yousigninwiththatemail'))}</p>${canFix ? `
   <details class="fold"${message ? ' open' : ''}>
     <summary>${htmlText('account.pay.wrongemailfixit')}</summary>
     <form method="post" action="${escAttr(PURCHASE_EMAIL_PATHS[tag])}">
@@ -1081,8 +1084,8 @@ ${brandlock()}
   ${splRetired
     ? row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.privatenetworkfreebuiltinrow'), '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>')
     : row('/private-network', IC_NET, t('account.services.privatenetwork'), t('account.services.reachyourjournalfromyourphonefrom'), '<span class="price">' + usdSign() + '20<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
-  ${row('/backup', IC_BACKUP, t('account.services.encryptedbackup'), htmlText('account.services.keepanencryptedcopyyourjournalsomewhere') + ' ' + guidance('backup'), '<span class="price">' + usdSign() + '48<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
-  ${smeOnSale ? row('/solstone-me', IC_GLOBE, 'solstone.me', htmlText('account.services.anaddressforyourjournalsoan') + ' ' + guidance('sme'), '<span class="price">' + usdSign() + '5<span class="per">' + htmlText('account.services.yr') + '</span></span>') : ''}
+  ${row('/backup', IC_BACKUP, t('account.services.encryptedbackup'), joinSentences(htmlText('account.services.keepanencryptedcopyyourjournalsomewhere'), guidance('backup')), '<span class="price">' + usdSign() + '48<span class="per">' + htmlText('account.services.yr') + '</span></span>')}
+  ${smeOnSale ? row('/solstone-me', IC_GLOBE, 'solstone.me', joinSentences(htmlText('account.services.anaddressforyourjournalsoan'), guidance('sme')), '<span class="price">' + usdSign() + '5<span class="per">' + htmlText('account.services.yr') + '</span></span>') : ''}
   ${row('/notifications', IC_PUSH_SVG, t('account.services.notifications'), t('account.services.notificationsreachyouwhentheressomething'), '<span class="tag builtin">' + htmlText('account.services.builtin') + '</span>')}
   ${sppOnSale
     ? row(SPP_SERVICE_PATH, IC_CHIP, t('account.services.confidentialprocessing'), t('account.services.thinkoffyourdeviceonconfidentialhardware'), '<span class="price">' + usdSign() + '96<span class="per">' + htmlText('account.services.yr') + '</span></span>')
@@ -1342,7 +1345,7 @@ ${brandlock()}
 <div class="card">
   ${beat(IC_GLOBE, t('account.services.anaddressforyourjournal'), t('account.services.solpbcrunssolstonemerelayin'))}
   ${beat(IC_VAULT, t('account.services.blindbyconstruction'), t('account.services.yourownmachineholdsprivatekeyand'))}
-  ${beat(IC_NET, t('account.services.whatanagentgets'), t('account.services.youchoosewhatitmayseeyourwholejournaloronlythe') + ' ' + guidance('permission'))}
+  ${beat(IC_NET, t('account.services.whatanagentgets'), joinSentences(t('account.services.youchoosewhatitmayseeyourwholejournaloronlythe'), guidance('permission')))}
   ${beat(IC_GLOBE, t('account.services.whereyoumanageit'), t('account.services.yourjournalsagentsappworkswith'))}
 </div>
 <div class="card">
@@ -1560,7 +1563,7 @@ function renderServicesSpbBackupsSection({ backups = [], receipts = [], nowMs, l
     ? htmlText('account.backuperase.listleadmany')
     : htmlText('account.backuperase.listleadone');
   return `<div class="section-label">${htmlText('account.transparency.journalsconnectedencryptedbackup')}</div>
-${activeCount > 0 ? `<p class="meta" style="margin-bottom:10px">${guidance('connected')} ${lead}</p>` : ''}
+${activeCount > 0 ? `<p class="meta" style="margin-bottom:10px">${joinSentences(guidance('connected'), lead)}</p>` : ''}
 <div class="group" data-backups-state="list">
   ${rows.join('\n  ')}
 </div>`;
@@ -2250,7 +2253,7 @@ ${withdrawalDoor(withdrawal)}
   <p>${htmlText('account.services.turnonconfidentialprocessing2')}</p>
   ${planTerms ? `<p class="disclosure" data-plan-terms${accountLocale() === checkoutLocale() ? '' : ` lang="${checkoutLang()}"`}>${esc(planTerms)}</p>` : ''}
   ${checkoutGroup({ csrf, service: withCheckout(() => contractService('spp_hosted')), startNowBox, keyInfo, action: `${SPP_SERVICE_PATH}/checkout`, rows: planRows(SPP_PLANS) })}
-  <p class="disclosure">${esc(sppOneJournal())} ${termsText('account.services.taxincludedbilledsecurelythroughstripecomplime.v2', ['<a href="/terms">', '</a>'])}</p>
+  <p class="disclosure">${joinSentences(esc(sppOneJournal()), termsText('account.services.taxincludedbilledsecurelythroughstripecomplime.v2', ['<a href="/terms">', '</a>']))}</p>
 </div>
 <p class="disclosure" style="margin-top:24px">${esc(sppNeverPay())}</p>`,
   });
@@ -2593,7 +2596,7 @@ ${transparencyIntro(transparencyLeadSignedOut())}
     body: `${topbar(menu)}
 <a class="back" href="/">${BACK_SVG} ${htmlText('account.transparency.yourservices')}</a>
 <h1>${htmlText('account.transparency.datatransparency')}</h1>
-${transparencyIntro(exportEnabled ? `${transparencyLeadSignedIn()} ${transparencyLeadDownload()}` : transparencyLeadSignedIn())}
+${transparencyIntro(exportEnabled ? joinSentences(transparencyLeadSignedIn(), transparencyLeadDownload()) : transparencyLeadSignedIn())}
 ${exportEnabled ? transparencyExportCard() : ''}
 <h2 style="margin-top:34px">${htmlText('account.transparency.signin')} <a href="/sign-in" aria-label="${attrText('account.transparency.managesignin2')}" style="${TRANSPARENCY_LINK_STYLE}">${htmlText('account.transparency.manage3')}</a></h2>
 <h3 class="section-label">${htmlText('account.transparency.signinid')}</h3>
@@ -3038,9 +3041,9 @@ ${renderDeletionForm({
   intro: t('account.deletion.thisendseveryserviceonyoursign'),
 })}
 <p>${htmlText('account.deletion.journalonyourdevicesisnttouched')}</p>
-<p>${esc(closeTimingLine())} ${htmlText('account.deletion.fromthemomentyouconfirmyouhave72hourstochangey')}</p>
+<p>${joinSentences(esc(closeTimingLine()), htmlText('account.deletion.fromthemomentyouconfirmyouhave72hourstochangey'))}</p>
 <p class="notice">${esc(rulesOn ? closePaidLineRules() : closePaidLine())}</p>
-<p class="notice">${htmlText('account.closurebackup.ruleline')} ${htmlText('account.closurebackup.medialine')}</p>
+<p class="notice">${joinSentences(htmlText('account.closurebackup.ruleline'), htmlText('account.closurebackup.medialine'))}</p>
 <p class="disclosure"><a href="https://solpbc.org/privacy#your-rights">${htmlText('account.deletion.whatsolpbcdeletesandfewthings')}</a></p>`,
   });
 }
@@ -3257,7 +3260,7 @@ function closureScheduleList(schedule, mode) {
   const keptNote = !kept.length
     ? ''
     : mode === 'review'
-      ? `<p class="disclosure">${htmlText('account.closurebackup.keptwhy')} ${htmlText('account.closurebackup.keptreclaim')}</p>
+      ? `<p class="disclosure">${joinSentences(htmlText('account.closurebackup.keptwhy'), htmlText('account.closurebackup.keptreclaim'))}</p>
 <p class="disclosure">${htmlText('account.closurebackup.keptsooner')} <a href="/services/backup">${htmlText('account.closurebackup.keptsoonerlink')}</a></p>`
       : `<p class="disclosure">${htmlText('account.closurebackup.keptafterclose')} <a href="/backup/reclaim">${htmlText('account.closurebackup.reclaimlink')}</a></p>`;
   return `<section class="closure-backups" aria-labelledby="closure-backups-heading">
@@ -4189,7 +4192,7 @@ export function renderWithdrawal({ def, menu, csrf, primaryEmail, state, submitt
     } else if (!primaryEmail) {
       inner = `<p class="lead">${esc(t('account.withdrawal.thissigninhasnoemailaddress'))}</p>`;
     } else {
-      const until = ruleShown ? t('account.withdrawal.youhaveuntiltheendofthe14thdayafter', { date: withdrawalDate(purchasedAt) }) : '';
+      const until = ruleShown ? nextSentence(t('account.withdrawal.youhaveuntiltheendofthe14thdayafter', { date: withdrawalDate(purchasedAt) })) : '';
       const lead = renewed
         ? t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo', { service, date: withdrawalDate(purchasedAt), until })
         : t('account.withdrawal.ifyouwithdrawstopstodayandwerefundeverythingyo2', { service, until });
@@ -4245,13 +4248,13 @@ const CANCEL_WORDS = {
   get endsToday() { return cancelText('account.portal.itendstodaywellansweryourreasonandwhetherweref'); },
   endsTodayRefund: (amount) => cancelText('account.portal.werefundthewholemonthslefteitherway', { amount }),
   get next() { return cancelText('account.portal.cancelcontinue'); },
-  summary: (d) => [
+  summary: (d) => withCancel(() => joinSentences(
     cancelText('account.portal.yourecancelingevery', { serviceName: d.serviceName, price: d.price, interval: d.interval }),
     d.reason != null ? cancelText('account.portal.foraseriousreason', { reason: d.reason }) : '',
     cancelText('account.portal.itendson', { endDate: d.endDate }),
     d.refund ? cancelText('account.portal.werefund', { refund: d.refund }) : '',
     cancelText('account.portal.wellsendtheconfirmationto', { email: d.email }),
-  ].filter(Boolean).join(' '),
+  )),
   get back() { return cancelText('account.portal.back'); },
   received: (moment) => cancelText('account.portal.wereceivedyourcancellationon', { moment }),
   get emailed() { return cancelText('account.portal.weveemailedyouacopy'); },
@@ -4373,7 +4376,7 @@ export function renderCancelContract({ menu, csrf, primaryEmail, choice, view = 
   const earliestNote = view.refund
     ? CANCEL_WORDS.keepsRenewed(name, view.refundMonths, view.refund)
     : (view.earliestIsPeriodEnd ? CANCEL_WORDS.keepsFirst(name) : '');
-  const todayNote = [CANCEL_WORDS.endsToday, view.refund ? CANCEL_WORDS.endsTodayRefund(view.refund) : ''].filter(Boolean).join(' ');
+  const todayNote = withCancel(() => joinSentences(CANCEL_WORDS.endsToday, view.refund ? CANCEL_WORDS.endsTodayRefund(view.refund) : ''));
   return page(`<div class="card">
   <p class="signed-in">${esc(CANCEL_WORDS.signedInAs(primaryEmail))}</p>
   <p>${esc(CANCEL_WORDS.subscription(view))}</p>

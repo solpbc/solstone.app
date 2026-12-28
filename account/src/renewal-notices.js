@@ -1,4 +1,4 @@
-import { accountLocale, contractInterval, contractLabels, contractService, english, fillLabels, withCheckout, withRenewal, formatPlanPrice, SOURCE_LOCALE, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
+import { accountLocale, contractInterval, contractLabels, contractService, elideDates, english, fillLabels, joinSentences, ownFullStop, withCheckout, withRenewal, formatPlanPrice, SOURCE_LOCALE, t as rawT, tPlain, withWithdrawal } from '../../i18n/account.mjs';
 const t = (id, values) => english(() => rawT(id, values));
 
 import { decryptEmail, hashWithPepper } from './crypto.js';
@@ -116,7 +116,7 @@ const THANKS_PARAGRAPHS = [
 
 // Fills {{name}} from values and renders; null if a value it needs is missing or a slot is left.
 function renderFilled(subjectTemplate, bodyTemplate, values) {
-  const fill = (t) => t.replaceAll(/\{\{([a-z_]+)\}\}/g, (m, key) => values[key] || m);
+  const fill = (t) => elideDates(t.replaceAll(/\{\{([a-z_]+)\}\}/g, (m, key) => values[key] || m));
   const subject = fill(subjectTemplate);
   const rawBody = fill(bodyTemplate);
   if (/\{\{[a-z_]+\}\}/.test(rawBody) || /\{\{[a-z_]+\}\}/.test(subject)) return null;
@@ -150,7 +150,7 @@ export function renderRulesReminder({ service, interval, unitAmount, previousAmo
       tPlain('account.renewal.monthlyifitrenewstheleastyoullpayisthatpricemo'),
       fillLabels(tPlain('account.renewal.remindercancel'), labels),
       tPlain('account.renewal.reminderearly'),
-      tPlain('account.renewal.questionssupportsolstoneapp2'),
+      ownFullStop(tPlain('account.renewal.questionssupportsolstoneapp2')),
       tPlain('account.renewal.solpbc'),
     ].join('\n\n');
     const body = resolveBranches(rawBody, {
@@ -188,7 +188,7 @@ export function renderCoolingOffNotice({ service, amountPaid, paidAt, locale = S
       fillLabels(tPlain('account.renewal.coolingoffwithdraw'), labels),
       tPlain('account.renewal.ifyouwithdrawservicestopsthatdayandwerefundeve'),
       fillLabels(tPlain('account.renewal.coolingoffcancel'), labels),
-      tPlain('account.renewal.questionssupportsolstoneapp2'),
+      ownFullStop(tPlain('account.renewal.questionssupportsolstoneapp2')),
       tPlain('account.renewal.solpbc'),
     ].join('\n\n');
     return renderFilled(tPlain('account.renewal.yourservicesubscriptionrenewedyoucancancelitfo'), body, {
@@ -220,7 +220,7 @@ function rulesAckTemplate({ service, interval, unitAmount, withdrawal }) {
     fillLabels(tPlain('account.checkout.mailcancel'), labels),
   ];
   if (withdrawal) paragraphs.push(
-    fillLabels(tPlain('account.checkout.mailwithdraw'), labels) + ' ' + tPlain('account.renewal.annualeachrenewalgivesyou14moredaystowithdrawc'),
+    joinSentences(fillLabels(tPlain('account.checkout.mailwithdraw'), labels), tPlain('account.renewal.annualeachrenewalgivesyou14moredaystowithdrawc')),
     tPlain('account.renewal.withdrawalformfillthisinandsend'),
     tPlain('account.renewal.solpbc16095east109thplacecommerce'),
     tPlain('account.renewal.iherebygivenoticethatiwithdrawfrommycontractfo'),
@@ -233,7 +233,7 @@ function rulesAckTemplate({ service, interval, unitAmount, withdrawal }) {
   paragraphs.push(
     tPlain('account.renewal.whowearesolpbc16095east109thplacecommercecityc'),
     tPlain('account.renewal.yourrightsifserviceisntasdescribedordoesntwork'),
-    tPlain('account.renewal.questionssupportsolstoneapp2'),
+    ownFullStop(tPlain('account.renewal.questionssupportsolstoneapp2')),
     tPlain('account.renewal.solpbc'),
   );
   const template = resolveBranches(paragraphs.join('\n\n'), { ANNUAL: interval === 'year', MONTHLY: interval === 'month' });
@@ -439,11 +439,11 @@ function legalNotice({ kind, service, interval, unitAmount, renewalSeconds, with
       .replaceAll('{{purchase_date}}', formatLongDate(withdrawal.purchasedAt, accountLocale()));
   }
 
-  const rawBody = templateWithInterval
+  const rawBody = elideDates(templateWithInterval
     .replaceAll('{{service}}', serviceName)
     .replaceAll('{{price}}', price)
     .replaceAll('{{interval}}', contractInterval(interval))
-    .replaceAll('{{renewal_date}}', renewalDate);
+    .replaceAll('{{renewal_date}}', renewalDate));
 
   if (/\{\{[a-z_]+\}\}/.test(rawBody) || /\{\{[a-z_]+\}\}/.test(subject)) return null;
 
@@ -472,8 +472,8 @@ function withdrawalAck({ service, interval, unitAmount, purchasedAt, renewed = f
     tPlain(renewed ? 'account.withdrawal.receipt.renewed' : 'account.withdrawal.receipt.purchased'),
     tPlain('account.withdrawal.receipt.from'),
     tPlain('account.withdrawal.receipt.sent'),
-    extra ? `${refund} ${extra}` : refund,
-    tPlain('account.withdrawal.receipt.questions'),
+    joinSentences(refund, extra),
+    ownFullStop(tPlain('account.withdrawal.receipt.questions')),
     t('account.renewal.solpbc'),
   ].join('\n\n');
   const values = {
@@ -490,7 +490,7 @@ function withdrawalAck({ service, interval, unitAmount, purchasedAt, renewed = f
   const raw = body.replaceAll(/\{\{([a-z_]+)\}\}/g, (match, key) => (key in values ? `\u0000${key}\u0000` : match));
   if (/\{\{[a-z_]+\}\}/.test(raw)) return null;
   const { text, html } = renderMarkdownEmail(raw, { lang: accountLocale() === SOURCE_LOCALE ? '' : accountLocale() });
-  const fill = (out, escape) => out.replaceAll(/\u0000([a-z_]+)\u0000/g, (m, key) => (escape ? esc(values[key]) : values[key]));
+  const fill = (out, escape) => elideDates(out.replaceAll(/\u0000([a-z_]+)\u0000/g, (m, key) => (escape ? esc(values[key]) : values[key])));
   return {
     subject: tPlain('account.withdrawal.receipt.subject').replaceAll('{{service}}', () => serviceName),
     text: fill(text, false),

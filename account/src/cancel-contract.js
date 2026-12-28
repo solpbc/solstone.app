@@ -1,6 +1,6 @@
 import {
   accountLocale, cancelLocale, contractInterval, contractLabels, contractService,
-  english, formatPlanPrice, SOURCE_LOCALE, tPlain as t, withCancel,
+  english, formatPlanPrice, fullStop, listComma, nextSentence, ownFullStop, SOURCE_LOCALE, tPlain as t, withCancel,
 } from '../../i18n/account.mjs';
 
 const price = (unitAmount) => formatPlanPrice({ unitAmount });
@@ -561,20 +561,20 @@ function emailWords() {
     ],
     from: (v) => [
       { b: t('account.cancel.from') },
-      t('account.cancel.theaddressyouresignedinwiththisconfirmationgoe', { name: v.name ? `${v.name}, ` : '', email: v.email }),
+      t('account.cancel.theaddressyouresignedinwiththisconfirmationgoe', { name: v.name ? `${v.name}${listComma()}` : '', email: v.email }),
     ],
-    received: (v) => [{ b: t('account.cancel.received') }, ` ${v.submitted}.`],
+    received: (v) => [{ b: t('account.cancel.received') }, ` ${v.submitted}${fullStop()}`],
     now: (v) => [
       { b: t('account.cancel.whathappensnow') },
       v.endsToday ? t('account.cancel.stoppedwhenyoucanceledanditwontrenew', { serviceName: v.serviceName }) : t('account.cancel.keepsworkinguntilthenstopsanditwontrenew', { serviceName: v.serviceName, endDate: v.endDate }),
       v.refund ? t('account.cancel.wererefundingforthewholeleftthesamewayyoupaidw', { refund: v.refund, refundMonths: v.refundMonths, pluralSuffix: v.refundMonths === 1 ? t('account.portal.month') : t('account.portal.months') }) : '',
       v.cause ? t('account.cancel.wellansweryourreasonandwhetherwerefundmore') : '',
-      ...(v.windowDate ? [t('account.cancel.youcanstillwithdrawforafullrefunduntiltheendof', { windowDate: v.windowDate }), { i: contractLabels().withdraw }, '.'] : []),
+      ...(v.windowDate ? [t('account.cancel.youcanstillwithdrawforafullrefunduntiltheendof', { windowDate: v.windowDate }), { i: contractLabels().withdraw }, fullStop()] : []),
       v.service === 'spb_hosted' ? t('account.cancel.afteritstopswekeepyourencryptedbackupcopyfor30') : '',
       v.service === 'sme_hosted' ? t('account.cancel.yoursolstonemeaddressstaysreservedforyouandsub') : '',
     ],
     changed: t('account.cancel.changedyourmindsubscribeagainanytimefromservic'),
-    questions: t('account.renewal.questionssupportsolstoneapp'),
+    questions: ownFullStop(t('account.renewal.questionssupportsolstoneapp')),
     signoff: t('account.portal.solpbc'),
   };
 }
@@ -599,7 +599,9 @@ function confirmation(v) {
     [words.changed],
     [words.questions],
     [words.signoff],
-  ].map((parts) => parts.filter((part) => part !== ''));
+  ].map((parts) => parts.filter((part) => part !== '')
+    // The space after a bold label stays in every language.
+    .map((part, i, all) => (typeof part === 'string' && typeof all[i - 1] === 'string' ? nextSentence(part) : part)));
   const text = [heading, ...paragraphs.map((parts) => parts.map(partText).join(''))].join('\n\n');
   const htmlBody = `<!DOCTYPE html>
 <html${accountLocale() === SOURCE_LOCALE ? '' : ` lang="${accountLocale()}"`}><body style="font-family: system-ui, -apple-system, sans-serif; color: #222; max-width: 520px; margin: 0 auto; padding: 24px;">

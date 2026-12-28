@@ -1,4 +1,4 @@
-import { accountLocale, english, htmlLang, htmlText, t, tPlain } from '../../i18n/account.mjs';
+import { accountLocale, english, htmlLang, htmlText, nextSentence, t, tPlain } from '../../i18n/account.mjs';
 
 // OTP transactional email via Cloudflare Email Workers send_email binding.
 // FROM: support@solstone.app (display: "solstone services"), the one address an owner
@@ -110,7 +110,7 @@ ${mailOpen()}
         t('account.deletion.youaskedkeepyoursigninat'),
         t('account.mail.enterthiscodetocontinue'),
         formatted,
-        t('account.mail.itexpiresin10minutes2', { deadlineNotice: deadline ? t('account.mail.yoursigninclosesatunlessyouconfirmbeforethen', { deadline }) : '' }),
+        t('account.mail.itexpiresin10minutes2', { deadlineNotice: deadline ? nextSentence(t('account.mail.yoursigninclosesatunlessyouconfirmbeforethen', { deadline })) : '' }),
         t('account.deletion.ifyoudidntaskforthis'),
       ]
     : [

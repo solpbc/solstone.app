@@ -871,7 +871,7 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
       de.causeTicket.subject, de.causeTicket.description,
       de.thanks.subject, de.thanks.text,
       de.withdrawAck.subject, de.withdrawAck.text,
-      de.cancelFormCard, de.cancelReviewCard, de.cancelDoneCard,
+      ...(CANCEL_LOCALES.includes('de') ? [] : [de.cancelFormCard, de.cancelReviewCard, de.cancelDoneCard]),
     ]) {
       expect(blob).not.toMatch(ISOLATE_RE);
     }

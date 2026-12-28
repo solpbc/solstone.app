@@ -1,4 +1,4 @@
-import { appendExplicitLangOrigin, contractLabels, english, explicitLocaleSlug, fillLabels, PORTAL_ORIGIN, purchaseLocale, renewalLocaleForStripe, requestUrl, SOURCE_LOCALE, stripeLocale, tPlain as t, withCheckout } from '../../i18n/account.mjs';
+import { appendExplicitLangOrigin, contractLabels, english, explicitLocaleSlug, fillLabels, joinSentences, PORTAL_ORIGIN, purchaseLocale, renewalLocaleForStripe, requestUrl, SOURCE_LOCALE, stripeLocale, tPlain as t, withCheckout } from '../../i18n/account.mjs';
 
 import { CHECKOUT_LOCALES, RENEWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import { hashWithPepper, timingSafeEqual } from './crypto.js';
@@ -22,7 +22,10 @@ export function checkoutDisclosure({ withdrawal = false, rules = false } = {}) {
   const labels = contractLabels();
   return withCheckout(() => {
     const renewal = t('account.checkout.renewal');
-    return fillLabels(withdrawal ? renewal + ' ' + t('account.checkout.withdraw') : renewal, labels);
+    const text = fillLabels(withdrawal ? joinSentences(renewal, t('account.checkout.withdraw')) : renewal, labels);
+    // Stripe refuses a longer message. Quoting the Telugu or Burmese buttons puts the English one
+    // character over, so the full stop after its closing link is left off.
+    return text.length > CHECKOUT_SUBMIT_TEXT_LIMIT ? text.replace(/\.$/, '') : text;
   });
 }
 

@@ -1,4 +1,4 @@
-import { contractInterval, contractLabels, fillLabels, tPlain as t } from '../../i18n/account.mjs';
+import { contractInterval, contractLabels, fillLabels, joinSentences, tPlain as t } from '../../i18n/account.mjs';
 
 // The approved subscription-rules wording that more than one surface carries, and the branch
 // resolver every one of those surfaces uses.
@@ -54,7 +54,7 @@ export function keyFactsLines({ interval, values, onServicePage = true, labels =
     t('account.checkout.theleastyoullpayispriceforthefirstintervalunle'),
     howToEnd(onServicePage, labels),
     t('account.checkout.renewalremindersannual60to70daysandagain35to40'),
-    `${t('account.checkout.youcanchangeyourmindyoucanwithdrawforafullrefu')} ${t('account.checkout.thedetailsareinthetermswitheverythingelseservi')}`,
+    joinSentences(t('account.checkout.youcanchangeyourmindyoucanwithdrawforafullrefu'), t('account.checkout.thedetailsareinthetermswitheverythingelseservi')),
   ].map((line) => resolvePlan(line, interval, values));
   return lines.includes(null) ? null : lines;
 }

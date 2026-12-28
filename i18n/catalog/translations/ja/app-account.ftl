@@ -328,7 +328,7 @@ account.closurebackup.keptwhy = メールだけで確認した場合、または
 
 account.closurebackup.listheading = 暗号化バックアップ
 
-account.closurebackup.medialine = メディアをバックアップへ移動している場合、そのメディアのコピーはそのバックアップにしかありません。確認する前に、デバイスに復元してください。
+account.closurebackup.medialine = メディアをバックアップへ移動している場合、そのメディアはそのバックアップの中にしかありません。解除を確認する前に、そのメディアをデバイスに復元してください。
 
 account.closurebackup.reclaimlink = 暗号化バックアップを取り戻す
 

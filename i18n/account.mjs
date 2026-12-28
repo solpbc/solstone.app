@@ -337,18 +337,61 @@ export function joinKorean(text, locale) {
   return locale !== 'ko' || /[\u0590-\u08ff\ufb1d-\ufdcf\ufdf0-\ufdff\ufe70-\ufefc]/.test(text) ? text : text.replace(/[\u2068\u2069]/g, '');
 }
 
+// Italian shortens an article before the 8th and the 11th: "l'8 gennaio 2027", "dall'11 marzo 2027".
+const ELIDED = { il: "l'", al: "all'", del: "dell'", dal: "dall'" };
+export function elideDates(text, locale = accountLocale()) {
+  return locale !== 'it' ? text
+    : text.replaceAll(/\b(il|al|del|dal) (?=\u2068?(?:8|11) \p{L}+ \d{4})/gu, (_, article) => ELIDED[article]);
+}
+
+// Only a message given such a date or moment is changed, so words an owner typed stay as they were.
+function fitDates(text, values) {
+  return Object.values(values).some((value) => /^(?:8|11) \p{L}+ \d{4}(?:, \d\d:\d\d UTC)?$/u.test(value)) ? elideDates(text) : text;
+}
+
 export function t(id, values = {}) {
   const locale = accountLocale();
-  return joinKorean(render(locale, id, Object.entries(values).map(([name, value]) => [name, String(value)]), {
+  return fitDates(joinKorean(render(locale, id, Object.entries(values).map(([name, value]) => [name, String(value)]), {
     useIsolating: locale !== SOURCE_LOCALE,
-  }), locale);
+  }), locale), values);
 }
 
 export function tPlain(id, values = {}) {
   const locale = accountLocale();
-  return render(locale, id, Object.entries(values).map(([name, value]) => [name, String(value)]), {
+  return fitDates(render(locale, id, Object.entries(values).map(([name, value]) => [name, String(value)]), {
     useIsolating: false,
-  });
+  }), values);
+}
+
+// The marks the code writes around messages follow the language of the text. Thai has no full
+// stop, and Japanese and Chinese put no space between sentences.
+const FULL_STOPS = { hi: '।', ja: '。', my: '။', th: '', 'zh-Hans': '。' };
+
+export function fullStop() {
+  return FULL_STOPS[accountLocale()] ?? '.';
+}
+
+export function sentencesTouch(locale = accountLocale()) {
+  return locale === 'ja' || locale === 'zh-Hans';
+}
+
+export function joinSentences(...sentences) {
+  return sentences.filter(Boolean).join(sentencesTouch() ? '' : ' ');
+}
+
+// Between a name and the address after it.
+export function listComma() {
+  return { ja: '、', 'zh-Hans': '，' }[accountLocale()] ?? ', ';
+}
+
+// A message that brings the space before it, because it follows another sentence.
+export function nextSentence(text) {
+  return sentencesTouch() ? text.replace(/^\u2068? \u2069?/, '') : text;
+}
+
+// A message whose last slot brings the English full stop with it.
+export function ownFullStop(text) {
+  return text.replace(/\.$/, () => fullStop());
 }
 
 export function countText(id, { count }) {
