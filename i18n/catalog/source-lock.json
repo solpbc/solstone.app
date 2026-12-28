@@ -51108,7 +51108,14 @@
       "source": "3522bb1a09ccc9ba879e3f02d04c5e53fa1f431dcfd5d3f38c71fc85a6d1c331",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
-      "locales": []
+      "locales": [
+        {
+          "locale": "es-419",
+          "source": "3522bb1a09ccc9ba879e3f02d04c5e53fa1f431dcfd5d3f38c71fc85a6d1c331",
+          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+          "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        }
+      ]
     },
     {
       "id": "account.portal.privatenetworkrelay",
@@ -64297,7 +64304,14 @@
       "source": "77e9881c1862933ae43f258ebea3941bae54fc5df3eea6aef47a6070e4abaa61",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "acf82b750647f612c59411ef74cf1ecd40daea2a6ca7dedbbf938b37f7103b12",
-      "locales": []
+      "locales": [
+        {
+          "locale": "es-419",
+          "source": "77e9881c1862933ae43f258ebea3941bae54fc5df3eea6aef47a6070e4abaa61",
+          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+          "protected": "acf82b750647f612c59411ef74cf1ecd40daea2a6ca7dedbbf938b37f7103b12"
+        }
+      ]
     },
     {
       "id": "account.services.billedthroughstripeonyourownnetworksamewifiory",
@@ -75138,7 +75152,14 @@
       "source": "3e02668db34bcad92b3c72d49869d996de5541400af2ef360fe3ed6709724936",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
-      "locales": []
+      "locales": [
+        {
+          "locale": "es-419",
+          "source": "3e02668db34bcad92b3c72d49869d996de5541400af2ef360fe3ed6709724936",
+          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+          "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        }
+      ]
     },
     {
       "id": "account.services.testerprogramapprovedscoutscanenableconfidential",
