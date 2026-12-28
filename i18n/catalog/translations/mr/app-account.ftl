@@ -68,9 +68,9 @@ account.billing.stopped = थांबले
 
 account.billing.stoppedon2 = { $date } रोजी थांबले
 
-account.billing.stripeholdsyourcardseparate = तुमचे कार्ड, तुमच्या पावत्या आणि मागील पेमेंट, आणि तुमचा बिलिंगचा ईमेल व पत्ता { $slot-1 } कडे असतात. खालील प्रत्येक बटण त्या सेवेचे बिलिंग उघडते आणि तुम्हाला येथे परत आणते.
+account.billing.stripeholdsyourcardseparate = तुमचे कार्ड, तुमच्या पावत्या आणि मागील पेमेंट, तसेच तुमचा बिलिंगचा ईमेल आणि पत्ता { $slot-1 } कडे असतात. खालील प्रत्येक बटण त्या सेवेचे बिलिंग उघडते आणि तुम्हाला येथे परत आणते.
 
-account.billing.stripeholdsyourcardyourreceiptsand = तुमचे कार्ड, तुमच्या पावत्या आणि मागील पेमेंट, आणि तुमचा बिलिंगचा ईमेल आणि पत्ता { $slot-1 } कडे असतात. खालील बटण ते तिथे उघडते आणि तुम्हाला येथे परत आणते.
+account.billing.stripeholdsyourcardyourreceiptsand = तुमचे कार्ड, तुमच्या पावत्या आणि मागील पेमेंट, तसेच तुमचा बिलिंगचा ईमेल आणि पत्ता { $slot-1 } कडे असतात. खालील बटण हे सर्व तिथे उघडते आणि तुम्हाला येथे परत आणते.
 
 account.billing.thatjournalwasalreadyreleased = ते जर्नल आधीच मोकळे केलेले होते.
 
@@ -394,13 +394,13 @@ account.enable.splretired.body = तुमचे जर्नल जुन्य
 
 account.enable.splretired.heading = खाजगी नेटवर्क चालू करण्यासाठी तुमचे जर्नल अपडेट करा
 
-account.enable.splretired.lead = खाजगी नेटवर्क आता मोफत आहे, आणि साइन-इनची गरज न लागता तुम्ही ते तुमच्या जर्नलमध्ये चालू करता.
+account.enable.splretired.lead = खाजगी नेटवर्क आता मोफत आहे, आणि साइन इन न करता तुम्ही ते तुमच्या जर्नलमध्ये चालू करता.
 
 account.enable.splretired.working = खाजगी नेटवर्क आधीच सुरू असेल, तर तुम्ही अपडेट करेपर्यंत ते सुरूच राहते.
 
 account.enable.subscriptionisneeded = सदस्यत्व आवश्यक आहे
 
-account.enable.thetextandimagesandyouraudiorecordings = { $slot-1 } चालवते त्या मॉडेलकडे जाणारा मजकूर व इमेज, आणि ऑडिओचा स्विच चालू असेपर्यंत ट्रान्सक्रिप्शनसाठी जाणारी तुमची ऑडिओ रेकॉर्डिंग (तो डीफॉल्टने चालू असतो; तुम्ही तो बंद करू शकता). तुम्ही एखाद्या डिव्हाइसचा ऑडिओ पुन्हा चालू केल्यास, त्या दिवसापासून त्याची रेकॉर्डिंगही जातात. कोणताही मजकूर ठेवला जात नाही, कोणीही माणूस तो तपासून पाहत नाही, काहीही प्रशिक्षणासाठी वापरले जात नाही.
+account.enable.thetextandimagesandyouraudiorecordings = { $slot-1 } चालवते त्या मॉडेलकडे जाणारा मजकूर आणि इमेज, तसेच ऑडिओचा स्विच चालू असेपर्यंत ट्रान्सक्रिप्शनसाठी जाणारी तुमची ऑडिओ रेकॉर्डिंग (तो डीफॉल्टने चालू असतो; तुम्ही तो बंद करू शकता). तुम्ही एखाद्या डिव्हाइसचा ऑडिओ पुन्हा चालू केल्यास, त्या दिवसापासून त्याची रेकॉर्डिंगही जातात. कोणताही मजकूर ठेवला जात नाही, कोणीही माणूस तो तपासून पाहत नाही, काहीही प्रशिक्षणासाठी वापरले जात नाही.
 
 account.enable.throughthisconnectionyouragentcan = या कनेक्शनमधून तुमचा एजंट तुमच्या जर्नलमध्ये शोधू शकतो, ते वाचू शकतो, स्वतःच्या नोट्स ठेवू शकतो किंवा तुम्ही स्वीकारेपर्यंत प्रतीक्षेत राहणारे बदल सुचवू शकतो. तो इतर काहीही बदलू किंवा हटवू शकत नाही.
 
@@ -430,7 +430,7 @@ account.enable.whatsrecorded = कशाची नोंद होते
 
 account.enable.youchoosewhatitmaysee = तो काय पाहू शकतो ते तुम्ही निवडता: तुमचे संपूर्ण जर्नल, किंवा फक्त तुम्ही निवडलेले पैलू.
 
-account.enable.yourjournalchecksthenonlysends = काहीही पाठवण्याआधी तुमचे जर्नल दुसऱ्या बाजूची सेवा तपासते, आणि ती तपासणी पूर्ण झाल्यावरच पाठवते.
+account.enable.yourjournalchecksthenonlysends = काहीही पाठवण्याआधी तुमचे जर्नल दुसऱ्या बाजूची सेवा तपासते, आणि ती तपासणी यशस्वी झाली तरच पाठवते.
 
 account.enable.yourjournalgetsanaddressandwhatwesee = तुमच्या जर्नलला इंटरनेटवर एक पत्ता मिळतो. एजंटच्या विनंत्या एन्क्रिप्टेड स्वरूपात तुमच्या जर्नलपर्यंत जातात आणि फक्त तिथेच उघडल्या जातात. मधला रिले { $slot-1 } चालवते आणि त्यातून जे जाते ते वाचू शकत नाही. तुमचे जर्नल आणि एजंट ज्या नेटवर्क पत्त्यांवरून कनेक्ट झाले ते पत्ते, ते एकमेकांशी जोडले गेले हे, कधी आणि किती डेटा गेला, हे मात्र { $slot-2 } ला दिसते. बाकी तपशील यात आहेत:
 
@@ -438,7 +438,7 @@ account.enable.yourjournalmustverifybeforeitsends = पाठवण्याआ�
 
 account.enable.yoursubscriptioncoversanotherjournal = तुमचे सदस्यत्व दुसऱ्या जर्नलसाठी आहे
 
-account.export.afterrequestclosesonlyitsidentifierdates = विनंती बंद झाल्यानंतर फक्त तिचा आयडेंटिफायर, तारखा, स्थिती आणि मजकूर काढून टाकल्याचा मार्कर उरतो
+account.export.afterrequestclosesonlyitsidentifierdates = विनंती बंद झाल्यानंतर फक्त तिचा आयडेंटिफायर, तारखा, स्थिती आणि मजकूर काढून टाकल्याचा मार्कर उरतात
 
 account.export.closedsupportrequestscouldnotberead = बंद झालेल्या सपोर्ट विनंत्या पूर्ण वाचता आल्या नाहीत
 
@@ -558,7 +558,7 @@ account.ownerexportretained.supportrequestssentwithoutanemailaddress = ईमे
 
 account.ownerexportretained.yourjournalcontentsstayinyourjournal = तुमच्या जर्नलमधला मजकूर तुमच्या जर्नलमध्येच राहतो आणि सेवांच्या या साइन-इन नोंदणीसोबत ठेवला जात नाही
 
-account.ownerexportretained.yourreceiptsandpastchargesareheld = तुमच्या पावत्या आणि मागील पेमेंट { $slot-1 } कडे असतात आणि यात समाविष्ट नाहीत; त्या { $slot-2 } च्या बिलिंग पोर्टलमध्ये पहा आणि डाउनलोड करा: ते { $slot-3 } येथील "बिलिंग व्यवस्थापित करा" बटणाने उघडा. तुमच्या साइन-इन नोंदणीसोबत ठेवलेला { $slot-4 } कडील संदर्भ क्रमांक या फाइलमध्ये आहे
+account.ownerexportretained.yourreceiptsandpastchargesareheld = तुमच्या पावत्या आणि मागील पेमेंट { $slot-1 } कडे असतात आणि यात समाविष्ट नाहीत; हे सर्व { $slot-2 } च्या बिलिंग पोर्टलमध्ये पहा आणि डाउनलोड करा: ते { $slot-3 } येथील "बिलिंग व्यवस्थापित करा" बटणाने उघडा. तुमच्या साइन-इन नोंदणीसोबत ठेवलेला { $slot-4 } कडील संदर्भ क्रमांक या फाइलमध्ये आहे
 
 account.passkey.addpasskey = पासकी जोडा
 
@@ -638,11 +638,11 @@ account.pay.backtoyourjournal = तुमच्या जर्नलवर प�
 
 account.pay.chooseaplan = प्लॅन निवडा
 
-account.pay.confirming = { $slot-1 } { $slot-2 } च्या पुष्टीची वाट पाहत आहे. तुम्ही आत्ता तुमच्या जर्नलवर परत जाऊ शकता. पेमेंटची पुष्टी झाल्यावरही तुमचे जर्नल { $service } बंद दाखवत असेल, तर ते तिथून पुन्हा चालू करा. तुम्हाला पुन्हा पैसे भरायला सांगितले जाणार नाही.
+account.pay.confirming = { $slot-2 } च्या पुष्टीची { $slot-1 } वाट पाहत आहे. तुम्ही आत्ता तुमच्या जर्नलवर परत जाऊ शकता. पेमेंटची पुष्टी झाल्यावरही तुमचे जर्नल { $service } बंद दाखवत असेल, तर ती सेवा तिथून पुन्हा चालू करा. तुम्हाला पुन्हा पैसे भरायला सांगितले जाणार नाही.
 
-account.pay.confirmingguest = { $slot-1 } { $slot-2 } च्या पुष्टीची वाट पाहत आहे. तुम्ही आत्ता तुमच्या जर्नलवर परत जाऊ शकता. पेमेंटची पुष्टी झाल्यावरही तुमचे जर्नल { $service } बंद दाखवत असेल, तर पुन्हा पैसे भरण्याआधी तुमची ईमेल पुष्टी तपासा किंवा खरेदीवरील ईमेलने साइन इन करा.
+account.pay.confirmingguest = { $slot-2 } च्या पुष्टीची { $slot-1 } वाट पाहत आहे. तुम्ही आत्ता तुमच्या जर्नलवर परत जाऊ शकता. पेमेंटची पुष्टी झाल्यावरही तुमचे जर्नल { $service } बंद दाखवत असेल, तर पुन्हा पैसे भरण्याआधी खरेदीच्या पुष्टीचा ईमेल पहा किंवा खरेदीवरील ईमेलने साइन इन करा.
 
-account.pay.confirmingsolstoneme = { $slot-1 } { $slot-2 } च्या पुष्टीची वाट पाहत आहे. तुम्ही आत्ता तुमच्या जर्नलवर परत जाऊ शकता. पेमेंटची पुष्टी होताच solstone.me तिथे पूर्णपणे चालू होते.
+account.pay.confirmingsolstoneme = { $slot-2 } च्या पुष्टीची { $slot-1 } वाट पाहत आहे. तुम्ही आत्ता तुमच्या जर्नलवर परत जाऊ शकता. पेमेंटची पुष्टी होताच solstone.me तिथे पूर्णपणे चालू होते.
 
 account.pay.couldntbeturnedonwiththatpurchase = { $slot-1 } ने ती खरेदी रद्द केली आहे आणि तुम्ही ज्या पद्धतीने पैसे भरले त्याच पद्धतीने पूर्ण रकमेचा परतावा देत आहे.
 
@@ -654,7 +654,7 @@ account.pay.emailstillchanging = तुमचा ईमेल बदलण्य
 
 account.pay.enteranemailaddresslike = you@example.com सारखा ईमेल पत्ता एंटर करा.
 
-account.pay.finishes = तुमच्या जर्नलवर परत जा. { $service } तिथे स्वतःच पूर्णपणे चालू होते, सहसा एका मिनिटात.
+account.pay.finishes = तुमच्या जर्नलवर परत जा. { $service } ही सेवा तिथे स्वतःच पूर्णपणे चालू होते, सहसा एका मिनिटात.
 
 account.pay.finishessolstoneme = तुमच्या जर्नलवर परत जा. solstone.me तिथे स्वतःच पूर्णपणे चालू होते. याला सुमारे पाच मिनिटे लागू शकतात.
 
@@ -662,7 +662,7 @@ account.pay.ifyoustartedinabrowser = तुम्ही ब्राउझरम
 
 account.pay.isstilloff = { $service } अजून बंद आहे
 
-account.pay.nothingischargeduntil = तुम्ही { $slot-1 } चालवत असलेल्या पुढील पेजवर पैसे भरेपर्यंत कोणतेही शुल्क आकारले जात नाही.
+account.pay.nothingischargeduntil = { $slot-1 } चालवत असलेल्या पुढील पेजवर तुम्ही पैसे भरेपर्यंत कोणतेही शुल्क आकारले जात नाही.
 
 account.pay.paymentreceived = पेमेंट मिळाले
 
@@ -678,17 +678,17 @@ account.pay.signinwiththeemailyougave = तुमचे सदस्यत्व
 
 account.pay.solstonemeisstilloff = solstone.me अजून बंद आहे
 
-account.pay.stilloff = काही मिनिटांनंतरही तुमचे जर्नल { $service } बंद दाखवत असेल, तर ते तिथून पुन्हा चालू करा. तुम्हाला पुन्हा पैसे भरायला सांगितले जाणार नाही.
+account.pay.stilloff = काही मिनिटांनंतरही तुमचे जर्नल { $service } बंद दाखवत असेल, तर ती सेवा तिथून पुन्हा चालू करा. तुम्हाला पुन्हा पैसे भरायला सांगितले जाणार नाही.
 
-account.pay.stilloffguest = काही मिनिटांनंतरही तुमचे जर्नल { $service } बंद दाखवत असेल, तर पुन्हा पैसे भरण्याआधी तुमची ईमेल पुष्टी तपासा किंवा खरेदीवरील ईमेलने साइन इन करा.
+account.pay.stilloffguest = काही मिनिटांनंतरही तुमचे जर्नल { $service } बंद दाखवत असेल, तर पुन्हा पैसे भरण्याआधी खरेदीच्या पुष्टीचा ईमेल पहा किंवा खरेदीवरील ईमेलने साइन इन करा.
 
-account.pay.stilloffsolstoneme = दहा मिनिटांनंतरही तुमचे जर्नल solstone.me चालू नसल्याचे दाखवत असेल, तर ते तिथे बंद करून पुन्हा चालू करा. तुम्हाला पुन्हा पैसे भरायला सांगितले जाणार नाही.
+account.pay.stilloffsolstoneme = दहा मिनिटांनंतरही तुमचे जर्नल solstone.me चालू नसल्याचे दाखवत असेल, तर ती सेवा तिथे बंद करून पुन्हा चालू करा. तुम्हाला पुन्हा पैसे भरायला सांगितले जाणार नाही.
 
-account.pay.stilloffsolstonemeguest = दहा मिनिटांनंतरही तुमचे जर्नल solstone.me चालू नसल्याचे दाखवत असेल, तर पुन्हा पैसे भरण्याआधी तुमची ईमेल पुष्टी तपासा किंवा खरेदीवरील ईमेलने साइन इन करा.
+account.pay.stilloffsolstonemeguest = दहा मिनिटांनंतरही तुमचे जर्नल solstone.me चालू नसल्याचे दाखवत असेल, तर पुन्हा पैसे भरण्याआधी खरेदीच्या पुष्टीचा ईमेल पहा किंवा खरेदीवरील ईमेलने साइन इन करा.
 
-account.pay.stoppedwaiting = तुमच्या जर्नलने वाट पाहणे थांबवले आहे, त्यामुळे { $service } अजून बंद आहे. ते तुमच्या जर्नलमधून पुन्हा चालू करा. तुम्हाला पुन्हा पैसे भरायला सांगितले जाणार नाही.
+account.pay.stoppedwaiting = तुमच्या जर्नलने वाट पाहणे थांबवले आहे, त्यामुळे { $service } अजून बंद आहे. ती सेवा तुमच्या जर्नलमधून पुन्हा चालू करा. तुम्हाला पुन्हा पैसे भरायला सांगितले जाणार नाही.
 
-account.pay.stoppedwaitingguest = तुमच्या जर्नलने वाट पाहणे थांबवले आहे, त्यामुळे { $service } अजून बंद आहे. पुन्हा पैसे भरण्याआधी तुमची ईमेल पुष्टी तपासा किंवा खरेदीवरील ईमेलने साइन इन करा.
+account.pay.stoppedwaitingguest = तुमच्या जर्नलने वाट पाहणे थांबवले आहे, त्यामुळे { $service } अजून बंद आहे. पुन्हा पैसे भरण्याआधी खरेदीच्या पुष्टीचा ईमेल पहा किंवा खरेदीवरील ईमेलने साइन इन करा.
 
 account.pay.theresnothingtopay = solstone.me साठी काहीही पैसे भरायचे नाहीत. या विनंतीसोबत जर्नलमधील कोणताही मजकूर येत नाही, फक्त ती ओळखणारी माहिती येते.
 
@@ -712,7 +712,7 @@ account.pay.yourallowingitiskept = तुम्ही अनुमती दि�
 
 account.pay.yourallowingitisrecorded = तुम्ही अनुमती दिल्याची नोंद होते.
 
-account.pay.yourconfirmationgoesto = तुमची पुष्टी { $email } वर जाते.
+account.pay.yourconfirmationgoesto = पुष्टीचा ईमेल { $email } वर पाठवला जातो.
 
 account.pay.youremailwasntchanged = तुमचा ईमेल बदलला नाही. पुन्हा प्रयत्न करा.
 
@@ -790,7 +790,7 @@ account.portal.downloadfile = फाइल डाउनलोड करा
 
 account.portal.downloadwhatsolpbcholdsbeforeyour = तुमची साइन-इन नोंदणी बंद होण्याआधी { $slot-1 } कडे जे आहे ते डाउनलोड करा
 
-account.portal.english.notice = अटी, गोपनीयता धोरण, आणि पेमेंट पेज, सदस्यत्व रद्द करण्याच्या व करारातून माघार घेण्याच्या पायऱ्या इंग्रजीमध्ये आहेत. काही प्रश्न असल्यास support.solstone.app येथे विचारा.
+account.portal.english.notice = अटी, गोपनीयता धोरण आणि पेमेंट पेज, तसेच सदस्यत्व रद्द करण्याच्या आणि करारातून माघार घेण्याच्या पायऱ्या इंग्रजीमध्ये आहेत. काही प्रश्न असल्यास support.solstone.app येथे विचारा.
 
 account.portal.entercodesentyourverifiedemailaddress = तुमच्या पडताळणी झालेल्या ईमेल पत्त्यावर पाठवलेला कोड एंटर करा.
 
@@ -1032,7 +1032,7 @@ account.portal.verifywithpasskey = पासकीने पडताळणी �
 
 account.portal.verifywithpasskey2 = पासकीने पडताळणी करा
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = आम्ही तुमच्या जर्नलची वाचता येईल अशी प्रत कधीही ठेवत नाही, आणि आम्ही फोन नंबर घेत नाही. तुमचे प्रत्येक सेशन ज्या नेटवर्क पत्त्यावरून आले तो पत्ता आम्ही एन्क्रिप्ट करून ठेवतो, आणि हे पेज तो संक्षिप्त करून दाखवते. तुम्ही एखाद्या सेवेचे पैसे भरत असाल, तर तुमचे कार्ड, त्यावरील नाव आणि तुमचा बिलिंग पत्ता { $slot-1 } कडे असतो. बिलिंगच्या प्रश्नाचे उत्तर देण्यासाठी, आमच्याकडे काम करणारी व्यक्ती { $slot-2 } च्या स्वतःच्या डॅशबोर्डवर कार्डचा ब्रँड, त्याचे शेवटचे चार अंक, नाव आणि बिलिंग पत्ता असे तपशील पाहू शकते. सेवा पोर्टल आणि होस्ट केलेल्या सेवा { $slot-3 } कडे तुमच्या कार्डचे तपशील कधीही मागत नाहीत आणि ते ठेवतही नाहीत;
+account.portal.weneverholdareadablecopyofyourjournalandwedont = आम्ही तुमच्या जर्नलची वाचता येईल अशी प्रत कधीही ठेवत नाही, आणि आम्ही फोन नंबर घेत नाही. तुमचे प्रत्येक सेशन ज्या नेटवर्क पत्त्यावरून आले तो पत्ता आम्ही एन्क्रिप्ट करून ठेवतो, आणि हे पेज तो संक्षिप्त करून दाखवते. तुम्ही एखाद्या सेवेचे पैसे भरत असाल, तर तुमचे कार्ड, त्यावरील नाव आणि तुमचा बिलिंग पत्ता { $slot-1 } कडे असतो. बिलिंगच्या प्रश्नाचे उत्तर देण्यासाठी, आमच्याकडे काम करणारी व्यक्ती { $slot-2 } च्या स्वतःच्या डॅशबोर्डवर कार्डचा ब्रँड, त्याचे शेवटचे चार अंक, नाव आणि बिलिंग पत्ता असे तपशील पाहू शकते. सेवा पोर्टल आणि होस्ट केलेल्या सेवा { $slot-3 } कडे तुमच्या कार्डचे तपशील कधीही मागत नाहीत आणि ते कधीही ठेवत नाहीत;
 
 account.portal.whatleavesyourdevice = तुमच्या डिव्हाइसमधून काय बाहेर जाते
 
@@ -1042,7 +1042,7 @@ account.portal.whatsolpbckeepsisinthe2 = { $slot-1 } काय ठेवते �
 
 account.portal.whatwouldyoulikeuseitfor = तुम्हाला ते कशासाठी वापरायचे आहे? (ऐच्छिक)
 
-account.portal.whatyoutoldusyouduse = तुम्ही ते कशासाठी वापराल असे सांगितले
+account.portal.whatyoutoldusyouduse = तुम्ही सांगितलेला वापराचा उद्देश
 
 account.portal.whereitgoes = ते कुठे जाते
 
@@ -1142,7 +1142,7 @@ account.renewal.thankyouforyourservicesubscription = तुमच्या { $sl
 
 account.renewal.thankyoufromjer = jer कडून धन्यवाद
 
-account.renewal.weappreciateyoubeingapartofourmissiontogivee = प्रत्येकाला त्यांच्या डिजिटल आठवणींसाठी सुरक्षित जागा देण्याच्या आमच्या ध्येयात तुम्ही सहभागी आहात, याचे आम्हाला खूप मोल आहे.
+account.renewal.weappreciateyoubeingapartofourmissiontogivee = प्रत्येकाला स्वतःच्या डिजिटल आठवणींसाठी सुरक्षित जागा देण्याच्या आमच्या ध्येयात तुम्ही सहभागी आहात, याचे आम्हाला खूप मोल आहे.
 
 account.renewal.yourjournalisalwaysprivateonlyyours = तुमचे जर्नल नेहमी खाजगी असते, फक्त तुमचे.
 
@@ -1190,7 +1190,7 @@ account.services.anaddressforyourjournal = तुमच्या जर्नल
 
 account.services.anaddressforyourjournalsoan = तुमच्या जर्नलसाठी एक पत्ता, म्हणजे तुम्ही आधीपासून वापरत असलेला एजंट त्यातून वाचू शकतो.
 
-account.services.anaddressoninternetforyourjournal = तुमच्या जर्नलसाठी इंटरनेटवरील एक पत्ता, म्हणजे तुम्ही आधीपासून वापरत असलेला एजंट त्यातून वाचू शकतो. मधला { $slot-2 } रिले { $slot-1 } चालवते, त्यामुळे तुम्हाला स्वतःचे काहीही न चालवता तुमचा एजंट तुमचे जर्नल शोधू शकतो. तुम्ही चालू करेपर्यंत ते बंद असते, आणि तुम्ही ते जर्नलमधून कधीही बंद करू शकता.
+account.services.anaddressoninternetforyourjournal = तुमच्या जर्नलसाठी इंटरनेटवरील एक पत्ता, म्हणजे तुम्ही आधीपासून वापरत असलेला एजंट त्यातून वाचू शकतो. मधला { $slot-2 } रिले { $slot-1 } चालवते, त्यामुळे तुम्ही स्वतःचे काहीही न चालवता तुमचा एजंट तुमचे जर्नल शोधू शकतो. तुम्ही चालू करेपर्यंत ते बंद असते, आणि तुम्ही ते जर्नलमधून कधीही बंद करू शकता.
 
 account.services.anaddressoninternetforyourjournal2 = तुमच्या जर्नलसाठी इंटरनेटवरील एक पत्ता, म्हणजे तुम्ही आधीपासून वापरत असलेला एजंट त्यातून वाचू शकतो: Claude, Codex, goose किंवा Model Context Protocol वापरणारा इतर कोणताही. तुम्ही ते चालू करता, तुम्ही एजंट कनेक्ट करता आणि तो एजंट काय पाहू शकतो ते तुम्हीच निवडता.
 
@@ -1434,7 +1434,7 @@ account.services.scouts = scout
 
 account.services.services = सेवा
 
-account.services.serviceturnsspeechtextinmemoryon = सेवा { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, मेमरीमध्येच बोलणे मजकुरात बदलते आणि ट्रान्सक्रिप्ट तुमच्या जर्नलला परत देते. काहीही लिहिले जात नाही, काहीही ठेवले जात नाही, कोणीही माणूस ते तपासून पाहत नाही, काहीही प्रशिक्षणासाठी वापरले जात नाही.
+account.services.serviceturnsspeechtextinmemoryon = { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, सेवा मेमरीमध्येच बोलणे मजकुरात बदलते आणि ट्रान्सक्रिप्ट तुमच्या जर्नलला परत देते. काहीही लिहिले जात नाही, काहीही ठेवले जात नाही, कोणीही माणूस ते तपासून पाहत नाही, काहीही प्रशिक्षणासाठी वापरले जात नाही.
 
 account.services.sessionspasskeysandemailaddresses = सेशन, पासकी आणि ईमेल पत्ते.
 
@@ -1446,7 +1446,7 @@ account.services.solpbcrunsblindrelaysoyour = { $slot-1 } आतील मजक
 
 account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } आतील मजकूर न पाहू शकणारा रिले चालवते, त्यामुळे तुम्ही घरापासून दूर असताना किंवा झोपेत असतानाही तुमच्या डिव्हाइसशी संपर्क होतो. तुमची डिव्हाइस जिथे असतील तिथे तुमचे खाजगी नेटवर्क पोहोचते. { $slot-2 } चालवते.
 
-account.services.solpbcrunssolstonemerelayin = मधला { $slot-2 } रिले { $slot-1 } चालवते, त्यामुळे तुम्हाला स्वतःचे काहीही न चालवता तुमचा एजंट तुमचे जर्नल शोधू शकतो. तुम्ही चालू करेपर्यंत ते बंद असते, आणि तुम्ही ते जर्नलमधून कधीही बंद करू शकता.
+account.services.solpbcrunssolstonemerelayin = मधला { $slot-2 } रिले { $slot-1 } चालवते, त्यामुळे तुम्ही स्वतःचे काहीही न चालवता तुमचा एजंट तुमचे जर्नल शोधू शकतो. तुम्ही चालू करेपर्यंत ते बंद असते, आणि तुम्ही ते जर्नलमधून कधीही बंद करू शकता.
 
 account.services.solpbcseesanencryptedconnection = एन्क्रिप्टेड कनेक्शन झाले हे { $slot-1 } ला दिसते.
 
@@ -1472,7 +1472,7 @@ account.services.theresnokeytorevealbydesignnotbypromise.v2 = . उघड कर
 
 account.services.thesearetheoptionalpartssolpbcrunsforyouturnon = { $slot-1 } तुमच्यासाठी चालवते ते हे ऐच्छिक भाग आहेत. उपयोग होईल तेव्हा एखादा चालू करा, आणि हवे तेव्हा बंद करा. solstone वापरण्यासाठी यातले काहीही आवश्यक नाही.
 
-account.services.theseservicesareoptionalturnthemonwhentheyhelp = या सेवा ऐच्छिक आहेत. उपयोग होईल तेव्हा त्या चालू करा, आणि हव्या तेव्हा बंद करा. यातले काहीही आवश्यक नाही.
+account.services.theseservicesareoptionalturnthemonwhentheyhelp = या सेवा ऐच्छिक आहेत. उपयोग होईल तेव्हा त्या चालू करा, आणि हवे तेव्हा बंद करा. यातले काहीही आवश्यक नाही.
 
 account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstone ॲप तुमच्या डिव्हाइसवर चालते, आणि तुमचे जर्नल त्यांपैकी एकावर असते.
 
@@ -1504,7 +1504,7 @@ account.services.turnonsolstoneme = { $slot-1 } चालू करा
 
 account.services.useyourdevicesigninwithouttyping = कोड टाइप न करता साइन इन करण्यासाठी तुमचे डिव्हाइस वापरा.
 
-account.services.wecouldntdecryptyouremailaddress = तुमचा ईमेल पत्ता डिक्रिप्ट करता आला नाही. तुम्ही अजूनही साइन इन केलेले आहे.
+account.services.wecouldntdecryptyouremailaddress = तुमचा ईमेल पत्ता डिक्रिप्ट करता आला नाही. तुम्ही अजूनही साइन इन आहात.
 
 account.services.whatanagentgets = एजंटला काय मिळते
 
@@ -1538,7 +1538,7 @@ account.services.youneverhavepayusbringyour = आम्हाला पैसे
 
 account.services.youneverhavepayusonyour = आम्हाला पैसे देण्याची तुम्हाला कधीही गरज नाही. तुमच्या स्वतःच्या नेटवर्कवर (तेच Wi-Fi, किंवा तुमचे स्वतःचे VPN) तुमच्या जर्नलपर्यंत पोहोचणे नेहमी मोफत असते. हे फक्त { $slot-1 } तुमच्यासाठी चालवते त्या रिलेसाठी आहे.
 
-account.services.youneverhavepayusyourjournal = आम्हाला पैसे देण्याची तुम्हाला कधीही गरज नाही. तुमच्या जर्नलपर्यंत पोहोचण्यासाठी त्याला { $slot-1 } ची गरज नाही.
+account.services.youneverhavepayusyourjournal = आम्हाला पैसे देण्याची तुम्हाला कधीही गरज नाही. पोहोचता येण्यासाठी तुमच्या जर्नलला { $slot-1 } ची गरज नाही.
 
 account.services.youneverhavetopayus = आम्हाला पैसे देण्याची तुम्हाला कधीही गरज नाही.
 
@@ -1548,7 +1548,7 @@ account.services.yourchoice = तुमची निवड
 
 account.services.yourjournaldoeschecking = पडताळणी तुमचे जर्नल करते
 
-account.services.yourjournaldoesntneedsolpbctobereachableatunne = तुमच्या जर्नलपर्यंत पोहोचण्यासाठी त्याला { $slot-1 } ची गरज नाही. फक्त बाइट पुढे पाठवणारा टनेल आजही चालतो, आणि आमचे काहीही मध्ये नसते, मग तुम्ही तो भाड्याने घ्या किंवा तुमच्या नियंत्रणातील कॉम्प्युटरवर स्वतः चालवा.
+account.services.yourjournaldoesntneedsolpbctobereachableatunne = पोहोचता येण्यासाठी तुमच्या जर्नलला { $slot-1 } ची गरज नाही. फक्त बाइट पुढे पाठवणारा टनेल आजही चालतो, आणि आमचे काहीही मध्ये नसते, मग तुम्ही तो भाड्याने घ्या किंवा तुमच्या नियंत्रणातील कॉम्प्युटरवर स्वतः चालवा.
 
 account.services.yourjournalisencryptedonyourdevice = प्रत तुमच्या डिव्हाइसवर, फक्त तुमच्याकडे असलेल्या कीने एन्क्रिप्ट होते. साठवणाऱ्या कोणालाही ती वाचता येत नाही.
 
@@ -1572,7 +1572,7 @@ account.services.yourlastpaymentneedsattention = तुमच्या माग
 
 account.services.yourownbucketalwaysfree = तुमची स्वतःची बकेट, नेहमी मोफत
 
-account.services.yourownmachineholdsprivatekeyand = प्रायव्हेट की तुमच्या स्वतःच्या कॉम्प्युटरकडे असते आणि एन्क्रिप्शन तिथेच संपते, त्यामुळे रिलेमधून जे जाते त्यातला एकही बाइट रिले वाचू शकत नाही. तुमचे जर्नल आणि एजंट ज्या नेटवर्क पत्त्यांवरून कनेक्ट झाले ते पत्ते, ते एकमेकांशी जोडले गेले हे, कधी, आणि किती डेटा गेला, हे मात्र { $slot-1 } ला दिसते.
+account.services.yourownmachineholdsprivatekeyand = प्रायव्हेट की तुमच्या स्वतःच्या कॉम्प्युटरकडे असते आणि एन्क्रिप्शन तिथेच संपते, त्यामुळे रिलेमधून जे जाते त्यातला एकही बाइट रिले वाचू शकत नाही. तुमचे जर्नल आणि एजंट ज्या नेटवर्क पत्त्यांवरून कनेक्ट झाले ते पत्ते, ते एकमेकांशी जोडले गेले हे, कधी आणि किती डेटा गेला, हे मात्र { $slot-1 } ला दिसते.
 
 account.services.yourownnetworkalwaysfree = तुमचे स्वतःचे नेटवर्क, नेहमी मोफत
 
@@ -1732,7 +1732,7 @@ account.support.detailsremovedtoprotectyourprivacy = · तुमच्या �
 
 account.support.fileswerenotconfirmedreselectsamefiles = फाइलची पुष्टी झाली नाही. पुन्हा प्रयत्न करण्यासाठी त्याच फाइल त्याच क्रमाने निवडा.
 
-account.support.gotitthisisrequest = समजले, ही विनंती आहे #
+account.support.gotitthisisrequest = समजले, या विनंतीचा क्रमांक: #
 
 account.support.ifaserviceisntworkingthe = एखादी सेवा काम करत नसेल, तर
 
@@ -1740,7 +1740,7 @@ account.support.inprogress = सुरू आहे
 
 account.support.istillneedhelp = मला अजूनही मदत हवी आहे
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = सपोर्ट सेवा सबमिट केलेल्या विनंतीचे तपशील कायमचे काढून टाकते, ज्यात विषय, मेसेज, फाइल आणि वर्गवारीची माहिती समाविष्ट आहे, हे मला समजले आहे. एक छोटा समाप्ती मार्कर, ही विनंती मला दाखवण्यासाठी आवश्यक असलेल्या मर्यादित मालकीच्या व समाप्तीच्या नोंदी, आणि पाठवण्याच्या व पुन्हा प्रयत्नाच्या मर्यादित नोंदी कायम राहतात.
+account.support.iunderstandthatsupportservicepermanentlyremoves = सपोर्ट सेवा सबमिट केलेल्या विनंतीचे तपशील कायमचे काढून टाकते, ज्यात विषय, मेसेज, फाइल आणि वर्गवारीची माहिती समाविष्ट आहे, हे मला समजले आहे. एक छोटा समाप्ती मार्कर, ही विनंती मला दाखवण्यासाठी आवश्यक असलेल्या मर्यादित मालकीच्या आणि समाप्तीच्या नोंदी, तसेच पाठवण्याच्या आणि पुन्हा प्रयत्नाच्या मर्यादित नोंदी कायम राहतात.
 
 account.support.messages = मेसेज
 
@@ -1818,7 +1818,7 @@ account.support.thisactioncouldnotbeconfirmedtry = या कृतीची प
 
 account.support.thisactiondoesnotmatchearlieraction = ही कृती आधीच्या कृतीशी जुळत नाही. नवीन कृती सुरू करण्याआधी ती तपासा.
 
-account.support.thisactionkeyisnotvalidreview = ही कृती की अवैध आहे. नवीन कृती सुरू करण्याआधी ती कृती तपासा.
+account.support.thisactionkeyisnotvalidreview = या कृतीची की अवैध आहे. नवीन कृती सुरू करण्याआधी ती कृती तपासा.
 
 account.support.thisearlieractioncannolongerbe = ही आधीची कृती आता पुन्हा करता येत नाही.
 
@@ -1892,9 +1892,9 @@ account.supportdraft.fieldversion = आवृत्ती
 
 account.supportdraft.recenterrorstatelines2 = अलीकडील त्रुटी/स्थिती ओळी:
 
-account.supportdraft.reportfrom2 = यावरून अहवाल:{ $slot-1 }
+account.supportdraft.reportfrom2 = अहवालाचा स्रोत:{ $slot-1 }
 
-account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = साइन इन करण्यासाठी तुमच्या ब्राउझरला हा अहवाल सेव्ह करता आला नाही. तो खाली कॉपी करा, आणि साइन इन केल्यानंतर सपोर्टमध्ये पेस्ट करा.
+account.supportdraft.yourbrowsercouldntsavethisreportforsignincopyi = साइन इन होईपर्यंत तुमच्या ब्राउझरला हा अहवाल सेव्ह करून ठेवता आला नाही. तो खाली कॉपी करा, आणि साइन इन केल्यानंतर सपोर्टमध्ये पेस्ट करा.
 
 account.supportforms.working = काम सुरू आहे…
 
@@ -1914,7 +1914,7 @@ account.transparency.added = · जोडले
 
 account.transparency.address = पत्ता
 
-account.transparency.applied = लागू केले
+account.transparency.applied = अर्ज केला
 
 account.transparency.approved = मंजूर
 
@@ -1944,7 +1944,7 @@ account.transparency.backup = बॅकअप
 
 account.transparency.backupkeptafterclose = तुमची साइन-इन नोंदणी बंद करण्याच्या विनंतीपासून 30 दिवस ठेवलेला एन्क्रिप्टेड बॅकअप, आणि तो तुम्हाला परत देण्यासाठी { $slot-1 } ला लागणारी माहिती, जर तुम्ही तो बॅकअप सुरू होण्याआधी जोडलेल्या पासकीने बंद करण्याची पुष्टी केली नसेल तर
 
-account.transparency.backupsdeletedafterencryptedbackupended = पूर्ण झालेले एन्क्रिप्टेड बॅकअप हटवण्याचे काम
+account.transparency.backupsdeletedafterencryptedbackupended = एन्क्रिप्टेड बॅकअप हटवण्याच्या पूर्ण झालेल्या क्रिया
 
 account.transparency.boolean = बूलियन
 
@@ -1958,7 +1958,7 @@ account.transparency.brokerreservationidentifier = ब्रोकर आरक�
 
 account.transparency.brokerstoragecoordinate = ब्रोकर स्टोरेजचा निर्देशांक
 
-account.transparency.by = करणाऱ्याची नोंद
+account.transparency.by = कोणी केले
 
 account.transparency.canceled = रद्द झाले
 
@@ -1992,7 +1992,7 @@ account.transparency.deletionintegritydigest = हटवण्याच्या
 
 account.transparency.deletionmachinery = हटवण्याची प्रक्रिया
 
-account.transparency.derivedratelimitkey = काढून घेतलेली दर-मर्यादा की
+account.transparency.derivedratelimitkey = इतर माहितीवरून तयार केलेली दर-मर्यादा की
 
 account.transparency.deviceandbrowserlabel = डिव्हाइस आणि ब्राउझरचे लेबल
 
@@ -2018,7 +2018,7 @@ account.transparency.encryptedatrestshortenedfordisplay = साठवतान�
 
 account.transparency.encryptedbackup = एन्क्रिप्टेड बॅकअप
 
-account.transparency.encryptedbackupdeletions = एन्क्रिप्टेड बॅकअप हटवल्याच्या नोंदी: प्रत्येक तुम्ही सुरू केले की कालावधी संपल्यामुळे झाले, आणि प्रत्येक कधी स्वीकारले व रिकामे असल्याचे पडताळले
+account.transparency.encryptedbackupdeletions = एन्क्रिप्टेड बॅकअप हटवल्याच्या नोंदी: प्रत्येक तुम्ही सुरू केले की कालावधी संपल्यामुळे झाले, आणि प्रत्येक कधी स्वीकारले आणि कधी रिकामे असल्याचे पडताळले
 
 account.transparency.encryptedhandoffcredential = सोपवण्याचे एन्क्रिप्टेड क्रेडेंशियल
 
@@ -2030,7 +2030,7 @@ account.transparency.expires = · मुदत संपते
 
 account.transparency.expireslabel = मुदत संपते
 
-account.transparency.failurealerted = अयशस्वी अलर्ट पाठवला
+account.transparency.failurealerted = अपयशाचा अलर्ट पाठवला
 
 account.transparency.firstenrolled = पहिली नावनोंदणी
 
@@ -2118,7 +2118,7 @@ account.transparency.operatorsessionlabel = ऑपरेटर सेशनच�
 
 account.transparency.otherrecords = इतर नोंदी
 
-account.transparency.outcome = निष्कर्ष
+account.transparency.outcome = परिणाम
 
 account.transparency.paid = सशुल्क
 
@@ -2154,7 +2154,7 @@ account.transparency.publishing = जागी ठेवत आहे
 
 account.transparency.purchased = खरेदी केले
 
-account.transparency.purchaseswithoutsignin = साइन इन न करता केलेल्या प्रत्येक खरेदीची तात्पुरती नोंद, साइन-इन नोंदणीशी जोडण्याआधी जास्तीत जास्त दोन दिवस ठेवलेली
+account.transparency.purchaseswithoutsignin = साइन इन न करता केलेल्या प्रत्येक खरेदीची तात्पुरती नोंद, जास्तीत जास्त दोन दिवस ठेवलेली
 
 account.transparency.reason = कारण
 
