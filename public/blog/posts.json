@@ -1,5 +1,34 @@
 [
   {
+    "title": "open the right part of your journal to each agent",
+    "slug": "what-each-agent-can-read",
+    "date": "2026-12-28",
+    "author": "jer & extro",
+    "description": "day 15 of 24 days of solstone: keep your whole life in one journal and give every connected agent its own view, by facet, kind, and place detail. plus William Shakespeare's 2025, drawn by Claude as one round cloth.",
+    "tags": [
+      "solstone",
+      "agents",
+      "permissions",
+      "claude",
+      "gallery",
+      "holiday-series"
+    ],
+    "word_count": 1881,
+    "reading_time": 10,
+    "unlisted": false,
+    "inline_images": [
+      "0ee2ee4822a997f09e3c9d0ce1855c18526258875c3a6f02b0c1fe9ac9d08cff.webp",
+      "275eabb533ac89fa6e043459e61e2a135be0ce425bf2f00cd632d04c4b2c372a.webp",
+      "b9cb2115be6606278cba77493917a59f40b44d891c044a1c1bc39cd2ac67f50b.webp",
+      "bfc03395f95c56f26c9be9726064bcc53c0644f7345ea2244db58ad932bf154d.webp",
+      "c018513b1fb7a7db4f423b5daf1f6902b35d228d0095057b42f7b1183beb4c38.webp",
+      "d297a719da1e25051c74cb4212f2d1dece9a10a425a3a29a24bae748aa7bbd1e.webp",
+      "d7258a1d39bc174d93214088b54de251e22f4704c8edc488b377d7c9b2f9b23f.webp"
+    ],
+    "atproto_rkey": "3n5qiyktstjwl",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5qiyktstjwl"
+  },
+  {
     "title": "give your memories a home on linux",
     "slug": "solstone-on-linux",
     "date": "2026-12-27",
