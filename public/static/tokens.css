@@ -109,7 +109,7 @@
 }
 
 /* Breakpoints live in @media rules (custom properties cannot be used in media
- * queries). Mobile-first: mobile 390, tablet 768, desktop 1280. */
+ * queries). Mobile-first: mobile 375 (tested at 390), tablet 768, desktop 1280. */
 
 /* usage tokens for dark appearance and text over the dayground
  * --panel is the container text sits in over the dayground; every light text

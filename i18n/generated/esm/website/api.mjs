@@ -2271,6 +2271,1134 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.brand.w2.cmpbtn1label": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e316c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn1spec": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e3173706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn2label": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e326c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn2spec": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e3273706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn2text": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e3274657874",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn3label": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e336c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn3spec": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e3373706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn3text": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e3374657874",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn4label": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e346c6162656c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn4spec": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e3473706563",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtn4text": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e3474657874",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpbtnshead": {
+    resourceKey: "m736974652e6272616e642e77322e636d7062746e7368656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpcopycss": {
+    resourceKey: "m736974652e6272616e642e77322e636d70636f7079637373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpcsshead": {
+    resourceKey: "m736974652e6272616e642e77322e636d7063737368656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmperrbody": {
+    resourceKey: "m736974652e6272616e642e77322e636d70657272626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmperrhead": {
+    resourceKey: "m736974652e6272616e642e77322e636d7065727268656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmperrnote": {
+    resourceKey: "m736974652e6272616e642e77322e636d706572726e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmperrtitle": {
+    resourceKey: "m736974652e6272616e642e77322e636d706572727469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpintro": {
+    resourceKey: "m736974652e6272616e642e77322e636d70696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmplinkbody": {
+    resourceKey: "m736974652e6272616e642e77322e636d706c696e6b626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmplinktitle": {
+    resourceKey: "m736974652e6272616e642e77322e636d706c696e6b7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpmotionbody": {
+    resourceKey: "m736974652e6272616e642e77322e636d706d6f74696f6e626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpmotionhead": {
+    resourceKey: "m736974652e6272616e642e77322e636d706d6f74696f6e68656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpmotionlive": {
+    resourceKey: "m736974652e6272616e642e77322e636d706d6f74696f6e6c697665",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpmotionstatic": {
+    resourceKey: "m736974652e6272616e642e77322e636d706d6f74696f6e737461746963",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpmotiontoggle": {
+    resourceKey: "m736974652e6272616e642e77322e636d706d6f74696f6e746f67676c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmppanelhead": {
+    resourceKey: "m736974652e6272616e642e77322e636d7070616e656c68656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmppanelnote": {
+    resourceKey: "m736974652e6272616e642e77322e636d7070616e656c6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmprow1k": {
+    resourceKey: "m736974652e6272616e642e77322e636d70726f77316b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmprow1v": {
+    resourceKey: "m736974652e6272616e642e77322e636d70726f773176",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmprow2k": {
+    resourceKey: "m736974652e6272616e642e77322e636d70726f77326b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmprow2v": {
+    resourceKey: "m736974652e6272616e642e77322e636d70726f773276",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmprow3k": {
+    resourceKey: "m736974652e6272616e642e77322e636d70726f77336b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmprow3v": {
+    resourceKey: "m736974652e6272616e642e77322e636d70726f773376",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.cmpsettingshead": {
+    resourceKey: "m736974652e6272616e642e77322e636d7073657474696e677368656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.dlpng": {
+    resourceKey: "m736974652e6272616e642e77322e646c706e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.dlpng2048": {
+    resourceKey: "m736974652e6272616e642e77322e646c706e6732303438",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.dlsvg": {
+    resourceKey: "m736974652e6272616e642e77322e646c737667",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.doseconstruction": {
+    resourceKey: "m736974652e6272616e642e77322e646f7365636f6e737472756374696f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.dosefull": {
+    resourceKey: "m736974652e6272616e642e77322e646f736566756c6c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.dosehalf": {
+    resourceKey: "m736974652e6272616e642e77322e646f736568616c66",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.dosesparse": {
+    resourceKey: "m736974652e6272616e642e77322e646f7365737061727365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fielddosearia": {
+    resourceKey: "m736974652e6272616e642e77322e6669656c64646f736561726961",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fieldguidance": {
+    resourceKey: "m736974652e6272616e642e77322e6669656c6467756964616e6365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndcolground": {
+    resourceKey: "m736974652e6272616e642e77322e666e64636f6c67726f756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndcollogo": {
+    resourceKey: "m736974652e6272616e642e77322e666e64636f6c6c6f676f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndcolsurf": {
+    resourceKey: "m736974652e6272616e642e77322e666e64636f6c73757266",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndcoltier": {
+    resourceKey: "m736974652e6272616e642e77322e666e64636f6c74696572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndintro": {
+    resourceKey: "m736974652e6272616e642e77322e666e64696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndnamebody": {
+    resourceKey: "m736974652e6272616e642e77322e666e646e616d65626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndnamehead": {
+    resourceKey: "m736974652e6272616e642e77322e666e646e616d6568656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndp1body": {
+    resourceKey: "m736974652e6272616e642e77322e666e647031626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndp1title": {
+    resourceKey: "m736974652e6272616e642e77322e666e6470317469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndp2body": {
+    resourceKey: "m736974652e6272616e642e77322e666e647032626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndp2title": {
+    resourceKey: "m736974652e6272616e642e77322e666e6470327469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndp3body": {
+    resourceKey: "m736974652e6272616e642e77322e666e647033626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndp3title": {
+    resourceKey: "m736974652e6272616e642e77322e666e6470337469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndp4body": {
+    resourceKey: "m736974652e6272616e642e77322e666e647034626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndp4title": {
+    resourceKey: "m736974652e6272616e642e77322e666e6470347469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndprinhead": {
+    resourceKey: "m736974652e6272616e642e77322e666e647072696e68656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt1ground": {
+    resourceKey: "m736974652e6272616e642e77322e666e64743167726f756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt1logo": {
+    resourceKey: "m736974652e6272616e642e77322e666e6474316c6f676f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt1name": {
+    resourceKey: "m736974652e6272616e642e77322e666e6474316e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt1surf": {
+    resourceKey: "m736974652e6272616e642e77322e666e64743173757266",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt2ground": {
+    resourceKey: "m736974652e6272616e642e77322e666e64743267726f756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt2logo": {
+    resourceKey: "m736974652e6272616e642e77322e666e6474326c6f676f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt2name": {
+    resourceKey: "m736974652e6272616e642e77322e666e6474326e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt2surf": {
+    resourceKey: "m736974652e6272616e642e77322e666e64743273757266",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt3ground": {
+    resourceKey: "m736974652e6272616e642e77322e666e64743367726f756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt3logo": {
+    resourceKey: "m736974652e6272616e642e77322e666e6474336c6f676f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt3name": {
+    resourceKey: "m736974652e6272616e642e77322e666e6474336e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt3surf": {
+    resourceKey: "m736974652e6272616e642e77322e666e64743373757266",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt4ground": {
+    resourceKey: "m736974652e6272616e642e77322e666e64743467726f756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt4logo": {
+    resourceKey: "m736974652e6272616e642e77322e666e6474346c6f676f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt4name": {
+    resourceKey: "m736974652e6272616e642e77322e666e6474346e616d65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndt4surf": {
+    resourceKey: "m736974652e6272616e642e77322e666e64743473757266",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndtiershead": {
+    resourceKey: "m736974652e6272616e642e77322e666e64746965727368656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.fndtiersintro": {
+    resourceKey: "m736974652e6272616e642e77322e666e647469657273696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.groundaria": {
+    resourceKey: "m736974652e6272616e642e77322e67726f756e6461726961",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laybpdesktop": {
+    resourceKey: "m736974652e6272616e642e77322e6c617962706465736b746f70",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laybpdesktopdesc": {
+    resourceKey: "m736974652e6272616e642e77322e6c617962706465736b746f7064657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laybphead": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179627068656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laybpmobile": {
+    resourceKey: "m736974652e6272616e642e77322e6c617962706d6f62696c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laybpmobiledesc": {
+    resourceKey: "m736974652e6272616e642e77322e6c617962706d6f62696c6564657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laybptablet": {
+    resourceKey: "m736974652e6272616e642e77322e6c617962707461626c6574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laybptabletdesc": {
+    resourceKey: "m736974652e6272616e642e77322e6c617962707461626c657464657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layddhead": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179646468656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layiconbody": {
+    resourceKey: "m736974652e6272616e642e77322e6c617969636f6e626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layiconhead": {
+    resourceKey: "m736974652e6272616e642e77322e6c617969636f6e68656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layintro": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laypointer": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179706f696e746572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laypointerdesc": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179706f696e74657264657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layrad1desc": {
+    resourceKey: "m736974652e6272616e642e77322e6c61797261643164657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layrad1title": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179726164317469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layrad2title": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179726164327469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layrad3title": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179726164337469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layrad4desc": {
+    resourceKey: "m736974652e6272616e642e77322e6c61797261643464657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layrad4title": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179726164347469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layrad4val": {
+    resourceKey: "m736974652e6272616e642e77322e6c61797261643476616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layshapehead": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179736861706568656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laysp1": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737031",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laysp2": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737032",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laysp3": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737033",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laysp4": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737034",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laysp5": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737035",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laysp6": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737036",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laysp7": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737037",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laysp8": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737038",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layspacehead": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179737061636568656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.layspaceintro": {
+    resourceKey: "m736974652e6272616e642e77322e6c61797370616365696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laytouch": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179746f756368",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.laytouchdesc": {
+    resourceKey: "m736974652e6272616e642e77322e6c6179746f75636864657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.sdd1do": {
+    resourceKey: "m736974652e6272616e642e77322e73646431646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.sdd1dobody": {
+    resourceKey: "m736974652e6272616e642e77322e73646431646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.sdd1dont": {
+    resourceKey: "m736974652e6272616e642e77322e73646431646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.sdd1dontbody": {
+    resourceKey: "m736974652e6272616e642e77322e73646431646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.sdd2do": {
+    resourceKey: "m736974652e6272616e642e77322e73646432646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.sdd2dobody": {
+    resourceKey: "m736974652e6272616e642e77322e73646432646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.sdd2dont": {
+    resourceKey: "m736974652e6272616e642e77322e73646432646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.sdd2dontbody": {
+    resourceKey: "m736974652e6272616e642e77322e73646432646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.seccomponents": {
+    resourceKey: "m736974652e6272616e642e77322e736563636f6d706f6e656e7473",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.secfoundations": {
+    resourceKey: "m736974652e6272616e642e77322e736563666f756e646174696f6e73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.seclayout": {
+    resourceKey: "m736974652e6272616e642e77322e7365636c61796f7574",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studioalt": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f616c74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiodownloadok": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f646f776e6c6f61646f6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiogink": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f67696e6b",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiogsurface": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6773757266616365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiogtile": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6774696c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiohead": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f68656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiointro": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiolblground": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6c626c67726f756e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiolbllockup": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6c626c6c6f636b7570",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiolblmotif": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6c626c6d6f746966",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiolblsize": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6c626c73697a65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiolhoriz": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6c686f72697a",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiolnone": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6c6e6f6e65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiolstacked": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6c737461636b6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiomdayevening": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6d6461796576656e696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiomdaymidday": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6d6461796d6964646179",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiomdaymorning": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6d6461796d6f726e696e67",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiomfconst": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6d66636f6e7374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiomffull": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6d6666756c6c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiomfhalf": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6d6668616c66",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiomfsparse": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6d66737061727365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiomsolar": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6d736f6c6172",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studionojs": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6e6f6a73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studionote": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f6e6f7465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiosizeslide": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f73697a65736c696465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiosizesocial": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f73697a65736f6369616c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.studiosizesquare": {
+    resourceKey: "m736974652e6272616e642e77322e73747564696f73697a65737175617265",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.tdd1do": {
+    resourceKey: "m736974652e6272616e642e77322e74646431646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.tdd1dobody": {
+    resourceKey: "m736974652e6272616e642e77322e74646431646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.tdd1dont": {
+    resourceKey: "m736974652e6272616e642e77322e74646431646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.tdd1dontbody": {
+    resourceKey: "m736974652e6272616e642e77322e74646431646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.tdd2do": {
+    resourceKey: "m736974652e6272616e642e77322e74646432646f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.tdd2dobody": {
+    resourceKey: "m736974652e6272616e642e77322e74646432646f626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.tdd2dont": {
+    resourceKey: "m736974652e6272616e642e77322e74646432646f6e74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.tdd2dontbody": {
+    resourceKey: "m736974652e6272616e642e77322e74646432646f6e74626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typeappbody": {
+    resourceKey: "m736974652e6272616e642e77322e74797065617070626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typeappbodydesc": {
+    resourceKey: "m736974652e6272616e642e77322e74797065617070626f647964657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typeddhead": {
+    resourceKey: "m736974652e6272616e642e77322e74797065646468656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typefloor": {
+    resourceKey: "m736974652e6272616e642e77322e74797065666c6f6f72",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typefloordesc": {
+    resourceKey: "m736974652e6272616e642e77322e74797065666c6f6f7264657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typeintro": {
+    resourceKey: "m736974652e6272616e642e77322e74797065696e74726f",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typemultibody": {
+    resourceKey: "m736974652e6272616e642e77322e747970656d756c7469626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typemultihead": {
+    resourceKey: "m736974652e6272616e642e77322e747970656d756c746968656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typenamedhead": {
+    resourceKey: "m736974652e6272616e642e77322e747970656e616d656468656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typepairact": {
+    resourceKey: "m736974652e6272616e642e77322e7479706570616972616374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typepairbody": {
+    resourceKey: "m736974652e6272616e642e77322e7479706570616972626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typepaircap": {
+    resourceKey: "m736974652e6272616e642e77322e7479706570616972636170",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typepaireye": {
+    resourceKey: "m736974652e6272616e642e77322e7479706570616972657965",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typepairh": {
+    resourceKey: "m736974652e6272616e642e77322e747970657061697268",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typepairhead": {
+    resourceKey: "m736974652e6272616e642e77322e747970657061697268656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typepairlede": {
+    resourceKey: "m736974652e6272616e642e77322e74797065706169726c656465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typepairmeta": {
+    resourceKey: "m736974652e6272616e642e77322e74797065706169726d657461",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typescalehead": {
+    resourceKey: "m736974652e6272616e642e77322e747970657363616c6568656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack1face": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b3166616365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack1role": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b31726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack1use": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b31757365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack2face": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b3266616365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack2role": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b32726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack2use": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b32757365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack3face": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b3366616365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack3role": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b33726f6c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestack3use": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b33757365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typestackshead": {
+    resourceKey: "m736974652e6272616e642e77322e74797065737461636b7368656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typewebbody": {
+    resourceKey: "m736974652e6272616e642e77322e74797065776562626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.brand.w2.typewebbodydesc": {
+    resourceKey: "m736974652e6272616e642e77322e74797065776562626f647964657363",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.brand.whitefordarkbackgrounds": {
     resourceKey: "m736974652e6272616e642e7768697465666f726461726b6261636b67726f756e6473",
     formatIntent: "text",

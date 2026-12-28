@@ -133,3 +133,27 @@ solstone.app · web views · owner tiles
 ## 8. terms
 
 free to use for press, writing about solstone, integrations and showing a project works with solstone. no account, no form, no permission email. don't modify the logos, imply sol pbc endorsement, or use them as your own product or social identity. questions: https://solpbc.org/contact
+
+## 9. foundations & surface tiers
+
+- **name origin:** derived from the medieval sunstone (Icelandic: sólarsteinn), used to locate the sun on overcast days.
+- **four principles:** structural trust; restraint in layout (separate opaque paper panels, flat fills, no frosted glass or nested card stacks); daylight and warm dark (system appearance, never clock-flipped); calm at rest (built for owners rather than engagement: no info blue, no dark patterns).
+- **four surface tiers:**
+  - tier 1 (brand-forward): `solstone.app`, `solpbc.org`: full voice, Comfortaa display + Inter body, warm cream or paper white.
+  - tier 2 (product chrome): journal dashboard, `services.solstone.app`: full voice at onboarding and entry views, small quiet lockup in working chrome; per-facet accent allowed in journal views.
+  - tier 3 (sibling brands): `v-it.org`, `rook.host`, `thermals.cloud`: own logo or wordmark, palette and type; shares lowercase voice and restraint.
+  - tier 4 (utility & portals): `support.solstone.app`, `status.solstone.app`, `trust.solstone.app`: plain structure, shared token core, accessible orange text only.
+
+## 10. typography, layout, spacing & components
+
+- **font stacks:**
+  - `--font-display`: `'Comfortaa', ui-rounded, 'Trebuchet MS', system-ui, sans-serif` (700; display titles and lockups only)
+  - `--font-body`: `'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif` (400/600/700; 17 px web, 16 px app, 12 px hard floor)
+  - `--font-mono`: `ui-monospace, 'SF Mono', Menlo, monospace`
+- **multilingual rules:** Burmese headings use `line-height: 1.65`; Korean roots set `word-break: keep-all; overflow-wrap: break-word`; lowercase is authored, never forced via `text-transform`.
+- **spacing scale (`--space-1`..`--space-8`):** `4, 8, 14, 18, 22, 28, 36, 48 px`.
+- **breakpoints & widths:** mobile `375 px` (test `390 x 844`), tablet `768 px`, desktop `1280 px`; content track `1120 px`, reading column `640 px`.
+- **targets:** `44 px` touch minimum (`46 px` primary mobile controls); `24 px` pointer-only minimum.
+- **radii & squircle:** `18 px` section panels, `14 px` (`--radius`) cards/groups/menus, `9 px` (`--radius-sm`) buttons/inputs, continuous squircle `0.225 x side` with `0.6` smoothing on app icons and QR tiles.
+- **components & motion:** flat `#E8913A` + `#1A1A1A` primary button (hover `#DB8330`), hairline secondary, filled `--danger` with `--ink-on-danger`, at most one `.btn-text` arrow per band, inline links underlined at rest, no frosted glass or fake window chrome, and zero decorative motion (`prefers-reduced-motion` always respected).
+- **interactive exports:** `https://solstone.app/brand#system` and `#backdrop-studio` export SVG and PNG assets for the solar instrument, the field (all four doses) and custom backdrops locally in the browser with zero network calls.

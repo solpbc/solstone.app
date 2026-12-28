@@ -1,0 +1,33 @@
+{
+  "description": "Website copy.",
+  "context": "brand.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 204,
+  "source_revision": "6e184cfd76178a55b0039093b65b8f1e94b97cb47738c7646dbde803705e8644",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "mark-word",
+      "value": "v-it.org"
+    },
+    {
+      "name": "slot-2",
+      "kind": "mark-word",
+      "value": "rook.host"
+    },
+    {
+      "name": "slot-3",
+      "kind": "mark-word",
+      "value": "thermals.cloud"
+    }
+  ]
+}

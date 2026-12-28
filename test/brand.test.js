@@ -200,12 +200,85 @@ test("/brand.md exists, is linked from /brand and llms.txt, and serves as text/m
 test("/brand preserves all unified and legacy section anchors", () => {
   const ids = new Set([...page.matchAll(/\bid="([^"]+)"/g)].map((m) => m[1]));
   for (const anchor of [
-    "solstone", "status", "app-icons", "colors", "system", "numbers",
-    "hairline", "object", "clear-space", "the-drawing", "the-field",
-    "time-of-day", "the-word", "type", "foundations", "voice", "tokens",
-    "do-dont", "using",
+    "solstone", "status", "app-icons", "colors", "foundations", "type",
+    "layout", "components", "system", "numbers", "hairline", "object",
+    "clear-space", "the-drawing", "the-field", "time-of-day", "the-word",
+    "backdrop-studio", "voice", "tokens", "do-dont", "using",
   ]) {
     assert.ok(ids.has(anchor), `missing anchor #${anchor}`);
+  }
+});
+
+test("/brand TOC links match section order 01 through 12", () => {
+  const tocMatch = page.match(/<nav class="brand-toc"[\s\S]*?<\/nav>/);
+  assert.ok(tocMatch, "missing desktop TOC");
+  const tocHrefs = [...tocMatch[0].matchAll(/href="#([^"]+)"/g)].map((m) => m[1]);
+  const expected = [
+    "solstone", "status", "app-icons", "colors", "foundations", "type",
+    "layout", "components", "system", "voice", "tokens", "using",
+  ];
+  assert.deepEqual(tocHrefs, expected);
+  const positions = expected.map((id) => page.indexOf(`id="${id}"`));
+  for (let i = 1; i < positions.length; i++) {
+    assert.ok(positions[i] > positions[i - 1], `section #${expected[i]} precedes #${expected[i - 1]}`);
+  }
+});
+
+test("/brand.md carries sections 1 through 10", () => {
+  const md = read("public/brand.md");
+  for (let n = 1; n <= 10; n++) {
+    assert.match(md, new RegExp(`^## ${n}\\. `, "m"), `missing section ${n} in public/brand.md`);
+  }
+});
+
+test("brand-studio.js renders standalone local SVGs for solar instrument, field, and all backdrop studio states", async () => {
+  const vm = await import("node:vm");
+  const ctx = { Math, Number, String, Object, Array, RegExp, encodeURIComponent, console };
+  ctx.window = ctx;
+  ctx.globalThis = ctx;
+  vm.createContext(ctx);
+  vm.runInContext(read("public/static/brand-studio.js"), ctx, { filename: "brand-studio.js" });
+  const studio = ctx.SOLSTONE_BRAND_STUDIO;
+  assert.ok(studio, "SOLSTONE_BRAND_STUDIO attaches on window");
+
+  const assertStandaloneSvg = (svg, w, h, desc) => {
+    assert.match(svg, /^<svg xmlns="http:\/\/www\.w3\.org\/2000\/svg"[^>]*>[\s\S]*<\/svg>$/, `${desc}: valid standalone svg`);
+    assert.match(svg, new RegExp(`\\bwidth="${w}"(?=[\\s>])`), `${desc}: width=${w}`);
+    assert.match(svg, new RegExp(`\\bheight="${h}"(?=[\\s>])`), `${desc}: height=${h}`);
+    assert.doesNotMatch(svg, /<use\b/i, `${desc}: no external or internal <use> dependency`);
+    assert.doesNotMatch(svg, /<radialGradient\b/i, `${desc}: no radial gradient`);
+    assert.doesNotMatch(
+      svg.replace(/xmlns="http:\/\/www\.w3\.org\/2000\/svg"/g, ""),
+      /https?:\/\//i,
+      `${desc}: no external URLs`,
+    );
+  };
+
+  for (const ground of ["cream", "ink"]) {
+    assertStandaloneSvg(studio.renderSolarInstrumentSVG({ ground, size: 2048 }), 2048, 2048, `solar ${ground}`);
+  }
+  for (const dose of Object.keys(studio.DOSES)) {
+    for (const ground of ["cream", "ink"]) {
+      assertStandaloneSvg(
+        studio.renderFieldSVG({ width: 600, height: 400, outWidth: 1800, outHeight: 1200, dose, ground }),
+        1800, 1200, `field ${dose} ${ground}`,
+      );
+    }
+  }
+  const motifs = [
+    "dayground-morning", "dayground-midday", "dayground-evening",
+    "solar-instrument",
+    "field-construction", "field-sparse", "field-half", "field-full",
+  ];
+  for (const [sizeKey, sz] of Object.entries(studio.STUDIO_SIZES)) {
+    for (const motif of motifs) {
+      for (const ground of Object.keys(studio.STUDIO_GROUNDS)) {
+        for (const lockup of ["none", "stacked", "horizontal"]) {
+          const svg = studio.renderBackdropSVG({ size: sizeKey, motif, ground, lockup });
+          assertStandaloneSvg(svg, sz.w, sz.h, `backdrop ${sizeKey} ${motif} ${ground} ${lockup}`);
+        }
+      }
+    }
   }
 });
 

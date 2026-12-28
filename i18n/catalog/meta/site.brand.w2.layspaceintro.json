@@ -1,0 +1,28 @@
+{
+  "description": "Website copy.",
+  "context": "brand.html",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 555,
+  "source_revision": "2299c78016da5b87269d907e33d0abb917150324cec438afef1f84abdd51abba",
+  "risk": "routine",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "command",
+      "value": "<code>"
+    },
+    {
+      "name": "slot-2",
+      "kind": "command",
+      "value": "</code>"
+    }
+  ]
+}
