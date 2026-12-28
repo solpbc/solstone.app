@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Mobile diagram. The device compares each returned fingerprint with its local one.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 216,
-  "source_revision": "f9fdf1c5c4e8614b229a172f32dcbaf1fffd0f3f0fd4c9f98dafbda815c7b70e",
+  "source_revision": "17923c37152608ee4acc872abad998708481af777dab6ad6379a3a384c278762",
   "risk": "routine",
   "auto_merge": true,
   "protected_slots": [

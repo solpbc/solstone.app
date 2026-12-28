@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "The phone keeps the copy while waiting for an answer.",
   "context": "custody-browser",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 88,
-  "source_revision": "7e294c772b5a10b2e2c94beda6bdee229b6c73105efbadeb9781413c43a3e5a2",
+  "source_revision": "19236169cba211658e488619c44a90c6f9aaea6183e62cd9e75a8cd92a973f36",
   "risk": "routine",
   "auto_merge": true
 }

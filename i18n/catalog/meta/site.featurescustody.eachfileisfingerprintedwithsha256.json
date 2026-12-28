@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Expanded explanation for ordinary file uploads. Each side computes SHA-256 independently. The device compares the reply with its own file information. Keep the three status codes in order. A mixed reply does not confirm the group.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 1824,
-  "source_revision": "8f9ad12a510491ebaccad0d1455b82f7b11209a65a59c662a1657cd6fee90eaf",
+  "source_revision": "69324ad42c98f2b1ce150207b45b33f0324132e245e596ab5af8e86ccc7026dd",
   "risk": "routine",
   "auto_merge": true,
   "protected_slots": [

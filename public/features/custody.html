@@ -122,11 +122,11 @@
             <section class="band wrap" aria-labelledby="knows-h">
                 <div class="band-inner">
                     <h2 id="knows-h">how it's checked</h2>
-                    <p class="muted" style="max-width:40em">the device and your journal compare each file by its fingerprint. your journal reports on every file, and the device checks its own copy again before removing anything.</p>
+                    <p class="muted" style="max-width:40em">how does your device know the same file arrived? your journal sends back a fingerprint of the file it received. your device checks that it matches the fingerprint of the file it sent.</p>
                     <figure class="diagram">
                         <svg viewBox="0 0 900 430" role="img" aria-labelledby="seq-t seq-d">
                             <title id="seq-t">how a device hands files to your journal</title>
-                            <desc id="seq-d">two lanes, the device and your journal. the device fingerprints each file, each file goes to your journal with its fingerprint, your journal checks each one and writes it if it can, then reports on every file: written, already held, or received and not written. the device checks its own copy again, then removes only the files answered written or already held. any other file stays and goes again later.</desc>
+                            <desc id="seq-d">the device fingerprints each file and sends the files to your journal. your journal makes its own fingerprint for each file and reports whether it wrote the file, already had it or received it without writing it. the device compares the fingerprints. if they match, the device can remove its copy of a file your journal wrote or already held.</desc>
                             <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="head" d="M0 0 L10 5 L0 10 z"/></marker></defs>
                             <rect class="box" x="90" y="14" width="200" height="40" rx="9"/>
                             <text x="190" y="40" text-anchor="middle" font-size="16" font-weight="700">the device</text>
@@ -139,37 +139,37 @@
                             <text x="190" y="96" text-anchor="middle" font-size="14.5">fingerprints each file</text>
 
                             <line class="msg" x1="196" y1="140" x2="702" y2="140" marker-end="url(#ah)"/>
-                            <text x="450" y="130" text-anchor="middle" font-size="14.5">the files, each with its fingerprint</text>
+                            <text x="450" y="130" text-anchor="middle" font-size="14.5">the files</text>
 
                             <rect class="tint" x="530" y="160" width="360" height="56" rx="8"/>
-                            <text x="710" y="184" text-anchor="middle" font-size="14.5">checks each file against</text>
-                            <text x="710" y="204" text-anchor="middle" font-size="14.5">its fingerprint, then writes it if it can</text>
+                            <text x="710" y="184" text-anchor="middle" font-size="14.5">fingerprints each file it receives</text>
+                            <text x="710" y="204" text-anchor="middle" font-size="14.5">and writes it if it can</text>
 
                             <line class="msg" x1="704" y1="250" x2="198" y2="250" marker-end="url(#ah)"/>
-                            <text x="450" y="240" text-anchor="middle" font-size="14.5">a report on every file</text>
+                            <text x="450" y="240" text-anchor="middle" font-size="14.5">a report with each file's fingerprint</text>
                             <text x="450" y="272" text-anchor="middle" font-size="13" class="soft">written · already held · received, not written</text>
 
                             <rect class="tint" x="40" y="296" width="300" height="38" rx="8"/>
-                            <text x="190" y="320" text-anchor="middle" font-size="14.5">checks its own copy again</text>
+                            <text x="190" y="320" text-anchor="middle" font-size="14.5">compares the fingerprints</text>
 
                             <rect class="tint" x="40" y="350" width="300" height="56" rx="8"/>
                             <text x="190" y="374" text-anchor="middle" font-size="14.5">removes only what was written</text>
                             <text x="190" y="394" text-anchor="middle" font-size="14.5">or already held</text>
-                            <text x="362" y="384" font-size="13" class="soft">anything else stays, and goes again later</text>
+                            <text x="362" y="384" font-size="13" class="soft">without a match, the copy stays</text>
                         </svg>
                     </figure>
                     <ol class="diagram-steps">
                         <li><strong>the device</strong> fingerprints each file.</li>
-                        <li>each file goes to your journal with its fingerprint.</li>
-                        <li><strong>your journal</strong> checks each file against its fingerprint, then writes it if it can.</li>
-                        <li>it reports on every file: written, already held, or received, not written.</li>
-                        <li><strong>the device</strong> checks its own copy again.</li>
-                        <li>it removes only what was written or already held. anything else stays, and goes again later.</li>
+                        <li>the device sends the files to your journal.</li>
+                        <li><strong>your journal</strong> makes its own fingerprint for each file it receives and writes the file if it can.</li>
+                        <li>it sends back each fingerprint and says whether it wrote the file, already had it or received it without writing it.</li>
+                        <li><strong>the device</strong> compares the two fingerprints for each file.</li>
+                        <li>the device keeps its copy unless the fingerprints match and your journal confirms it has the file.</li>
                     </ol>
                     <details>
                         <summary>the exact account</summary>
                         <div class="detail-body">
-                            <p class="small">each file is fingerprinted with SHA-256 on the device. your journal checks every file against its fingerprint before it writes it if it can, and reports on each file with one of three states: <code>written</code>, <code>already_held</code> (it had this exact file already) or <code>received_not_written</code>. only the first two let the device remove its copy, and before it does, the device checks that its own file still matches the fingerprint it sent.</p>
+                            <p class="small">in this example, the device and your journal use SHA-256 to make separate fingerprints of each file. your journal sends back its fingerprint, the file size and one of three answers. <code>written</code> means it saved the file. <code>already_held</code> means it already had it. <code>received_not_written</code> means it received the file but didn't save it. the device counts the file as delivered only if the size and fingerprint match and your journal gave one of the first two answers. if several files travel together, the whole group has to pass this check.</p>
                             <p class="small">a quick check that a file looks unchanged is used to decide what to send, and is never treated as proof that the journal holds it. a connection that succeeds, an upload that finishes and an answer that never arrives all leave the copy where it is.</p>
                         </div>
                     </details>
@@ -236,11 +236,11 @@
     { phone: [['', 'on this phone'], ['', 'on this phone'], ['', 'on this phone']], journal: [],
       cap: 'five minutes are taken in and wait on the phone for your journal. nothing has gone anywhere yet.' },
     { phone: [['', 'on its way, still here'], ['', 'on its way, still here'], ['', 'on its way, still here']], journal: [['', 'checking'], ['', 'checking'], ['', 'checking']],
-      cap: 'each file goes to your journal with its fingerprint. a finished upload is not an answer, so all three stay on the phone.' },
-    { phone: [['', 'answered: written'], ['', 'answered: already held'], ['', 'answered: received, not written']], journal: [['', 'written'], ['', 'already held'], ['', 'received, not written']],
-      cap: 'your journal reports on every file. it had the location already, and the screen file arrived but wasn\'t written.' },
-    { phone: [['gone', 'removed from the phone'], ['gone', 'removed from the phone'], ['', 'kept, goes again later']], journal: [['', 'held'], ['', 'held']],
-      cap: 'the phone checks its own copies again, then removes the two your journal holds. the screen file stays and goes again later.' },
+      cap: 'in this example, the phone sends the three files separately. it keeps each one while it waits for a report from your journal.' },
+    { phone: [['', 'answered: written'], ['', 'answered: already held'], ['', 'waiting for an answer']], journal: [['', 'written'], ['', 'already held'], ['', 'no answer yet']],
+      cap: 'your journal saved the audio and already had the location file. the phone is still waiting for an answer about the screen file.' },
+    { phone: [['gone', 'removed from the phone'], ['gone', 'removed from the phone'], ['', 'kept on the phone']], journal: [['', 'held'], ['', 'held']],
+      cap: 'the fingerprints match for the audio and location files, so the phone removes those copies. it keeps the screen file because there\'s no answer yet.' },
     { phone: [['', 'no answer, kept'], ['', 'no answer, kept'], ['', 'no answer, kept']], journal: [],
       cap: 'with no answer, nothing is removed. everything waits on the phone and goes when your journal can be reached.' }
   ];

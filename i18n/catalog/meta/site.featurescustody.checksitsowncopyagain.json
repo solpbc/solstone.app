@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Device box after the reply. The device compares its fingerprint with the one returned by the journal.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 100,
-  "source_revision": "45dc11d35a3e93421f7e1c9b793adeb48edc334d7014686ec60451df3da571ae",
+  "source_revision": "a28d33769e88fe653b1564693a908fab2ac0127bdd3bd8436aee8e6a807fef82",
   "risk": "routine",
   "auto_merge": true
 }

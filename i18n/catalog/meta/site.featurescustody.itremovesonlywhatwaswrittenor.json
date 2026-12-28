@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Mobile diagram. Both a matching fingerprint and confirmation are needed for removal.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 368,
-  "source_revision": "25acf86a60d013b63e09ed1503151d9a92d91917d286cfce4f176cb37747b10a",
+  "source_revision": "11428396231c4c0a44cbea6483789f4b6b8af6e6b4c76d092fc2b294c96d8cd7",
   "risk": "routine",
   "auto_merge": true
 }

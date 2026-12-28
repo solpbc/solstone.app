@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Outgoing arrow from the device to the journal. The fingerprints come back in the reply.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 144,
-  "source_revision": "3c0a79f4ec3043828d3356d6ebb4b7fc1c216a48eef4022fdc6de3edfb5304a7",
+  "source_revision": "8622dbeab59828af17e17c52d830ddccb733751c9512b5dc2ef5d6de4b8e6425",
   "risk": "routine",
   "auto_merge": true
 }

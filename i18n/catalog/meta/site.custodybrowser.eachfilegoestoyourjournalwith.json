@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "These are three separate transfers, each with its own reply. Upload completion alone does not confirm delivery.",
   "context": "custody-browser",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 480,
-  "source_revision": "c62d8dd4abf52b3a4e3e67454b2c19b5777f5c2c5167d26cc8b7a65ef4895846",
+  "source_revision": "9496b592ad0e6614cc750016109a8d902e2f855b8fae4889236196a875d92f3e",
   "risk": "routine",
   "auto_merge": true
 }

@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Device diagram. An unverified reply does not allow removal.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 164,
-  "source_revision": "30a74a6d80a26064b57321ae299fbbfd6eccce83c0f3a676afaa41cb1843e2ab",
+  "source_revision": "d6fed50f8b3e84190aa96432f055b23bd4a26a70a328c803d3037dc7b3d0f779",
   "risk": "routine",
   "auto_merge": true
 }

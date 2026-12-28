@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Accessible description of the illustrated file transfer. Each side computes its own fingerprints. The device checks the reply before removing a copy.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 1616,
-  "source_revision": "4a8160baae78a98e2fc68ee10534e1a0cb2a5a882201601e1d56e3b4e2dee212",
+  "source_revision": "f788cde2a38994863e0d56a9ea243c85c829a4e0486b88cc41a60d9c7da4019d",
   "risk": "routine",
   "auto_merge": true
 }

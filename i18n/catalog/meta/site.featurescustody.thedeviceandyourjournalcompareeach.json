@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Introduction to the illustrated file transfer. The journal computes a fingerprint from what arrived. The sending device compares it with its own.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 672,
-  "source_revision": "342983100390d3370e0abbeb496112a3bd34c3a3b306a1f3b9f2a69cf615bc4d",
+  "source_revision": "ea3fd6a8257beb27bb2bd47c44961c7275f0ca92ce2559428013b4b4462b182f",
   "risk": "routine",
   "auto_merge": true
 }

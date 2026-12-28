@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Mobile diagram, outgoing arrow. The device retains its own fingerprints for comparison.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 208,
-  "source_revision": "6dbd53151350ed6f9f6c207035885c5458502d744465e529e9cfff20ceee1570",
+  "source_revision": "d3ec98e0f19e55fe3b2f9af554524a55b61aaab3b9ac6b3cc6133745e538f09e",
   "risk": "routine",
   "auto_merge": true
 }

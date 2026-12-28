@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Two separate transfers have replies. The third has none yet.",
   "context": "custody-browser",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 452,
-  "source_revision": "61bf08c100a9e43b669bba4968dfbc162140c8b9342a6bd45b45951c72eda23c",
+  "source_revision": "f1f73768765b02516195a25d4edaefc599da7c5fd3ae0946ed9309310193cfe8",
   "risk": "routine",
   "auto_merge": true,
   "protected_slots": []

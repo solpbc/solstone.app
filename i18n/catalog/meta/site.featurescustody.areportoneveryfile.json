@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Return arrow from the journal to the device. The report includes the journal’s fingerprint for each file.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 88,
-  "source_revision": "d5e1a5dfaeabd4e08ef4e41c016365048ee56219c340605425e5dd4622183604",
+  "source_revision": "86c139f236c240de47bcb4e43926eb63eb81c64a32f93c06d30d3d93ba2b6b23",
   "risk": "routine",
   "auto_merge": true
 }

@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "First line in the journal box. The journal computes its own fingerprint from the uploaded bytes.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 96,
-  "source_revision": "6ec10461810dcb3fc133a87c7e40447d8c23360aee7eb56197aa64cdf2db55e8",
+  "source_revision": "cd4cc0e90172cb6cc11a3aa6b525441e3d166827bc015d3462edea5b3cbf966e",
   "risk": "routine",
   "auto_merge": true
 }

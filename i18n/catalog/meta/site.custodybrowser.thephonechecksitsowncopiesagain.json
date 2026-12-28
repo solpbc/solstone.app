@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Two independent transfers have matching replies. The phone keeps the file with no reply.",
   "context": "custody-browser",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 492,
-  "source_revision": "d7a7fa83c6268a0f235bf0731f1e091f5308a29c344219604cbf2c4d553506b6",
+  "source_revision": "4b2098bd7bbb3532f77a859279bd47b2ef472155d6d5429dd331337acb3b2174",
   "risk": "routine",
   "auto_merge": true
 }

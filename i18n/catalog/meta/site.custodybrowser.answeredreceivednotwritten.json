@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "The phone has no reply yet for the separate screen transfer.",
   "context": "custody-browser",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 124,
-  "source_revision": "daee83debf3ed4505c12268c322b9e8b59e373b8aa4d4a1ccd1e1191d326fbf9",
+  "source_revision": "0dfe786cc2ff8f2c27d8297cad2c1f08b7e6c7150a79aac7301bcb233cf1eaea",
   "risk": "routine",
   "auto_merge": true
 }

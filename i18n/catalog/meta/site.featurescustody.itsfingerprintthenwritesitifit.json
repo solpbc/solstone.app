@@ -1,5 +1,5 @@
 {
-  "description": "Website copy.",
+  "description": "Second line in the journal box, continuing the fingerprinting step. A file already held needs no new write.",
   "context": "features/custody.html",
   "surfaces": [
     "website"
@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 164,
-  "source_revision": "d89c5b72a637b69bb2cfb49f8f474afa760121dc52e8ddce04055f964bacf80b",
+  "source_revision": "eaa2a7322e096e33ee7bfb08078655185d57f94583ef27c88ab47108d6bc7bf7",
   "risk": "routine",
   "auto_merge": true
 }
