@@ -1,5 +1,5 @@
 import { ACCOUNT_CANCELLATION_WINDOW_MS, backupHoldFor, claimClosureLapses, closureBackupSchedule, freezeBackupHolds } from './spb-closure.js';
-import { t } from '../../i18n/account.mjs';
+import { joinSentences, t } from '../../i18n/account.mjs';
 
 import {
   decryptEmail,
@@ -618,7 +618,7 @@ export async function handleDeletionStatus(req, env) {
       // Between passes a purge is waiting on a part that is not done yet: slow, not stuck.
       const line = row.lease_token ? deletionRunningLine() : deletionDelayedLine();
       return signedInHtml(renderDeletionStatus({
-        state: await hasHostedHandle(env,row.account_id) ? line + ' ' + t('account.deletion.pdsremoving') : line,
+        state: await hasHostedHandle(env,row.account_id) ? joinSentences(line, t('account.deletion.pdsremoving')) : line,
       }));
     }
     return signedInHtml(renderDeletionStatus());

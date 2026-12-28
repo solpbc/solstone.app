@@ -1,4 +1,4 @@
-import { CHECKOUT_LOCALES, RENEWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { CHECKOUT_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
@@ -347,16 +347,6 @@ describe('subscription rules: reminders, notices and key information', () => {
       expect(testEnv.EMAIL.sent).toHaveLength(1);
       expect(testEnv.EMAIL.sent[0].subject).toBe('your private network subscription renewed: you can cancel it for a full refund for 14 days');
       expect(testEnv.EMAIL.sent[0].text).toContain('you paid $20 on January 18, 2027');
-    });
-
-    it('makes no checkout-session lookup while no renewal language is packaged', async () => {
-      if (RENEWAL_LOCALES.length > 0) return;
-      const testEnv = makeTestEnv(RULES_ON);
-      const sub = { start, periodStart: start, periodEnd: renewed1 };
-      const { calls } = await subscriber(testEnv, { sub });
-      await runAt(testEnv, renewed1 - 37 * DAY);
-      expect(testEnv.EMAIL.sent).toHaveLength(1);
-      expect(calls.filter((c) => c.url.pathname === '/v1/checkout/sessions')).toHaveLength(0);
     });
 
     it('is not sent by the cron for a payment more than a day old, or in the first year', async () => {

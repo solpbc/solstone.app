@@ -7,6 +7,7 @@ import {
   english,
   explicitLocaleSlug,
   formatPlanPrice,
+  fullStop,
   htmlLang,
   htmlText,
   isUnsafePathname,
@@ -1413,7 +1414,7 @@ ${withdrawalDoor(withdrawal)}`,
     return page({
       statusLine: onStatusLine,
       content: `${controlGroup}
-${cancelPending ? `<p class="notice">${htmlText('account.services.scheduledtoturnoffon')} ${esc(paidThrough)}.${keepItOn(cancelContract, t('account.services.managebillingtokeepiton'))}</p>` : ''}
+${cancelPending ? `<p class="notice">${htmlText('account.services.scheduledtoturnoffon')} ${esc(paidThrough)}${fullStop()}${keepItOn(cancelContract, t('account.services.managebillingtokeepiton'))}</p>` : ''}
 <div class="btn-row" style="margin-top:16px">
   ${billingPortalForm({ csrf })}
   ${turnOff}
@@ -1428,7 +1429,7 @@ ${withdrawalDoor(withdrawal)}
       statusLine: onStatusLine,
       content: `${controlGroup}
 <p class="notice">${htmlText('account.services.yourlastpaymentdidntgothrough4')}</p>
-${cancelPending ? `<p class="notice">${htmlText('account.services.scheduledtoturnoffon')} ${esc(paidThrough)}.${keepItOn(cancelContract, t('account.services.managebillingtokeepiton'))}</p>` : ''}
+${cancelPending ? `<p class="notice">${htmlText('account.services.scheduledtoturnoffon')} ${esc(paidThrough)}${fullStop()}${keepItOn(cancelContract, t('account.services.managebillingtokeepiton'))}</p>` : ''}
 <div class="btn-row" style="margin-top:16px">
   ${billingPortalForm({ csrf })}
   ${turnOff}
@@ -1609,7 +1610,7 @@ export function renderServicesSpb({
   ${cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.cancelencryptedbackup'), buttonClass: 'btn danger', action: '/services/backup/cancel' })}
 </div>`;
   const cancellationNotice = cancelPending
-    ? `<p class="notice">${htmlText('account.services.scheduledtoturnoffon')} ${esc(paidThrough)}.${keepItOn(cancelContract, t('account.services.managebillingtokeepiton'))}</p>`
+    ? `<p class="notice">${htmlText('account.services.scheduledtoturnoffon')} ${esc(paidThrough)}${fullStop()}${keepItOn(cancelContract, t('account.services.managebillingtokeepiton'))}</p>`
     : '';
   const howAndTerms = `<a href="/backup">${htmlText('account.services.howitworks')}</a> · <a href="/terms">${htmlText('account.services.terms3')}</a>`;
   const paidRetentionText = hasScoutComp
@@ -2035,7 +2036,7 @@ export function renderServicesSme({ entitlement, plan = null, withdrawal = null,
   ${cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.cancelsolstoneme'), buttonClass: 'btn danger', action: `${SME_SERVICE_PATH}/cancel` })}
 </div>`;
   const cancellationNotice = cancelPending
-    ? `<p class="notice">${htmlText('account.services.yoursolstonemecoverageisscheduledtoendon')} ${esc(paidThrough)}.${keepItOn(cancelContract, t('account.services.managebillingtokeepit'))}</p>`
+    ? `<p class="notice">${htmlText('account.services.yoursolstonemecoverageisscheduledtoendon')} ${esc(paidThrough)}${fullStop()}${keepItOn(cancelContract, t('account.services.managebillingtokeepit'))}</p>`
     : '';
   const page = ({ statusLine = '', content }) => layout({
     title: 'solstone.me',
@@ -2190,7 +2191,7 @@ ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, 
   ${cancelContract || cancelPending ? '' : billingPortalForm({ csrf, buttonText: t('account.services.cancelconfidentialprocessing'), buttonClass: 'btn danger', action: `${SPP_SERVICE_PATH}/cancel` })}
 </div>`;
   const cancellationNotice = cancelPending
-    ? `<p class="notice">${htmlText('account.services.yourconfidentialprocessingisscheduledtoendon')} ${esc(paidThrough)}.${keepItOn(cancelContract, t('account.services.managebillingtokeepit'))}</p>`
+    ? `<p class="notice">${htmlText('account.services.yourconfidentialprocessingisscheduledtoendon')} ${esc(paidThrough)}${fullStop()}${keepItOn(cancelContract, t('account.services.managebillingtokeepit'))}</p>`
     : '';
   const howItWorks = '<a href="/confidential-processing/data">' + htmlText('account.services.whatleavesyourdevice') + '</a> · <a href="/terms">' + htmlText('account.services.terms3') + '</a>';
   // The journals the subscription covers, each with its own release, so the owner can move it.
@@ -2198,7 +2199,7 @@ ${content}${cancelContractLink(cancelOffered ? cancelContract : '', withdrawal, 
     ? `<div class="card" style="margin-top:16px">
   ${journals.length === 1
     ? (status === 'active' || serving ? `<p>${htmlText('account.services.yoursubscriptioncoversonejournaluseit')}</p>` : '')
-    : `<p>${guidance('release', { count: journals.length })}${status === 'active' || serving ? ' ' + guidance('loss') : ''}</p>`}
+    : `<p>${joinSentences(guidance('release', { count: journals.length }), status === 'active' || serving ? guidance('loss') : '')}</p>`}
   ${journals.length > 1 ? `<ul>${journals.map(j => `<li>${journalIdLabel(j.instance_id)}</li>`).join('')}</ul>` : ''}
   <div class="group">
   ${journals.map((j) => `<div class="row backup-row" style="cursor:default">${IC_CHIP}<div class="body"><div class="title">${journalIdLabel(j.instance_id)}</div><div class="desc">${htmlText('account.services.firstturnedon')} ${esc(formatDate(j.created_at))}</div></div><div class="trail"><form method="post" action="${escAttr(`${SPP_SERVICE_PATH}/release`)}">
