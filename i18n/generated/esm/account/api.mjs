@@ -7706,6 +7706,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.terms.confidentialprocessingpin": {
+    resourceKey: "m6163636f756e742e7465726d732e636f6e666964656e7469616c70726f63657373696e6770696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.terms.date": {
     resourceKey: "m6163636f756e742e7465726d732e64617465",
     formatIntent: "text",
@@ -8350,12 +8356,6 @@ const MESSAGES = {
   },
   "account.terms.n1youraddressisneveranyoneelses2anaddressoncemi": {
     resourceKey: "m6163636f756e742e7465726d732e6e31796f75726164647265737369736e65766572616e796f6e65656c73657332616e616464726573736f6e63656d69",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "account.terms.n1yourjournalchecksbeforeitsends2beforeanything": {
-    resourceKey: "m6163636f756e742e7465726d732e6e31796f75726a6f75726e616c636865636b736265666f7265697473656e6473326265666f7265616e797468696e67",
     formatIntent: "text",
     arguments: [
     ],

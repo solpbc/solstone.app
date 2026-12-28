@@ -10,7 +10,7 @@
   "arguments": [],
   "format_intent": "text",
   "max_length": 3028,
-  "source_revision": "3a11a8ac6c1c2d997f6e365026177dcdcb4b37e3dc438ff94d2d0bbfeab261e3",
+  "source_revision": "e5364241b5d1153c51ade0ea0ffa7a571a7c8845f367c0118480557f2137cd79",
   "risk": "legal",
   "auto_merge": false,
   "protected_slots": [
@@ -31,11 +31,6 @@
     },
     {
       "name": "slot-4",
-      "kind": "mark-word",
-      "value": "sol pbc"
-    },
-    {
-      "name": "slot-5",
       "kind": "flag",
       "value": "[4]"
     }

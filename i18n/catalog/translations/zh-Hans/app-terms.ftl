@@ -2,7 +2,7 @@ account.portal.english.notice.withterms = 隐私政策以及结账、取消订�
 
 account.terms.solstoneservicesterms = solstone 服务 · 条款
 
-account.terms.effectivenovember102026solpbcacoloradopublicbe = 2026年12月23日起生效 · { $slot-1 }，一家科罗拉多州的 public benefit corporation（美国的一种公司形式）
+account.terms.effectivenovember102026solpbcacoloradopublicbe = 2026年12月28日起生效 · { $slot-1 }，一家科罗拉多州的 public benefit corporation（美国的一种公司形式）
 
 account.terms.thesetermscover1servicessolstoneapp2theplaceyo = 这些条款适用于 { $slot-1 }{ $slot-2 }{ $slot-3 }（你登录的地方），以及 { $slot-6 } 在那里为你运行的 { $slot-4 }solstone 服务{ $slot-5 }：专用网络、加密备份、confidential processing（意为“机密处理”）、{ $slot-7 }，以及通知中由 { $slot-8 } 运行的部分。这些条款是你与 { $slot-9 } 之间的协议。先是简短版，后面是详细内容。
 
@@ -128,7 +128,7 @@ account.terms.neverhanditoutsidesolpbcexcept = 我们绝不把它交到 { $slot-
 
 account.terms.andcarryallthisthroughanysale = 无论发生何种出售、合并或控制权变更，我们都会让以上全部内容继续有效。
 
-account.terms.theprivacypolicysetsouteachoftheseinfullitscit = 隐私政策完整列明以上每一项：条文出处、三道窄门、承继方必须满足的条件，以及 Article 8 所说的 { $slot-1 }Customer Data{ $slot-2 }（这些条款把它称为“你的数据”）是什么意思（见“{ $slot-3 }{ $slot-4 } 绝不会做的事{ $slot-5 }”）。以 articles of incorporation 为准，你可以在 { $slot-6 }{ $slot-7 }{ $slot-8 } 阅读。没有创始人本人的书面同意，就不能修改这些隐私约定；在他不再任职之后，这些文字只能变得更强，绝不能变得更弱，但法律严格要求的最低限度除外。
+account.terms.theprivacypolicysetsouteachoftheseinfullitscit = 隐私政策完整列明以上每一项：条文出处、三道窄门、承继方必须满足的条件，以及 Article 8 所说的 { $slot-1 }Customer Data{ $slot-2 }（这些条款把它称为“你的数据”）是什么意思（见“{ $slot-3 }{ $slot-4 } 绝不会做的事{ $slot-5 }”）。以 articles of incorporation 为准，你可以在 { $slot-6 }{ $slot-7 }{ $slot-8 } 阅读。没有创始人本人的书面同意，就不能修改这些隐私约定；在他不再任职之后，这些文字只能变得更强，绝不能变得更弱。
 
 account.terms.n1whoprocessesdataforus2cloudflaremicrosoftazur = { $slot-1 }谁为我们处理数据。{ $slot-2 }{ $slot-3 }、{ $slot-4 } 和 { $slot-5 } 为这些服务处理数据，发到 { $slot-6 } 的邮件所进入的邮箱由 Google 运行。它们都得不到你的 journal 中任何一个可读的字节。隐私政策指明每一家处理什么、能看到什么，并载明这份名单的每一次变更（见“{ $slot-7 }谁为我们处理数据{ $slot-8 }”）。
 
@@ -236,7 +236,7 @@ account.terms.n1amodelsolpbcrunsitself2ourownmodelweightsserv = { $slot-1 }由 {
 
 account.terms.n1itsprotecteddifferentlyfromourotherthreeservi = { $slot-1 }它的保护方式与我们的其他三项服务不同。{ $slot-2 }专用网络中继和 { $slot-3 } 中继无法读取经过它们的任何东西，运营版备份保存的是我们没有密钥的加密块。而这项服务运行在一个{ $slot-4 }机密容器{ $slot-5 }中：一台机器，其硬件把内存中的内容与托管它的公司隔开。你发送的内容在网络上是加密的，只有在处理期间才会在运行内存中可见：{ $slot-6 }我们自己的模型在回答你的期间，以明文读取你发送的内容。{ $slot-7 }在这里我们不能承诺“没有密钥”，所以改为由你的 journal 在发送任何东西之前，核对这台机器所启动的确切镜像的指纹。
 
-account.terms.n1yourjournalchecksbeforeitsends2beforeanything = { $slot-1 }你的 journal 先验证，再发送。{ $slot-2 }在发送任何东西之前，你的 journal 会验证硬件，并把该硬件所启动的确切镜像的指纹，与固定在 solstone 开源代码中的指纹进行比对。（完整地说：一直追溯到 AMD 自己的签名密钥的 AMD 证明链、GPU 自身的证据、该证据与加密连接的绑定，以及启动指纹。）这个固定的指纹是公开的，受版本控制，并与其他一切内容包含在同样的发行版本中。{ $slot-3 }我们保证，在没有你可以阅读的发行版本的情况下，{ $slot-4 } 不会把你的连接指向不同的软件。{ $slot-5 }如果验证不通过，什么都不会发送：你的 journal 会等待，明确告诉你它无法验证，而且绝不会悄悄改用其他服务或其他提供商。
+account.terms.confidentialprocessingpin = { $slot-1 }你的 journal 先验证，再发送。{ $slot-2 }在发送任何东西之前，你的 journal 会验证硬件，并把该硬件所启动的确切镜像的指纹，与固定在 solstone 开源代码中的指纹进行比对。（完整地说：一直追溯到 AMD 自己的签名密钥的 AMD 证明链、GPU 自身的证据、该证据与加密连接的绑定，以及启动指纹。）这个固定的指纹是公开的，受版本控制，并与其他一切内容包含在同样的发行版本中。{ $slot-3 }你的 journal 只信任这个固定指纹所指明的镜像。{ $slot-4 }如果验证不通过，什么都不会发送：你的 journal 会等待，明确告诉你它无法验证，而且绝不会悄悄改用其他服务或其他提供商。
 
 account.terms.n1thehardwareismicrosoftazuresandazurecantseein = { $slot-1 }硬件属于 { $slot-2 }，而 Azure 看不到里面。{ $slot-3 }这个容器是一台 AMD SEV-SNP 机密虚拟机，配有处于机密计算模式的 NVIDIA H100，这道边界由硬件强制执行，而不是靠配置或承诺。Microsoft 托管这台机器，所以它知道这台机器存在、它的大小以及何时在运行；由于通道从你的 journal 直接通到这台机器，Azure 的网络会处理连接：连接来自哪个地址、何时、传输了多少。对你的内容而言，它是局外人。
 
@@ -274,7 +274,7 @@ account.terms.n1youneverhavetopayus2yourjournaldoesntneedsolp = { $slot-1 }你�
 
 account.terms.n1blindbyconstructionandthisrelayholdsnostateab = { $slot-1 }从构造上就读不到内容，而且这个中继不留存任何关于你的信息。{ $slot-2 }私钥由你自己的机器持有，加密也在那里终结，所以 { $slot-3 } 中继没有密钥，凡是经过它的，一个字节也读不了。它也什么都不保存：没有数据库，也没有任何记录说明有什么经过了它。这是它的构造方式，不是我们对它施加的政策；它确实会记下的自身运行状况，只说明发生了某件事，绝不说明发生在谁身上。运行它的机器属于 { $slot-4 }，而对你的内容而言，Azure 是局外人。
 
-account.terms.solstonemeaddressandcertificate = { $slot-1 }你的 journal 的地址，以及其中永久存在的部分。{ $slot-2 }你打开这项服务时，{ $slot-3 } 会为你的 journal 生成一个地址：八个随机字符，其中没有任何与你有关的内容，后面接着 { $slot-4 }。然后，你的 journal 会自己为该地址申请一份真正的证书，与安全网站使用的是同一种，其密钥绝不离开你的机器；你的智能体正是靠这份证书确认另一端确实是你的 journal。证书的签发和续期可能延迟，所以打开时可能会进入等待状态，续期也可能晚到；journal 会显示是哪种情况，并不断重试。如果地址始终没有签发，请发电子邮件到 { $slot-5 }，我们会退还你支付的费用。{ $slot-6 }关于该地址，有一件事是公开的，并且会一直公开。{ $slot-7 }与安全网站背后的证书一样，你的 journal 为你的地址获得的每份证书，都会列入任何人都无法编辑的公开证书日志，每次签发或续期都会新增一条。条目显示该地址存在。没有一条说明它是谁的，不过你连接的智能体知道该地址是你的，我们也知道，直到你的这项登录被删除。即使你关闭这项服务、取消订阅或关闭你的这项登录，条目仍会保留，任何人都无法移除，包括我们。
+account.terms.solstonemeaddressandcertificate = { $slot-1 }你的 journal 的地址，以及其中永久存在的部分。{ $slot-2 }你打开这项服务时，{ $slot-3 } 会为你的 journal 生成一个地址：八个随机字符，其中没有任何与你有关的内容，后面接着 { $slot-4 }。然后，你的 journal 会自己为该地址申请一份真正的证书，与安全网站使用的是同一种，我们无法读取其密钥；你的智能体正是靠这份证书确认另一端确实是你的 journal。证书的签发和续期可能延迟，所以打开时可能会进入等待状态，续期也可能晚到；journal 会显示是哪种情况，并不断重试。如果地址始终没有签发，请发电子邮件到 { $slot-5 }，我们会退还你支付的费用。{ $slot-6 }关于该地址，有一件事是公开的，并且会一直公开。{ $slot-7 }与安全网站背后的证书一样，你的 journal 为你的地址获得的每份证书，都会列入任何人都无法编辑的公开证书日志，每次签发或续期都会新增一条。条目显示该地址存在。没有一条说明它是谁的，不过你连接的智能体知道该地址是你的，我们也知道，直到你的这项登录被删除。即使你关闭这项服务、取消订阅或关闭你的这项登录，条目仍会保留，任何人都无法移除，包括我们。
 
 account.terms.n1youraddressisneveranyoneelses2anaddressoncemi = { $slot-1 }你的地址绝不会属于任何其他人。{ $slot-2 }地址一经生成，就绝不会再分配给另一个 journal。为确保这一点，我们会保留一份预留记录，其中不附任何姓名，也不关联任何一项登录或任何 journal，因此它可以在你的这项登录关闭之后继续存在，而不透露任何关于你的信息（第 7 节）。关闭服务会保留你的地址，重新打开时仍使用同一个地址，只要你现有的证书仍然有效，就不会签发新证书，所以你的智能体会继续工作，无需重新设置。{ $slot-3 }如果你停止付费，也是一样：{ $slot-4 }你的订阅结束时（第 3 节），你的 journal 就不能再通过 { $slot-5 } 中继被连上，你的地址仍为你保留，重新订阅会恢复同一个地址。给你生成第二个地址，会在那些公开日志中为新地址增加永久记录，并使你已连接的每个智能体断开，却收不回任何东西，因为第一个地址的记录永远不会消失。
 

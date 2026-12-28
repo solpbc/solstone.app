@@ -3846,7 +3846,7 @@ export function renderServicesTerms({ deletionActive = false } = {}) {
 <p>${termsText('account.terms.n1youneverhavetopayus2thisiscapacitynotagateyou', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1amodelsolpbcrunsitself2ourownmodelweightsserv', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1itsprotecteddifferentlyfromourotherthreeservi', ["<strong>", "</strong>", "<strong>", "</strong>", "<strong>", "</strong>"])}</p>
-<p>${termsText('account.terms.n1yourjournalchecksbeforeitsends2beforeanything', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
+<p>${termsText('account.terms.confidentialprocessingpin', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1thehardwareismicrosoftazuresandazurecantseein', ["<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1speech2whentheaudioswitchisonyourjournal', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
 <p>${termsText('account.terms.n1youruseismeteredinsidethecontainer2theservice', ["<strong>", "</strong>", "<strong>", "</strong>"])}</p>
