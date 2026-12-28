@@ -197783,7 +197783,14 @@
       "source": "fef27aeb747c23190b72d45af8378aae1783f7edb05f413479ff547b0c6d0d4d",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "b46fcbecb8f6a18fc9e464e58702b65b31a26e83f45136461237b94abbb4480b",
-      "locales": []
+      "locales": [
+        {
+          "locale": "mr",
+          "source": "fef27aeb747c23190b72d45af8378aae1783f7edb05f413479ff547b0c6d0d4d",
+          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+          "protected": "b46fcbecb8f6a18fc9e464e58702b65b31a26e83f45136461237b94abbb4480b"
+        }
+      ]
     },
     {
       "id": "site.brandsystem.onascreenkeeponeringradius",
@@ -200693,7 +200700,7 @@
         },
         {
           "locale": "mr",
-          "source": "a0873cec945afc587188260f7e04553d10c0b28154f91217b18e0bd573a348c6",
+          "source": "2c0b712ab25e045218a344d48318567ce6f94bcca459d584c6a4b5039d52b749",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
