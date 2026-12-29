@@ -372,7 +372,7 @@ account.enable.solpbcdeletedthatcopyon = vào ngày { $date }, { $slot-1 } đã 
 
 account.enable.solpbcisntholdinganencrypted = { $slot-1 } không giữ bản sao được mã hóa nào dưới hồ sơ đăng nhập của bạn
 
-account.enable.solpbcisstillholdinganencrypted = { $slot-1 } vẫn đang giữ một bản sao được mã hóa cho bạn. để khôi phục cần bật sao lưu được mã hóa. { $slot-2 } xóa bản sao đó sau 30 ngày kể từ khi phạm vi được gồm kết thúc, trừ khi bạn bật lại sao lưu được mã hóa. sau khi bật lại, quay về nhật ký và bắt đầu khôi phục lại. bạn sẽ nhập khóa khôi phục thêm một lần nữa.
+account.enable.solpbcisstillholdinganencrypted = { $slot-1 } vẫn đang giữ một bản sao được mã hóa cho bạn. để khôi phục cần bật sao lưu được mã hóa. { $slot-2 } xóa bản sao đó sau 30 ngày kể từ khi thời gian được gồm kết thúc, trừ khi bạn bật lại sao lưu được mã hóa. sau khi bật lại, quay về nhật ký và bắt đầu khôi phục lại. bạn sẽ nhập khóa khôi phục thêm một lần nữa.
 
 account.enable.solpbckeepsacopyonlyyoucanread = { $slot-1 } giữ một bản sao nhật ký của bạn, được mã hóa ngay trên thiết bị trước khi rời khỏi máy, nên chỉ bạn đọc được. nếu bạn làm mất khóa khôi phục, không ai có thể khôi phục bản sao lưu của bạn, kể cả { $slot-2 }.
 
@@ -380,13 +380,13 @@ account.enable.solpbcreceivedrestorerequestforyour = { $slot-1 } đã nhận yê
 
 account.enable.solpbcreceivedrestorerequestforyour2 = { $slot-1 } đã nhận yêu cầu khôi phục cho nhật ký của bạn. đây là bản sao được mã hóa { $slot-2 } đang giữ cho bạn:
 
-account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } vận hành máy chủ chuyển tiếp để nhật ký của bạn vẫn kết nối được khi ở ngoài mạng của bạn. máy chủ chuyển tiếp chỉ truyền qua các byte đã mã hóa: { $slot-2 } không thể đọc dữ liệu đi qua. trên mạng của bạn, kết nối tới nhật ký luôn miễn phí và không đi qua máy chủ chuyển tiếp.
+account.enable.solpbcrunsrelaysoyourjournal = { $slot-1 } vận hành máy chủ chuyển tiếp để nhật ký của bạn vẫn kết nối được khi ở ngoài mạng của riêng bạn. máy chủ chuyển tiếp chỉ truyền qua các byte đã mã hóa: { $slot-2 } không thể đọc dữ liệu đi qua. trên mạng của riêng bạn, kết nối tới nhật ký luôn miễn phí và không đi qua máy chủ chuyển tiếp.
 
 account.enable.somethingdidntlookrightwiththat = có gì đó không ổn với liên kết đó.
 
 account.enable.splretired.back = quay lại dịch vụ
 
-account.enable.splretired.body = nhật ký của bạn đang chạy phiên bản cũ vẫn bật mạng riêng qua trang quản lý dịch vụ. hãy cập nhật nhật ký, rồi bật mạng riêng trong màn hình mạng của nhật ký.
+account.enable.splretired.body = nhật ký của bạn đang chạy phiên bản cũ vẫn bật mạng riêng qua trang quản lý dịch vụ. hãy cập nhật nhật ký, rồi bật mạng riêng trong trang kết nối mạng của nhật ký.
 
 account.enable.splretired.heading = cập nhật nhật ký để bật mạng riêng
 
@@ -476,7 +476,7 @@ account.export.thissectionwastoolargeincludesafely = phần này quá lớn nên
 
 account.export.toomanyverificationattemptstryagainlater = quá nhiều lần thử xác minh; thử lại sau
 
-account.guidance.backup = một gói đăng ký sao lưu được mã hóa gồm tất cả nhật ký bạn kết nối với hồ sơ đăng nhập này. khi phạm vi được gồm kết thúc, tất cả cùng kết thúc.
+account.guidance.backup = một gói đăng ký sao lưu được mã hóa gồm tất cả nhật ký bạn kết nối với hồ sơ đăng nhập này. khi thời gian được gồm kết thúc, tất cả cùng kết thúc.
 
 account.guidance.cancel = không có gói đăng ký trả phí nào để hủy trên hồ sơ đăng nhập này. nếu bạn đã thanh toán bằng email khác, hãy đăng nhập bằng địa chỉ đó hoặc nhờ chúng tôi hỗ trợ.
 
@@ -838,7 +838,7 @@ account.portal.lastpaymentdidntgothroughmanage = lần thanh toán gần nhất 
 
 account.portal.lastpaymentdidntgothroughmanage2 = lần thanh toán gần nhất không thực hiện được. mở quản lý thanh toán để xử lý. nếu gói đăng ký kết thúc, { $slot-1 } giữ bản sao được mã hóa của bạn trong 30 ngày.
 
-account.portal.lastpaymentdidntgothroughreaching = lần thanh toán gần nhất không thực hiện được. kết nối tới nhật ký trên mạng của bạn vẫn miễn phí dù thế nào. mở quản lý thanh toán để xử lý.
+account.portal.lastpaymentdidntgothroughreaching = lần thanh toán gần nhất không thực hiện được. kết nối tới nhật ký trên mạng của riêng bạn vẫn miễn phí dù thế nào. mở quản lý thanh toán để xử lý.
 
 account.portal.lastpaymentdidntgothroughyour = lần thanh toán gần nhất không thực hiện được. địa chỉ của bạn vẫn được giữ chỗ cho bạn dù thế nào. mở quản lý thanh toán để xử lý.
 
@@ -1020,7 +1020,7 @@ account.portal.verifywithpasskey = xác minh bằng passkey
 
 account.portal.verifywithpasskey2 = xác minh bằng passkey
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = sol pbc không bao giờ giữ bản sao đọc được của nhật ký, và không thu thập số điện thoại. địa chỉ mạng của mỗi phiên được giữ ở dạng đã mã hóa và trang này chỉ hiển thị bản rút gọn. nếu bạn trả phí cho một dịch vụ, { $slot-1 } giữ thông tin thẻ, tên trên thẻ và địa chỉ thanh toán của bạn. để giải đáp thắc mắc về thanh toán, người vận hành có thể xem các chi tiết như loại thẻ, bốn chữ số cuối, tên và địa chỉ thanh toán trong trang quản lý của { $slot-2 }. trang quản lý dịch vụ và các dịch vụ chúng tôi vận hành không bao giờ yêu cầu { $slot-3 } cung cấp chi tiết thẻ của bạn, cũng không lưu giữ các chi tiết đó;
+account.portal.weneverholdareadablecopyofyourjournalandwedont = sol pbc không bao giờ giữ bản sao đọc được của nhật ký, và không thu thập số điện thoại. địa chỉ mạng của mỗi phiên được giữ ở dạng đã mã hóa và trang này chỉ hiển thị bản rút gọn. nếu bạn trả phí cho một dịch vụ, { $slot-1 } giữ thông tin thẻ, tên trên thẻ và địa chỉ thanh toán của bạn. để giải đáp thắc mắc về thanh toán, người vận hành có thể xem các chi tiết như loại thẻ, bốn chữ số cuối, tên và địa chỉ thanh toán trong trang quản lý của { $slot-2 }. trang quản lý dịch vụ và các dịch vụ sol pbc vận hành không bao giờ yêu cầu { $slot-3 } cung cấp chi tiết thẻ của bạn, cũng không lưu giữ các chi tiết đó;
 
 account.portal.whatleavesyourdevice = những gì rời khỏi thiết bị của bạn
 
@@ -1196,9 +1196,9 @@ account.services.availableenablefromyourjournal = có sẵn để bật từ nh�
 
 account.services.availabletoapprovedscouts = dành cho scout đã được phê duyệt
 
-account.services.backupretentionlapsed = phạm vi được gồm cho sao lưu được mã hóa đã kết thúc vào { $date }. { $slot-1 } giữ các bản sao lưu được mã hóa của bạn đến { $erasesOn }, sau đó tự động xóa. hãy mua lại gói đăng ký trước lúc đó để giữ lại, hoặc xem các tùy chọn xóa bên dưới.
+account.services.backupretentionlapsed = thời gian được gồm cho sao lưu được mã hóa đã kết thúc vào { $date }. { $slot-1 } giữ các bản sao lưu được mã hóa của bạn đến { $erasesOn }, sau đó tự động xóa. hãy mua lại gói đăng ký trước lúc đó để giữ lại, hoặc xem các tùy chọn xóa bên dưới.
 
-account.services.backupretentionpaid = hủy gói đăng ký sao lưu được mã hóa sẽ dừng việc thanh toán. { $slot-1 } giữ các bản sao lưu được mã hóa của bạn trong 30 ngày sau khi phạm vi được gồm kết thúc. hãy mua lại gói đăng ký trong vòng 30 ngày đó để giữ lại. sau 30 ngày, mọi bản sao lưu được mã hóa mà { $slot-2 } giữ dưới hồ sơ đăng nhập của bạn đều bị xóa. nhật ký trên các thiết bị của bạn vẫn không bị đụng đến dù thế nào.
+account.services.backupretentionpaid = hủy gói đăng ký sao lưu được mã hóa sẽ dừng việc thanh toán. { $slot-1 } giữ các bản sao lưu được mã hóa của bạn trong 30 ngày sau khi thời gian được gồm kết thúc. hãy mua lại gói đăng ký trong vòng 30 ngày đó để giữ lại. sau 30 ngày, mọi bản sao lưu được mã hóa mà { $slot-2 } giữ dưới hồ sơ đăng nhập của bạn đều bị xóa. nhật ký trên các thiết bị của bạn vẫn không bị đụng đến dù thế nào.
 
 account.services.backupretentionpaidscout = hủy gói đăng ký trả phí sẽ dừng việc thanh toán, trong khi quyền scout miễn phí vẫn giữ sao lưu được mã hóa hoạt động cho đến khi quyền scout kết thúc. xóa một bản sao lưu không hủy việc thanh toán.
 
@@ -1270,7 +1270,7 @@ account.services.freefromusyourjournalwalksyou = miễn phí từ chúng tôi. n
 
 account.services.freewhileyoureanapprovedscout2 = miễn phí khi bạn là scout đã được phê duyệt.
 
-account.services.freewhileyoureanapprovedscoutonyourownnetworks = miễn phí khi bạn là scout đã được phê duyệt · trên mạng của bạn (cùng Wi-Fi hoặc VPN của riêng bạn), kết nối tới nhật ký luôn miễn phí.
+account.services.freewhileyoureanapprovedscoutonyourownnetworks = miễn phí khi bạn là scout đã được phê duyệt · trên mạng của riêng bạn (cùng Wi-Fi hoặc VPN của riêng bạn), kết nối tới nhật ký luôn miễn phí.
 
 account.services.hardware = phần cứng
 
@@ -1326,7 +1326,7 @@ account.services.notifications = thông báo
 
 account.services.notificationsarebuiltintoappturnthem = thông báo được tích hợp sẵn trong ứng dụng. hãy bật hoặc tắt cho từng thiết bị ngay trong ứng dụng, không phải ở đây.
 
-account.services.notificationscomewithsolstonefreewithno = thông báo đi kèm solstone, miễn phí, không cần bật dịch vụ nào do chúng tôi vận hành. bạn bật thông báo cho từng thiết bị và chọn những gì gửi đến bạn.
+account.services.notificationscomewithsolstonefreewithno = thông báo đi kèm solstone, miễn phí, không cần bật dịch vụ nào do sol pbc vận hành. bạn bật thông báo cho từng thiết bị và chọn những gì gửi đến bạn.
 
 account.services.notificationsreachyouonyourdeviceswhen = thông báo gửi đến thiết bị của bạn khi có điều đáng xem: chỉ là một lưu ý ngắn, không bao giờ gửi toàn bộ nội dung.
 
@@ -1380,11 +1380,11 @@ account.services.privatenetworkfreeblindbody = máy chủ chuyển tiếp truy�
 
 account.services.privatenetworkfreebuiltinrow = kết nối tới nhật ký của bạn từ bất cứ đâu. bật ngay trong nhật ký, miễn phí, không cần đăng nhập.
 
-account.services.privatenetworkfreebuiltinrowsignedin = miễn phí, không cần đăng nhập. bật hoặc tắt trong màn hình mạng của nhật ký, không phải ở đây.
+account.services.privatenetworkfreebuiltinrowsignedin = miễn phí, không cần đăng nhập. bật hoặc tắt trong trang kết nối mạng của nhật ký, không phải ở đây.
 
 account.services.privatenetworkfreelead = kết nối tới nhật ký từ điện thoại hoặc máy tính xách tay của bạn, từ bất cứ đâu: mạng riêng chỉ thiết bị của chính bạn vào được.
 
-account.services.privatenetworkfreeturnonline = bật hoặc tắt mạng riêng trong màn hình mạng của nhật ký. không cần đăng nhập.
+account.services.privatenetworkfreeturnonline = bật hoặc tắt mạng riêng trong trang kết nối mạng của nhật ký. không cần đăng nhập.
 
 account.services.program = chương trình
 
@@ -1524,13 +1524,13 @@ account.services.yougetshortheadsuponyour = bạn nhận một lưu ý ngắn tr
 
 account.services.youneverhavepayusbringyour = bạn không bao giờ phải trả tiền cho chúng tôi. dùng bucket của riêng bạn (Backblaze B2, S3 hay bất kỳ bucket nào) miễn phí, thiết lập từ nhật ký. mức phí này chỉ dành cho nơi lưu trữ do { $slot-1 } vận hành cho bạn.
 
-account.services.youneverhavepayusonyour = bạn không bao giờ phải trả tiền cho chúng tôi. trên mạng của bạn (cùng Wi-Fi hoặc VPN của riêng bạn), kết nối tới nhật ký luôn miễn phí. mức phí này chỉ dành cho máy chủ chuyển tiếp do { $slot-1 } vận hành cho bạn.
+account.services.youneverhavepayusonyour = bạn không bao giờ phải trả tiền cho chúng tôi. trên mạng của riêng bạn (cùng Wi-Fi hoặc VPN của riêng bạn), kết nối tới nhật ký luôn miễn phí. mức phí này chỉ dành cho máy chủ chuyển tiếp do { $slot-1 } vận hành cho bạn.
 
 account.services.youneverhavepayusyourjournal = bạn không bao giờ phải trả tiền cho chúng tôi. nhật ký của bạn không cần { $slot-1 } để có thể kết nối được.
 
 account.services.youneverhavetopayus = bạn không bao giờ phải trả tiền cho chúng tôi.
 
-account.services.youneverhavetopayusonyourownnetworksamewifiory = bạn không bao giờ phải trả tiền cho chúng tôi. trên mạng của bạn (cùng Wi-Fi hoặc VPN của riêng bạn), kết nối tới nhật ký luôn miễn phí. mức phí này chỉ dành cho máy chủ chuyển tiếp do { $slot-1 } vận hành cho bạn.
+account.services.youneverhavetopayusonyourownnetworksamewifiory = bạn không bao giờ phải trả tiền cho chúng tôi. trên mạng của riêng bạn (cùng Wi-Fi hoặc VPN của riêng bạn), kết nối tới nhật ký luôn miễn phí. mức phí này chỉ dành cho máy chủ chuyển tiếp do { $slot-1 } vận hành cho bạn.
 
 account.services.yourchoice = lựa chọn của bạn
 
@@ -1554,7 +1554,7 @@ account.services.yourlastpaymentdidntgothrough = lần thanh toán gần nhất 
 
 account.services.yourlastpaymentdidntgothrough2 = lần thanh toán gần nhất không thực hiện được. mở quản lý thanh toán để xử lý.
 
-account.services.yourlastpaymentdidntgothrough4 = lần thanh toán gần nhất không thực hiện được. mở quản lý thanh toán để giữ mạng riêng kết nối được khi bạn ở ngoài. mạng của bạn vẫn miễn phí dù thế nào.
+account.services.yourlastpaymentdidntgothrough4 = lần thanh toán gần nhất không thực hiện được. mở quản lý thanh toán để giữ mạng riêng kết nối được khi bạn ở ngoài. mạng của riêng bạn vẫn miễn phí dù thế nào.
 
 account.services.yourlastpaymentneedsattention = lần thanh toán gần nhất cần bạn xem
 
@@ -1562,7 +1562,7 @@ account.services.yourownbucketalwaysfree = bucket của riêng bạn, luôn mi�
 
 account.services.yourownmachineholdsprivatekeyand = máy của bạn tự giữ khóa riêng và kết thúc mã hóa, nên máy chủ chuyển tiếp không thể đọc dù một byte dữ liệu đi qua. { $slot-1 } thấy được địa chỉ mạng mà nhật ký và tác nhân dùng để kết nối tới máy chủ chuyển tiếp, việc hai bên đã liên lạc, thời điểm và lượng dữ liệu đã truyền.
 
-account.services.yourownnetworkalwaysfree = mạng của bạn, luôn miễn phí
+account.services.yourownnetworkalwaysfree = mạng của riêng bạn, luôn miễn phí
 
 account.services.yourprivatenetwork = mạng riêng của bạn
 
@@ -1728,7 +1728,7 @@ account.support.inprogress = đang thực hiện
 
 account.support.istillneedhelp = tôi vẫn cần trợ giúp
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = tôi hiểu rằng dịch vụ hỗ trợ sẽ xóa vĩnh viễn các chi tiết yêu cầu đã gửi, gồm tiêu đề, tin nhắn, tệp và phân loại xử lý. một tệp đánh dấu đã đóng tối giản, các bản ghi tối thiểu về quyền sở hữu và việc đóng để hiển thị lại cho tôi, cùng các bản ghi giới hạn về việc gửi và thử lại vẫn được giữ lại.
+account.support.iunderstandthatsupportservicepermanentlyremoves = tôi hiểu rằng dịch vụ hỗ trợ sẽ xóa vĩnh viễn các chi tiết yêu cầu đã gửi, gồm tiêu đề, tin nhắn, tệp và phân loại xử lý. một dấu ghi nhận đã đóng tối giản, các bản ghi tối thiểu về quyền sở hữu và việc đóng để hiển thị lại cho tôi, cùng các bản ghi giới hạn về việc gửi và thử lại vẫn được giữ lại.
 
 account.support.messages = tin nhắn
 
@@ -2006,7 +2006,7 @@ account.transparency.encryptedatrestshortenedfordisplay = đã mã hóa khi lưu
 
 account.transparency.encryptedbackup = sao lưu được mã hóa
 
-account.transparency.encryptedbackupdeletions = các lần xóa bản sao lưu được mã hóa, kèm việc do bạn bắt đầu hay do phạm vi được gồm kết thúc, và thời điểm từng lần được chấp nhận và xác minh trống
+account.transparency.encryptedbackupdeletions = các lần xóa bản sao lưu được mã hóa, kèm việc do bạn bắt đầu hay do thời gian được gồm kết thúc, và thời điểm từng lần được chấp nhận và xác minh trống
 
 account.transparency.encryptedhandoffcredential = thông tin xác thực chuyển tiếp đã mã hóa
 
