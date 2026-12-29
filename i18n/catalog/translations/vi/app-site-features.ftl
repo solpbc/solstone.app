@@ -1,6 +1,6 @@
 site.blog.current = đang tìm hướng dẫn mới nhất?
 
-site.branddayground.abrowserdrawsthemidnightshoweras = trình duyệt vẽ trận mưa sao băng lúc nửa đêm thành các vệt đứng yên. nút này phát các vệt sáng giống như ứng dụng { $slot-1 } trên thiết bị Apple.
+site.branddayground.abrowserdrawsthemidnightshoweras = trình duyệt vẽ trận mưa sao băng lúc nửa đêm thành các vệt đứng yên. nút này phát các vệt sáng giống như ứng dụng { $slot-1 } trên thiết bị apple.
 
 site.branddayground.appearance = giao diện
 
@@ -36,7 +36,7 @@ site.branddayground.screen = màn hình
 
 site.branddayground.showtheconstruction = hiện nét dựng
 
-site.branddayground.solarmidnight = nửa đêm mặt trời
+site.branddayground.solarmidnight = nửa đêm theo mặt trời
 
 site.branddayground.tablet = máy tính bảng
 
@@ -90,7 +90,7 @@ site.brandlogo.center = tâm
 
 site.brandlogo.chosen = đã chọn
 
-site.brandlogo.closedformsareconstructiontargetstheselected = công thức dạng đóng là mục tiêu dựng hình · bản mã nguồn đã chọn lưu các giá trị này với độ chính xác hữu hạn
+site.brandlogo.closedformsareconstructiontargetstheselected = công thức dạng đóng là mục tiêu dựng hình · tệp nguồn đã chọn lưu các giá trị này với độ chính xác hữu hạn
 
 site.brandlogo.closeindex = đóng mục lục
 
@@ -140,7 +140,7 @@ site.brandlogo.intendedcadencearoundthefullbasecircle = nhịp dự định quan
 
 site.brandlogo.intheclosedformconstructionbothboundaries = trong phép dựng dạng đóng, cả hai đường biên đều có cùng độ lệch { $slot-1 }√5/2{ $slot-2 }. khoảng trống nhìn thấy giữa hai đường biên thì không.
 
-site.brandlogo.inwardnotsoft = hướng vào trong, không mềm yếu.
+site.brandlogo.inwardnotsoft = cong vào trong, không mềm mại.
 
 site.brandlogo.inwardraycurvecomparedwithastraight = đường cong tia hướng vào trong so với tia cạnh thẳng
 
@@ -180,7 +180,7 @@ site.brandlogo.n06theringdeterminedclosedformtarget = 06 · vòng tròn đã xá
 
 site.brandlogo.n07cancellation = 07 · khử số vô tỷ
 
-site.brandlogo.n07targetcancellation = 07 · khử ở mục tiêu
+site.brandlogo.n07targetcancellation = 07 · mục tiêu triệt tiêu
 
 site.brandlogo.n08thegoldenskeleton = 08 · bộ khung vàng
 
@@ -214,7 +214,7 @@ site.brandlogo.n9rotations = + 9 phép xoay
 
 site.brandlogo.onecenter = một tâm.
 
-site.brandlogo.onehalfofonepercentofthe = bằng nửa của một phần trăm khoảng 27 đơn vị, và một phần trăm bán kính đỉnh theo thiết kế.
+site.brandlogo.onehalfofonepercentofthe = bằng một nửa của một phần trăm khoảng cách 27 đơn vị, và một phần trăm bán kính đỉnh theo thiết kế.
 
 site.brandlogo.oneirrationalunitmovesthroughtheradii = một đơn vị vô tỷ đi qua các bán kính, rồi biến mất.
 
@@ -278,7 +278,7 @@ site.brandlogo.sameirrationaloffset = cùng độ lệch vô tỷ
 
 site.brandlogo.sametipsamebasesame33arc = cùng đỉnh · cùng chân · cùng cung 33°
 
-site.brandlogo.selectedaligneddistinctringsollogo = logo solstone vòng tròn tách biệt căn thẳng hàng đã chọn
+site.brandlogo.selectedaligneddistinctringsollogo = logo solstone vòng tròn tách biệt căn thẳng đã chọn
 
 site.brandlogo.selectedcurve = đường cong đã chọn
 
@@ -368,7 +368,7 @@ site.brandlogo.w512 = w = √5 − 1/2
 
 site.brandsystem.abuiltaccentispartofhow = { $slot-1 }điểm nhấn cấu tạo{ $slot-2 } nằm trong cách món đồ được làm ra: đường viền may nổi, gân, rãnh dây đeo, miếng tam giác vải, mép trang. logo không bao giờ đặt lên đó.
 
-site.brandsystem.amemoryyouragentscanworkfrom = một ký ức mà tác nhân AI của bạn có thể làm việc cùng.
+site.brandsystem.amemoryyouragentscanworkfrom = một ký ức để tác nhân AI của bạn dựa vào khi làm việc.
 
 site.brandsystem.anobject = một đồ vật
 
@@ -406,15 +406,15 @@ site.brandsystem.morningthelogocomesinatthe = buổi sáng: logo đi vào ở g�
 
 site.brandsystem.onanobjectthesolarinstrumentclose = trên đồ vật: dụng cụ đo mặt trời cận cảnh, các nét dừng ngay ngoài đầu tia logo
 
-site.brandsystem.onanobjectthewordcomesfrom.v2 = trên đồ vật, chữ lấy từ một trong hai lockup dưới dạng đường viền, không bao giờ gõ bằng phông chữ. chữ luôn viết thường, không bao giờ kèm khẩu hiệu hay kiểu chữ thứ hai. lockup nào dùng ở đâu và các tệp nằm dưới mục { $slot-1 }logo{ $slot-2 }.
+site.brandsystem.onanobjectthewordcomesfrom.v2 = trên đồ vật, chữ lấy từ một trong hai lockup dưới dạng hình vectơ, không bao giờ gõ bằng phông chữ. chữ luôn viết thường, không bao giờ kèm khẩu hiệu hay kiểu chữ thứ hai. lockup nào dùng ở đâu và các tệp nằm dưới mục { $slot-1 }logo{ $slot-2 }.
 
-site.brandsystem.onascreenthelogocrossesthe = trên màn hình, logo đi ngang qua suốt cả ngày. đó là { $slot-1 }dayground{ $slot-2 }. đồ vật được in hoặc làm ra chọn một khoảnh khắc của vòng đó.
+site.brandsystem.onascreenthelogocrossesthe = trên màn hình, logo đi ngang qua suốt cả ngày. đó là { $slot-1 }dayground{ $slot-2 }. đồ vật được in hoặc làm ra chọn một khoảnh khắc trong đó.
 
 site.brandsystem.onascreenthelogowitha = trên màn hình: logo kèm vòng nét đứt cách đầu tia một bán kính vòng tròn
 
 site.brandsystem.onelogoperobjectitssizeand = { $slot-1 }một logo cho mỗi đồ vật.{ $slot-2 } kích thước và vị trí được căn bằng mắt trên vật thật.
 
-site.brandsystem.onscreenthehairlineisinkat = trên màn hình, nét mảnh là màu mực 30% trên nền kem, màu kem 28% trên nền mực, hoặc màu vàng đủ, và không bao giờ mảnh hơn 1 px. khi in, nét chuyển thành một màu đặc, không bao giờ mảnh hơn mức quy trình in cho phép.
+site.brandsystem.onscreenthehairlineisinkat = trên màn hình, nét mảnh là màu mực 30% trên nền kem, màu kem 28% trên nền mực, hoặc màu vàng 100%, và không bao giờ mảnh hơn 1 px. khi in, nét chuyển thành một màu đặc, không bao giờ mảnh hơn mức quy trình in cho phép.
 
 site.brandsystem.ontheoutsideofanobjectthe = mặt ngoài của đồ vật chỉ dùng nền ô dạng đường viền, gọi là lượng dựng. mặt trong, như lớp lót, tờ gác sách hoặc cạnh phun màu, dùng màu ở mức nào cũng được: màu vàng trên hình thoi hẹp và màu cam trên hình thoi rộng.
 
@@ -472,13 +472,13 @@ site.brandsystem.whatgoesintoyourjournal = những gì đi vào nhật ký của
 
 site.brandsystem.yourjournalisalwaysprivateonlyyours = nhật ký của bạn luôn riêng tư, chỉ là của bạn.
 
-site.download.applesiliconm1ornewermacos15 = Apple silicon (M1 trở lên){ $slot-1 }{ $slot-2 } 15 trở lên. không hỗ trợ máy Mac dùng chip Intel.{ $slot-3 }
+site.download.applesiliconm1ornewermacos15 = apple silicon (M1 trở lên){ $slot-1 }{ $slot-2 } 15 trở lên. không hỗ trợ máy mac dùng chip Intel.{ $slot-3 }
 
 site.download.arm64windows11 = arm64{ $slot-1 }{ $slot-2 } 11{ $slot-3 }
 
-site.download.bundled = ứng dụng Apple Watch đi kèm ứng dụng iPhone.
+site.download.bundled = ứng dụng apple watch đi kèm ứng dụng iphone.
 
-site.download.checkitsourstrustsolstoneapp = kiểm tra đúng là của chúng tôi: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } hướng dẫn qua các bản ghi đã ký được công bố, gồm các bản phát hành của ứng dụng journal trên Mac, { $slot-4 } và { $slot-5 }. trên { $slot-6 }, các { $slot-7 }kho gói apt, dnf và zypper{ $slot-8 } được ký bằng khóa OpenPGP của chúng tôi ({ $slot-9 }); khóa dạng văn bản tại { $slot-10 } có tệp { $slot-11 } đi kèm do khóa phát hành nền tảng của chúng tôi ký ({ $slot-12 }).
+site.download.checkitsourstrustsolstoneapp = kiểm tra đúng là của chúng tôi: { $slot-1 }trust.{ $slot-2 }{ $slot-3 } hướng dẫn qua các bản ghi đã ký mà chúng tôi công bố, gồm các bản phát hành của ứng dụng journal trên mac, { $slot-4 } và { $slot-5 }. trên { $slot-6 }, các { $slot-7 }kho gói apt, dnf và zypper{ $slot-8 } được ký bằng khóa OpenPGP của chúng tôi ({ $slot-9 }); khóa dạng văn bản tại { $slot-10 } có tệp { $slot-11 } đi kèm do khóa phát hành nền tảng của chúng tôi ký ({ $slot-12 }).
 
 site.download.companions = đồng hồ và tiện ích mở rộng trình duyệt
 
@@ -486,7 +486,7 @@ site.download.linuxappguide = hướng dẫn ứng dụng { $slot-1 }
 
 site.download.onyourphoneortabletsolstoneon = trên điện thoại hoặc máy tính bảng? { $slot-1 }{ $slot-2 } trên điện thoại hoặc máy tính bảng →{ $slot-3 }
 
-site.download.pair = tải cả ứng dụng điện thoại lẫn ứng dụng Wear OS từ Google Play, hoặc tải cả hai trực tiếp từ chúng tôi.
+site.download.pair = tải cả ứng dụng điện thoại lẫn ứng dụng wear os từ Google Play, hoặc tải cả hai trực tiếp từ chúng tôi.
 
 site.download.signedbysolpbcminisignandopenpgp = do { $slot-1 } ký ({ $slot-2 } và OpenPGP), được install.sh, apt, dnf và zypper kiểm tra
 
@@ -500,7 +500,7 @@ site.downloadmac.applesiliconm1ornewer = Apple silicon (M1 trở lên)
 
 site.downloadmac.macos15orlater = { $slot-1 } 15 trở lên
 
-site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }mã nguồn mở{ $slot-2 }đọc mã nguồn trên { $slot-3 }: { $slot-4 }ứng dụng { $slot-5 }{ $slot-6 } và { $slot-7 }nhật ký kèm ứng dụng Mac{ $slot-8 }.
+site.downloadmac.opensourcereadthecodeongithubthe = { $slot-1 }mã nguồn mở{ $slot-2 }đọc mã nguồn trên { $slot-3 }: { $slot-4 }ứng dụng { $slot-5 }{ $slot-6 } và { $slot-7 }nhật ký kèm ứng dụng mac{ $slot-8 }.
 
 site.downloadmac.updatesontheirowneachappupdatesitself = { $slot-1 }tự cập nhật{ $slot-2 }mỗi ứng dụng tự cập nhật qua kênh đã ký riêng.
 
@@ -520,15 +520,15 @@ site.features.afolderofdateddirectoriesmostlyplain = một thư mục gồm các
 
 site.features.afolderofdateddirectoriesmostlyplainx0ef519c1 = một thư mục gồm các thư mục con đặt tên theo ngày, chủ yếu là văn bản thuần, trên máy tính bạn chọn, đọc được bằng công cụ thông thường. tính năng tìm kiếm dựng từ đây.
 
-site.features.afteracorrectionthesummaryrewrittenand = sau khi sửa: bản tóm tắt được viết lại và gắn nhãn bạn đã sửa.
+site.features.afteracorrectionthesummaryrewrittenand = sau khi sửa: bản tóm tắt được viết lại và đánh dấu là do bạn sửa.
 
 site.features.afteryourandroidphonerestartsthesolstone = sau khi điện thoại { $slot-1 } khởi động lại, ứng dụng { $slot-2 } chờ bạn nhấn vào thông báo. bản sao lưu điện thoại và chuyển sang máy mới không mang theo những gì chưa đến được nhật ký của bạn.
 
 site.features.agentrecordalt = trang hoạt động tác nhân trong nhật ký hiển thị số lượng yêu cầu đã lưu và đã phục vụ cùng danh sách yêu cầu từ { $slot-1 }
 
-site.features.agentrecordbody = nhật ký của bạn ghi nhận mỗi tác nhân đã kết nối đã yêu cầu gì và mỗi yêu cầu kết thúc ra sao, không sao chép nội dung đã đưa cho tác nhân.
+site.features.agentrecordbody = nhật ký của bạn ghi nhận mỗi tác nhân được kết nối đã yêu cầu gì và mỗi yêu cầu kết thúc ra sao, không sao chép nội dung đã đưa cho tác nhân.
 
-site.features.agentrecordcap = mỗi yêu cầu từ tác nhân đã kết nối đều có log kèm kết quả cuối.
+site.features.agentrecordcap = mỗi yêu cầu từ tác nhân đã kết nối đều được ghi vào log kèm kết quả.
 
 site.features.agentrecordhead = bản ghi của mọi yêu cầu từ tác nhân
 
@@ -542,7 +542,7 @@ site.features.agentscanstorenewmemoriesinyourx75123146 = tác nhân có thể l�
 
 site.features.agentscansuggestandyoudecide = tác nhân đề xuất, và bạn quyết định{ $slot-1 }#{ $slot-2 }
 
-site.features.ajournalonthesamecomputeris = nhật ký trên cùng máy tính sẽ được tìm thấy và sẵn sàng { $slot-1 }kết nối{ $slot-2 } chỉ với một nút, không cần liên kết ghép nối. trước khi ghép nối, bạn kiểm tra xem dấu nhận biết ứng dụng hiển thị có khớp với dấu trên trang mạng của nhật ký hay không.
+site.features.ajournalonthesamecomputeris = nhật ký trên cùng máy tính sẽ được tìm thấy và sẵn sàng { $slot-1 }kết nối{ $slot-2 } chỉ với một nút, không cần liên kết ghép nối. trước khi ghép nối, bạn kiểm tra xem dấu nhận biết ứng dụng hiển thị có khớp với dấu trên trang kết nối mạng của nhật ký hay không.
 
 site.features.all = tất cả
 
@@ -564,7 +564,7 @@ site.features.amisheardnamecanstillfindthe = tên nghe nhầm vẫn tìm đượ
 
 site.features.anagentsmemoriesinthejournal.v2 = ký ức của tác nhân trong nhật ký, mỗi mục có nút xóa
 
-site.features.androidwatchwhere = đồng hồ Android
+site.features.androidwatchwhere = đồng hồ android
 
 site.features.andtwomore = và hai mục khác
 
@@ -588,13 +588,13 @@ site.features.appsoutalt = cài đặt quyền riêng tư trong ứng dụng { $
 
 site.features.appsoutcap = các ứng dụng quản lý mật khẩu phổ biến mặc định không được đưa vào; thêm bất kỳ ứng dụng đang chạy hoặc từ khóa tiêu đề cửa sổ nào.
 
-site.features.appsoutpeek = xem trong ứng dụng: cài đặt ứng dụng không đưa vào trong ứng dụng { $slot-1 } cho { $slot-2 }
+site.features.appsoutpeek = xem trong ứng dụng: cài đặt ứng dụng không đưa vào, trong ứng dụng { $slot-1 } cho { $slot-2 }
 
-site.features.arecordingstaysonyourwristuntil = bắt đầu một phiên trên đồng hồ Apple Watch, Android hoặc Garmin, và những gì được nói đi vào nhật ký qua điện thoại. mỗi ứng dụng đồng hồ đều gọn nhẹ, làm càng ít việc càng tốt. bản ghi âm nằm trên cổ tay cho đến khi { $slot-1 }điện thoại xác nhận đã nhận{ $slot-2 }.
+site.features.arecordingstaysonyourwristuntil = bắt đầu một phiên trên đồng hồ apple watch, android hoặc Garmin, và những gì được nói đi vào nhật ký qua điện thoại. mỗi ứng dụng đồng hồ đều gọn nhẹ, làm càng ít việc càng tốt. bản ghi âm nằm trên cổ tay cho đến khi { $slot-1 }điện thoại xác nhận đã nhận{ $slot-2 }.
 
 site.features.asearchforromeo272matchesacross = tìm kiếm từ khóa Romeo cho kết quả trên nhiều ngày khác nhau trong nhật ký mẫu.
 
-site.features.atranscriptlinewithapossiblename = một dòng bản chép lời có tên có thể khớp đặt cạnh một từ
+site.features.atranscriptlinewithapossiblename = một dòng bản chép lời kèm một tên có thể đúng đặt cạnh một từ
 
 site.features.backupsencryptedbeforetheyleave = bản sao lưu được mã hóa trước khi rời máy{ $slot-1 }#{ $slot-2 }
 
@@ -612,11 +612,11 @@ site.features.bydefaultaheadsetmicrophoneisused = mặc định, micrô của ta
 
 site.features.calendarsstartoff = lịch luôn tắt lúc đầu{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = bản xuất { $slot-1 }, { $slot-2 } và Gemini, bản xuất trò chuyện Telegram và Slack, Evernote, Google Keep, ứng dụng Nhật ký của Apple, Day One, Daylio, blog cũ từ WordPress, Blogger, Tumblr, LiveJournal và Dreamwidth, Ghi chú của Apple qua ứng dụng solstone cho Mac, kho âm thanh cũ, bản chép lời từ Fireflies và Whisper, lịch, ảnh và PDF. mỗi mục hay bài đăng nằm đúng ngày của mục đó. bản xuất trò chuyện AI được nhận diện qua nội dung bên trong, không qua tên tệp. trên Mac, Windows và Linux, mục nhập trong ứng dụng solstone cũng có thể kiểm tra thư mục Tải xuống hoặc thư mục cục bộ khác tìm bản xuất được hỗ trợ, một lần hoặc định kỳ, và bạn chọn nội dung nào đưa vào.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = bản xuất { $slot-1 }, { $slot-2 } và Gemini, bản xuất trò chuyện Telegram và Slack, Evernote, Google Keep, ứng dụng Nhật ký của Apple, Day One, Daylio, blog cũ từ WordPress, Blogger, Tumblr, LiveJournal và Dreamwidth, Ghi chú của Apple qua ứng dụng solstone cho mac, kho âm thanh, bản chép lời từ Fireflies và Whisper, lịch, ảnh và PDF. mỗi mục hay bài đăng nằm đúng ngày của mục đó. bản xuất trò chuyện AI được nhận diện qua nội dung bên trong, không qua tên tệp. trên mac, windows và linux, tính năng nhập trong ứng dụng solstone cũng có thể kiểm tra thư mục Tải xuống hoặc thư mục cục bộ khác tìm bản xuất được hỗ trợ, một lần hoặc định kỳ, và bạn chọn nội dung nào đưa vào.
 
 site.features.checkingandleaving = kiểm tra và rời đi
 
-site.features.chooseafolderonyourcomputerphone = chọn một thư mục trên máy tính, điện thoại hoặc máy tính bảng của bạn, và mọi thay đổi trong đó đi vào nhật ký. với các loại tệp bạn chọn như ghi chú, tài liệu, ảnh chụp màn hình và ảnh, nội dung bên trong cũng vào nhật ký. trên Mac, Windows, Linux và Android, một thư mục ảnh có thể để nhật ký chọn ảnh nào cần đưa vào theo ngày chụp. xóa khỏi nhật ký của bạn không bao giờ đụng đến thư mục gốc.
+site.features.chooseafolderonyourcomputerphone = chọn một thư mục trên máy tính, điện thoại hoặc máy tính bảng của bạn, và mọi thay đổi trong đó đi vào nhật ký. với các loại tệp bạn chọn như ghi chú, tài liệu, ảnh chụp màn hình và ảnh, nội dung bên trong cũng vào nhật ký. trên mac, windows, linux và android, một thư mục ảnh có thể để nhật ký chọn ảnh nào cần đưa vào theo ngày chụp. xóa khỏi nhật ký của bạn không bao giờ đụng đến thư mục gốc.
 
 site.features.choosewhichappsarekeptout = chọn ứng dụng nào không đưa vào{ $slot-1 }#{ $slot-2 }
 
@@ -646,13 +646,13 @@ site.features.codingsessionshead = các phiên Claude Code và Codex của bạn
 
 site.features.confidentialprocessingthatchecksbeforeitsends = xử lý bảo mật kiểm tra trước khi gửi{ $slot-1 }#{ $slot-2 }
 
-site.features.connectgmailoranotherimapmailbox = kết nối { $slot-1 }, tài khoản Outlook.com, Hotmail, Live hoặc MSN cá nhân, hoặc hộp thư IMAP khác, để email bạn viết đi vào cạnh tin nhắn mà bạn trả lời. nhật ký đọc hộp thư ở chế độ chỉ đọc, không có sol pbc trong lúc đăng nhập hay đồng bộ, và không đưa gì vào cho đến khi bạn chọn thư nào. email bạn xóa khỏi hộp thư cũng được gỡ khỏi nhật ký của bạn.
+site.features.connectgmailoranotherimapmailbox = kết nối { $slot-1 }, tài khoản Outlook.com, Hotmail, Live hoặc MSN cá nhân, hoặc hộp thư IMAP khác, để email bạn viết đi vào cạnh thư mà bạn đã trả lời. nhật ký đọc hộp thư ở chế độ chỉ đọc, sol pbc không tham gia vào việc đăng nhập hay đồng bộ, và không đưa gì vào cho đến khi bạn chọn thư nào. email bạn xóa khỏi hộp thư cũng được gỡ khỏi nhật ký của bạn.
 
 site.features.connectgranolawithyourownpersonalapi = kết nối { $slot-1 } bằng khóa API cá nhân đi kèm gói { $slot-2 } Business và Enterprise. các cuộc họp đi vào kèm bản chép lời, bản tóm tắt và ghi chú riêng, còn cuộc họp mới và đã sửa sẽ cập nhật trong vòng một giờ. nhật ký chỉ dùng khóa này để đọc cuộc họp từ { $slot-3 }.
 
-site.features.deletearecordinganimportora = xóa một bản ghi âm, { $slot-1 }một lần nhập{ $slot-2 } hoặc một khoảng thời gian, mục đó sẽ vào thùng rác. xóa theo khoảng thời gian lấy hết mọi thứ trong khoảng đó. nhật ký của bạn viết lại các hoạt động cùng bài tổng hợp theo ngày và tuần từ phần còn lại. trên Mac và { $slot-3 }, khi xóa hẳn khỏi thùng rác, bạn cũng có thể gỡ mục đó khỏi { $slot-4 }bản sao lưu{ $slot-5 } để khi khôi phục không mang mục đó quay lại.
+site.features.deletearecordinganimportora = xóa một bản ghi âm, { $slot-1 }một lần nhập{ $slot-2 } hoặc một khoảng thời gian, mục đó sẽ vào thùng rác. xóa một khoảng thời gian là xóa mọi thứ trong khoảng đó. nhật ký của bạn viết lại các hoạt động cùng bài tổng hợp theo ngày và tuần từ phần còn lại. trên mac và { $slot-3 }, khi xóa hẳn khỏi thùng rác, bạn cũng có thể gỡ mục đó khỏi { $slot-4 }bản sao lưu{ $slot-5 } để khi khôi phục không mang mục đó quay lại.
 
-site.features.deletingreacheswhatwasmadefromit = xóa chạm tới cả những gì được tạo ra từ mục đó{ $slot-1 }#{ $slot-2 }
+site.features.deletingreacheswhatwasmadefromit = xóa tác động đến cả những gì được tạo ra từ mục đó{ $slot-1 }#{ $slot-2 }
 
 site.features.doesitdothat = có làm được việc đó không?
 
@@ -664,9 +664,9 @@ site.features.eachdaygetsasummaryofwhatx9ce16718 = mỗi ngày có một bản t
 
 site.features.eachmemorywithitsdeletebutton = mỗi ký ức đều có nút xóa riêng.
 
-site.features.eachoneisencryptedpaddedtothe = mỗi thông báo được { $slot-1 }mã hóa và độn thêm cho bằng cùng kích thước{ $slot-2 } để độ dài không lộ gì, và chỉ mở trên điện thoại của bạn. mặc định tắt cho đến khi bạn bật.
+site.features.eachoneisencryptedpaddedtothe = mỗi thông báo được { $slot-1 }mã hóa và độn thêm cho cùng một kích thước{ $slot-2 } để độ dài không lộ gì, và chỉ mở trên điện thoại của bạn. tắt cho đến khi bạn bật.
 
-site.features.eachscreenshotyoutakecomesintoyour = mỗi ảnh chụp màn hình đi vào nhật ký của bạn đúng phút bạn chụp. sau khi thiết lập phần suy nghĩ, nhật ký đặt ảnh chụp màn hình và ảnh cạnh các hoạt động giúp bạn nhớ lại; ảnh bạn gỡ khỏi hoạt động hoặc chuyển sang hoạt động khác vẫn giữ nguyên như vậy.
+site.features.eachscreenshotyoutakecomesintoyour = mỗi ảnh chụp màn hình đi vào nhật ký của bạn đúng phút bạn chụp. sau khi thiết lập phần suy nghĩ, nhật ký đặt ảnh chụp màn hình và ảnh cạnh những hoạt động mà các ảnh đó giúp bạn nhớ lại; ảnh bạn gỡ khỏi hoạt động hoặc chuyển sang hoạt động khác vẫn giữ nguyên như vậy.
 
 site.features.encryptednotifications = thông báo được mã hóa{ $slot-1 }#{ $slot-2 }
 
@@ -698,7 +698,7 @@ site.features.howanagentreachesyourjournal = cách tác nhân kết nối tới 
 
 site.features.howlongoriginalmediaiskept = thời gian giữ tệp phương tiện gốc.
 
-site.features.importbody = mở mục nhập trong nhật ký của bạn. chọn LinkedIn cho bản xuất LinkedIn hoặc Facebook cho cuộc trò chuyện Messenger trong bản xuất Facebook, rồi tải tệp ZIP lên.
+site.features.importbody = mở phần nhập dữ liệu trong nhật ký của bạn. chọn LinkedIn cho bản xuất LinkedIn hoặc Facebook cho cuộc trò chuyện Messenger trong bản xuất Facebook, rồi tải tệp ZIP lên.
 
 site.features.importedtranscriptskeeptheirownwordsand = bản chép lời nhập vào giữ nguyên câu chữ và thời gian{ $slot-1 }#{ $slot-2 }
 
@@ -706,7 +706,7 @@ site.features.importtitle = LinkedIn và Messenger
 
 site.features.ittakesinthewordsona.v2 = tiện ích nhận chữ trên trang web và những gì thay đổi, và tất cả đi vào nhật ký của bạn. tiện ích bỏ từ khóa tìm kiếm và thông tin đăng nhập khỏi địa chỉ, và không bao giờ chạy trong cửa sổ riêng tư.
 
-site.features.languagesbody = tiếng Anh, tiếng Tây Ban Nha (Mỹ Latinh), tiếng Bồ Đào Nha (Brazil), tiếng Đức, tiếng Ý, tiếng Pháp, tiếng Indonesia, tiếng Thái, tiếng Hindi, tiếng Telugu, tiếng Miến Điện, tiếng Nhật, tiếng Hàn và tiếng Trung giản thể. các ứng dụng, trang web và tiện ích mở rộng trình duyệt theo ngôn ngữ trên thiết bị hoặc trình duyệt của bạn, còn nhật ký theo ngôn ngữ đó khi mở từ ứng dụng journal, lệnh solstone, hoặc ứng dụng solstone trên Windows, Linux, iPhone, iPad hay Android. trong cài đặt, bạn có thể chọn bất kỳ ngôn ngữ nào trên đây trừ tiếng Miến Điện cho bản tóm tắt của nhật ký; phần chép lời hỗ trợ tiếng Anh và nhiều ngôn ngữ châu Âu.
+site.features.languagesbody = tiếng Anh, tiếng Tây Ban Nha (Mỹ Latinh), tiếng Bồ Đào Nha (Brazil), tiếng Đức, tiếng Ý, tiếng Pháp, tiếng Indonesia, tiếng Thái, tiếng Hindi, tiếng Telugu, tiếng Miến Điện, tiếng Nhật, tiếng Hàn và tiếng Trung giản thể. các ứng dụng, trang web và tiện ích mở rộng trình duyệt theo ngôn ngữ trên thiết bị hoặc trình duyệt của bạn, còn nhật ký theo ngôn ngữ đó khi mở từ ứng dụng journal, lệnh solstone, hoặc ứng dụng solstone trên windows, linux, iphone, ipad hay android. trong cài đặt, bạn có thể chọn bất kỳ ngôn ngữ nào trên đây trừ tiếng Miến Điện cho bản tóm tắt của nhật ký; phần chép lời hỗ trợ tiếng Anh và nhiều ngôn ngữ châu Âu.
 
 site.features.languageshead = solstone bằng ngôn ngữ của bạn
 
@@ -714,7 +714,7 @@ site.features.leaveoutothervoices = bỏ qua giọng nói của người khác
 
 site.features.leaveoutothervoicesx364e33d3 = bỏ qua giọng nói của người khác{ $slot-1 }#{ $slot-2 }
 
-site.features.leavingisbuiltin = rời đi dễ dàng, có sẵn từ đầu{ $slot-1 }#{ $slot-2 }
+site.features.leavingisbuiltin = có sẵn cách rời đi{ $slot-1 }#{ $slot-2 }
 
 site.features.letyouragentsreadfromyourjournal = để tác nhân đọc từ nhật ký của bạn, nhưng chỉ những gì bạn cho phép xem
 
@@ -728,7 +728,7 @@ site.features.locationbody = bật vị trí trên điện thoại để nhớ b
 
 site.features.locationtitle = vị trí
 
-site.features.lockbody = đặt mã PIN cho trang tổng quan, hoặc mở bằng vân tay, khuôn mặt hay mật khẩu trên Mac, Windows, Android, iPhone và iPad. tính năng này phòng khi có người cầm điện thoại hoặc ngồi vào máy tính của bạn. những gì bạn chia sẻ với ứng dụng vẫn đi vào nhật ký, và tác nhân vẫn tiếp tục làm việc.
+site.features.lockbody = đặt mã PIN cho trang tổng quan, hoặc mở bằng vân tay, khuôn mặt hay mật khẩu trên mac, windows, android, iphone và ipad. tính năng này phòng khi có người cầm điện thoại hoặc ngồi vào máy tính của bạn. những gì bạn chia sẻ với ứng dụng vẫn đi vào nhật ký, và tác nhân vẫn tiếp tục làm việc.
 
 site.features.lockhead = khóa trang tổng quan
 
@@ -750,17 +750,17 @@ site.features.obsidiannotescomeinontheirown = ghi chú { $slot-1 } tự động 
 
 site.features.offuntilyouturniton = tắt cho đến khi bạn bật.
 
-site.features.onameetingwhosaiditwhat = trong một cuộc họp: ai đã nói, chuyện gì thật sự xảy ra, hoặc có video đang phát.
+site.features.onameetingwhosaiditwhat = trong một cuộc họp: ai đã nói, chuyện gì thật sự xảy ra, hoặc đó chỉ là bản ghi đang phát.
 
-site.features.onedayofapplehealthreadingsand = một ngày số đo và số lượng từ Apple Health
+site.features.onedayofapplehealthreadingsand = số đo và số đếm trong một ngày từ Apple Health
 
 site.features.onedayofthedemojournalas = một ngày của nhật ký mẫu, dưới dạng thư mục.
 
 site.features.onlinuxonlyyourowndesktop = trên { $slot-1 }, chỉ màn hình nền của riêng bạn{ $slot-2 }#{ $slot-3 }
 
-site.features.onmacandwindowsappsyouleave = trên Mac và { $slot-1 }, các ứng dụng bạn không đưa vào { $slot-2 }không bao giờ xuất hiện trong khung hình màn hình{ $slot-3 }. các ứng dụng quản lý mật khẩu phổ biến mặc định không đưa vào.
+site.features.onmacandwindowsappsyouleave = trên mac và { $slot-1 }, các ứng dụng bạn không đưa vào { $slot-2 }không bao giờ xuất hiện trong khung hình màn hình{ $slot-3 }. các ứng dụng quản lý mật khẩu phổ biến mặc định không đưa vào.
 
-site.features.onthesamecomputeronyourown = trên cùng máy tính, trên mạng riêng của bạn, tại { $slot-1 } hoặc tại địa chỉ riêng. { $slot-2 }kết nối tác nhân{ $slot-3 }.
+site.features.onthesamecomputeronyourown = trên cùng máy tính, trên mạng của riêng bạn, tại { $slot-1 } hoặc tại địa chỉ do bạn sở hữu. { $slot-2 }kết nối tác nhân{ $slot-3 }.
 
 site.features.onyourownvpnorthroughprivate = qua VPN riêng, hoặc qua mạng riêng dùng máy chủ chuyển tiếp do { $slot-1 } vận hành mà không thể đọc nội dung đi qua.
 
@@ -768,13 +768,13 @@ site.features.onyourownvpnorthroughprivatexd61cceae = qua VPN riêng, hoặc qua
 
 site.features.peoplewiththephotoyouchoose = mọi người, kèm ảnh bạn chọn{ $slot-1 }#{ $slot-2 }
 
-site.features.photosbody = kết nối thư viện Ảnh trên Mac, iPhone hoặc iPad. ứng dụng chỉ đọc thông tin chi tiết ảnh trước, bạn chọn lùi lại bao xa, và nhật ký chỉ đưa vào những ảnh được chọn theo từng ngày. ảnh đã ẩn không bao giờ bị đọc, và không gì trong thư viện thay đổi.
+site.features.photosbody = kết nối thư viện Ảnh trên mac, iphone hoặc ipad. ứng dụng chỉ đọc thông tin chi tiết ảnh trước, bạn chọn lùi lại bao xa, và nhật ký chỉ đưa vào những ảnh mà nhật ký chọn ra từ các ngày của bạn. ảnh đã ẩn không bao giờ bị đọc, và không gì trong thư viện thay đổi.
 
 site.features.photoshead = thư viện ảnh của bạn, không sao chép toàn bộ
 
 site.features.placesarenamedfromdatathatcomes = địa điểm được đặt tên từ dữ liệu đi kèm nhật ký, và cách diễn đạt cho thấy mức độ chắc chắn: gần, ở trong hoặc tại.
 
-site.features.pointtheappatavaultand = trỏ ứng dụng tới một vault để ghi chú đi vào nhật ký của bạn. ứng dụng chỉ nhận nội dung từ vault và không bao giờ thay đổi vault.
+site.features.pointtheappatavaultand = trỏ ứng dụng tới một vault để ghi chú đi vào nhật ký của bạn. ứng dụng nhận nội dung trong vault và không bao giờ thay đổi vault.
 
 site.features.privacybuiltin = quyền riêng tư tích hợp sẵn
 
@@ -798,9 +798,9 @@ site.features.reset = bỏ lọc
 
 site.features.saidbyyoutheweekof30 = bạn đã nói, tuần từ 30 tháng 11.
 
-site.features.samecomputeronepress = cùng máy tính, một nút nhấn{ $slot-1 }#{ $slot-2 }
+site.features.samecomputeronepress = cùng máy tính, một lần nhấn{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = ghi rõ ai đã nói, chuyện gì thật sự xảy ra, hoặc lúc đó có video đang phát. bản tóm tắt ngày, mọi người và { $slot-1 }tuần{ $slot-2 } cập nhật theo, và bạn có thể gỡ chỉnh sửa sau.
+site.features.saywhospokewhatactuallyhappenedor = ghi rõ ai đã nói, chuyện gì thật sự xảy ra, hoặc lúc đó có video đang phát. bản tóm tắt ngày, thông tin về những người liên quan và { $slot-1 }tuần{ $slot-2 } cập nhật theo, và bạn có thể gỡ chỉnh sửa sau.
 
 site.features.searchresultsforromeointhedemo = kết quả tìm kiếm Romeo trong nhật ký mẫu
 
@@ -822,11 +822,11 @@ site.features.seeitinajournalaperson.v2 = xem trong nhật ký: trang của mộ
 
 site.features.seeitinajournalapicture = xem trong nhật ký: một bức ảnh trong nhật ký kèm chú thích
 
-site.features.seeitinajournalatranscript = xem trong nhật ký: một dòng bản chép lời có tên có thể khớp đặt cạnh một từ
+site.features.seeitinajournalatranscript = xem trong nhật ký: một dòng bản chép lời kèm một tên có thể đúng đặt cạnh một từ
 
 site.features.seeitinajournalclaudeconnected = xem trong nhật ký: { $slot-1 } đã kết nối, kèm các loại nội dung tác nhân được xem
 
-site.features.seeitinajournaloneday = xem trong nhật ký: một ngày số đo và số lượng từ Apple Health
+site.features.seeitinajournaloneday = xem trong nhật ký: số đo và số đếm trong một ngày từ Apple Health
 
 site.features.seeitinajournalquotessaid = xem trong nhật ký: các câu nói của bạn trong một tuần
 
@@ -834,11 +834,11 @@ site.features.seeitinajournalsearchresults = xem trong nhật ký: kết quả t
 
 site.features.seeitinajournalthejournal.v2 = xem trong nhật ký: trang nhập của nhật ký
 
-site.features.seeitinajournalthejournalx1233b6ba.v2 = xem trong nhật ký: trang mạng của nhật ký
+site.features.seeitinajournalthejournalx1233b6ba.v2 = xem trong nhật ký: trang kết nối mạng của nhật ký
 
 site.features.seeitinajournalthejournalx7e394e7e.v2 = xem trong nhật ký: trang sao lưu của nhật ký
 
-site.features.seeitinajournalthejournalx897fd444.v2 = xem trong nhật ký: nút điều khiển xuất của nhật ký
+site.features.seeitinajournalthejournalx897fd444.v2 = xem trong nhật ký: nút xuất của nhật ký
 
 site.features.seeitinajournalthejournalxcef07bc4.v2 = xem trong nhật ký: dấu nhận biết của nhật ký: hai biểu tượng cùng hai từ crablike và cosmos
 
@@ -870,7 +870,7 @@ site.features.solpbcrunsityourjournalverifies = { $slot-1 } vận hành dịch v
 
 site.features.somanycapabilitiessearchorfilterby = rất nhiều khả năng. tìm kiếm, hoặc lọc theo thiết bị
 
-site.features.sourcesalt = ứng dụng { $slot-1 } cho { $slot-2 } đã kết nối, hiển thị các ô nguồn riêng biệt có công tắc: âm thanh đang tắt, còn màn hình, Obsidian và ảnh chụp màn hình đang bật, cạnh mục nhập và thêm nguồn
+site.features.sourcesalt = ứng dụng { $slot-1 } cho { $slot-2 } đã kết nối, hiển thị các ô nguồn riêng biệt có công tắc: âm thanh đang tắt, còn màn hình, Obsidian và ảnh chụp màn hình đang bật, cạnh các nút nhập và thêm nguồn
 
 site.features.sourcesbody = bật lần lượt màn hình, âm thanh, trình duyệt, { $slot-1 }, ảnh chụp màn hình hoặc thư mục trong ứng dụng { $slot-2 }, và tạm dừng bất kỳ nguồn nào bất cứ lúc nào.
 
@@ -882,13 +882,13 @@ site.features.sourcesondevicesyoulivewith = nguồn dữ liệu trên thiết b�
 
 site.features.sourcespeek = xem trong ứng dụng: nút điều khiển nguồn trong ứng dụng { $slot-1 } cho { $slot-2 }
 
-site.features.storebuilds = trên iPhone và iPad, ngôn ngữ mới thêm sẽ có trên TestFlight trước nên phiên bản trên App Store có thể chưa có.
+site.features.storebuilds = trên iphone và ipad, ngôn ngữ mới thêm sẽ có trên TestFlight trước nên phiên bản trên App Store có thể chưa có.
 
-site.features.streamingvideostepsaside = video trực tuyến tự tạm nhường chỗ{ $slot-1 }#{ $slot-2 }
+site.features.streamingvideostepsaside = tạm dừng khi có video trực tuyến{ $slot-1 }#{ $slot-2 }
 
 site.features.switchingjournalsneverloseswhatson = đổi nhật ký không bao giờ làm mất dữ liệu trên thiết bị{ $slot-1 }#{ $slot-2 }
 
-site.features.takeoutphotosbody = nhập ảnh từ tệp nén Google Takeout trong ứng dụng solstone trên Mac, Windows hoặc Linux mà không sao chép toàn bộ bản xuất. ứng dụng quét tại chỗ các phần ZIP, TGZ hoặc thư mục đã giải nén, và nhật ký chỉ đưa vào những ảnh đáng nhớ mà nhật ký chọn. bản xuất của bạn vẫn nằm nguyên tại chỗ làm bản chính.
+site.features.takeoutphotosbody = nhập ảnh từ tệp nén Google Takeout trong ứng dụng solstone trên mac, windows hoặc linux mà không sao chép toàn bộ bản xuất. ứng dụng quét tại chỗ các phần ZIP, TGZ hoặc thư mục đã giải nén, và nhật ký chỉ đưa vào những ảnh đáng nhớ mà nhật ký chọn. bản xuất của bạn vẫn nằm nguyên tại chỗ làm bản chính.
 
 site.features.takeoutphotoshead = ảnh Google Takeout, quét tại chỗ
 
@@ -908,7 +908,7 @@ site.features.thefulllist = danh sách đầy đủ
 
 site.features.thejournalsbackuppage.v2 = trang sao lưu của nhật ký
 
-site.features.thejournalsexportcontrol.v2 = nút điều khiển xuất của nhật ký
+site.features.thejournalsexportcontrol.v2 = nút xuất của nhật ký
 
 site.features.thejournalsimportpage.v2 = trang nhập của nhật ký
 
@@ -918,9 +918,9 @@ site.features.thejournalsmarkalwaysconfirmitxf3f7c1d9 = dấu nhận biết củ
 
 site.features.thejournalsmarktwoiconsand.v2 = dấu nhận biết của nhật ký: hai biểu tượng cùng hai từ crablike và cosmos
 
-site.features.thejournalsnetworkpage.v2 = trang mạng của nhật ký
+site.features.thejournalsnetworkpage.v2 = trang kết nối mạng của nhật ký
 
-site.features.thejournalsnetworkpageyourown.v2 = trang mạng của nhật ký: mạng riêng của bạn, hoặc mạng riêng
+site.features.thejournalsnetworkpageyourown.v2 = trang kết nối mạng của nhật ký: mạng của riêng bạn, hoặc mạng riêng
 
 site.features.thejournalsretentionsettings.v2 = cài đặt thời gian giữ của nhật ký
 
@@ -938,7 +938,7 @@ site.features.thelist = danh sách
 
 site.features.themicrophoneneverturnsitselfbackon = micrô không bao giờ tự bật lại{ $slot-1 }#{ $slot-2 }
 
-site.features.theoneswedshowyoufirst = những tính năng muốn giới thiệu đầu tiên, kèm màn hình
+site.features.theoneswedshowyoufirst = những tính năng chúng tôi muốn cho bạn xem đầu tiên, kèm màn hình
 
 site.features.thescreenshotsyoutake = ảnh chụp màn hình của bạn{ $slot-1 }#{ $slot-2 }
 
@@ -956,7 +956,7 @@ site.features.thethreeplacesthinkingcanrunwith = ba nơi phần suy nghĩ có th
 
 site.features.thewaysanagentreachesthejournal = các cách tác nhân kết nối tới nhật ký
 
-site.features.thewaysin = các cách đưa vào.
+site.features.thewaysin = các cách kết nối vào.
 
 site.features.theweekof30novemberinthe = tuần từ 30 tháng 11 trong nhật ký mẫu, mỗi ngày một ký ức
 
@@ -964,7 +964,7 @@ site.features.theweekof30novemberonememory = tuần từ 30 tháng 11, mỗi ng�
 
 site.features.thewordsandthetimescomefrom = từ ngữ và thời gian đến từ tệp. nhật ký có thể thêm chủ đề và bối cảnh, không thêm gì khác.
 
-site.features.thewordsastranscribedwithapossible = từ ngữ đã chép lời, có tên có thể khớp đặt bên cạnh.
+site.features.thewordsastranscribedwithapossible = câu chữ đúng như đã chép, kèm một tên có thể đúng đặt bên cạnh.
 
 site.features.thewordsofameetingastranscribed = lời nói trong cuộc họp, đúng như bản chép lời.
 
@@ -988,13 +988,13 @@ site.features.turnitonandeachnewrecording = bật tính năng này, mỗi bản 
 
 site.features.turnitonandstretcheswhereonly = bật tính năng này, các đoạn chỉ có người khác nói sẽ bị bỏ qua trước khi bất cứ bước nào khác xử lý.
 
-site.features.turnonterminalandyourtmuxsessions = bật terminal để các phiên tmux đi vào nhật ký { $slot-1 }dưới dạng văn bản{ $slot-2 }, không phải ảnh chụp màn hình, khi bạn gõ trong đó.
+site.features.turnonterminalandyourtmuxsessions = bật nguồn terminal để các phiên tmux đi vào nhật ký { $slot-1 }dưới dạng văn bản{ $slot-2 }, không phải ảnh chụp màn hình, khi bạn gõ trong đó.
 
 site.features.twoiconstwocolorsandtwowords = hai biểu tượng, hai màu và hai từ, gắn bằng mật mã để xác minh nhanh bằng mắt.
 
 site.features.twoiconstwocolorsandtwowordsxb2d93e78 = hai biểu tượng, hai màu và hai từ, tính ngay trên thiết bị của bạn. nếu ai đó đánh tráo { $slot-1 }liên kết ghép nối{ $slot-2 }, bạn sẽ thấy dấu nhận biết không phải của bạn.
 
-site.features.watchbuilds = bản tải xuống trực tiếp cho Wear OS có thể ra trước Google Play.
+site.features.watchbuilds = bản tải xuống trực tiếp cho wear os có thể mới hơn bản trên Google Play.
 
 site.features.whatadevicetookinthathasn = những gì thiết bị đã nhận mà chưa vào nhật ký sẽ gửi tới nhật ký bạn ghép nối tiếp theo, sau khi bạn { $slot-1 }xác nhận đúng là của bạn{ $slot-2 }.
 
@@ -1002,7 +1002,7 @@ site.features.whateachapptookinwaitson = những gì mỗi ứng dụng nhận {
 
 site.features.whatmakessolstonedifferent = điều làm { $slot-1 } khác biệt
 
-site.features.whatmakessolstonedifferentwithscreensfrom = điều làm { $slot-1 } khác biệt, kèm màn hình từ nhật ký mẫu và từng khả năng cùng nơi hỗ trợ hôm nay.
+site.features.whatmakessolstonedifferentwithscreensfrom = điều làm { $slot-1 } khác biệt, kèm màn hình từ nhật ký mẫu, cùng mọi khả năng và nơi từng khả năng chạy được hiện nay.
 
 site.features.whatsolstonedoes = những gì { $slot-1 } làm
 
@@ -1010,15 +1010,15 @@ site.features.whatsolstonedoessolstone = những gì { $slot-1 } làm · { $slot
 
 site.features.whatyoucanbringin = những gì bạn có thể đưa vào.
 
-site.features.whenanameismisheardyourjournal = khi một tên bị nghe nhầm, nhật ký có thể ghi chú đó có thể là ai để tìm kiếm ra người ấy, trong khi bản chép lời vẫn giữ { $slot-1 }nguyên câu chữ đã chép{ $slot-2 }.
+site.features.whenanameismisheardyourjournal = khi một tên bị nghe nhầm, nhật ký có thể ghi chú rằng đó có thể là ai để khi tìm kiếm vẫn ra người ấy, còn bản chép lời vẫn giữ { $slot-1 }nguyên câu chữ đã chép{ $slot-2 }.
 
 site.features.whenindoubtyourjournalkeepsit = khi chưa chắc chắn, nhật ký vẫn giữ lại{ $slot-1 }#{ $slot-2 }
 
-site.features.whennetflixdisneyorprimevideois = khi Netflix, Disney+ hoặc Prime Video đang trên màn hình, màn hình và âm thanh cùng tạm dừng rồi tự tiếp tục.
+site.features.whennetflixdisneyorprimevideois = khi Netflix, Disney+ hoặc Prime Video đang mở trên màn hình, nguồn màn hình và âm thanh cùng tạm dừng rồi tự chạy lại.
 
 site.features.whereabackupgoesanditsrecovery = nơi đặt bản sao lưu và khóa khôi phục.
 
-site.features.whileasiteyouvelistedis = khi một trang web bạn đã liệt kê đang mở trên { $slot-1 }, { $slot-2 }, Edge hoặc Brave, ứng dụng { $slot-3 } cho Mac có thể bỏ trình duyệt đó khỏi những gì ứng dụng nhận.
+site.features.whileasiteyouvelistedis = khi một trang web bạn đã liệt kê đang mở trên { $slot-1 }, { $slot-2 }, Edge hoặc Brave, ứng dụng { $slot-3 } cho mac có thể bỏ trình duyệt đó khỏi những gì ứng dụng nhận.
 
 site.features.whosaidwhatworkedoutstepby = ai đã nói gì, xác định theo từng bước{ $slot-1 }#{ $slot-2 }
 
@@ -1048,7 +1048,7 @@ site.features.youremailwhatyouwroteandwhat = email của bạn: thư bạn viế
 
 site.features.yourgranolameetingscomein = cuộc họp { $slot-1 } đi vào nhật ký{ $slot-2 }#{ $slot-3 }
 
-site.features.yourjournalfindsfacesinyourmeeting = nhật ký tìm khuôn mặt trong bản ghi âm và bản ghi hình cuộc họp rồi gợi ý ảnh trên trang từng người. chọn một ảnh, báo không phải người đó, hoặc không chọn. tính năng bật mặc định; bạn có thể tắt và xóa hẳn dữ liệu khuôn mặt trong cài đặt.
+site.features.yourjournalfindsfacesinyourmeeting = nhật ký tìm khuôn mặt trong bản ghi cuộc họp rồi gợi ý ảnh trên trang từng người. chọn một ảnh, báo không phải người đó, hoặc không chọn. tính năng bật mặc định; bạn có thể tắt và xóa hẳn dữ liệu khuôn mặt trong cài đặt.
 
 site.features.yourjournalisjustafolderyou = nhật ký của bạn chỉ là một thư mục bạn giữ
 
@@ -1058,7 +1058,7 @@ site.features.yourjournalsaccountofnotesfrom.v2 = lời kể của nhật ký v�
 
 site.features.yourownnetworkbydefaultprivatenetwork = mạng cục bộ của riêng bạn theo mặc định. mạng riêng khi muốn kết nối từ bất cứ đâu.
 
-site.features.yourownvoicefirstthenwhowas = giọng nói đã lưu của bạn trước, rồi các giọng nói bạn đã đặt tên, thu hẹp nhờ ngữ cảnh như lời mời trên lịch đưa ra các tên cần kiểm tra. khi một giọng nói chỉ có khả năng khớp, nhật ký đề xuất một tên để bạn xác nhận hoặc đổi. khi không giọng nào khớp hoặc hai giọng quá giống nhau, dòng đó để chưa đặt tên.
+site.features.yourownvoicefirstthenwhowas = giọng nói đã lưu của bạn trước, rồi các giọng nói khác bạn đã đặt tên, thu hẹp nhờ ngữ cảnh như lời mời trên lịch đưa ra các tên cần kiểm tra. khi một giọng nói chỉ có khả năng khớp, nhật ký đề xuất một tên để bạn xác nhận hoặc đổi. khi không giọng đã lưu nào khớp hoặc hai giọng quá giống nhau, dòng đó để chưa đặt tên.
 
 site.features.yoursleepstepsandworkoutsasthey = giấc ngủ, bước chân và buổi tập của bạn, đúng như lúc đưa vào{ $slot-1 }#{ $slot-2 }
 
@@ -1082,7 +1082,7 @@ site.featuresbrowser.tryashorterwordoranydevice = . thử từ ngắn hơn, ho�
 
 site.featurescustody.afileyourjournalturnedawayis = tệp bị nhật ký từ chối sẽ được thử lại sau, không lặp đi lặp lại làm hao pin.
 
-site.featurescustody.androidssenderandhowwaitingmaterial = bộ gửi của { $slot-1 } và cách nội dung đang chờ đi theo thiết bị ghép nối
+site.featurescustody.androidssenderandhowwaitingmaterial = bộ gửi của { $slot-1 } và cách nội dung đang chờ đi theo nhật ký bạn ghép nối
 
 site.featurescustody.anillustrationoffiveminutesona = minh họa năm phút trên điện thoại, không phải ảnh chụp từ ứng dụng
 
@@ -1122,7 +1122,7 @@ site.featurescustody.howadevicehandsfilestoyour = cách thiết bị gửi tệp
 
 site.featurescustody.howitschecked = cách kiểm tra
 
-site.featurescustody.howthesolstoneappformacreads = cách ứng dụng { $slot-1 } cho Mac đọc câu trả lời trước khi gỡ bất cứ gì
+site.featurescustody.howthesolstoneappformacreads = cách ứng dụng { $slot-1 } cho mac đọc câu trả lời trước khi gỡ bất cứ gì
 
 site.featurescustody.howyourjournalcheckseachfileand = cách nhật ký của bạn kiểm tra từng tệp và chọn câu trả lời
 
@@ -1138,7 +1138,7 @@ site.featurescustody.itreportsoneveryfilewrittenalready = nhật ký gửi lại
 
 site.featurescustody.itsfingerprintthenwritesitifit = rồi ghi tệp nếu ghi được
 
-site.featurescustody.macwindowslinux = Mac, { $slot-1 }, { $slot-2 }
+site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 
 site.featurescustody.n1takenin = 1. đã nhận
 
@@ -1212,15 +1212,15 @@ site.index.awatercolorportraitofjeremie = chân dung màu nước của jeremie 
 
 site.index.checkitsours = kiểm tra đúng là của chúng tôi
 
-site.index.christmasworkkeptyouinlondon = { $slot-1 }Giáng sinh:{ $slot-2 } công việc giữ chân bạn ở London. đêm Giáng sinh bạn nghĩ tới bàn ăn chín người của cô ấy và chiếc khăn tay màu xám bạn đã gửi về.
+site.index.christmasworkkeptyouinlondon = { $slot-1 }Giáng sinh:{ $slot-2 } công việc giữ chân bạn ở London. đêm Giáng sinh bạn nghĩ tới bàn ăn chín người bên nàng và chiếc khăn màu xám bạn đã gửi về.
 
 site.index.howwerethingsbetweenanneandme = năm ngoái chuyện giữa tôi và Anne thế nào?
 
 site.index.howyourjournalworks = cách nhật ký của bạn hoạt động
 
-site.index.howyourjournalworksin = cách nhật ký hoạt động, trong ba phần
+site.index.howyourjournalworksin = cách nhật ký hoạt động, gồm ba phần
 
-site.index.itsearlysowhen = còn sớm nên khi gặp chỗ chưa mượt, { $slot-1 }báo cho tôi{ $slot-2 }.
+site.index.itsearlysowhen = mọi thứ mới ở giai đoạn đầu, nên khi gặp chỗ chưa mượt, { $slot-1 }báo cho tôi{ $slot-2 }.
 
 site.index.jeremiemiller = jeremie miller
 
@@ -1234,7 +1234,7 @@ site.index.n3youragents = { $slot-1 }3.{ $slot-2 }tác nhân của bạn
 
 site.index.nextpart = phần tiếp
 
-site.index.on10augustthewalktoshotteryyou = { $slot-1 }10 tháng 8, chuyến đi bộ đến Shottery:{ $slot-2 } bạn định biến chuyện gãy tay của em họ nàng thành một cảnh kịch rồi tự dừng lại. nàng nói, "em nghe thấy anh ngừng lại rồi." sau đó hai người đi bộ gần một tiếng không nói gì. ({ $slot-3 }liên kết{ $slot-4 })
+site.index.on10augustthewalktoshotteryyou = { $slot-1 }10 tháng 8, chuyến đi bộ đến Shottery:{ $slot-2 } bạn bắt đầu biến chuyện gãy tay của em họ nàng thành một cảnh kịch rồi tự dừng lại. nàng nói, "em nghe thấy anh ngừng lại rồi." sau đó hai người đi bộ gần một tiếng không nói gì. ({ $slot-3 }liên kết{ $slot-4 })
 
 site.index.on11septemberherreplywaswarmihad = { $slot-1 }11 tháng 9:{ $slot-2 } thư hồi âm của nàng rất ấm áp. "em chỉ mong anh chịu ăn uống." nàng đã đi ngang qua ngôi nhà, và "một ô kính nữa lại vỡ; em không sửa."
 
@@ -1246,7 +1246,7 @@ site.index.on18augustatthedoorasyouleftmend = { $slot-1 }18 tháng 8, ở cửa 
 
 site.index.on30decemberyouaskedmeathingat = { $slot-1 }30 tháng 12:{ $slot-2 } "em từng hỏi anh một điều bên suối Shottery và anh trả lời tệ. anh làm việc ở London. anh sống ở nơi có em." bạn cũng nói chưa hỏi giá ngôi nhà nào: "nói anh biết khi có thêm ô kính vỡ." ({ $slot-3 }liên kết{ $slot-4 })
 
-site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }31 tháng 8:{ $slot-2 } bạn gạch bỏ ba đoạn mở đầu rồi gửi bản mộc mạc, kèm con số thật và "ba năm… em nói nếu như vậy là quá lâu."
+site.index.on31augustyoucrossedoutthreeopenings = { $slot-1 }31 tháng 8:{ $slot-2 } bạn gạch bỏ ba đoạn mở đầu rồi gửi bản mộc mạc, kèm con số thật và "ba năm… nếu vậy là quá lâu thì em cứ nói."
 
 site.index.on31julyyouwalkedhomebecauseahorse = { $slot-1 }31 tháng 7:{ $slot-2 } bạn đi bộ về nhà vì thuê ngựa đắt quá, đến nơi chân phồng rộp. nàng băng chân cho bạn và chỉ nói, "anh đang ở trong sân rồi. em chỉ nói bấy nhiêu thôi."
 
@@ -1262,7 +1262,7 @@ site.index.oneachofyourown = trên mỗi thiết bị riêng của bạn, bạn 
 
 site.index.onlyyours = chỉ là của bạn
 
-site.index.overallitwentwellthoughnotsmoothly = nhìn chung mọi chuyện ổn, dù không suôn sẻ. đầu năm 2025 hai người xa cách, tiền bạc eo hẹp và có một câu hỏi khó từ Anne mà bạn cứ né tránh. đến cuối năm bạn đã trả lời bằng văn bản. Anne xuất hiện trong 118 hoạt động năm đó. tôi đọc kỹ khoảng 20 hoạt động chính, nên phần này đi theo mạch chính chứ không kể từng lần trao đổi.
+site.index.overallitwentwellthoughnotsmoothly = nhìn chung mọi chuyện ổn, dù không suôn sẻ. đầu năm 2025 hai người xa cách, tiền bạc eo hẹp và có một câu hỏi khó từ Anne mà bạn cứ né tránh. đến cuối năm bạn đã viết thư trả lời câu hỏi ấy. Anne xuất hiện trong 118 hoạt động năm đó. tôi đọc kỹ khoảng 20 hoạt động chính, nên phần này đi theo mạch chính chứ không kể từng lần trao đổi.
 
 site.index.overallmoneyandyourtimeinlondon = { $slot-1 }nhìn chung:{ $slot-2 } tiền bạc và thời gian ở London là áp lực suốt cả năm. Anne cứ đòi câu trả lời thẳng thay vì lời hoa mỹ, và bạn dần bắt đầu trả lời thẳng. năm kết thúc khi ngôi nhà vẫn là lời hứa, nhưng giữa hai người có nhiều tin tưởng hơn tháng 4.
 
@@ -1274,7 +1274,7 @@ site.index.readthecode = đọc mã nguồn
 
 site.index.solpbcacompanyofone = { $slot-1 }, công ty một người
 
-site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } là nền tảng nhật ký cá nhân. ứng dụng { $slot-2 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn, một ký ức mã nguồn mở, ưu tiên trên máy mà các tác nhân AI bạn dùng có thể làm việc cùng. { $slot-3 } cài trên chính thiết bị của bạn. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
+site.index.solstoneisapersonaljournalplatformthe = { $slot-1 } là nền tảng nhật ký cá nhân. ứng dụng { $slot-2 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn, một ký ức mã nguồn mở, ưu tiên trên máy, để các tác nhân AI bạn dùng dựa vào khi làm việc. { $slot-3 } cài trên chính thiết bị của bạn. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
 
 site.index.solstoneisapersonaljournalplatformwhat = { $slot-1 } là nền tảng nhật ký cá nhân. những gì bạn chia sẻ đi vào nhật ký trên thiết bị của bạn, thuộc sở hữu của bạn. mã nguồn mở, bởi { $slot-2 }.
 
@@ -1298,11 +1298,11 @@ site.index.thejournalyouvealways = nhật ký bạn luôn mong muốn, được 
 
 site.index.thesolstoneapponeachdevicefrom = ứng dụng { $slot-1 } trên từng thiết bị, từ các phiên bản đã phát hành. { $slot-2 } và { $slot-3 } hiển thị bằng dữ liệu thử nghiệm.
 
-site.index.thesolstonemenuona = menu { $slot-1 } trên máy Mac: đã kết nối, đã xử lý xong tất cả, tạm dừng, mở cài đặt, mở journal, giới thiệu về { $slot-2 }, kiểm tra bản cập nhật, thoát { $slot-3 }
+site.index.thesolstonemenuona = menu { $slot-1 } trên máy mac: đã kết nối, đã xử lý xong tất cả, tạm dừng, mở cài đặt, mở journal, giới thiệu về { $slot-2 }, kiểm tra bản cập nhật, thoát { $slot-3 }
 
 site.index.thewholeansweraasitcameback = toàn bộ câu trả lời, đúng như lúc trả về
 
-site.index.weaskedclaudecodethisonceand.v2 = chúng tôi hỏi { $slot-1 } câu này một lần, và tác nhân làm việc từ nhật ký mẫu. câu trả lời hiển thị đúng như lúc trả về, cùng bản ghi riêng của nhật ký về những gì tác nhân đã hỏi.
+site.index.weaskedclaudecodethisonceand.v2 = chúng tôi hỏi { $slot-1 } câu này một lần, và tác nhân dựa vào nhật ký mẫu để trả lời. câu trả lời hiển thị đúng như lúc trả về, cùng bản ghi riêng của nhật ký về những gì tác nhân đã hỏi.
 
 site.index.whatgoesin = những gì đi vào
 
@@ -1312,7 +1312,7 @@ site.index.youcansafelyletan = bạn có thể yên tâm để một tác nhân 
 
 site.index.yourdays = ngày của bạn
 
-site.index.yourdigitallifeshouldbelong = đời sống số của bạn phải thuộc về bạn, kể cả khi tác nhân làm việc từ đó. tôi dựng { $slot-1 } để điều đó thành sự thật.
+site.index.yourdigitallifeshouldbelong = đời sống số của bạn phải thuộc về bạn, kể cả khi tác nhân dựa vào đó để làm việc. tôi đang xây dựng { $slot-1 } để điều đó thành sự thật.
 
 site.index.yourowndevicesdothe = thiết bị của bạn tự giữ dữ liệu. bạn chọn những gì chia sẻ, từ màn hình và âm thanh đến những nơi bạn đi, và tất cả đi vào nhật ký riêng tư chỉ do bạn lưu trữ.
 
@@ -1320,9 +1320,9 @@ site.install.addthesignedrepositoryforyourdistribution = thêm kho gói đã ký
 
 site.install.alreadyhaveoneaddthesolstoneapp = đã có nhật ký? thêm ứng dụng { $slot-1 } trên máy tính khác hoặc điện thoại.
 
-site.install.alreadyhavesolstonefortmux = đã có { $slot-1 } cho tmux? trên Mac, hoặc nếu bạn tự thiết lập theo hướng dẫn, hãy thêm ứng dụng { $slot-2 } rồi bật terminal; ứng dụng sẽ hỏi trước khi chuyển vào. nếu không, trên { $slot-3 }, chạy { $slot-4 } và lệnh sẽ hỏi trước khi chuyển vào ứng dụng { $slot-5 }. máy đó không có lệnh { $slot-6 }? chạy { $slot-7 } để thay thế.
+site.install.alreadyhavesolstonefortmux = đã có { $slot-1 } cho tmux? trên mac, hoặc nếu bạn tự thiết lập theo hướng dẫn, hãy thêm ứng dụng { $slot-2 } rồi bật nguồn terminal; ứng dụng sẽ hỏi trước khi chuyển vào. nếu không, trên { $slot-3 }, chạy { $slot-4 } và lệnh sẽ hỏi trước khi chuyển vào ứng dụng { $slot-5 }. máy đó không có lệnh { $slot-6 }? chạy { $slot-7 } để thay thế.
 
-site.install.anapplesiliconmacm1ornewer = máy Mac dùng Apple silicon (M1 trở lên) chạy { $slot-1 } 15 trở lên. không hỗ trợ máy Mac dùng chip Intel.
+site.install.anapplesiliconmacm1ornewer = máy mac dùng apple silicon (M1 trở lên) chạy { $slot-1 } 15 trở lên. không hỗ trợ máy mac dùng chip Intel.
 
 site.install.androidpermissions = lịch, chia sẻ màn hình và các quyền khác
 
@@ -1334,7 +1334,7 @@ site.install.connecttoyourjournal = kết nối tới nhật ký của bạn
 
 site.install.copycommands = sao chép lệnh
 
-site.install.copyisunavailablehereselectthetext = không sao chép được ở đây. chọn đoạn văn bản ở trên rồi sao chép từ menu của thiết bị, hoặc nhấn Ctrl+C (⌘C trên Mac).
+site.install.copyisunavailablehereselectthetext = không sao chép được ở đây. chọn đoạn văn bản ở trên rồi sao chép từ menu của thiết bị, hoặc nhấn Ctrl+C (⌘C trên mac).
 
 site.install.examples = sau đây là một vài ví dụ. những gì bạn thấy tùy vào các nguồn bạn bật.
 
@@ -1342,7 +1342,7 @@ site.install.getthejournalforwindows = tải nhật ký cho { $slot-1 }
 
 site.install.ifyouinstalledonlyonepackagerun = nếu bạn chỉ cài một gói, chỉ chạy phần lệnh tương ứng với gói đó. trình quản lý gói sẽ cập nhật những gì bạn đã cài mỗi khi nâng cấp hệ thống.
 
-site.install.iosoripados26orlaterfree = ios hoặc ipados 26 trở lên. miễn phí trên { $slot-1 }, niêm yết là { $slot-2 }.
+site.install.iosoripados26orlaterfree = ios hoặc ipados 26 trở lên. miễn phí trên { $slot-1 }, hiển thị với tên { $slot-2 }.
 
 site.install.iospermissions = nếu bật ảnh hoặc lịch, bạn chọn những gì đi vào nhật ký của bạn.
 
@@ -1360,13 +1360,13 @@ site.install.onlinuxfromjournal2082 = { $slot-1 }trên { $slot-2 }:{ $slot-3 } t
 
 site.install.onopensuse = trên openSUSE:
 
-site.install.openyourjournalthenopen = mở nhật ký của bạn, rồi mở { $slot-1 }tác nhân{ $slot-2 }. trên Mac hoặc { $slot-3 }, chọn { $slot-4 }mở nhật ký của bạn{ $slot-5 } trong ứng dụng journal. trên { $slot-6 }, chạy { $slot-7 } để mở thẳng.
+site.install.openyourjournalthenopen = mở nhật ký của bạn, rồi mở { $slot-1 }tác nhân{ $slot-2 }. trên mac hoặc { $slot-3 }, chọn { $slot-4 }mở nhật ký của bạn{ $slot-5 } trong ứng dụng journal. trên { $slot-6 }, chạy { $slot-7 } để mở thẳng.
 
-site.install.partofthesolstoneapp = thuộc ứng dụng { $slot-1 } trên Mac và { $slot-2 }, dành cho máy tính có tmux và đã thiết lập sẵn nhật ký.
+site.install.partofthesolstoneapp = thuộc ứng dụng { $slot-1 } trên mac và { $slot-2 }, dành cho máy tính có tmux và đã thiết lập sẵn nhật ký.
 
 site.install.preferaptdnforzypper = thích dùng apt, dnf hay zypper?
 
-site.install.setupyourjournalonamac = thiết lập nhật ký trên máy Mac, { $slot-1 } hoặc { $slot-2 } bạn sở hữu, rồi thêm ứng dụng { $slot-3 }.
+site.install.setupyourjournalonamac = thiết lập nhật ký trên máy mac, { $slot-1 } hoặc { $slot-2 } bạn sở hữu, rồi thêm ứng dụng { $slot-3 }.
 
 site.install.solstoneonyourphoneortablet = { $slot-1 } trên điện thoại hoặc máy tính bảng →
 
@@ -1388,15 +1388,15 @@ site.install.systempackagesputtheprogramsinusr = gói hệ thống đặt chươ
 
 site.install.theinstallerverifiesreleaseswith = trình cài đặt xác minh bản phát hành bằng { $slot-1 } và tải xuống một bản ghim sẵn nếu máy bạn chưa có. nhật ký cũng cần môi trường chạy { $slot-2 } của hệ thống: { $slot-3 }, { $slot-4 } hoặc { $slot-5 }. nếu thiếu, trình cài đặt chỉ cách thêm.
 
-site.install.thejournalrunsonwindows1022h2 = nhật ký chạy trên { $slot-1 } 10 (22H2) hoặc 11 trên x86_64 (intel hoặc amd, hiển thị là x64 trong cài đặt { $slot-2 }), hoặc trên { $slot-3 } 11 trên arm64 (hiển thị là ARM-based trong cài đặt { $slot-4 }). cài đặt không cần quyền quản trị viên.
+site.install.thejournalrunsonwindows1022h2 = nhật ký chạy trên { $slot-1 } 10 (22H2) hoặc 11 trên x86_64 (intel hoặc amd, hiển thị là x64 trong cài đặt { $slot-2 }), hoặc trên { $slot-3 } 11 trên arm64 (hiển thị là ARM-based trong cài đặt { $slot-4 }). không cần quyền quản trị viên để cài.
 
 site.install.thenopensolstonefromyour = rồi mở { $slot-1 } từ menu ứng dụng. nếu nhật ký ở trên máy tính này, tab { $slot-2 }nhật ký{ $slot-3 } sẽ tìm thấy và kết nối chỉ bằng một lần nhấn. nếu nhật ký ở máy khác, mở { $slot-4 }mạng{ $slot-5 } trong nhật ký đó, chọn { $slot-6 }ghép nối thiết bị{ $slot-7 } để tạo liên kết ghép nối rồi dán vào tab đó, hoặc mở liên kết rồi chọn { $slot-8 }mở trong ứng dụng { $slot-9 }{ $slot-10 }. nếu { $slot-11 } không mở được từ menu ứng dụng, { $slot-12 }hướng dẫn ứng dụng { $slot-13 }{ $slot-14 } liệt kê các gói cần có và cả cách ghép nối từ terminal.
 
 site.install.thesolstoneappforlinux = ứng dụng { $slot-1 } cho { $slot-2 }
 
-site.install.thesolstoneappformac = ứng dụng { $slot-1 } cho Mac
+site.install.thesolstoneappformac = ứng dụng { $slot-1 } cho mac
 
-site.install.turnonterminalinthe = bật terminal trong cài đặt của ứng dụng { $slot-1 } để ứng dụng nhận các phiên tmux và đưa tất cả vào nhật ký của bạn. trên máy tính { $slot-2 } không có màn hình nền, ứng dụng chạy chỉ với terminal. khi đó hãy ghép nối với nhật ký của bạn rồi chạy { $slot-3 }.
+site.install.turnonterminalinthe = bật nguồn terminal trong cài đặt của ứng dụng { $slot-1 } để ứng dụng nhận các phiên tmux và đưa tất cả vào nhật ký của bạn. trên máy tính { $slot-2 } không có màn hình nền, ứng dụng chỉ chạy với nguồn terminal. khi đó hãy ghép nối với nhật ký của bạn rồi chạy { $slot-3 }.
 
 site.join.about = giới thiệu về solstone
 
@@ -1408,7 +1408,7 @@ site.join.getstarted = bắt đầu →
 
 site.join.heading = lời mời ký ức được chia sẻ
 
-site.join.invalid = lời mời này không có địa chỉ không gian hợp lệ. hãy xin người gửi liên kết đầy đủ.
+site.join.invalid = lời mời này không có địa chỉ không gian hợp lệ. hãy hỏi người đã gửi để lấy liên kết đầy đủ.
 
 site.join.javascript = bật JavaScript để mở lời mời này.
 
@@ -1426,9 +1426,9 @@ site.join.privacy = phần chỉ tên không gian trong liên kết này ở l�
 
 site.join.title = lời mời ký ức được chia sẻ · solstone
 
-site.mobile.freeontheappstorewhereit = miễn phí trên { $slot-1 }, niêm yết là { $slot-2 }. cần ios hoặc ipados 26 trở lên. ứng dụng { $slot-3 } cho { $slot-4 } đi kèm và cần watchos 26 trở lên.
+site.mobile.freeontheappstorewhereit = miễn phí trên { $slot-1 }, hiển thị với tên { $slot-2 }. cần ios hoặc ipados 26 trở lên. ứng dụng { $slot-3 } cho { $slot-4 } đi kèm và cần watchos 26 trở lên.
 
-site.mobile.getthesolstoneapponyourphone = tải ứng dụng { $slot-1 } trên điện thoại hoặc máy tính bảng. trên { $slot-2 } và { $slot-3 }, miễn phí trên { $slot-4 } (niêm yết là { $slot-5 }). trên { $slot-6 }, miễn phí trên { $slot-7 }. những gì bạn chia sẻ đi vào nhật ký của bạn, và nhật ký luôn riêng tư, chỉ là của bạn.
+site.mobile.getthesolstoneapponyourphone = tải ứng dụng { $slot-1 } trên điện thoại hoặc máy tính bảng. trên { $slot-2 } và { $slot-3 }, miễn phí trên { $slot-4 } (hiển thị với tên { $slot-5 }). trên { $slot-6 }, miễn phí trên { $slot-7 }. những gì bạn chia sẻ đi vào nhật ký của bạn, và nhật ký luôn riêng tư, chỉ là của bạn.
 
 site.mobile.solstoneisapersonaljournalplatformthe = { $slot-1 } là nền tảng nhật ký cá nhân. ứng dụng { $slot-2 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
 
@@ -1436,7 +1436,7 @@ site.mobile.solstoneonyourphoneortablet = { $slot-1 } trên điện thoại ho�
 
 site.mobile.solstoneonyourphoneortabletiphone = { $slot-1 } trên điện thoại hoặc máy tính bảng · { $slot-2 }, { $slot-3 } và { $slot-4 }
 
-site.mobile.thesolstoneapponyourphoneor = ứng dụng { $slot-1 } trên điện thoại hoặc máy tính bảng ghép nối với nhật ký trên máy Mac, { $slot-2 } hoặc { $slot-3 } bạn sở hữu. thiết lập máy đó nếu bạn chưa có; đó là nơi ký ức của bạn nằm. { $slot-4 }bắt đầu{ $slot-5 }
+site.mobile.thesolstoneapponyourphoneor = ứng dụng { $slot-1 } trên điện thoại hoặc máy tính bảng ghép nối với nhật ký trên máy mac, { $slot-2 } hoặc { $slot-3 } bạn sở hữu. nếu chưa có nhật ký thì hãy thiết lập; đó là nơi ký ức của bạn nằm. { $slot-4 }bắt đầu{ $slot-5 }
 
 site.n404.brand = thương hiệu
 
@@ -1448,7 +1448,7 @@ site.pagedownload.androidfromus = { $slot-1 } (từ chúng tôi)
 
 site.pagedownload.architecture = kiến trúc
 
-site.pagedownload.bothmacapps = cả hai ứng dụng Mac
+site.pagedownload.bothmacapps = cả hai ứng dụng mac
 
 site.pagedownload.checkit = kiểm tra
 
@@ -1468,7 +1468,7 @@ site.pagedownload.keepsyourjournal = giữ nhật ký của bạn
 
 site.pagedownload.linux = { $slot-1 }
 
-site.pagedownload.mac = Mac
+site.pagedownload.mac = mac
 
 site.pagedownload.notshown = không hiển thị
 
@@ -1524,7 +1524,7 @@ site.pagedownloadandroid.ifyourphonehasgoogleplayservices = nếu điện thoạ
 
 site.pagedownloadandroid.nothingwhenyouopenittheapp = không hỏi gì khi bạn mới mở. ứng dụng bắt đầu với mọi nguồn đều tắt, và mỗi nguồn hỏi quyền riêng đúng lúc bạn bật nguồn đó. màn hình âm thanh chỉ hỏi micrô, không hỏi camera hay vị trí.
 
-site.pagedownloadandroid.onadegoogledphonethereis = trên điện thoại không có Google, không có bước Play Protect vì không có gì chạy bước đó. quyền { $slot-1 }Cài đặt ứng dụng không xác định{ $slot-2 } ở bước 2 là của riêng { $slot-3 } và vẫn áp dụng: quyền đó thuộc { $slot-4 }, không thuộc { $slot-5 }. chúng tôi chưa thử trên GrapheneOS nên không mô tả những màn hình chưa thấy. nếu bạn đang dùng và thấy trang này sai chỗ nào, hãy { $slot-6 }báo cho chúng tôi{ $slot-7 } để sửa.
+site.pagedownloadandroid.onadegoogledphonethereis = trên điện thoại không có Google, không có bước Play Protect vì không có gì chạy bước đó. quyền { $slot-1 }Cài đặt ứng dụng không xác định{ $slot-2 } ở bước 2 là của riêng { $slot-3 } và vẫn áp dụng: quyền đó thuộc { $slot-4 }, không thuộc { $slot-5 }. chúng tôi chưa thử trên GrapheneOS nên không mô tả những màn hình chưa thấy. nếu bạn đang dùng và thấy trang này sai chỗ nào, hãy { $slot-6 }báo cho chúng tôi{ $slot-7 }, chúng tôi sẽ sửa trang.
 
 site.pagedownloadandroid.permission = quyền
 
@@ -1532,19 +1532,19 @@ site.pagedownloadandroid.phoneswithoutgoogleplayservices = điện thoại khôn
 
 site.pagedownloadandroid.playprotect = Play Protect
 
-site.pagedownloadandroid.soalargefileyouimportcan = để tệp lớn bạn nhập vẫn tiếp tục gửi tới nhật ký khi bạn ở ứng dụng khác, kèm thông báo hiển thị tiến độ và nút hủy. Android 14 trở lên dùng quyền này.
+site.pagedownloadandroid.soalargefileyouimportcan = để tệp lớn bạn nhập vẫn tiếp tục gửi tới nhật ký khi bạn ở ứng dụng khác, kèm thông báo hiển thị tiến độ và nút hủy. android 14 trở lên dùng quyền này.
 
-site.pagedownloadandroid.soaplacecansitalongsidewhat = để địa điểm có thể gắn cùng những gì ứng dụng nhận trong nhật ký của bạn. ứng dụng chỉ hỏi vị trí gần đúng, không bao giờ hỏi vị trí chính xác.
+site.pagedownloadandroid.soaplacecansitalongsidewhat = để địa điểm có thể gắn cùng những gì ứng dụng nhận, ngay trong nhật ký của bạn. ứng dụng chỉ hỏi vị trí gần đúng, không bao giờ hỏi vị trí chính xác.
 
-site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } có trên { $slot-2 }{ $slot-3 }{ $slot-4 }. đây là cách cài còn lại: cùng ứng dụng đó, do chúng tôi ký, đặt trên máy chủ của chúng tôi, cho điện thoại không có { $slot-5 } hoặc ai không muốn dùng cửa hàng đó. vì không đến từ cửa hàng ứng dụng, { $slot-6 } coi đây là ứng dụng từ nguồn không xác định và hỏi bạn cho phép theo các bước bên dưới. nếu muốn tự kiểm tra tệp trước khi chạy, bước đó cần máy tính và có hướng dẫn ở phần dưới trang này.
+site.pagedownloadandroid.solstoneisongoogleplaythisis = { $slot-1 } có trên { $slot-2 }{ $slot-3 }{ $slot-4 }. đây là cách cài còn lại: cùng ứng dụng đó, do chúng tôi ký, đặt trên máy chủ của chúng tôi, cho điện thoại không có { $slot-5 } hoặc cho ai không muốn dùng cửa hàng đó. vì không đến từ cửa hàng ứng dụng, { $slot-6 } coi đây là ứng dụng từ nguồn không xác định và yêu cầu bạn cho phép theo các bước bên dưới. nếu muốn tự kiểm tra tệp trước khi chạy, bước đó cần máy tính và có hướng dẫn ở phần dưới trang này.
 
-site.pagedownloadandroid.sotheappcanremindyouafter = để sau khi khởi động lại điện thoại, ứng dụng nhắc bạn rằng âm thanh, camera hoặc vị trí đang chờ vì bạn để bật. mở ứng dụng để chạy tiếp.
+site.pagedownloadandroid.sotheappcanremindyouafter = để sau khi khởi động lại điện thoại, ứng dụng nhắc bạn rằng âm thanh, camera hoặc vị trí đang chờ vì bạn để bật. mở ứng dụng là chạy lại.
 
-site.pagedownloadandroid.sotheappsowninternalmessages = để các tin nhắn nội bộ của ứng dụng không thể bị ứng dụng khác trên điện thoại đọc được. ứng dụng tự khai báo quyền này qua thư viện AndroidX, và không ứng dụng nào khác giữ được.
+site.pagedownloadandroid.sotheappsowninternalmessages = để các thông điệp nội bộ của ứng dụng không thể bị ứng dụng khác trên điện thoại đọc được. ứng dụng tự khai báo quyền này qua thư viện AndroidX, và không ứng dụng nào khác giữ được.
 
-site.pagedownloadandroid.sotheongoingnoticestayswhereyou = để thông báo đang chạy luôn nằm ở nơi bạn thấy được thay vì bị thu gọn đi.
+site.pagedownloadandroid.sotheongoingnoticestayswhereyou = để thông báo liên tục luôn nằm ở nơi bạn thấy được thay vì bị thu gọn đi.
 
-site.pagedownloadandroid.soyoucanseetheongoingnotice = để bạn thấy thông báo đang chạy khi âm thanh, camera, vị trí hoặc màn hình đang bật, biết khi nào một nguồn dừng, và thấy thông báo từ nhật ký nếu bạn bật. từ chối thì các nguồn vẫn chạy; bạn chỉ mất các thông báo đó, và có thể bật lại trong cài đặt. { $slot-1 } 12 trở xuống không hỏi và cho phép ngay khi cài.
+site.pagedownloadandroid.soyoucanseetheongoingnotice = để bạn thấy thông báo liên tục khi âm thanh, camera, vị trí hoặc màn hình đang bật, biết khi nào một nguồn dừng, và thấy thông báo từ nhật ký nếu bạn bật. từ chối thì các nguồn vẫn chạy; bạn chỉ mất các thông báo đó, và có thể bật sau trong cài đặt. { $slot-1 } 12 trở xuống không hỏi và cho phép ngay khi cài.
 
 site.pagedownloadandroid.thatlistisreadoutofthe = danh sách đó đọc trực tiếp từ tệp bạn sắp tải xuống, không phải từ mã nguồn của chúng tôi. { $slot-1 } tự gộp thêm các quyền từ những thư viện ứng dụng dùng, và hai mục cuối ở trên đến theo cách đó. tự đọc nếu bạn có công cụ dựng { $slot-2 }:
 
@@ -1558,17 +1558,17 @@ site.pagedownloadandroid.thedigest = mã băm
 
 site.pagedownloadandroid.theonesandroidgrantsatinstallwithout = các quyền { $slot-1 } tự cấp khi cài mà không hỏi
 
-site.pagedownloadandroid.thequotedwordsbelowareandroids = những cụm trích dẫn bên dưới là lời của { $slot-1 }, lấy từ máy Samsung Galaxy chạy { $slot-2 } 16. từng hãng điện thoại có thể đổi câu chữ đôi chút. hai quyền bạn cấp là như nhau trên mọi { $slot-3 } từ bản 8.0.
+site.pagedownloadandroid.thequotedwordsbelowareandroids = những cụm trích dẫn bên dưới là lời của { $slot-1 }, lấy từ máy Samsung Galaxy chạy { $slot-2 } 16. các hãng điện thoại có đổi câu chữ, nên trên máy bạn có thể hơi khác. hai quyền bạn cấp là như nhau trên mọi { $slot-3 } từ bản 8.0.
 
-site.pagedownloadandroid.thereisnoanalyticsortrackingcode = không có mã phân tích dữ liệu sử dụng hay theo dõi nào trong ứng dụng này. mã nguồn được liên kết bên dưới, và quy trình dựng từ chối các thư viện phân tích dữ liệu sử dụng và báo cáo sự cố đã liệt kê. những gì ứng dụng nhận đi về nhật ký bạn đã ghép nối, trên máy tính của bạn. kết nối tới nhật ký từ ngoài mạng cục bộ đi qua mạng riêng; nếu đi qua máy chủ chuyển tiếp của { $slot-1 } thay vì mạng riêng bạn tự vận hành, máy chủ chuyển tiếp chỉ truyền các byte đã mã hóa mà không thể đọc được. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
+site.pagedownloadandroid.thereisnoanalyticsortrackingcode = không có mã phân tích dữ liệu sử dụng hay theo dõi nào trong ứng dụng này. mã nguồn được liên kết bên dưới, và quy trình dựng từ chối các thư viện phân tích dữ liệu sử dụng và báo cáo sự cố đã liệt kê. những gì ứng dụng nhận đi về nhật ký bạn đã ghép nối, trên máy tính của bạn. kết nối tới nhật ký từ ngoài mạng cục bộ đi qua mạng riêng; nếu đi qua máy chủ chuyển tiếp của { $slot-1 } thay vì mạng do bạn tự vận hành, máy chủ chuyển tiếp chỉ truyền các byte đã mã hóa mà không thể đọc được. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
 
 site.pagedownloadandroid.thescreensourceisntonthat = nguồn màn hình không có trong danh sách đó. { $slot-1 } hỏi riêng khi bạn bật. sau khi khởi động lại điện thoại, nguồn này vẫn tắt cho đến khi bạn bật lại.
 
-site.pagedownloadandroid.thesignedsolstoneappforandroidstraight = ứng dụng { $slot-1 } cho { $slot-2 } đã ký, tải trực tiếp từ chúng tôi cho điện thoại không có { $slot-3 }. những gì { $slot-4 } hỏi trước khi cài, cách kiểm tra tệp đúng là của chúng tôi, và mọi quyền ứng dụng khai báo.
+site.pagedownloadandroid.thesignedsolstoneappforandroidstraight = ứng dụng { $slot-1 } đã ký dành cho { $slot-2 }, tải trực tiếp từ chúng tôi cho điện thoại không có { $slot-3 }. những gì { $slot-4 } hỏi trước khi cài, cách kiểm tra tệp đúng là của chúng tôi, và mọi quyền ứng dụng khai báo.
 
 site.pagedownloadandroid.thesigningcertificate = chứng chỉ ký
 
-site.pagedownloadandroid.thetwobuttonsarescanappand = hai nút là { $slot-1 }Quét ứng dụng{ $slot-2 } và { $slot-3 }Không cài đặt ứng dụng{ $slot-4 }. chọn quét sẽ gửi tệp ứng dụng tới Google, đúng tệp mà mọi người trên trang này tải xuống. khi quét không thấy gì đáng ngại, màn hình hiện { $slot-5 }Ứng dụng này có vẻ an toàn{ $slot-6 }, và nhấn { $slot-7 }Cài đặt{ $slot-8 } để hoàn tất. màn hình này là do Play Protect chưa nhận ra chúng tôi chứ không phải cảnh báo về tệp: cách kiểm tra chắc chắn tệp là của chúng tôi là chữ ký ở phần dưới trang, và bạn có thể tự chạy.
+site.pagedownloadandroid.thetwobuttonsarescanappand = hai nút là { $slot-1 }Quét ứng dụng{ $slot-2 } và { $slot-3 }Không cài đặt ứng dụng{ $slot-4 }. chọn quét sẽ gửi tệp ứng dụng tới Google, đúng tệp mà mọi người trên trang này tải xuống. khi quét không thấy gì đáng ngại, màn hình hiện { $slot-5 }Ứng dụng này có vẻ an toàn{ $slot-6 }, và nhấn { $slot-7 }Cài đặt{ $slot-8 } để hoàn tất. màn hình này là do Play Protect chưa nhận ra chúng tôi chứ không phải cảnh báo về tệp: cách kiểm tra cho biết tệp là của chúng tôi là chữ ký ở phần dưới trang, và bạn có thể tự chạy.
 
 site.pagedownloadandroid.thistakesacomputerdownloadthefile = { $slot-1 }bước này cần máy tính{ $slot-2 }. tải tệp xuống máy tính, kiểm tra rồi chép sang điện thoại và cài từ trình quản lý tệp. { $slot-3 }và nên làm trước khi cài lần đầu{ $slot-4 }: từ đó về sau, { $slot-5 } chỉ chấp nhận bản cập nhật ký bằng cùng khóa với bản bạn đang có. đó là cơ chế bảo vệ thật và là lý do nên kiểm tra kỹ bản đầu tiên, vì mọi bản sau đều được đối chiếu với bản này.
 
@@ -1594,19 +1594,19 @@ site.pagedownloadjournal.alreadyhavethejournalapp = đã có ứng dụng journa
 
 site.pagedownloadjournal.applesiliconm1ornewermacos15 = Apple silicon (M1 trở lên), { $slot-1 } 15 trở lên
 
-site.pagedownloadjournal.downloadthejournalappformac = tải ứng dụng journal cho Mac
+site.pagedownloadjournal.downloadthejournalappformac = tải ứng dụng journal cho mac
 
-site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = tải ứng dụng journal cho máy Mac Apple silicon, có biểu tượng riêng trên Dock: đây là nơi lưu ký ức, nơi mọi thứ ứng dụng { $slot-1 } nhận đi vào. giữ nhật ký ngay trên máy Mac và sao lưu như mọi thư mục khác. mã nguồn mở.
+site.pagedownloadjournal.downloadthejournalforapplesiliconmacs = tải ứng dụng journal cho máy mac Apple silicon, có biểu tượng riêng trên Dock: đây là nơi lưu ký ức, nơi mọi thứ ứng dụng { $slot-1 } nhận đi vào. giữ nhật ký ngay trên máy mac và sao lưu như mọi thư mục khác. mã nguồn mở.
 
 site.pagedownloadjournal.justthesolstoneapp = chỉ ứng dụng { $slot-1 }
 
 site.pagedownloadjournal.openthejournalappandchooseupdates = mở ứng dụng journal rồi chọn { $slot-1 }cập nhật{ $slot-2 } ở thanh bên để kiểm tra bản cập nhật.
 
-site.pagedownloadjournal.thejournalisthememoryitsown = nhật ký là ký ức của bạn, có biểu tượng ứng dụng riêng trên Dock, đã ký và được Apple xác nhận an toàn. tải cho máy Mac Apple silicon.
+site.pagedownloadjournal.thejournalisthememoryitsown = nhật ký là ký ức của bạn, có biểu tượng ứng dụng riêng trên Dock, đã ký và được Apple xác nhận an toàn. tải cho máy mac Apple silicon.
 
 site.pagedownloadjournal.thejournalisunavailablewhiletheapp = nhật ký tạm không dùng được trong lúc ứng dụng khởi động lại. khi ứng dụng mở lại, chọn { $slot-1 }mở nhật ký của bạn{ $slot-2 } rồi kiểm tra phiên bản trong chi tiết trạng thái.
 
-site.pagedownloadjournal.thisisthejournalappwhereyour = đây là { $slot-1 }ứng dụng journal{ $slot-2 }, nơi giữ nhật ký của bạn. đây là ứng dụng tách riêng với ứng dụng { $slot-3 }: mở ra, lần chạy đầu tiên sẽ chọn nơi đặt nhật ký và đánh dấu thuộc về bạn. cần máy Mac Apple silicon (M1 trở lên) chạy { $slot-4 } 15 trở lên; không hỗ trợ máy Mac Intel. đang thiết lập máy Mac mới? bạn sẽ cần cả hai, và { $slot-5 }cả hai ứng dụng Mac nằm chung một tệp tải xuống{ $slot-6 }.
+site.pagedownloadjournal.thisisthejournalappwhereyour = đây là { $slot-1 }ứng dụng journal{ $slot-2 }, nơi giữ nhật ký của bạn. đây là ứng dụng tách riêng với ứng dụng { $slot-3 }: mở ra, lần chạy đầu tiên sẽ chọn nơi đặt nhật ký và đánh dấu nhật ký là của bạn. cần máy mac Apple silicon (M1 trở lên) chạy { $slot-4 } 15 trở lên; không hỗ trợ máy mac Intel. đang thiết lập máy mac mới? bạn sẽ cần cả hai, và { $slot-5 }cả hai ứng dụng mac nằm chung một tệp tải xuống{ $slot-6 }.
 
 site.pagedownloadjournal.toinstallthisdownloadmanuallyquitthe = để cài bản này thủ công, thoát ứng dụng journal, mở tệp ảnh đĩa vừa tải, thay thế ứng dụng journal trong thư mục { $slot-1 }Ứng dụng{ $slot-2 } rồi mở lại. thay thế ứng dụng vẫn giữ nguyên nhật ký và vị trí đã chọn. nhật ký nằm bên ngoài ứng dụng.
 
@@ -1644,13 +1644,13 @@ site.pagedownloadjournalwindows.yourjournalonawindowspcyou = nhật ký của b�
 
 site.pagedownloadmac.afteryouopenthedownload = sau khi mở tệp tải xuống
 
-site.pagedownloadmac.bothmacappsonedownload = cả hai ứng dụng Mac, một tệp tải xuống
+site.pagedownloadmac.bothmacappsonedownload = cả hai ứng dụng mac, một tệp tải xuống
 
-site.pagedownloadmac.bothmacappsonedownloadsolstone = cả hai ứng dụng Mac, một tệp tải xuống · { $slot-1 }
+site.pagedownloadmac.bothmacappsonedownloadsolstone = cả hai ứng dụng mac, một tệp tải xuống · { $slot-1 }
 
-site.pagedownloadmac.comingbackforoneapponits = quay lại để tải riêng một ứng dụng, hoặc thiết lập máy Mac thứ hai.
+site.pagedownloadmac.comingbackforoneapponits = quay lại để tải riêng một ứng dụng, hoặc thiết lập máy mac thứ hai.
 
-site.pagedownloadmac.downloadbothformac = tải cả hai cho Mac
+site.pagedownloadmac.downloadbothformac = tải cả hai cho mac
 
 site.pagedownloadmac.downloadthestandalonejournalapp = tải riêng ứng dụng journal
 
@@ -1658,35 +1658,35 @@ site.pagedownloadmac.downloadthestandalonesolstoneapp = tải riêng ứng dụn
 
 site.pagedownloadmac.experiences = trải nghiệm
 
-site.pagedownloadmac.installbothappsthenopeneitherone = cài cả hai ứng dụng, rồi mở một trong hai. trình thiết lập sẽ hướng dẫn bạn chọn thư mục nhật ký, dấu nhận biết vĩnh viễn và nơi chạy suy nghĩ, rồi hỏi bạn muốn chia sẻ những gì. micrô và màn hình vẫn tắt cho đến khi bạn bật. nhật ký mở ra ở bước cuối.
+site.pagedownloadmac.installbothappsthenopeneitherone = cài cả hai ứng dụng, rồi mở một trong hai. trình thiết lập sẽ hướng dẫn bạn chọn thư mục nhật ký, dấu nhận biết vĩnh viễn và nơi chạy suy nghĩ, rồi hỏi bạn muốn chia sẻ những gì. micrô và nguồn màn hình vẫn tắt cho đến khi bạn bật. nhật ký mở ra ở bước cuối.
 
 site.pagedownloadmac.justoneofthem = chỉ một ứng dụng
 
-site.pagedownloadmac.keepsyourjournalonyourmac = giữ nhật ký trên máy Mac của bạn.
+site.pagedownloadmac.keepsyourjournalonyourmac = giữ nhật ký trên máy mac của bạn.
 
 site.pagedownloadmac.onecommandeitherapporboth = một lệnh, một trong hai ứng dụng hoặc cả hai
 
-site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = một tệp tải xuống, hai ứng dụng. ứng dụng { $slot-1 } nhận những gì bạn chia sẻ, và nhật ký ghi nhớ, trên máy Mac bạn sở hữu.
+site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = một tệp tải xuống, hai ứng dụng. ứng dụng { $slot-1 } nhận những gì bạn chia sẻ, và nhật ký của bạn ghi nhớ những điều đó, trên máy mac bạn sở hữu.
 
-site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = một tệp tải xuống, hai ứng dụng: ứng dụng { $slot-1 } và ứng dụng journal, đã ký và được Apple xác nhận an toàn, cho máy Mac Apple silicon.
+site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = một tệp tải xuống, hai ứng dụng: ứng dụng { $slot-1 } và ứng dụng journal, đã ký và được Apple xác nhận an toàn, cho máy mac Apple silicon.
 
 site.pagedownloadmac.remembers = ghi nhớ
 
 site.pagedownloadmac.runsinyourmenubarwhatyou = chạy trên thanh menu. những gì bạn chia sẻ với ứng dụng đi vào nhật ký của bạn.
 
-site.pagedownloadmac.settingupajournalonamac = thiết lập nhật ký trên máy Mac luôn đặt ở nhà
+site.pagedownloadmac.settingupajournalonamac = thiết lập nhật ký trên máy mac luôn đặt ở nhà
 
 site.pagedownloadmac.thejournalapp = ứng dụng journal
 
 site.pagedownloadmac.thejournalapponly = chỉ ứng dụng journal
 
-site.pagedownloadmac.thesimplesetupisbothonone = cách đơn giản nhất là đặt cả hai trên một máy Mac. hai ứng dụng cũng chạy riêng được: nhật ký có thể nằm trên máy Mac luôn bật ở nhà còn ứng dụng { $slot-1 } chạy trên máy xách tay.
+site.pagedownloadmac.thesimplesetupisbothonone = cách đơn giản nhất là đặt cả hai trên một máy mac. hai ứng dụng cũng chạy riêng được: nhật ký có thể nằm trên máy mac luôn bật ở nhà còn ứng dụng { $slot-1 } chạy trên máy tính xách tay.
 
 site.pagedownloadmac.thesolstoneapp = ứng dụng { $slot-1 }
 
 site.pagedownloadmac.thesolstoneapponly = chỉ ứng dụng { $slot-1 }
 
-site.pagedownloadmac.thesolstoneapptakesinwhatyou = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ, và ứng dụng journal giữ nhật ký của bạn trên máy Mac bạn sở hữu.
+site.pagedownloadmac.thesolstoneapptakesinwhatyou = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ, và ứng dụng journal giữ nhật ký của bạn trên máy mac bạn sở hữu.
 
 site.pagedownloadmac.useinstallsh = dùng install.sh
 
@@ -1694,17 +1694,17 @@ site.pagedownloadmac.youliveintheterminaloryour = bạn quen dùng terminal, ho�
 
 site.pagedownloadmac.yourjournalalreadylivesonanothermachine = nhật ký của bạn đã nằm trên máy khác
 
-site.pagedownloadmacos.downloadthesolstoneappforapplesilicon = tải ứng dụng { $slot-1 } cho máy Mac Apple silicon. ứng dụng nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn. mã nguồn mở.
+site.pagedownloadmacos.downloadthesolstoneappforapplesilicon = tải ứng dụng { $slot-1 } cho máy mac Apple silicon. ứng dụng nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn. mã nguồn mở.
 
-site.pagedownloadmacos.downloadthesolstoneappformac = tải ứng dụng { $slot-1 } cho Mac
+site.pagedownloadmacos.downloadthesolstoneappformac = tải ứng dụng { $slot-1 } cho mac
 
-site.pagedownloadmacos.thesolstoneapptakesinwhatyou = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ với ứng dụng trên máy Mac Apple silicon, và tất cả đi vào nhật ký của bạn. tải ứng dụng { $slot-2 } cho Mac.
+site.pagedownloadmacos.thesolstoneapptakesinwhatyou = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ với ứng dụng trên máy mac Apple silicon, và tất cả đi vào nhật ký của bạn. tải ứng dụng { $slot-2 } cho mac.
 
-site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ với ứng dụng trên máy Mac, và tất cả đi vào nhật ký của bạn. cần máy Mac Apple silicon (M1 trở lên) chạy { $slot-2 } 15 trở lên; không hỗ trợ máy Mac Intel. đang thiết lập máy Mac mới? { $slot-3 }tải cả hai ứng dụng Mac trong một tệp tải xuống{ $slot-4 } để những gì ứng dụng { $slot-5 } nhận có nơi đi vào.
+site.pagedownloadmacos.thesolstoneapptakesinwhatyou2 = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ với ứng dụng trên máy mac, và tất cả đi vào nhật ký của bạn. cần máy mac Apple silicon (M1 trở lên) chạy { $slot-2 } 15 trở lên; không hỗ trợ máy mac Intel. đang thiết lập máy mac mới? { $slot-3 }tải cả hai ứng dụng mac trong một tệp tải xuống{ $slot-4 } để những gì ứng dụng { $slot-5 } nhận có nơi đi vào.
 
 site.pageinstall.addthedesktopapp = thêm ứng dụng máy tính
 
-site.pageinstall.addyourjournaltoyouragentwith = thêm nhật ký vào tác nhân bằng dòng lệnh mà ứng dụng tác nhân hiển thị. trên mọi máy tính, dòng đó trỏ tác nhân tới { $slot-1 }.
+site.pageinstall.addyourjournaltoyouragentwith = thêm nhật ký vào tác nhân bằng dòng lệnh mà trang tác nhân hiển thị. trên mọi máy tính, dòng đó trỏ tác nhân tới { $slot-1 }.
 
 site.pageinstall.afterconnectingchooseopenyourjournalin = sau khi kết nối, chọn { $slot-1 }mở nhật ký của bạn{ $slot-2 } trong ứng dụng { $slot-3 }.
 
@@ -1716,13 +1716,13 @@ site.pageinstall.android = { $slot-1 }
 
 site.pageinstall.android80orlaterfreeon = { $slot-1 } 8.0 trở lên. miễn phí trên { $slot-2 }.
 
-site.pageinstall.anyagentthatspeaksmcpcanconnect = mọi tác nhân hỗ trợ MCP đều kết nối tới nhật ký từ cùng máy tính. qua kết nối này, tác nhân có thể tìm kiếm, đọc nhật ký và lưu ghi chú riêng của tác nhân ở đó. tác nhân không thể thêm, sửa hay xóa bất cứ gì khác.
+site.pageinstall.anyagentthatspeaksmcpcanconnect = mọi tác nhân hỗ trợ MCP đều có thể kết nối tới nhật ký từ cùng máy tính. qua kết nối này, tác nhân có thể tìm kiếm, đọc nhật ký và lưu ghi chú riêng của tác nhân ở đó. tác nhân không thể thêm, sửa hay xóa bất cứ gì khác.
 
-site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = mọi tác nhân hỗ trợ { $slot1 } đều kết nối tới nhật ký từ cùng máy tính. qua kết nối này, tác nhân có thể tìm kiếm, đọc nhật ký, lưu ghi chú riêng hoặc để lại đề xuất chờ bạn chấp nhận. tác nhân không thể sửa hay xóa bất cứ gì khác.
+site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = mọi tác nhân hỗ trợ { $slot1 } đều có thể kết nối tới nhật ký từ cùng máy tính. qua kết nối này, tác nhân có thể tìm kiếm, đọc nhật ký, lưu ghi chú riêng hoặc để lại đề xuất chờ bạn chấp nhận. tác nhân không thể sửa hay xóa bất cứ gì khác.
 
-site.pageinstall.bringyourownproviderkeyclaudegemini = tự dùng khóa của nhà cung cấp ({ $slot-1 }, Gemini hoặc GPT), hoặc dùng điểm cuối tương thích với { $slot-2 } do bạn tự chạy. nhà cung cấp thấy những gì nhật ký gửi để suy nghĩ, theo điều khoản của nhà cung cấp đó, và bạn trả tiền trực tiếp cho họ. { $slot-3 } không bao giờ nằm trên đường truyền.
+site.pageinstall.bringyourownproviderkeyclaudegemini = dùng khóa nhà cung cấp của riêng bạn ({ $slot-1 }, Gemini hoặc GPT), hoặc dùng điểm cuối tương thích với { $slot-2 } do bạn tự chạy. nhà cung cấp thấy những gì nhật ký gửi để suy nghĩ, theo điều khoản của nhà cung cấp đó, và bạn trả tiền trực tiếp cho họ. { $slot-3 } không bao giờ nằm trên đường truyền.
 
-site.pageinstall.checkitsoursbothmacapps = { $slot-1 }kiểm tra đúng là của chúng tôi.{ $slot-2 } cả hai ứng dụng Mac đều do { $slot-3 } ký và được Apple xác nhận an toàn. các bản ghi phát hành đã ký của nhật ký nằm trên { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
+site.pageinstall.checkitsoursbothmacapps = { $slot-1 }kiểm tra đúng là của chúng tôi.{ $slot-2 } cả hai ứng dụng mac đều do { $slot-3 } ký và được Apple xác nhận an toàn. các bản ghi phát hành đã ký của nhật ký nằm trên { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
 
 site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }kiểm tra đúng là của chúng tôi.{ $slot-2 } { $slot-3 } ghi { $slot-4 } là nhà phát triển. tải từ chúng tôi thay vì cửa hàng? { $slot-5 }tự kiểm tra tệp tải xuống{ $slot-6 }.
 
@@ -1746,11 +1746,11 @@ site.pageinstall.choosewhatyoushare = chọn những gì bạn chia sẻ
 
 site.pageinstall.chooseyourplatform = chọn nền tảng của bạn
 
-site.pageinstall.codingagentskill.v2 = { $slot1 }skill cho tác nhân lập trình:{ $slot2 } trên Mac, { $slot3 } và { $slot4 }, bước thiết lập cài skill { $slot5 } vào { $slot6 }, { $slot7 }, { $slot8 } và { $slot9 } ở bất cứ đâu có thư mục tác nhân. khi khởi động, nhật ký sẽ làm mới skill và thêm cho tác nhân mới cấu hình, đồng thời để nguyên nếu bạn đã gỡ cài đặt hoặc gỡ skill. skill hướng dẫn tác nhân kết nối qua { $slot10 } khi bạn phê duyệt trong màn hình tác nhân. trên { $slot11 } và { $slot12 } (hoặc trong terminal quyền quản trị của ứng dụng journal trên Mac), chạy { $slot13 } để kiểm tra xem { $slot14 } trên máy đã sẵn sàng chưa và in lệnh thiết lập cục bộ, hoặc { $slot15 } để xem các skill đã cài.
+site.pageinstall.codingagentskill.v2 = { $slot1 }skill cho tác nhân lập trình:{ $slot2 } trên mac, { $slot3 } và { $slot4 }, bước thiết lập cài skill { $slot5 } vào { $slot6 }, { $slot7 }, { $slot8 } và { $slot9 } ở bất cứ đâu có thư mục tác nhân. khi khởi động, nhật ký sẽ làm mới skill và thêm cho tác nhân mới cấu hình, đồng thời không thêm lại nếu bạn đã gỡ cài đặt hoặc gỡ skill. skill hướng dẫn tác nhân kết nối qua { $slot10 } khi bạn phê duyệt trong trang tác nhân. trên { $slot11 } và { $slot12 } (hoặc trong terminal quyền quản trị của ứng dụng journal trên mac), chạy { $slot13 } để kiểm tra xem { $slot14 } trên máy đã sẵn sàng chưa và in lệnh thiết lập cục bộ, hoặc { $slot15 } để xem các skill đã cài.
 
 site.pageinstall.confidentialprocessing = xử lý bảo mật
 
-site.pageinstall.connecttheapptoajournalon = kết nối ứng dụng với nhật ký trên máy Mac, { $slot-1 } hoặc { $slot-2 } của bạn. nhật ký vẫn nằm trên máy tính đó.
+site.pageinstall.connecttheapptoajournalon = kết nối ứng dụng với nhật ký trên máy mac, { $slot-1 } hoặc { $slot-2 } của bạn. nhật ký vẫn nằm trên máy tính đó.
 
 site.pageinstall.connectthesolstoneapp = kết nối ứng dụng { $slot-1 }
 
@@ -1772,11 +1772,11 @@ site.pageinstall.downloadandrunthejournalinstallerthen = tải và chạy trình
 
 site.pageinstall.downloadontheappstore = tải xuống trên { $slot-1 }
 
-site.pageinstall.forjustonereplaceallwithjournal = nếu chỉ cài một ứng dụng, thay { $slot-1 } bằng { $slot-2 } hoặc { $slot-3 }. trình cài đặt xác minh tệp tải xuống và đặt ứng dụng vào { $slot-4 }. bản cập nhật nằm bên trong từng ứng dụng.
+site.pageinstall.forjustonereplaceallwithjournal = nếu chỉ cài một ứng dụng, thay { $slot-1 } bằng { $slot-2 } hoặc { $slot-3 }. trình cài đặt xác minh tệp tải xuống và đặt ứng dụng vào { $slot-4 }. mỗi ứng dụng tự lo việc cập nhật.
 
 site.pageinstall.fromyourterminal = từ terminal của bạn
 
-site.pageinstall.getbothmacapps = tải cả hai ứng dụng Mac
+site.pageinstall.getbothmacapps = tải cả hai ứng dụng mac
 
 site.pageinstall.getitongoogleplay = tải trên { $slot-1 }
 
@@ -1794,13 +1794,13 @@ site.pageinstall.howareyoustarting = bạn bắt đầu theo cách nào?
 
 site.pageinstall.howsolstonemeworks = cách { $slot-1 } hoạt động
 
-site.pageinstall.install = cài đặt
+site.pageinstall.install = cài
 
-site.pageinstall.installandopenthesolstoneappin = cài và mở ứng dụng { $slot-1 }. trong cài đặt, chọn { $slot-2 }nhật ký{ $slot-3 } để kết nối. với nhật ký trên máy Mac, xác nhận đúng nhật ký ứng dụng tìm thấy. làm theo hướng dẫn để chọn những gì bạn chia sẻ.
+site.pageinstall.installandopenthesolstoneappin = cài và mở ứng dụng { $slot-1 }. trong cài đặt, chọn { $slot-2 }nhật ký{ $slot-3 } để kết nối. với nhật ký trên máy mac, xác nhận đúng nhật ký ứng dụng tìm thấy. làm theo hướng dẫn để chọn những gì bạn chia sẻ.
 
 site.pageinstall.installbothapps = cài cả hai ứng dụng
 
-site.pageinstall.installbothmacappswithonecommand = cài cả hai ứng dụng Mac bằng một lệnh:
+site.pageinstall.installbothmacappswithonecommand = cài cả hai ứng dụng mac bằng một lệnh:
 
 site.pageinstall.installedthejournalfromtheterminalbefore = đã cài nhật ký từ terminal trước đó?
 
@@ -1822,13 +1822,13 @@ site.pageinstall.localthedefault = trên máy, mặc định
 
 site.pageinstall.makeyourjournalyours = tùy chỉnh nhật ký theo ý bạn
 
-site.pageinstall.microphonesystemaudioandscreenstartoff = micrô, âm thanh hệ thống và màn hình đều tắt khi cài mới. bật từng nguồn bạn muốn chia sẻ với nhật ký, kiểm tra xem nguồn đó có hoạt động không, hoặc chọn { $slot-1 }để sau{ $slot-2 }. bạn có thể hoàn tất khi cả ba đều tắt.
+site.pageinstall.microphonesystemaudioandscreenstartoff = các nguồn micrô, âm thanh hệ thống và màn hình đều tắt khi cài mới. bật từng nguồn bạn muốn chia sẻ với nhật ký, kiểm tra xem nguồn đó có hoạt động không, hoặc chọn { $slot-1 }để sau{ $slot-2 }. bạn có thể hoàn tất khi cả ba đều tắt.
 
 site.pageinstall.moreaboutsolstoneme = tìm hiểu thêm về { $slot-1 }
 
 site.pageinstall.nogoogleplaygetitfromus = không có { $slot-1 }? tải từ chúng tôi →
 
-site.pageinstall.onamacoronwindowswith = { $slot-1 }trên Mac hoặc { $slot-2 }, với { $slot-3 }{ $slot-4 }, lệnh là:
+site.pageinstall.onamacoronwindowswith = { $slot-1 }trên mac hoặc { $slot-2 }, với { $slot-3 }{ $slot-4 }, lệnh là:
 
 site.pageinstall.onamacoronwindowswith.v2 = với { $slot1 }{ $slot2 }{ $slot3 }, lệnh là:
 
@@ -1838,7 +1838,7 @@ site.pageinstall.onesetupsequencetakesyouthroughboth = một quy trình thiết 
 
 site.pageinstall.onlinuxsettingupyourjournaladds = { $slot-1 }trên { $slot-2 }{ $slot-3 }, bước thiết lập nhật ký chỉ thêm skill { $slot-4 } ở nơi đã thiết lập { $slot-5 }, { $slot-6 } hoặc { $slot-7 }. sau khi thiết lập một tác nhân khác, chạy { $slot-8 } để thêm skill ở đó. { $slot-9 } hiển thị skill. có skill này, tác nhân trong bất kỳ dự án nào cũng có thể tìm trong nhật ký, tra cứu một người hoặc đọc bản chép lời.
 
-site.pageinstall.onmacopenthejournalappand = { $slot-1 }trên Mac:{ $slot-2 } mở ứng dụng journal rồi chọn { $slot-3 }cập nhật{ $slot-4 } ở thanh bên. ứng dụng { $slot-5 } có ngăn cập nhật riêng trong cài đặt. { $slot-6 }hướng dẫn cập nhật nhật ký thủ công{ $slot-7 }.
+site.pageinstall.onmacopenthejournalappand = { $slot-1 }trên mac:{ $slot-2 } mở ứng dụng journal rồi chọn { $slot-3 }cập nhật{ $slot-4 } ở thanh bên. ứng dụng { $slot-5 } có ngăn cập nhật riêng trong cài đặt. { $slot-6 }hướng dẫn cập nhật nhật ký thủ công{ $slot-7 }.
 
 site.pageinstall.onwindowsopenjournalfromthestart = { $slot-1 }trên { $slot-2 }:{ $slot-3 } mở { $slot-4 }journal{ $slot-5 } từ menu Start và quản lý bản cập nhật ở đó.
 
@@ -1848,7 +1848,7 @@ site.pageinstall.onyouriphoneoripad = trên { $slot-1 } hoặc { $slot-2 } của
 
 site.pageinstall.onyourlinuxcomputer = trên máy tính { $slot-1 } của bạn
 
-site.pageinstall.onyourmac = trên máy Mac của bạn
+site.pageinstall.onyourmac = trên máy mac của bạn
 
 site.pageinstall.onyourwindowscomputer = trên máy tính { $slot-1 } của bạn
 
@@ -1876,11 +1876,11 @@ site.pageinstall.thefullreferenceforconnectinganagent = tài liệu đầy đủ
 
 site.pageinstall.theinstalleropenssetupinyourbrowser = trình cài đặt mở màn hình thiết lập trong trình duyệt. nếu không mở được, dùng liên kết trình cài đặt in ra. trên máy không có màn hình nền, trình cài đặt cũng in cách mở màn hình thiết lập từ máy tính khác.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen = micrô và vị trí của bạn, mỗi quyền hỏi khi bạn bật nguồn cần đến; camera để quét mã ghép nối từ nhật ký; mạng cục bộ để kết nối tới nhật ký; và thông báo nếu bạn bật. ứng dụng hỏi vị trí chính xác; bạn có thể chọn gần đúng khi được hỏi, hoặc đổi sau trong cài đặt. màn hình chỉ đi vào nhật ký khi bạn truyền phát: bắt đầu từ ứng dụng, { $slot-1 } hiện bảng truyền phát màn hình riêng của hệ thống, và bạn dừng ở đó hoặc từ thanh màu đỏ trên cùng màn hình.
+site.pageinstall.themicrophoneandyourlocationeachwhen = micrô và vị trí của bạn, mỗi quyền được hỏi khi bạn bật nguồn cần đến quyền đó; camera để quét mã ghép nối từ nhật ký; mạng cục bộ để kết nối tới nhật ký; và thông báo nếu bạn bật. ứng dụng hỏi vị trí chính xác; bạn có thể chọn gần đúng khi được hỏi, hoặc đổi sau trong cài đặt. màn hình chỉ đi vào nhật ký khi bạn truyền phát: bắt đầu từ ứng dụng, { $slot-1 } hiện bảng truyền phát màn hình riêng của hệ thống, và bạn dừng ở đó hoặc từ thanh màu đỏ trên cùng màn hình.
 
-site.pageinstall.themicrophoneandyourlocationeachwhen2 = micrô và vị trí của bạn, mỗi quyền hỏi khi bạn bật nguồn cần đến; camera để quét mã ghép nối từ nhật ký hoặc khi bật làm nguồn; và thông báo lần đầu bạn bắt đầu chia sẻ.
+site.pageinstall.themicrophoneandyourlocationeachwhen2 = micrô và vị trí của bạn, mỗi quyền được hỏi khi bạn bật nguồn cần đến quyền đó; camera để quét mã ghép nối từ nhật ký hoặc khi bật làm nguồn; và thông báo lần đầu bạn bắt đầu chia sẻ.
 
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = micrô cho âm thanh, và { $slot-1 }Bản ghi âm thanh hệ thống & màn hình{ $slot-2 } cho màn hình cùng âm thanh máy Mac phát ra. ứng dụng cũng xin quyền tìm thiết bị trên mạng cục bộ để ứng dụng { $slot-3 } tìm thấy nhật ký của bạn.
+site.pageinstall.themicrophoneforaudioandscreensystem.v2 = micrô cho âm thanh, và { $slot-1 }Bản ghi âm thanh hệ thống & màn hình{ $slot-2 } cho màn hình cùng âm thanh máy mac phát ra. ứng dụng cũng xin quyền tìm thiết bị trên mạng cục bộ để ứng dụng { $slot-3 } tìm thấy nhật ký của bạn.
 
 site.pageinstall.thentypemcpinclaudecodechoose = rồi gõ { $slot-1 } trong { $slot-2 }, chọn { $slot-3 }journal{ $slot-4 } và xác thực.
 
@@ -1898,7 +1898,7 @@ site.pageinstall.turnitoninyourjournals = bật trong trang tác nhân của nh�
 
 site.pageinstall.turnonsolstonemeanaddressfor = bật { $slot-1 }, địa chỉ cho nhật ký của bạn do { $slot-2 } vận hành, với giá US$5 mỗi năm. hoặc dùng tên miền riêng: bạn không bao giờ phải trả tiền cho chúng tôi.
 
-site.pageinstall.turnonyourmicrophoneandscreenone = bật lần lượt micrô và màn hình, hoặc chọn "để sau". những gì bạn chia sẻ đi vào nhật ký của bạn.
+site.pageinstall.turnonyourmicrophoneandscreenone = bật lần lượt micrô và nguồn màn hình, hoặc chọn "để sau". những gì bạn chia sẻ đi vào nhật ký của bạn.
 
 site.pageinstall.updatethejournalonthecomputerthat = cập nhật nhật ký trên máy tính đang chạy nhật ký. ứng dụng { $slot-1 } và nhật ký cập nhật riêng nên số phiên bản có thể khác nhau.
 
@@ -1906,7 +1906,7 @@ site.pageinstall.updatingyourjournal = cập nhật nhật ký của bạn
 
 site.pageinstall.whatyourdevicewillask = những gì thiết bị sẽ hỏi bạn
 
-site.pageinstall.whatyousharegoesintoyourjournal = những gì bạn chia sẻ đi vào nhật ký của bạn ngay khi diễn ra. mở nhật ký để đọc ngày của bạn. khi nhật ký xử lý những gì đã vào, bản chép lời dần hiện ra; nếu đã đặt mô hình ở bước 3, mọi người trong đó và các cuộc họp cũng vậy.
+site.pageinstall.whatyousharegoesintoyourjournal = những gì bạn chia sẻ đi vào nhật ký của bạn ngay khi diễn ra. mở nhật ký để đọc ngày của bạn. khi nhật ký xử lý những gì đã vào, bản chép lời dần hiện ra; nếu đã đặt mô hình ở bước 3, những người xuất hiện trong đó và các cuộc họp của bạn cũng vậy.
 
 site.pageinstall.whatyousharewiththesolstoneapp = những gì bạn chia sẻ với ứng dụng { $slot-1 } đi vào nhật ký trên máy tính bạn sở hữu. bắt đầu với cái nào trước cũng được: thiết lập nhật ký, hoặc thêm ứng dụng { $slot-2 } rồi kết nối sau.
 
@@ -1922,11 +1922,11 @@ site.pageinstall.youcanpauseanysourceorturn = bạn có thể tạm dừng bất
 
 site.pageinstall.yourbrowseropensyourjournalspage = trình duyệt mở trang của nhật ký. nhập mã, chọn những gì tác nhân được xem rồi kết nối.
 
-site.pageinstall.yourdesktopaskswhichscreentoshare = màn hình nền sẽ hỏi bạn muốn chia sẻ màn hình nào khi bạn bật màn hình làm nguồn.
+site.pageinstall.yourdesktopaskswhichscreentoshare = máy tính sẽ hỏi bạn muốn chia sẻ màn hình nào khi bạn bật màn hình làm nguồn.
 
 site.pageinstall.yourjournalsagentsappworkswith = trang tác nhân của nhật ký hoạt động với tuyến riêng của bạn hoặc với { $slot-1 }; { $slot-2 } là địa chỉ, và trang tác nhân là nơi bạn quản lý các kết nối.
 
-site.pageinstall.yourjournalworksfromyourcomputeralone = nhật ký chạy được ngay trên máy tính của bạn thôi nên bạn có thể bỏ qua bước này. để thêm điện thoại { $slot-1 }, { $slot-2 } hoặc { $slot-3 }, tải ứng dụng { $slot-4 } từ cửa hàng ứng dụng rồi ghép nối với nhật ký trên máy Mac, { $slot-5 } hoặc { $slot-6 }: trong nhật ký, mở { $slot-7 }mạng{ $slot-8 } rồi chọn { $slot-9 }ghép nối thiết bị{ $slot-10 }.
+site.pageinstall.yourjournalworksfromyourcomputeralone = chỉ cần máy tính là nhật ký của bạn đã hoạt động, nên bạn có thể bỏ qua bước này. để thêm điện thoại { $slot-1 }, { $slot-2 } hoặc { $slot-3 }, tải ứng dụng { $slot-4 } từ cửa hàng ứng dụng rồi ghép nối với nhật ký trên máy mac, { $slot-5 } hoặc { $slot-6 }: trong nhật ký, mở { $slot-7 }mạng{ $slot-8 } rồi chọn { $slot-9 }ghép nối thiết bị{ $slot-10 }.
 
 site.pageinstall.yourownmodel = mô hình của riêng bạn
 
@@ -2008,7 +2008,7 @@ site.pageintegrate.entities = thực thể
 
 site.pageintegrate.everycallischeckedagainwhenit = mọi lượt gọi đều được kiểm tra lại khi tới nơi, nên thu hẹp quyền đã cấp có hiệu lực ngay
 
-site.pageintegrate.everyconnectiongetsitsowngrantyou = mỗi kết nối có quyền đã cấp riêng. bạn chọn quyền khi phê duyệt tác nhân và đổi lại bất cứ lúc nào trong { $slot-1 }tác nhân{ $slot-2 } hoặc bằng các lệnh { $slot-3 }.
+site.pageintegrate.everyconnectiongetsitsowngrantyou = mỗi kết nối có quyền đã cấp riêng. bạn chọn quyền khi phê duyệt tác nhân và có thể đổi sau trong { $slot-1 }tác nhân{ $slot-2 } hoặc bằng các lệnh { $slot-3 }.
 
 site.pageintegrate.facets = bản tóm tắt
 
@@ -2054,7 +2054,7 @@ site.pageintegrate.n256atonce64onthewifi = 256 cùng lúc (64 trên tuyến Wi-F
 
 site.pageintegrate.n32768bytes = 32.768 byte
 
-site.pageintegrate.n8charactersoneuse10minutesone = 8 ký tự · dùng một lần · 10 phút · một tuyến · một mã còn hiệu lực cùng lúc
+site.pageintegrate.n8charactersoneuse10minutesone = 8 ký tự · dùng một lần · 10 phút · một tuyến · mỗi lúc chỉ một mã
 
 site.pageintegrate.needs = cần quyền
 
@@ -2092,9 +2092,9 @@ site.pageintegrate.protocol = giao thức
 
 site.pageintegrate.querydaydayfromdaytocontinuation = { $slot-1 }, { $slot-2 } / { $slot-3 } / { $slot-4 }, { $slot-5 }, { $slot-6 } 1–20
 
-site.pageintegrate.readbackthisconnectionsownnotes = đọc lại ghi chú riêng của kết nối này: bản mới nhất của mỗi khóa, trừ khi kết nối hỏi thêm phiên bản cũ hơn. bỏ trống câu tìm kiếm để duyệt xem.
+site.pageintegrate.readbackthisconnectionsownnotes = đọc lại ghi chú riêng của kết nối này: bản mới nhất của mỗi khóa, trừ khi kết nối yêu cầu cả phiên bản cũ hơn. bỏ trống câu tìm kiếm để duyệt xem.
 
-site.pageintegrate.readthedocumentoractivityrecordbehind = đọc tài liệu hoặc mục hoạt động sau một tham chiếu, tối đa 12 mục cùng lúc. mục chữ trên màn hình dài sẽ trả về tham chiếu cho phần tiếp theo. ảnh hoặc ảnh chụp màn hình đã nhập có thể kèm bản nhỏ hơn.
+site.pageintegrate.readthedocumentoractivityrecordbehind = đọc tài liệu hoặc mục hoạt động mà một tham chiếu trỏ tới, tối đa 12 mục cùng lúc. mục chữ trên màn hình dài sẽ trả về tham chiếu cho phần tiếp theo. ảnh hoặc ảnh chụp màn hình đã nhập có thể kèm bản nhỏ hơn.
 
 site.pageintegrate.readthesource = đọc mã nguồn
 
@@ -2132,7 +2132,7 @@ site.pageintegrate.thefacetandcategoryargumentsonlylist = hai tham số { $slot-
 
 site.pageintegrate.themcpserver = máy chủ MCP
 
-site.pageintegrate.thentalktoitlikeanymcp = rồi giao tiếp như mọi máy chủ MCP khác:
+site.pageintegrate.thentalktoitlikeanymcp = rồi giao tiếp với máy chủ này như với mọi máy chủ MCP khác:
 
 site.pageintegrate.theserverisopensourceifyou = máy chủ là mã nguồn mở. nếu bạn xây dựng tích hợp hoặc muốn tác nhân của bạn hiểu cách hoạt động, bắt đầu từ đây:
 
@@ -2146,7 +2146,7 @@ site.pageintegrate.tool = công cụ
 
 site.pageintegrate.tools = công cụ
 
-site.pageintegrate.transcripttimesusetherecordingdevices = thời gian bản chép lời dùng đồng hồ của thiết bị ghi âm. khi độ lệch UTC khác nhật ký của bạn, { $slot-1 } ghi độ lệch và tên múi giờ nếu có. không có trường này nghĩa là độ lệch khớp hoặc thiết bị không có thông tin múi giờ dùng được. liên kết nguồn cũng mang thông tin tương tự.
+site.pageintegrate.transcripttimesusetherecordingdevices = thời gian bản chép lời dùng đồng hồ của thiết bị ghi âm. khi độ lệch UTC khác nhật ký của bạn, { $slot-1 } ghi độ lệch và tên múi giờ nếu có. không có trường này nghĩa là độ lệch khớp hoặc bản ghi âm không có thông tin múi giờ dùng được. liên kết nguồn cũng mang thông tin tương tự.
 
 site.pageintegrate.typemcpchoosejournal = gõ { $slot-1 }, chọn journal
 
@@ -2180,7 +2180,7 @@ site.releases.androidappreleasessolstone = bản phát hành ứng dụng { $slo
 
 site.releases.articlejournal = journal { $version }
 
-site.releases.articlethejournalappformac = ứng dụng journal cho Mac { $version }
+site.releases.articlethejournalappformac = ứng dụng journal cho mac { $version }
 
 site.releases.articlethesolstoneappforandroid = ứng dụng { $slot-1 } cho { $slot-2 } { $version }
 
@@ -2190,7 +2190,7 @@ site.releases.articlethesolstoneappforiphone = ứng dụng { $slot-1 } cho { $s
 
 site.releases.articlethesolstoneappforlinux = ứng dụng { $slot-1 } cho { $slot-2 } { $version }
 
-site.releases.articlethesolstoneappformac = ứng dụng { $slot-1 } cho Mac { $version }
+site.releases.articlethesolstoneappformac = ứng dụng { $slot-1 } cho mac { $version }
 
 site.releases.articlethesolstoneappforwearos = ứng dụng { $slot-1 } cho { $slot-2 } { $version }
 
@@ -2198,13 +2198,13 @@ site.releases.articlethesolstoneappforwindows = ứng dụng { $slot-1 } cho { $
 
 site.releases.articlethesolstoneextension = tiện ích mở rộng { $slot-1 } { $version }
 
-site.releases.back = quay lại mọi phiên bản
+site.releases.back = quay lại danh sách mọi phiên bản
 
 site.releases.browserextensionreleases = bản phát hành tiện ích mở rộng trình duyệt
 
 site.releases.browserextensionreleasessolstone = bản phát hành tiện ích mở rộng trình duyệt · { $slot-1 }
 
-site.releases.bundled = ứng dụng journal đã gồm nhật ký cập nhật.
+site.releases.bundled = ứng dụng journal đã kèm phiên bản nhật ký mới.
 
 site.releases.english = ghi chú phát hành đầy đủ bằng tiếng Anh.
 
@@ -2220,7 +2220,7 @@ site.releases.installthesolstoneappforlinux = cài ứng dụng { $slot-1 } cho 
 
 site.releases.introandroid = đây là thay đổi riêng của ứng dụng { $slot-1 }: các nguồn, ghép nối và cách kết nối tới nhật ký của bạn. ứng dụng có trên { $slot-3 }. bản đã ký tải từ chúng tôi không tự cập nhật nên { $slot-5 }trang tải xuống{ $slot-6 } luôn có bản mới nhất.
 
-site.releases.introbrowser = đây là thay đổi riêng của tiện ích mở rộng { $slot-1 }: kiểm soát trang web, hỗ trợ trình duyệt và cách các trang bạn cho phép đi vào nhật ký. có trên { $slot-2 }{ $slot-3 }{ $slot-4 } và { $slot-5 }{ $slot-6 }{ $slot-4 }, và tích hợp sẵn cho { $slot-7 } trong ứng dụng { $slot-1 } trên Mac, { $slot-8 } và { $slot-9 }.
+site.releases.introbrowser = đây là thay đổi riêng của tiện ích mở rộng { $slot-1 }: kiểm soát trang web, hỗ trợ trình duyệt và cách các trang bạn cho phép đi vào nhật ký. có trên { $slot-2 }{ $slot-3 }{ $slot-4 } và { $slot-5 }{ $slot-6 }{ $slot-4 }, và tích hợp sẵn cho { $slot-7 } trong ứng dụng { $slot-1 } trên mac, { $slot-8 } và { $slot-9 }.
 
 site.releases.introgarmin = đây là thay đổi riêng của ứng dụng đồng hồ { $slot-1 }: phiên giọng nói, lưu trữ trên đồng hồ và chuyển âm thanh sang ứng dụng { $slot-2 } trên điện thoại. có trên { $slot-3 } cho các đồng hồ { $slot-1 } hỗ trợ có micrô tích hợp.
 
@@ -2244,9 +2244,9 @@ site.releases.linuxappreleases = bản phát hành ứng dụng { $slot-1 }
 
 site.releases.linuxappreleasessolstone = bản phát hành ứng dụng { $slot-1 } · { $slot-2 }
 
-site.releases.macappreleases = bản phát hành ứng dụng Mac
+site.releases.macappreleases = bản phát hành ứng dụng mac
 
-site.releases.macappreleasessolstone = bản phát hành ứng dụng Mac · { $slot-1 }
+site.releases.macappreleasessolstone = bản phát hành ứng dụng mac · { $slot-1 }
 
 site.releases.macname = chỉ dẫn cho tác nhân giờ dùng tên đầy đủ của ứng dụng.
 
@@ -2278,11 +2278,11 @@ site.releases.monthseptember = tháng 9
 
 site.releases.portuguese = đã có tiếng Bồ Đào Nha Brazil.
 
-site.releases.releasenotesforthejournalonmac = ghi chú phát hành dễ hiểu cho ứng dụng journal trên Mac. ứng dụng journal tách riêng: ký ức nơi mọi thứ ứng dụng { $slot-1 } nhận đi vào.
+site.releases.releasenotesforthejournalonmac = ghi chú phát hành dễ hiểu cho ứng dụng journal trên mac. ứng dụng journal tách riêng: ký ức, nơi mọi thứ ứng dụng { $slot-1 } nhận đi vào.
 
 site.releases.releasenotesforthesolstoneandroidapp = ghi chú phát hành dễ hiểu cho ứng dụng { $slot-1 } trên { $slot-2 }. thay đổi về ghép nối và đồng bộ.
 
-site.releases.releasenotesforthesolstoneappfor = ghi chú phát hành dễ hiểu cho ứng dụng { $slot-1 } trên Mac. thay đổi về trình cài đặt, thanh menu, cài đặt và tự cập nhật.
+site.releases.releasenotesforthesolstoneappfor = ghi chú phát hành dễ hiểu cho ứng dụng { $slot-1 } trên mac. thay đổi về trình cài đặt, thanh menu, cài đặt và tự cập nhật.
 
 site.releases.releasenotesforthesolstoneappforx0be66cb8 = ghi chú phát hành cho ứng dụng { $slot-1 } trên { $slot-2 }.
 
@@ -2314,7 +2314,7 @@ site.releases.seejournalreleasesongithub = xem bản phát hành nhật ký trê
 
 site.releases.seelinuxappreleasesongithub = xem bản phát hành ứng dụng { $slot-1 } trên { $slot-2 } →
 
-site.releases.seemacappreleasesongithub = xem bản phát hành ứng dụng Mac trên { $slot-1 } →
+site.releases.seemacappreleasesongithub = xem bản phát hành ứng dụng mac trên { $slot-1 } →
 
 site.releases.seewearosappreleasesongithub = xem bản phát hành ứng dụng { $slot-1 } trên { $slot-2 } →
 
@@ -2324,25 +2324,25 @@ site.releases.short = đoạn âm thanh ngắn giờ hiển thị đúng độ d
 
 site.releases.storemarks = Apple và logo Apple là nhãn hiệu của Apple Inc., đã đăng ký tại Hoa Kỳ và các quốc gia khác. { $slot-1 } là nhãn hiệu dịch vụ của Apple Inc. { $slot-2 } và logo { $slot-3 } là nhãn hiệu của Google LLC.
 
-site.releases.thesearetheiphoneappsown = đây là thay đổi riêng của ứng dụng { $slot-1 }: ghép nối, màn hình nhật ký, phần còn chờ trên điện thoại và { $slot-2 }. ứng dụng có trên { $slot-3 }, niêm yết là { $slot-4 }. phiên bản mới đến với người kiểm thử qua { $slot-5 } trước nên ghi chú mới nhất ở đây có thể đi trước bản trên { $slot-6 }.
+site.releases.thesearetheiphoneappsown = đây là thay đổi riêng của ứng dụng { $slot-1 }: ghép nối, màn hình nhật ký, phần còn chờ trên điện thoại và { $slot-2 }. ứng dụng có trên { $slot-3 } với tên { $slot-4 }. phiên bản mới đến với người kiểm thử qua { $slot-5 } trước nên ghi chú mới nhất ở đây có thể đi trước bản trên { $slot-6 }.
 
-site.releases.thesearethejournalsownchanges = đây là thay đổi riêng của nhật ký trên Mac: nhật ký của bạn, cửa sổ của nhật ký và bản cập nhật.
+site.releases.thesearethejournalsownchanges = đây là thay đổi riêng của nhật ký trên mac: nhật ký của bạn, cửa sổ của nhật ký và bản cập nhật.
 
-site.releases.thesearethelinuxappsown = đây là thay đổi riêng của ứng dụng { $slot-1 }: bản cài, dịch vụ { $slot-2 }, tích hợp màn hình nền và cách kết nối tới nhật ký. ứng dụng { $slot-3 } chạy trên màn hình nền { $slot-4 } của bạn.
+site.releases.thesearethelinuxappsown = đây là thay đổi riêng của ứng dụng { $slot-1 }: bản cài, dịch vụ { $slot-2 }, tích hợp màn hình nền và cách kết nối tới nhật ký. ứng dụng { $slot-3 } chạy trên máy tính { $slot-4 } của bạn.
 
-site.releases.thesearethemacappsown = đây là thay đổi riêng của ứng dụng Mac: trình cài đặt, thanh menu, cài đặt và tự cập nhật. ứng dụng { $slot-1 } chạy trên máy Mac của bạn.
+site.releases.thesearethemacappsown = đây là thay đổi riêng của ứng dụng mac: trình cài đặt, thanh menu, cài đặt và tự cập nhật. ứng dụng { $slot-1 } chạy trên máy mac của bạn.
 
 site.releases.thesearethewindowsappsown = đây là thay đổi riêng của ứng dụng { $slot-1 }: trình cài đặt, khay hệ thống, cài đặt và tự cập nhật. ứng dụng { $slot-2 } chạy trên PC { $slot-3 } của bạn.
 
 site.releases.unavailable = ghi chú phát hành tạm thời không có sẵn. { $link }
 
-site.releases.watchchannels = bản tải xuống trực tiếp cho Wear OS có thể ra trước Google Play.
+site.releases.watchchannels = bản tải xuống trực tiếp cho wear os có thể mới hơn bản trên Google Play.
 
 site.releases.wearosappreleases = bản phát hành ứng dụng { $slot-1 }
 
 site.releases.wearosappreleasessolstone = bản phát hành ứng dụng { $slot-1 } · { $slot-2 }
 
-site.releases.whatsnewinthejournalin = có gì mới trong nhật ký, dễ hiểu. nhật ký là ký ức của bạn. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
+site.releases.whatsnewinthejournalin = có gì mới trong nhật ký, viết dễ hiểu. nhật ký là ký ức của bạn. nhật ký của bạn luôn riêng tư, chỉ là của bạn.
 
 site.releases.whatsnewinthejournalnewest = có gì mới trong nhật ký, mới nhất trước. nhật ký là ký ức trên máy tính bạn chọn; đây là thay đổi riêng của nhật ký.
 
@@ -2354,17 +2354,17 @@ site.releasetemplate.n2026solpbcyourjournalisalways = © 2026 { $slot-1 } · nh�
 
 site.releasetemplate.releasehistory = lịch sử phát hành
 
-site.skill.fetchtheinstallguideandfollowit = tải hướng dẫn cài đặt và làm theo từng bước:
+site.skill.fetchtheinstallguideandfollowit = tải hướng dẫn cách cài và làm theo từng bước:
 
-site.skill.instructions = hướng dẫn
+site.skill.instructions = chỉ dẫn
 
 site.skill.quickreference = tra cứu nhanh
 
 site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } là một public benefit corporation (công ty vì lợi ích cộng đồng). các cam kết ràng buộc về dữ liệu trong articles of incorporation (văn bản thành lập công ty) không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau nhà sáng lập, nội dung chỉ có thể mạnh hơn, không bao giờ yếu đi. mọi thương vụ mua lại đều có điều kiện: bên kế nhiệm phải chịu ràng buộc pháp lý để gìn giữ benefit purpose (mục đích vì lợi ích cộng đồng của công ty) tương đương về cơ bản và tiếp nhận các cam kết ràng buộc bảo vệ không kém Article 8.
 
-site.skill.solstoneinstallation = cài đặt { $slot-1 }
+site.skill.solstoneinstallation = cài { $slot-1 }
 
-site.skill.theguidecoversplatformsprerequisitesinstallationse = hướng dẫn gồm nền tảng, yêu cầu trước khi cài, cài đặt, thiết lập ban đầu, xác minh dịch vụ, cài ứng dụng { $slot-1 } trên thiết bị khác và chuyển tiếp công việc cho người.
+site.skill.theguidecoversplatformsprerequisitesinstallationse = hướng dẫn gồm nền tảng, yêu cầu trước khi cài, cách cài, thiết lập ban đầu, xác minh dịch vụ, cài ứng dụng { $slot-1 } trên thiết bị khác và chuyển tiếp công việc cho người.
 
 site.worker.aboutgb = khoảng { $size } GB
 
@@ -2386,7 +2386,7 @@ site.worker.downloadunavailablejournalmacos = bản tải xuống journal mới 
 
 site.worker.downloadunavailablejournalwindows = bản tải xuống journal mới nhất cho { $slot-1 } tạm thời không có sẵn. thử lại sau ít phút.
 
-site.worker.downloadunavailablemacboth = bản tải xuống Mac mới nhất tạm thời không có sẵn. thử lại sau ít phút.
+site.worker.downloadunavailablemacboth = bản tải xuống mac mới nhất tạm thời không có sẵn. thử lại sau ít phút.
 
 site.worker.downloadunavailablemacos = bản tải xuống { $slot-1 } mới nhất tạm thời không có sẵn. thử lại sau ít phút.
 
