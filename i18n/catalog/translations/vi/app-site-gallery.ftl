@@ -1,4 +1,4 @@
-site.brand.afewthingstoprotectthepeople = vài điều để bảo vệ những người tin dùng các tên gọi này:
+site.brand.afewthingstoprotectthepeople = vài điều để bảo vệ những người tin cậy các tên gọi này:
 
 site.brand.brandsolstone = thương hiệu · { $slot-1 }
 
@@ -132,7 +132,7 @@ site.brand.w1.ba3why = một cam kết ràng buộc trong văn bản thành lậ
 
 site.brand.w1.beforeafter = trước & sau
 
-site.brand.w1.brassrole = chất liệu: chỉ cho phần cứng và chạm khắc, không bao giờ làm mực
+site.brand.w1.brassrole = chất liệu: chỉ cho chi tiết kim loại và chạm khắc, không bao giờ làm mực
 
 site.brand.w1.cardlogo = logo
 
@@ -184,7 +184,7 @@ site.brand.w1.chipsintro = chip trạng thái chỉ dùng tông ấm, không có
 
 site.brand.w1.chipwaiting = đang chờ / trung tính
 
-site.brand.w1.chipwaitingdesc = chip trung tính (--ink-soft trên --cream-bright với viền --hairline-2; trên dòng thời gian nơi sắc độ đã mang ý nghĩa, mục đang chờ được vẽ bằng đường viền rỗng)
+site.brand.w1.chipwaitingdesc = chip trung tính (--ink-soft trên --cream-bright với viền --hairline-2; trên dòng thời gian nơi màu sắc đã mang ý nghĩa, mục đang chờ được vẽ bằng đường viền rỗng)
 
 site.brand.w1.clearobject = trên vật thể thật, các đường kẻ dừng cách đầu tia khoảng 3 mm, là mốc bắt đầu để bạn chỉnh lại trên sản phẩm thật. không đục bỏ họa tiết để chừa chỗ.
 
@@ -192,7 +192,7 @@ site.brand.w1.clearscreen = trên màn hình, giữ khoảng trống bằng mộ
 
 site.brand.w1.colorddheading = nên · không nên về màu sắc
 
-site.brand.w1.colorsintro = bảng màu thương hiệu đã khép kín: hai sắc độ cho logo, hai sắc cam dễ đọc ở chế độ sáng, bốn nền, hai tông trung gian và một chất liệu (màu trạng thái giao diện và chế độ tối nằm ở bên dưới). nhấp vào ô màu bất kỳ để sao chép mã hex.
+site.brand.w1.colorsintro = bảng màu thương hiệu đã khép kín: hai màu cho logo, hai sắc cam dễ đọc ở chế độ sáng, bốn nền, hai tông trung gian và một chất liệu (màu trạng thái giao diện và chế độ tối nằm ở bên dưới). nhấp vào ô màu bất kỳ để sao chép mã hex.
 
 site.brand.w1.colrole = vai trò & độ tương phản nền tối
 
@@ -200,7 +200,7 @@ site.brand.w1.coltoken = token
 
 site.brand.w1.copyanimsvg = sao chép svg động
 
-site.brand.w1.copycallout = sao chép các tệp này vào thứ bạn xây dựng. đừng liên kết trực tiếp tới trang này. một liên kết như vậy sẽ gửi yêu cầu từ chủ của nhật ký về máy chủ của chúng tôi, và ứng dụng của bạn không bao giờ cần mạng để dùng token của chúng tôi.
+site.brand.w1.copycallout = sao chép các tệp này vào thứ bạn xây dựng. đừng liên kết tới các tệp này từ sản phẩm của bạn. một liên kết như vậy sẽ gửi yêu cầu từ chủ của nhật ký về máy chủ của chúng tôi, và ứng dụng của bạn không bao giờ cần mạng để dùng token của chúng tôi.
 
 site.brand.w1.copyhex1a1a1a = sao chép mã hex #1A1A1A
 
@@ -220,7 +220,7 @@ site.brand.w1.copytokensdark = sao chép tokens-dark.css
 
 site.brand.w1.ctabrowse = xem logo & biểu tượng
 
-site.brand.w1.ctakit = tải bộ tài nguyên thương hiệu (.zip)
+site.brand.w1.ctakit = tải xuống bộ tài nguyên thương hiệu (.zip)
 
 site.brand.w1.darkappearance = giao diện tối
 
@@ -264,7 +264,7 @@ site.brand.w1.dd5do = viết { $slot-1 } bằng chữ thường
 
 site.brand.w1.dd5dobody = { $slot-1 }, { $slot-2 } và { $slot-3 } giữ chữ thường ở mọi nơi, kể cả đầu câu.
 
-site.brand.w1.dd5dont = không viết hoa chữ đầu hay viết hoa toàn bộ
+site.brand.w1.dd5dont = không viết hoa chữ đầu hay viết hoa kiểu tiêu đề
 
 site.brand.w1.dd5dontbody = không bao giờ viết Solstone, SOLSTONE hoặc SolStone trong văn bản hay tiêu đề.
 
@@ -294,7 +294,7 @@ site.brand.w1.groundsheading = nền, tông & chất liệu
 
 site.brand.w1.groundsintro = hai màu kem này khác nhau và không thể thay thế cho nhau. tile cream ấm hơn để biểu tượng hoặc ô QR hiện lên như một vật thể; surface cream gần trắng cho trang web và không bao giờ làm nền biểu tượng. mực là một nền đầy đủ, không phải chế độ tối.
 
-site.brand.w1.herolede = logo { $slot-1 }, lockup, logo trạng thái, biểu tượng ứng dụng, màu sắc, hệ thống và câu chữ. cứ lấy những gì bạn cần: cho báo chí, cho bài viết về { $slot-2 }, hoặc để cho thấy dự án của bạn hoạt động cùng ứng dụng. không cần tài khoản, không biểu mẫu, không email xin phép.
+site.brand.w1.herolede = logo { $slot-1 }, lockup, logo trạng thái, biểu tượng ứng dụng, màu sắc, hệ thống và câu chữ. cứ lấy những gì bạn cần: cho báo chí, cho bài viết về { $slot-2 }, hoặc để cho thấy dự án của bạn hoạt động cùng nền tảng này. không cần tài khoản, không biểu mẫu, không email xin phép.
 
 site.brand.w1.horizintro = logo nằm cạnh { $slot-1 }, không có hậu tố tên miền và logo được phóng to cho cân với wordmark. dùng cho tường nhà tài trợ, lưới đối tác và bất kỳ hàng logo nào nơi lockup xếp chồng trông quá mảnh cạnh tên các thương hiệu khác.
 
@@ -324,7 +324,7 @@ site.brand.w1.icontransparentnote = vòng giữa mở, tràn sát mép 100% trê
 
 site.brand.w1.iconwatch = đồng hồ
 
-site.brand.w1.iconwatchnote = hình tròn nền đen OLED #000000 tràn viền ở tỷ lệ 95%. cho trình khởi chạy tròn trên watchos và wear os.
+site.brand.w1.iconwatchnote = nền đen OLED #000000 tràn viền ở tỷ lệ 95%. cho trình khởi chạy tròn trên watchos và wear os.
 
 site.brand.w1.idheading = nhận diện & chữ cam
 
@@ -352,7 +352,7 @@ site.brand.w1.labelwrite = nên viết
 
 site.brand.w1.lightappearance = giao diện sáng
 
-site.brand.w1.lineagent = { $slot-1 }câu giới thiệu về tác nhân{ $slot-2 }ký ức để các tác nhân AI của bạn làm việc cùng. nằm trên thiết bị của bạn, thuộc về bạn.
+site.brand.w1.lineagent = { $slot-1 }câu giới thiệu dành cho tác nhân{ $slot-2 }ký ức để các tác nhân AI của bạn làm việc cùng. nằm trên thiết bị của bạn, thuộc về bạn.
 
 site.brand.w1.linehomehead = { $slot-1 }tiêu đề trang chính{ $slot-2 }nhật ký bạn luôn mong muốn, được giữ trọn cho bạn.
 
@@ -362,15 +362,15 @@ site.brand.w1.linepress = { $slot-1 }đoạn giới thiệu báo chí{ $slot-2 }
 
 site.brand.w1.lockups = lockup
 
-site.brand.w1.lockupsintro = hai lockup, đều dùng Comfortaa Bold dạng đường dẫn viền nên không cần tệp phông chữ. giữ các tia và chữ cái đi cùng nhau, và không cắt xén.
+site.brand.w1.lockupsintro = hai lockup, đều dùng Comfortaa Bold đã chuyển thành hình vectơ nên không cần tệp phông chữ. giữ các tia và chữ cái đi cùng nhau, và không cắt xén.
 
 site.brand.w1.logofiles = tệp logo
 
 site.brand.w1.metadesc = logo { $slot-1 }, lockup, logo trạng thái, biểu tượng ứng dụng, màu sắc, hệ thống, giọng văn và token thiết kế. dùng miễn phí, không cần tài khoản hay email xin phép. trang này không tải bất cứ thứ gì từ máy chủ của bên nào khác.
 
-site.brand.w1.neutralbody = mực ấm (#5B5246 nhạt vừa, #6E6453 rất nhạt) hợp với nền kem ấm, đi cùng đường kẻ mảnh ấm (#ECE3D0 và #E2D7BF). trên nền giấy trắng tinh, mực ấm trông bị bụi, nên hãy dùng mực trung tính (#555555 nhạt vừa, #767676 rất nhạt). mực chính #1A1A1A dùng được cho cả hai.
+site.brand.w1.neutralbody = mực ấm (#5B5246 nhạt vừa, #6E6453 rất nhạt) hợp với nền kem ấm, đi cùng đường kẻ mảnh ấm (#ECE3D0 và #E2D7BF). trên nền giấy trắng tinh, mực ấm trông như phủ bụi, nên hãy dùng mực trung tính (#555555 nhạt vừa, #767676 rất nhạt). mực chính #1A1A1A dùng được cho cả hai.
 
-site.brand.w1.neutralheading = mực trung tính ấm so với mực giấy trắng
+site.brand.w1.neutralheading = mực trung tính ấm so với mực trung tính cho giấy trắng
 
 site.brand.w1.nobluerule = trạng thái thông tin và đang chờ không bao giờ dùng màu sắc, và không có màu xanh thông tin. cam thương hiệu chỉ đánh dấu một trạng thái duy nhất: có việc đang chờ bạn thao tác.
 
@@ -390,7 +390,7 @@ site.brand.w1.orangetextaarole = chữ và liên kết cam cỡ thường trên 
 
 site.brand.w1.orangewash = orange wash
 
-site.brand.w1.orangewashrole = lớp màu nhạt cho các dải ấm và nhãn viên; đi cùng chữ mực #1A1A1A trên nền sáng
+site.brand.w1.orangewashrole = lớp màu nhạt cho các dải ấm và nhãn bo tròn; đi cùng chữ mực #1A1A1A trên nền sáng
 
 site.brand.w1.printheading = in ấn & màu pha
 
@@ -414,7 +414,7 @@ site.brand.w1.ramp32 = kích thước tối thiểu cho logo thường
 
 site.brand.w1.ramp48 = giao diện & huy hiệu
 
-site.brand.w1.ramp68 = biên tập & phần mở đầu
+site.brand.w1.ramp68 = bài viết & phần mở đầu
 
 site.brand.w1.readylines = câu mẫu sẵn sàng sao chép
 
@@ -432,15 +432,15 @@ site.brand.w1.rule1title = viết thường ở mọi nơi
 
 site.brand.w1.rule2body = những người chạy { $slot-1 } sở hữu nhật ký và khóa của họ, nên chúng tôi gọi họ là chủ của nhật ký (người chủ). trong văn bản sản phẩm và báo chí, chúng tôi chỉ dùng từ khách hàng cho mối quan hệ dịch vụ trả phí (tài liệu pháp lý chính thức dùng thuật ngữ định nghĩa rộng hơn trong articles of incorporation của { $slot-2 }), và không bao giờ đưa ra con số người chủ mà phần mềm được thiết kế để không đếm.
 
-site.brand.w1.rule2title = là chủ của nhật ký, không phải người dùng
+site.brand.w1.rule2title = chủ của nhật ký, không phải người dùng
 
-site.brand.w1.rule3body = { $slot-1 } là nền tảng và ứng dụng bạn cài trên thiết bị. nhật ký của bạn là ký ức giữ những gì bạn chia sẻ. bất kỳ câu nào nói ứng dụng nhận gì đều phải nhắc đến nhật ký của bạn trong cùng một hơi thở.
+site.brand.w1.rule3body = { $slot-1 } là nền tảng và ứng dụng bạn cài trên thiết bị. nhật ký của bạn là ký ức giữ những gì bạn chia sẻ. bất kỳ câu nào nói ứng dụng nhận gì đều phải nhắc đến nhật ký của bạn ngay trong câu đó.
 
 site.brand.w1.rule3title = hai phần: ứng dụng { $slot-1 } và nhật ký của bạn
 
-site.brand.w1.rule4body = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ với ứng dụng, còn nhật ký của bạn giữ và gìn giữ nội dung đó. chúng tôi mô tả cách lưu giữ và cơ chế rõ ràng, không dùng lối nói theo dõi, giám sát hay dữ liệu đo từ xa ẩn.
+site.brand.w1.rule4body = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ với ứng dụng, còn nhật ký của bạn chứa, giữ và bảo quản nội dung đó. chúng tôi mô tả cách lưu giữ và cơ chế rõ ràng, không dùng lối nói theo dõi, giám sát hay dữ liệu đo từ xa ẩn.
 
-site.brand.w1.rule4title = động từ trung thực, không khung theo dõi
+site.brand.w1.rule4title = động từ trung thực, không theo lối nói giám sát
 
 site.brand.w1.secappicons = biểu tượng ứng dụng & QR
 
@@ -462,7 +462,7 @@ site.brand.w1.sixstatus = sáu logo trạng thái
 
 site.brand.w1.sizeclear = kích thước & khoảng trống quanh logo
 
-site.brand.w1.sizerampintro = một hình học duy nhất dùng cho mọi kích thước. luôn xuất từ SVG ở đúng kích thước pixel cần dùng; không bao giờ thu nhỏ ảnh PNG lớn hay phóng to ảnh PNG nhỏ.
+site.brand.w1.sizerampintro = một cấu trúc hình học duy nhất dùng cho mọi kích thước. luôn xuất từ SVG ở đúng kích thước pixel cần dùng; không bao giờ thu nhỏ ảnh PNG lớn hay phóng to ảnh PNG nhỏ.
 
 site.brand.w1.specagents = dành cho tác nhân
 
@@ -502,7 +502,7 @@ site.brand.w1.statusintro = sáu logo trạng thái, không có logo thứ bảy
 
 site.brand.w1.stconnecting = đang kết nối
 
-site.brand.w1.stconnectingnote = sắp biết. một khe trống chạy quanh nửa vòng ở tốc độ 1,0 giây mỗi lượt; khi bật chế độ giảm chuyển động, hiển thị khung hình tĩnh.
+site.brand.w1.stconnectingnote = sắp biết. một khe trống chiếm nửa vòng xoay đều, mỗi vòng 1,0 giây; khi bật chế độ giảm chuyển động, hiển thị khung hình tĩnh.
 
 site.brand.w1.sterror = lỗi
 
@@ -574,7 +574,7 @@ site.brand.w1.tseyebrow = { $slot-1 }nhãn đầu mục{ $slot-2 } · Inter Bold
 
 site.brand.w1.voiceintro = các câu mô tả sẵn sàng sao chép và bốn nguyên tắc khi viết về { $slot-1 }.
 
-site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } trên { $slot-1 }#FFFFFF{ $slot-2 } · 2,46:1 · { $slot-3 }không đạt làm chữ{ $slot-4 }; chỉ cho logo và nền nút chữ tối
+site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } trên { $slot-1 }#FFFFFF{ $slot-2 } · 2,46:1 · { $slot-3 }không đạt làm chữ{ $slot-4 }; chỉ cho logo và nền đặt chữ mực tối
 
 site.brand.w1.wcag2 = { $slot-1 }#E8913A{ $slot-2 } trên { $slot-1 }#FEFCF8{ $slot-2 } (surface cream) · 2,40:1 · { $slot-3 }không đạt làm chữ{ $slot-4 }; dùng #A15F17 (4,92:1) hoặc #B06A1A cho chữ lớn/vòng chọn (4,16:1)
 
@@ -584,7 +584,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } trên { $slot-1 }#E8913A{ $s
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } trên { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (chữ cam chế độ tối) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }đạt (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = logo { $slot-1 } dùng chung một công thức trên mọi bề mặt: vòng #E8913A với tia #FFCC33. vì logo là hình đồ họa chứ không phải chữ nên quy tắc tương phản chữ của WCAG không áp dụng cho logo, và sol orange vẫn giữ nguyên trên nền kem và trắng. chữ cam thì khác. trên nền trắng, surface cream và tile cream, chữ và liên kết cam cỡ thường dùng #A15F17 (đạt 4,5:1 trên cả ba; dùng #1A1A1A trên orange wash và các tông trung gian), còn vòng chọn và chữ lớn có thể dùng #B06A1A (đạt 3:1). trên nền đồ họa mực thuần #1A1A1A, #E8913A đạt 7,08:1 cho logo và trang trí trong khi cả hai màu chữ cam sáng đều không đạt 4,5:1 (#B06A1A là 4,08:1, #A15F17 là 3,45:1), nên chữ trên mực thuần dùng trắng #FFFFFF. ở chế độ tối trên web và ứng dụng, chữ cam và vòng chọn dùng #F2A451 (6,96:1 trên #332820, 7,50:1 trên #2B231C, 8,18:1 trên #221C19), còn nút chính luôn giữ mực tối #1A1A1A trên nền phẳng #E8913A (7,08:1).
+site.brand.w1.wcagbody = logo { $slot-1 } dùng chung một công thức trên mọi bề mặt: vòng #E8913A với tia #FFCC33. vì logo là hình đồ họa chứ không phải chữ nên quy tắc tương phản chữ của WCAG không áp dụng cho logo, và sol orange vẫn dùng được trên nền kem và trắng. chữ cam thì khác. trên nền trắng, surface cream và tile cream, chữ và liên kết cam cỡ thường dùng #A15F17 (đạt 4,5:1 trên cả ba; dùng #1A1A1A trên orange wash và các tông trung gian), còn vòng chọn và chữ lớn có thể dùng #B06A1A (đạt 3:1). trên nền đồ họa mực thuần #1A1A1A, #E8913A đạt 7,08:1 cho logo và trang trí trong khi cả hai màu chữ cam sáng đều không đạt 4,5:1 (#B06A1A là 4,08:1, #A15F17 là 3,45:1), nên chữ trên mực thuần dùng trắng #FFFFFF. ở chế độ tối trên web và ứng dụng, chữ cam và vòng chọn dùng #F2A451 (6,96:1 trên #332820, 7,50:1 trên #2B231C, 8,18:1 trên #221C19), còn nút chính luôn giữ mực tối #1A1A1A trên nền phẳng #E8913A (7,08:1).
 
 site.brand.w1.wcagheading = màu cam: logo so với chữ & độ tương phản WCAG
 
@@ -620,7 +620,7 @@ site.brand.w2.cmpbtnshead = nút & liên kết
 
 site.brand.w2.cmpcopycss = sao chép CSS
 
-site.brand.w2.cmpcsshead = tôn trọng giảm chuyển động
+site.brand.w2.cmpcsshead = tuân theo chế độ giảm chuyển động
 
 site.brand.w2.cmperrbody = kiểm tra xem nhật ký của bạn có đang chạy trên máy tính này không, rồi thử lại.
 
@@ -630,13 +630,13 @@ site.brand.w2.cmperrnote = dùng nền --danger-wash và chữ --danger (đạt 
 
 site.brand.w2.cmperrtitle = không kết nối được tới nhật ký của bạn
 
-site.brand.w2.cmpintro = các khối dựng gọn nhẹ cho ô của chủ của nhật ký, màn hình đi kèm và công cụ web. mọi mẫu bên dưới đều dùng chung tokens.css và tokens-dark.css sao chép từ trang này.
+site.brand.w2.cmpintro = các khối dựng gọn nhẹ cho ô của người chủ, màn hình đi kèm và công cụ web. mọi mẫu bên dưới đều dùng chung tokens.css và tokens-dark.css sao chép từ trang này.
 
-site.brand.w2.cmplinkbody = màu sắc không bao giờ tự mình đánh dấu liên kết. liên kết trong văn bản và dòng chân trang luôn có gạch chân khi đứng yên (1 px, cách 0,18 em, 2 px khi di chuột). thanh điều hướng, thanh mục lục bên cạnh, danh sách liên kết, nút có viền và hàng có dấu mũi tên được miễn; liên kết hành động bằng chữ duy nhất của một dải giữ gạch chân 1 px khi đứng yên.
+site.brand.w2.cmplinkbody = không bao giờ chỉ dùng màu sắc để đánh dấu liên kết. liên kết trong văn bản và dòng chân trang luôn có gạch chân ở trạng thái thường (1 px, cách 0,18 em, 2 px khi di chuột). thanh điều hướng, thanh mục lục bên cạnh, danh sách liên kết, nút có viền và hàng có dấu mũi tên được miễn; liên kết hành động bằng chữ duy nhất của một dải giữ gạch chân 1 px ở trạng thái thường.
 
 site.brand.w2.cmplinktitle = quy tắc liên kết nội dòng
 
-site.brand.w2.cmpmotionbody = chuyển động phải có lý do: phản hồi ngay cho thao tác của người chủ, hoặc thể hiện trạng thái thực (như logo đang kết nối xoay mỗi giây một vòng, hay dayground bước mỗi phút một lần). bỏ qua hiệu ứng hiện dần khi cuộn, thẻ nổi lên khi di chuột và vòng lặp trang trí, và luôn tôn trọng prefers-reduced-motion.
+site.brand.w2.cmpmotionbody = chuyển động phải có lý do: phản hồi ngay cho thao tác của người chủ, hoặc thể hiện trạng thái thực (như logo đang kết nối xoay mỗi giây một vòng, hay dayground nhích mỗi phút một lần). bỏ qua hiệu ứng hiện dần khi cuộn, thẻ nổi lên khi di chuột và vòng lặp trang trí, và luôn tôn trọng prefers-reduced-motion.
 
 site.brand.w2.cmpmotionhead = chuyển động nhẹ nhàng
 
@@ -644,7 +644,7 @@ site.brand.w2.cmpmotionlive = chuyển động trực tiếp (1,0 giây/vòng)
 
 site.brand.w2.cmpmotionstatic = giảm chuyển động (khung hình tĩnh)
 
-site.brand.w2.cmpmotiontoggle = xem trước khi giảm chuyển động
+site.brand.w2.cmpmotiontoggle = xem thử chế độ giảm chuyển động
 
 site.brand.w2.cmppanelhead = bảng đục & hàng theo nhóm
 
@@ -708,9 +708,9 @@ site.brand.w2.fndp3body = dayground đi theo mặt trời trong giao diện hệ
 
 site.brand.w2.fndp3title = ánh sáng ban ngày và nền tối ấm
 
-site.brand.w2.fndp4body = làm cho chủ của nhật ký thay vì tối ưu lượt tương tác: không đồng hồ đếm ngược, không huy hiệu quảng cáo, không màu xanh thông tin và không bẫy giao diện.
+site.brand.w2.fndp4body = xây dựng cho chủ của nhật ký thay vì để tối ưu lượt tương tác: không đồng hồ đếm ngược, không huy hiệu quảng cáo, không màu xanh thông tin và không bẫy giao diện.
 
-site.brand.w2.fndp4title = yên tĩnh khi nghỉ
+site.brand.w2.fndp4title = tĩnh lặng ở trạng thái thường
 
 site.brand.w2.fndprinhead = bốn nguyên tắc thiết kế
 
@@ -724,7 +724,7 @@ site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
 
 site.brand.w2.fndt2ground = kem ấm hoặc nền trung tính; được phép dùng màu theo khía cạnh bên trong màn hình nhật ký
 
-site.brand.w2.fndt2logo = giọng đầy đủ ở bước thiết lập ban đầu và màn hình vào; lockup nhỏ gọn ở màn hình làm việc
+site.brand.w2.fndt2logo = giọng đầy đủ ở bước thiết lập ban đầu và màn hình mở đầu; lockup nhỏ gọn ở màn hình làm việc
 
 site.brand.w2.fndt2name = cấp 2 · giao diện sản phẩm
 
@@ -774,7 +774,7 @@ site.brand.w2.layiconhead = biểu tượng
 
 site.brand.w2.layintro = thang khoảng cách tám bước, ba điểm ngắt bố cục, mức tối thiểu rõ ràng cho vùng chạm và một bộ góc bo gọn.
 
-site.brand.w2.laypointer = mức tối thiểu cho con trỏ
+site.brand.w2.laypointer = mức tối thiểu khi chỉ dùng con trỏ
 
 site.brand.w2.laypointerdesc = thanh menu máy tính, cửa sổ bật lên của tiện ích mở rộng trình duyệt và ngăn tiện ích gọn; nếu không chắc, hãy dùng 44 px
 
@@ -826,13 +826,13 @@ site.brand.w2.sdd1dont = không dùng kính mờ hay chồng thẻ lồng nhau
 
 site.brand.w2.sdd1dontbody = tránh các bảng làm mờ bằng backdrop-filter và thẻ xếp lồng trong thẻ.
 
-site.brand.w2.sdd2do = đóng khung hiện vật thật bằng đường mảnh nhẹ
+site.brand.w2.sdd2do = đóng khung thành phẩm thật bằng đường mảnh nhẹ
 
 site.brand.w2.sdd2dobody = hiển thị màn hình thật và đầu ra thật bên cạnh chú thích ngắn gọn.
 
 site.brand.w2.sdd2dont = không thêm chấm cửa sổ giả hay vòng tròn đánh số
 
-site.brand.w2.sdd2dontbody = bỏ qua đèn giao thông trang trí, thẻ chuyển màu và đĩa bước nhuộm màu.
+site.brand.w2.sdd2dontbody = bỏ các chấm đỏ, vàng, xanh trang trí kiểu nút cửa sổ, thẻ chuyển màu và vòng tròn đánh số bước có nhuộm màu.
 
 site.brand.w2.seccomponents = thành phần & chuyển động
 
@@ -906,9 +906,9 @@ site.brand.w2.tdd2do = dùng nhãn đầu mục chữ thường sau vạch cam
 
 site.brand.w2.tdd2dobody = Inter Bold 13 px màu cam dễ đọc sau thanh 18 x 2 px, không giãn chữ.
 
-site.brand.w2.tdd2dont = không dùng nhãn đầu mục viết hoa giãn chữ hay dạng viên trang trí
+site.brand.w2.tdd2dont = không dùng nhãn đầu mục viết hoa giãn chữ hay nhãn bo tròn trang trí
 
-site.brand.w2.tdd2dontbody = nhãn viết hoa giãn chữ và nhãn viên trang trí đã ngừng dùng.
+site.brand.w2.tdd2dontbody = nhãn viết hoa giãn chữ và nhãn bo tròn trang trí đã ngừng dùng.
 
 site.brand.w2.typeappbody = chữ trong ứng dụng
 
@@ -950,7 +950,7 @@ site.brand.w2.typestack1face = Comfortaa Bold (700)
 
 site.brand.w2.typestack1role = hiển thị
 
-site.brand.w2.typestack1use = bắt buộc ở những nơi thương hiệu cất tiếng: tiêu đề trang, tiêu đề mở đầu và lockup đường viền. không bao giờ dùng cho đoạn văn hay chữ trong giao diện.
+site.brand.w2.typestack1use = bắt buộc ở những nơi thương hiệu cất tiếng: tiêu đề trang, tiêu đề mở đầu và lockup dạng hình vectơ. không bao giờ dùng cho đoạn văn hay chữ trong giao diện.
 
 site.brand.w2.typestack2face = Inter (400 / 600 / 700)
 
@@ -976,7 +976,7 @@ site.brandmerch.acreamnotebookcoverthelogocomes = bìa sổ tay màu kem: logo n
 
 site.brandmerch.acreamnotebookcoverthelogogoes = bìa sổ tay màu kem: logo nằm ở góc dưới bên phải
 
-site.brandmerch.acreamphonecasewiththelogo = ốp điện thoại màu kem có logo ở hướng 10:00, cỡ lớn và cắt sát mép
+site.brandmerch.acreamphonecasewiththelogo = ốp điện thoại màu kem có logo ở hướng 10:00, cỡ lớn và bị mép ốp cắt mất một phần
 
 site.brandmerch.acreamphonecasewiththesolar = ốp điện thoại màu kem có dụng cụ đo mặt trời ở nửa dưới
 
@@ -1002,11 +1002,11 @@ site.brandmerch.anotebooksendpapersthefieldat = tờ gác của sổ tay: nền 
 
 site.brandmerch.aroundclothoninkwiththe = khăn tròn nền mực có dụng cụ đo mặt trời màu kem
 
-site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }tệp thiết kế.{ $slot-2 } gửi tệp vectơ với mọi hình dáng đã chuyển thành đường viền, không còn chữ sống. nơi nền chạm sát mép, thêm vùng tràn lề; 1/8 in là mức bắt đầu phù hợp.
+site.brandmerch.artsendvectorartwitheveryshape = { $slot-1 }tệp thiết kế.{ $slot-2 } gửi tệp vectơ với mọi hình đã chuyển thành đường vectơ, không còn chữ ở dạng văn bản chỉnh sửa được. nơi nền chạm sát mép, thêm vùng tràn lề; 1/8 in là mức bắt đầu phù hợp.
 
 site.brandmerch.asetofthreemorningnoonand = bộ ba chiếc: sáng, trưa và tối. mỗi cốc mang logo ở khoảnh khắc tương ứng, cỡ lớn và cắt bởi mép cốc.
 
-site.brandmerch.ashirtcarriesthelogoasa = áo mang logo như một lớp phủ lớn chạy theo thớ vải, chỉ bị mép áo cắt lại. không bao giờ ở ngực, không bao giờ ở túi. mỗi mẫu đều có cả bản nền kem và nền mực.
+site.brandmerch.ashirtcarriesthelogoasa = áo mang logo như một lớp phủ lớn chạy theo nếp vải, chỉ bị mép áo cắt lại. không bao giờ ở ngực, không bao giờ ở túi. mỗi mẫu đều có cả bản nền kem và nền mực.
 
 site.brandmerch.asquarecreamclothwiththestacked = khăn vuông màu kem có lockup xếp chồng ở góc dưới bên phải
 
@@ -1032,9 +1032,9 @@ site.brandmerch.eveningink = chiều tối, nền mực
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }mọi kích thước, khoảng cách và vị trí trên trang này đều là gợi ý ban đầu.{ $slot-2 } quyết định cuối cùng được đưa ra bằng mắt thường trên vật thể thật, khi thiết kế và duyệt bản in thử.
 
-site.brandmerch.howthebrandsystemgoesontophysical.v2 = cách { $slot-1 }hệ thống thương hiệu{ $slot-2 } đi lên đồ vật thật: áo, túi, sổ tay, ốp điện thoại, cốc, khăn lau và thẻ treo. đây là tài liệu tham khảo đang tiếp tục cập nhật.
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = cách { $slot-1 }hệ thống thương hiệu{ $slot-2 } được đưa lên đồ vật thật: áo, túi, sổ tay, ốp điện thoại, cốc, khăn lau và thẻ treo. đây là tài liệu tham khảo đang tiếp tục cập nhật.
 
-site.brandmerch.howthesolstonebrandsystemgoesonto = cách hệ thống thương hiệu { $slot-1 } đi lên áo, túi, sổ tay, ốp điện thoại, cốc, khăn lau và thẻ treo. tài liệu tham khảo đang cập nhật.
+site.brandmerch.howthesolstonebrandsystemgoesonto = cách hệ thống thương hiệu { $slot-1 } được đưa lên áo, túi, sổ tay, ốp điện thoại, cốc, khăn lau và thẻ treo. tài liệu tham khảo đang cập nhật.
 
 site.brandmerch.ink = màu mực
 
@@ -1102,11 +1102,11 @@ site.brandmerch.thesolarinstrument = dụng cụ đo mặt trời
 
 site.brandmerch.thesolarinstrumentstartswith11 = { $slot-1 }dụng cụ đo mặt trời{ $slot-2 } bắt đầu bằng nét 1,1 mm trên bản 12 × 16 in. khi quy trình in cần nét đậm hơn, bắt đầu từ độ dày nét in 2 mm và thu phóng toàn bộ hình vẽ cùng vật thể.
 
-site.brandmerch.thesolarinstrumenttee = áo dụng cụ đo mặt trời
+site.brandmerch.thesolarinstrumenttee = áo thun in dụng cụ đo mặt trời
 
 site.brandmerch.thestackedlockupontilecreambelow = lockup xếp chồng trên tile cream, dưới một lỗ xỏ dây trơn. không bế khuôn.
 
-site.brandmerch.thetimesofdaymug = bộ cốc theo giờ trong ngày
+site.brandmerch.thetimesofdaymug = bộ cốc theo các thời điểm trong ngày
 
 site.brandmerch.tintsgosolidahairlinedrawnas = { $slot-1 }màu nhạt sẽ đặc lại.{ $slot-2 } một đường mảnh vẽ bằng mực 30% trên nền kem sẽ in thành một màu xám ấm đặc: #4C4A46 trên tile cream, cho in chuyển nhiệt.
 
@@ -1284,7 +1284,7 @@ site.chrome.blog = blog
 
 site.chrome.download = tải xuống
 
-site.chrome.earlydaysonamaconwindows = { $slot-1 }giai đoạn đầu.{ $slot-2 } trên máy Mac, trên { $slot-3 } và trên điện thoại của bạn, { $slot-4 } cài như bất kỳ ứng dụng nào. trên { $slot-5 }, việc thiết lập ban đầu cần thêm một bước trong terminal. có thể vẫn còn vài chỗ chưa mượt, và { $slot-6 }hãy cho chúng tôi biết{ $slot-7 } khi bạn gặp phải.
+site.chrome.earlydaysonamaconwindows = { $slot-1 }giai đoạn đầu.{ $slot-2 } trên máy mac, trên { $slot-3 } và trên điện thoại của bạn, { $slot-4 } cài như bất kỳ ứng dụng nào. trên { $slot-5 }, việc thiết lập ban đầu cần thêm một bước trong terminal. có thể vẫn còn vài chỗ chưa mượt, và { $slot-6 }hãy cho chúng tôi biết{ $slot-7 } khi bạn gặp phải.
 
 site.chrome.english.notice = chính sách quyền riêng tư và trang quản lý dịch vụ hiển thị bằng tiếng Anh. nếu bạn có thắc mắc, hãy hỏi tại support.solstone.app.
 
@@ -1338,7 +1338,7 @@ site.chrome.tech = kỹ thuật
 
 site.chrome.thisdownloadisforacomputeron = bản tải xuống này dành cho máy tính. đang dùng điện thoại? tải ứng dụng { $slot-1 } trên { $slot-2 }{ $slot-3 } hoặc { $slot-4 }{ $slot-5 }.
 
-site.chrome.trust = độ tin cậy
+site.chrome.trust = tin cậy
 
 site.chrome.whatsnewinthisversion = có gì mới trong phiên bản này
 
@@ -1380,7 +1380,7 @@ site.custodybrowser.thephonechecksitsowncopiesagain = mã nhận diện khớp c
 
 site.custodybrowser.whereyouwere1405to14 = nơi bạn đã ở, 14:05 đến 14:10
 
-site.custodybrowser.withnoanswernothingisremovedeverything = khi chưa có câu trả lời, không có gì bị gỡ đi. mọi thứ chờ trên điện thoại và sẽ đi khi kết nối được tới nhật ký của bạn.
+site.custodybrowser.withnoanswernothingisremovedeverything = khi chưa có câu trả lời, không có gì bị gỡ đi. mọi thứ chờ trên điện thoại và sẽ được gửi đi khi kết nối được tới nhật ký của bạn.
 
 site.custodybrowser.written = đã ghi
 
@@ -1400,11 +1400,11 @@ site.daygroundspec.abrowserorwebviewthelong = | **trình duyệt hoặc web view
 
 site.daygroundspec.abrowserunderprefersreducedmotionthe = | **trình duyệt khi bật { $slot-1 }** | bản phơi sáng dài | một hình cố định cho cả đêm |
 
-site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = tài liệu trình duyệt bị ẩn sẽ không chạy bộ hẹn giờ, khung hình chuyển động hay thao tác canvas nào, và hiển thị đúng phút hiện tại khi quay lại.
+site.daygroundspec.ahiddenbrowserdocumentrunsnotimer = trang web đang ẩn sẽ không chạy bộ hẹn giờ, khung hình chuyển động hay thao tác canvas nào, và hiển thị đúng phút hiện tại khi quay lại.
 
-site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** ứng dụng điện thoại hiện chưa vẽ dayground. ứng dụng đồng hồ { $slot-2 } thì có, trên nền đen: khi màn hình đang tương tác, ứng dụng vẽ logo ở mức 0,20, cả hai quầng sáng, các ngôi sao, mười đầu tia và cực quang, với mưa sao băng ở chế độ phơi sáng dài. ở chế độ nền (ambient), ứng dụng hiện giờ và một logo nhỏ màu xám. bản dựng Compose là một { $slot-3 } dùng { $slot-4 } để vẽ { $slot-5 } của logo, một { $slot-6 } và một { $slot-7 } cập nhật mỗi phút. giao diện: { $slot-8 }, hoặc lựa chọn sáng, tối và theo hệ thống của riêng ứng dụng, đã phân giải, không bao giờ tự đổi theo đồng hồ. vị trí như trên: không gọi { $slot-9 } hay { $slot-10 } cho dayground ở bất kỳ trạng thái quyền nào; múi giờ lấy từ { $slot-11 }.
+site.daygroundspec.androidthephoneappdoesnotdraw = **{ $slot-1 }.** ứng dụng điện thoại hiện chưa vẽ dayground. ứng dụng đồng hồ { $slot-2 } thì có, trên nền đen: khi màn hình đang tương tác, ứng dụng vẽ logo ở mức 0,20, cả hai quầng sáng, các ngôi sao, mười đầu tia và cực quang, với mưa sao băng ở chế độ phơi sáng dài. ở chế độ nền (ambient), ứng dụng hiện giờ và một logo nhỏ màu xám. bản dựng Compose là một { $slot-3 } dùng { $slot-4 } để vẽ { $slot-5 } của logo, một { $slot-6 } và một { $slot-7 } cập nhật mỗi phút. giao diện: { $slot-8 }, hoặc lựa chọn sáng, tối và theo hệ thống của riêng ứng dụng, đã được xác định, không bao giờ tự đổi theo đồng hồ. vị trí như trên: không gọi { $slot-9 } hay { $slot-10 } cho dayground ở bất kỳ trạng thái quyền nào; múi giờ lấy từ { $slot-11 }.
 
-site.daygroundspec.aniossheetdoesnotpausethe = **bảng trên ios không tạm dừng bầu trời.** một bảng có thể chỉ cao nửa màn hình, và các màn hình đẩy lên dùng chung bầu trời, nên đồng hồ chung vẫn chạy cho đến khi nền tảng báo rằng bảng đã che kín hoàn toàn. đây là giới hạn đã biết, không phải cam kết không chạy việc ẩn.
+site.daygroundspec.aniossheetdoesnotpausethe = **bảng trên ios không tạm dừng bầu trời.** một bảng có thể chỉ cao nửa màn hình, và các màn hình đẩy lên dùng chung bầu trời, nên đồng hồ chung vẫn chạy cho đến khi nền tảng báo rằng bảng đã che kín hoàn toàn. đây là giới hạn đã biết, không phải bảo đảm rằng khi bị che sẽ không có gì chạy ngầm.
 
 site.daygroundspec.anyplatformloadmarksvgviewbox2 = **mọi nền tảng.** tải { $slot-1 } (viewBox { $slot-2 }, bán kính đầu tia 13,5 quanh tâm { $slot-3 }). thu phóng theo { $slot-4 }, dời tâm tới P(t), cắt theo bề mặt, độ mờ α. nền lấy từ § 6, quầng sáng từ § 7, mốc thời gian từ §§ 4 và 5. mọi thứ trong §§ 3 đến 7 là hàm thuần của { $slot-5 }, chính là { $slot-6 } trong { $slot-7 }: viết hàm đó một lần và kiểm thử với { $slot-8 }. **đọc giao diện từ hệ thống; không bao giờ tự đặt.** bầu trời đêm cũng là loại hàm đó, { $slot-9 } trên khung hình ấy, cộng thêm phần lẻ giây chỉ cho các vệt sao băng (§ 10).
 
@@ -1414,15 +1414,15 @@ site.daygroundspec.appearancedaynightduskthewindowthe = | giao diện | ban ngà
 
 site.daygroundspec.appearancetheownerssystemappearancenever = | **giao diện** | **giao diện hệ thống của người chủ**, không bao giờ theo đồng hồ, và không có cài đặt riêng | cài đặt của người chủ chính là cài đặt |
 
-site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = hoàng hôn rơi sau nửa đêm địa phương (reykjavik, 21 tháng 6) vẫn tính là ban ngày cho tới lúc đó và là chiều tối sau đó, không bao giờ nhảy quầng sáng về góc hừng đông. đêm ngắn hơn năm giờ sẽ dịu dần ra vào mà không bị giật một phút.
+site.daygroundspec.asunsetafterlocalmidnightreykjavik21 = hoàng hôn rơi sau nửa đêm địa phương (reykjavik, 21 tháng 6) vẫn tính là ban ngày cho tới lúc đó và là chiều tối sau đó, không bao giờ nhảy quầng sáng về góc hừng đông. đêm ngắn hơn năm giờ sẽ chuyển vào và ra êm dần, không nhảy đột ngột trong một phút.
 
 site.daygroundspec.asurfacewhoseowngroundisanother = **bề mặt có nền riêng thuộc thương hiệu** (tile cream { $slot-1 }, trắng) dùng màu đó làm nền ban ngày sáng và giữ nguyên nền ban đêm và tối hoàn toàn theo bảng. **đồng hồ** không có chế độ sáng nên dùng hàng nền tối (§ 11).
 
 site.daygroundspec.at0800thetopleftquarter = lúc 08:00 góc phần tư trên bên trái của logo hiện ra; lúc 12:53 thân logo nằm ngang phía trên với tâm nằm ngay trong mép phải; lúc 17:30 đó là góc phần tư dưới bên phải.
 
-site.daygroundspec.atnightthelogoisntdrawn = ban đêm logo không được vẽ, nên bầu trời thay chỗ làm hình đồ họa duy nhất. một bề mặt vẫn chỉ có một ngày: bầu trời hiện ra khi logo đi khuất, và chỉ chia sẻ màn hình vào lúc hoàng hôn hay hừng đông.
+site.daygroundspec.atnightthelogoisntdrawn = ban đêm logo không được vẽ, nên bầu trời thay chỗ làm hình đồ họa duy nhất. một bề mặt vẫn chỉ có một ngày: bầu trời hiện ra khi logo đi khuất, và hai thứ chỉ cùng hiện trên màn hình lúc hoàng hôn hay hừng đông.
 
-site.daygroundspec.atranslucentpanelovertheskyis = **bảng bán trong suốt phía trên bầu trời phải giữ ít nhất 95% màu sáng của bảng.** ở mức 90% màu kem, chữ cam { $slot-1 } trên bảng phía trên nền tối hoàn toàn sáng đạt 4,42:1; ở mức 95%, đạt 4,67:1.
+site.daygroundspec.atranslucentpanelovertheskyis = **bảng bán trong suốt phía trên bầu trời phải giữ ít nhất 95% màu sáng của bảng.** ở mức 90% màu kem, chữ cam { $slot-1 } trên bảng phía trên nền tối hoàn toàn của giao diện sáng đo được 4,42:1; ở mức 95%, đo được 4,67:1.
 
 site.daygroundspec.att0andt1no = tại { $slot-1 } và { $slot-2 } không có phần nào của logo hiện ra (đầu tia chạm đúng góc).
 
@@ -1430,7 +1430,7 @@ site.daygroundspec.attthecentrematchestheworked = tại { $slot-1 } tâm khớp 
 
 site.daygroundspec.awebviewinsideanappwindows = **web view bên trong ứng dụng** (gồm cả { $slot-1 }) theo ghi chú web và hàng trình duyệt ở § 10a.
 
-site.daygroundspec.awebviewonwindowshasno = **web view trên { $slot-1 }** không có tín hiệu nguồn điện hay che khuất gốc của hệ điều hành: chỉ dừng dựa trên những gì trang thấy được (trạng thái hiển thị tài liệu, bầu trời nằm trong vùng nhìn) và luôn hiện bản phơi sáng dài.
+site.daygroundspec.awebviewonwindowshasno = **web view trên { $slot-1 }** không có tín hiệu nguồn điện hay che khuất gốc của hệ điều hành: chỉ dừng dựa trên những gì trang thấy được (trạng thái hiển thị của trang, bầu trời nằm trong vùng nhìn) và luôn hiện bản phơi sáng dài.
 
 site.daygroundspec.bowdirectiontowardthetopofthe = | **hướng cong** | về phía **đỉnh** khung hình | để logo lên cao nhất vào giữa trưa |
 
@@ -1446,7 +1446,7 @@ site.daygroundspec.colorbeamgoldffcc33everystarboth = | **màu sắc** | vàng t
 
 site.daygroundspec.colorondarkmixgoldorange0 = **màu trên nền tối:** { $slot-1 } trong không gian OKLab: vàng khi mặt trời lặn, ấm dần sang cam khi xuống thấp và dịu lại về vàng trước hừng đông.
 
-site.daygroundspec.coloronlightmixfff3cfgold0 = **màu trên nền sáng:** { $slot-1 }, màu kem vàng bình minh, để góc màn hình trông **sáng hơn** phần giấy tối đi, giống bầu trời còn sáng nơi mặt trời vừa khuất. chỉ dùng màu vàng sẽ làm ngả màu kem.
+site.daygroundspec.coloronlightmixfff3cfgold0 = **màu trên nền sáng:** { $slot-1 }, màu kem vàng bình minh, để góc màn hình trông **sáng hơn** phần giấy tối đi, giống bầu trời còn sáng nơi mặt trời vừa khuất. nếu chỉ dùng màu vàng, nền kem sẽ chỉ bị ngả màu.
 
 site.daygroundspec.coloroutsidesolstonesbrandcolorsthe = | **màu ngoài bảng màu thương hiệu { $slot-1 }** | xanh lá { $slot-2 } → tím { $slot-3 } của cực quang, và không gì khác | |
 
@@ -1462,7 +1462,7 @@ site.daygroundspec.dark392e26creammixed080toward = | **tối** | **{ $slot-1 }**
 
 site.daygroundspec.dawnandduskdawnsunrise30min = | **hừng đông và chạng vạng** | hừng đông = mặt trời mọc − 30 phút · chạng vạng = mặt trời lặn + 30 phút | |
 
-site.daygroundspec.dawnduskw1envtfull = **hừng đông → chạng vạng:** { $slot-1 }, đầy đủ ở hai đầu chặng đường và 0 suốt đoạn cao nguyên.
+site.daygroundspec.dawnduskw1envtfull = **hừng đông → chạng vạng:** { $slot-1 }, đầy đủ ở hai đầu chặng đường và 0 suốt đoạn bằng phẳng.
 
 site.daygroundspec.dawnrisetwdusksettwt = { $slot-1 }, { $slot-2 }, { $slot-3 }.
 
@@ -1488,9 +1488,9 @@ site.daygroundspec.everylabelonthelightnightclears = mọi nhãn trên nền đ�
 
 site.daygroundspec.everynumberandeveryformulainthe = mọi con số và mọi công thức, theo đúng thứ tự bạn cần để xây dựng. các con số trong ví dụ được tính bằng { $slot-1 }, và chính các con số đó nằm trong { $slot-2 }.
 
-site.daygroundspec.everythingsolarstaysonthewholeminute = **mọi thứ thuộc mặt trời đều chạy theo tròn phút:** logo, nền, quầng sáng, sao, đầu tia, cực quang và bản phơi sáng dài. riêng vệt sao băng chuyển động đọc mốc thời gian lẻ giây riêng, nên sao băng không bị trễ hay phát lại khi quay lại, và trận mưa có sao băng đầu tiên rơi trước nhịp phút tiếp theo vẫn được vẽ.
+site.daygroundspec.everythingsolarstaysonthewholeminute = **mọi thứ thuộc mặt trời đều chạy theo tròn phút:** logo, nền, quầng sáng, sao, đầu tia, cực quang và bản phơi sáng dài. riêng vệt sao băng chuyển động đọc mốc thời gian lẻ giây riêng, nên sao băng không bị trễ hay phát lại khi quay lại, và trận mưa có sao băng đầu tiên rơi xong trước nhịp phút tiếp theo vẫn được vẽ.
 
-site.daygroundspec.flooropacity0 = | **độ mờ đáy** | **0** | |
+site.daygroundspec.flooropacity0 = | **độ mờ tối thiểu** | **0** | |
 
 site.daygroundspec.fromdusktodawntheskycomes = từ chạng vạng đến hừng đông, bầu trời hiện ra: những ngôi sao vàng xoay theo đường mặt trời, mười ngôi ở đúng vị trí đầu tia logo lúc giữa trưa, một trận mưa sao băng ngắn vào nửa đêm mặt trời và cực quang trong những giờ tối nhất. ban đêm logo không được vẽ, nên khi đó bầu trời là hình đồ họa duy nhất.
 
@@ -1506,7 +1506,7 @@ site.daygroundspec.halocolorgoldffcc33 = | **màu quầng sáng** | vàng { $slo
 
 site.daygroundspec.haloradiusrrthesuns = | **bán kính quầng sáng** | **φ × R** (R = bán kính đầu tia mặt trời) | một bậc lên trên thang φ |
 
-site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **dừng việc ẩn.** tài liệu trình duyệt bị ẩn, hoặc bầu trời cuộn ra khỏi vùng nhìn, sẽ không chạy bộ hẹn giờ, khung hình chuyển động hay thao tác canvas nào, kể cả bộ đếm phút của máy chủ. khi quay lại sẽ lấy mốc giờ hiện tại. trình vẽ gốc của hệ điều hành tuân theo độ hiển thị của cảnh và chính trình vẽ đó (trên máy Mac là cửa sổ bị che khuất và thu nhỏ, không phải tiêu điểm bàn phím; trên điện thoại và { $slot-1 } là trạng thái nền; trên đồng hồ, trạng thái luôn bật không tương tác vẫn tính là đang hiển thị, còn nền thì không) cùng tín hiệu giảm chuyển động và nguồn điện thấp của hệ thống.
+site.daygroundspec.hiddenworkstopsahiddenbrowserdocument = **bị ẩn thì dừng.** trang web đang ẩn, hoặc bầu trời cuộn ra khỏi vùng nhìn, sẽ không chạy bộ hẹn giờ, khung hình chuyển động hay thao tác canvas nào, kể cả bộ đếm phút của trang nhúng. khi quay lại sẽ lấy mốc giờ hiện tại. trình vẽ gốc của hệ điều hành tuân theo độ hiển thị của cảnh và chính trình vẽ đó (trên máy mac là cửa sổ bị che khuất và thu nhỏ, không phải tiêu điểm bàn phím; trên điện thoại và { $slot-1 } là trạng thái nền; trên đồng hồ, trạng thái luôn bật không tương tác vẫn tính là đang hiển thị, còn nền thì không) cùng tín hiệu giảm chuyển động và nguồn điện thấp của hệ thống.
 
 site.daygroundspec.insidethetruedarkwindownoglow = trong khung tối hoàn toàn, không có quầng sáng nào được vẽ và nền là nền tối hoàn toàn.
 
@@ -1516,7 +1516,7 @@ site.daygroundspec.inthelongexposureatrailappears = ở chế độ phơi sáng 
 
 site.daygroundspec.iosipadosandwatchosswiftuiatimelineview = **ios, ipados và watchos (SwiftUI).** dùng { $slot-1 } điều khiển một { $slot-2 } hoặc { $slot-3 } dựng từ hình học logo (đóng gói sẵn dữ liệu đường dẫn, không dùng { $slot-4 } dạng điểm ảnh). vùng cắt chính là khung chứa. trộn nền trong OKLab bằng công thức trong mã, không dùng { $slot-5 } vì hàm đó trộn trong sRGB. đọc { $slot-6 }, không đặt { $slot-7 } cho dayground. vị trí: bậc 1 hoặc không có, không gọi hay đọc { $slot-8 } cho dayground ở bất kỳ trạng thái cấp quyền nào; múi giờ lấy từ { $slot-9 } (§ 5, bậc 2). phương trình mặt trời mọc dài khoảng 40 dòng Swift.
 
-site.daygroundspec.itdoesthisinwhicheverappearancethe = dayground làm điều này trong bất kỳ giao diện nào người chủ chọn. ban đêm ở chế độ sáng là trang giấy ánh đèn còn chút sáng nơi góc. ban ngày ở chế độ tối là nền tối ấm dịu đi với logo vắt ngang. chỉ vài giờ quanh giữa đêm là thật sự tối hẳn.
+site.daygroundspec.itdoesthisinwhicheverappearancethe = dayground làm điều này trong bất kỳ giao diện nào người chủ chọn. ban đêm ở chế độ sáng là trang giấy dưới ánh đèn còn chút sáng nơi góc. ban ngày ở chế độ tối là nền tối ấm sáng hơn một chút với logo vắt ngang. chỉ vài giờ quanh giữa đêm là thật sự tối hẳn.
 
 site.daygroundspec.itgoesoutinsidethetruedark = **quầng sáng tắt** trong khung tối hoàn toàn ({ $slot-1 }). ban đêm có một đáy tối thật sự, kéo dài vài giờ.
 
@@ -1524,7 +1524,7 @@ site.daygroundspec.legibilityisfixedinthecontainerand = độ dễ đọc đư�
 
 site.daygroundspec.letmbelocalminutessincemidnight = đặt **m** là số phút địa phương tính từ nửa đêm, **rise** và **set** là giờ mặt trời mọc và mặt trời lặn trên cùng đồng hồ, và **tw = 30**.
 
-site.daygroundspec.levelsradii1751381 = | **các mức sáng** | bán kính 1,75 · 1,38 · 1,08 · 0,85 px (mỗi bậc × φ^−½); alpha tối 0,92 · 0,64 · 0,45 · 0,31 (mỗi bậc × φ^−¾). mức *n* hiện dần khi { $slot-1 } đi qua 0,18 · 0,38 · 0,58 · 0,74 (smoothstep trên khoảng 0,2): sao sáng nhất lúc chạng vạng, tất cả hiện ra vào tối hoàn toàn. mỗi ngôi sao giảm sáng theo { $slot-2 }, nên sao mờ đi gần góc sáng. |
+site.daygroundspec.levelsradii1751381 = | **các mức sáng** | bán kính 1,75 · 1,38 · 1,08 · 0,85 px (mỗi bậc × φ^−½); alpha tối 0,92 · 0,64 · 0,45 · 0,31 (mỗi bậc × φ^−¾). mức *n* hiện dần khi { $slot-1 } đi qua 0,18 · 0,38 · 0,58 · 0,74 (smoothstep trên khoảng 0,2): những sao sáng nhất hiện ra lúc chạng vạng, tất cả hiện ra khi tối hoàn toàn. mỗi ngôi sao giảm sáng theo { $slot-2 }, nên sao mờ đi gần góc sáng. |
 
 site.daygroundspec.lightsurfacecreamfefcf8aea393creammixed = | **sáng** | surface cream { $slot-1 } | **{ $slot-2 }**: kem trộn 0,70 về phía tông { $slot-3 }, rồi 0,30 về phía { $slot-4 } (OKLab) · L 0,72 | **{ $slot-5 }**: tông { $slot-6 } trộn 0,45 về phía { $slot-7 } · L 0,61 | mực 7,0:1 ban đêm, **4,4985:1** khi tối hoàn toàn (§ 9) |
 
@@ -1592,7 +1592,7 @@ site.daygroundspec.onlightgroundspinholesthesamegold = | **trên nền sáng: l�
 
 site.daygroundspec.onsurfacecreamat055the = trên surface cream ở mức 0,55, logo thấp hơn nền 0,07 / 0,15 (tia / vòng) theo OKLab L. trên nền tối ấm ở cùng mức 0,55, logo sẽ cao hơn 0,35 / 0,27, nổi gắt gấp ba lần, và vàng mờ bị ngả xanh ô liu. **trên mọi nền dưới L 0,5 mức đỉnh là 0,20**, cho chênh lệch 0,12 / 0,09 so với { $slot-1 }: cùng sức nặng trên cả hai nền. màu sắc không đổi; chỉ độ mờ cân bằng lại.
 
-site.daygroundspec.opacity055attheplateauon = độ mờ 0,55 ở đoạn cao nguyên trên nền sáng và **0,20 trên nền tối**; 0 ngoài ban ngày.
+site.daygroundspec.opacity055attheplateauon = độ mờ 0,55 ở đoạn bằng phẳng trên nền sáng và **0,20 trên nền tối**; 0 ngoài ban ngày.
 
 site.daygroundspec.orderthegroundthenthetwilightglow = **thứ tự:** nền, rồi quầng chạng vạng, rồi quầng ban ngày, rồi bầu trời đêm (§ 8: bầu trời tĩnh, rồi các vệt sao chuyển động), cuối cùng là logo. hai quầng sáng chỉ chồng lên nhau gần lúc mặt trời mọc và lặn, dưới alpha 0,06. bầu trời hiện ra khi logo đi khuất: hai phần chỉ chung màn hình lúc chạng vạng/hừng đông, khi logo là một mảnh mờ ở góc và chỉ những sao sáng nhất vừa lên.
 
@@ -1602,9 +1602,9 @@ site.daygroundspec.parametervaluewhy = | tham số | giá trị | lý do |
 
 site.daygroundspec.peakopacity055onalight = | **độ mờ đỉnh** | **0,55** trên nền sáng · **0,20** trên nền tối | cùng bước chênh độ sáng trên cả hai nền (§ 9a) |
 
-site.daygroundspec.positionattimet01a = **vị trí tại thời điểm t ∈ [0, 1].** { $slot-1 }, { $slot-2 }, { $slot-3 } là góc có dấu ngắn nhất từ θA tới θB (bằng ±36°); { $slot-4 }. tâm mặt trời là P(t). tốc độ góc không đổi: logo không dịu nhanh chậm dọc đường đi, chỉ độ sáng dịu lại.
+site.daygroundspec.positionattimet01a = **vị trí tại thời điểm t ∈ [0, 1].** { $slot-1 }, { $slot-2 }, { $slot-3 } là góc có dấu ngắn nhất từ θA tới θB (bằng ±36°); { $slot-4 }. tâm mặt trời là P(t). tốc độ góc không đổi: logo không tăng hay giảm tốc dọc đường đi, chỉ độ sáng tăng giảm mềm mại.
 
-site.daygroundspec.reducemotionhassomethingtoreducethe = **giảm chuyển động có thứ để giảm:** vệt sao băng và nhịp đổi hình mỗi phút của cực quang. **nguồn điện thấp** cũng có thể tính lại mỗi năm phút.
+site.daygroundspec.reducemotionhassomethingtoreducethe = **giảm chuyển động có thứ để giảm:** vệt sao băng và nhịp đổi hình mỗi phút của cực quang. **nguồn điện thấp** cũng cho phép tính lại 5 phút một lần.
 
 site.daygroundspec.samplepositionsonthephonelinepath = vị trí mẫu trên điện thoại: { $slot-1 }. vào giữa trưa tâm nằm cách mép phải khoảng 93 px và xuống 42%: thân logo phủ nửa trên màn hình và các tia trái chạm mép trái. không bao giờ thấy toàn bộ logo.
 
@@ -1614,7 +1614,7 @@ site.daygroundspec.solarmidnightisthemidpointofdusk = **nửa đêm mặt trời
 
 site.daygroundspec.solstonesappsonappledevicesat = | **ứng dụng { $slot-1 } trên thiết bị apple, chuyển động đầy đủ** (mac, { $slot-2 }, { $slot-3 }, đồng hồ khi giơ cổ tay) | mỗi vệt sao chuyển động tối đa **60 fps**, ngủ giữa các vệt: không chạy đồng hồ khung hình khi không có vệt nào rơi | đổi mỗi phút một lần |
 
-site.daygroundspec.sunriseandsunsetcomefromalatitude = giờ mặt trời mọc và mặt trời lặn tính từ vĩ độ, kinh độ và ngày hôm nay ngay trên thiết bị bằng phương trình mặt trời mọc chuẩn (NOAA, *almanac for computers*, góc thiên đỉnh 90,833°). { $slot-1 } trong { $slot-2 } là bản chạy mẫu trả về số phút địa phương. dayground không gửi gì đi đâu cả: không gọi máy chủ, không log, không vị trí thô.
+site.daygroundspec.sunriseandsunsetcomefromalatitude = giờ mặt trời mọc và mặt trời lặn tính từ vĩ độ, kinh độ và ngày hôm nay ngay trên thiết bị bằng phương trình mặt trời mọc chuẩn (NOAA, *almanac for computers*, góc thiên đỉnh 90,833°). { $slot-1 } trong { $slot-2 } là bản chạy mẫu trả về số phút địa phương. dayground không gửi gì đi đâu cả: không gọi máy chủ, không log, không vị trí gần đúng.
 
 site.daygroundspec.sunriseandsunsetfromthesystemtimezone = | **mặt trời mọc và mặt trời lặn** | từ điểm tham chiếu của múi giờ hệ thống (hoặc vị trí đã có sẵn) và ngày, ngay trên thiết bị (§ 5) | |
 
@@ -1638,11 +1638,11 @@ site.daygroundspec.theapplewatchthedaygroundisthe = **{ $slot-1 }.** dayground l
 
 site.daygroundspec.theapplewatchwristdownthelong = | **{ $slot-1 }, hạ cổ tay** | bản phơi sáng dài, trên nền đen | đổi mỗi phút một lần, đúng nhịp vẽ lại ở chế độ luôn bật (§ 11) |
 
-site.daygroundspec.thearcacirculararcsubtending36 = | **cung** | cung tròn chắn góc **36°**, một phần của vòng logo | các góc là 36° hoặc một nửa của 36° |
+site.daygroundspec.thearcacirculararcsubtending36 = | **cung** | cung tròn chắn góc **36°**, một phần của vòng logo | các góc là 36° hoặc các lần chia đôi của 36° |
 
 site.daygroundspec.thearcsubtends36001 = cung chắn góc 36,0° ± 0,1° (tính { $slot-1 }).
 
-site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **cực quang** | chỉ trong khung tối hoàn toàn, dịu vào và dịu ra trong 45 phút (hoặc một nửa khung ngắn hơn). các tia dọc có mép dưới đi theo đường tròn của cung (± 0,04 cạnh nếp gấp), vươn cao 0,42 × cạnh; xanh lá { $slot-1 } ở mép dưới chuyển sang tím { $slot-2 } phía trên. alpha đỉnh 0,34 trên nền tối và 0,42 × 1,3 trên nền sáng, nhân với hệ số dịu; cộng như ánh sáng trên nền tối và hòa trộn screen trên nền sáng để nâng nền lên. vẽ ở một phần tư độ phân giải với độ mờ khoảng 3,6 px. **hình đổi mỗi phút một lần** (bước pha theo nhịp phút) và không bao giờ đổi giữa hai nhịp. khi giảm chuyển động hoặc nguồn điện thấp, giữ một hình duy nhất cho cả đêm. |
+site.daygroundspec.theauroraonlyinsidetruedarkeasing = | **cực quang** | chỉ trong khung tối hoàn toàn, dịu vào và dịu ra trong 45 phút (hoặc một nửa khung ngắn hơn). các tia dọc có mép dưới đi theo đường tròn của cung (nếp gấp ± 0,04 × cạnh), vươn cao 0,42 × cạnh; xanh lá { $slot-1 } ở mép dưới chuyển sang tím { $slot-2 } phía trên. alpha đỉnh 0,34 trên nền tối và 0,42 × 1,3 trên nền sáng, nhân với hệ số dịu; cộng như ánh sáng trên nền tối và hòa trộn screen trên nền sáng để nâng nền lên. vẽ ở một phần tư độ phân giải với độ mờ khoảng 3,6 px. **hình đổi mỗi phút một lần** (bước pha theo nhịp phút) và không bao giờ đổi giữa hai nhịp. khi giảm chuyển động hoặc nguồn điện thấp, giữ một hình duy nhất cho cả đêm. |
 
 site.daygroundspec.thebows007919cthe = **độ võng.** { $slot-1 } (sagitta), về phía **đỉnh** khung hình của dây cung: chọn pháp tuyến { $slot-2 } của { $slot-3 } có thành phần y âm.
 
@@ -1662,7 +1662,7 @@ site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = dayground cố ý cắt
 
 site.daygroundspec.thedaygroundisabackgroundeverythingthat = dayground là một lớp nền. mọi thứ mang ý nghĩa đều đặt phía trên trong khung chứa riêng.
 
-site.daygroundspec.thedaygroundisforappsthatshow = dayground dành cho các ứng dụng hiển thị dữ liệu từ nhật ký { $slot-1 }. đó là mục đích chúng tôi tạo ra và mong muốn khi dùng. đây là hướng dẫn chứ không phải quy tắc bắt buộc, và mã vẫn mở. việc dùng dayground không có nghĩa là { $slot-2 } đã làm ra hoặc ủng hộ ứng dụng của bạn.
+site.daygroundspec.thedaygroundisforappsthatshow = dayground dành cho các ứng dụng hiển thị dữ liệu từ nhật ký { $slot-1 }. đó là mục đích chúng tôi tạo ra và mong muốn khi dùng. đây là hướng dẫn chứ không phải quy tắc bắt buộc, và mã vẫn là mã nguồn mở. việc dùng dayground không có nghĩa là { $slot-2 } đã làm ra hoặc ủng hộ ứng dụng của bạn.
 
 site.daygroundspec.thedaygroundneverasksforalocation = dayground không bao giờ hỏi vị trí. giờ mặt trời mọc và mặt trời lặn lấy từ múi giờ của thiết bị, tính ngay trên thiết bị.
 
@@ -1670,11 +1670,11 @@ site.daygroundspec.thedayhalogoldradiusrcentred = **quầng sáng ban ngày:** m
 
 site.daygroundspec.theendsthedawnendais = **hai đầu.** đầu hừng đông **A** là góc trên bên trái đẩy ra ngoài một đoạn R theo đường chéo: { $slot-1 }. đầu chạng vạng **B** là góc dưới bên phải đẩy ra tương tự: { $slot-2 }.
 
-site.daygroundspec.thefieldthedaysroadone = | **nền sao: đường đi của ngày** | một ngôi sao trên mỗi 9.000 px² của vùng cực quanh tâm cung { $slot-1 } mà đêm quét qua, theo bốn mức (tỷ lệ 7 · 16 · 30 · 47%), cộng thêm số sao mờ gấp 2,6 × (mức 2 hoặc 3) thành một dải dọc đường tròn của cung (bán kính { $slot-2 }, Gaussian σ = cạnh ÷ φ⁴). tạo hạt giống theo kích thước bề mặt để một bố cục luôn có cùng bầu trời mỗi đêm ({ $slot-3 } sao trên điện thoại). khi chuyển sang nền tảng khác hãy giữ nguyên mọi lần rút ngẫu nhiên dù có dùng hay không: các lần rút không dùng vẫn quyết định ngôi sao nào tồn tại. |
+site.daygroundspec.thefieldthedaysroadone = | **nền sao: đường đi của ngày** | một ngôi sao trên mỗi 9.000 px² của vùng quét theo tọa độ cực quanh tâm cung { $slot-1 } mà đêm quét qua, theo bốn mức (tỷ lệ 7 · 16 · 30 · 47%), cộng thêm số sao mờ gấp 2,6 × (mức 2 hoặc 3) thành một dải dọc đường tròn của cung (bán kính { $slot-2 }, Gaussian σ = cạnh ÷ φ⁴). tạo hạt giống theo kích thước bề mặt để một bố cục luôn có cùng bầu trời mỗi đêm ({ $slot-3 } sao trên điện thoại). khi chuyển sang nền tảng khác hãy giữ nguyên mọi lần rút ngẫu nhiên dù có dùng hay không: các lần rút không dùng vẫn quyết định ngôi sao nào tồn tại. |
 
 site.daygroundspec.theglowisagroundeffectit = quầng sáng là hiệu ứng của nền. không bao giờ áp lên chính logo, logo vẫn giữ nguyên như gốc.
 
-site.daygroundspec.thegroundsmatch6stableat = nền khớp với bảng § 6 tại 13:00, 19:41 và 01:00 (con số trong ví dụ ở § 4a, ± 1 mỗi kênh). chế độ sáng đọc { $slot-1 } lúc 19:41 và { $slot-2 } lúc 01:00.
+site.daygroundspec.thegroundsmatch6stableat = nền khớp với bảng § 6 tại 13:00, 19:41 và 01:00 (con số trong ví dụ ở § 4a, ± 1 mỗi kênh). chế độ sáng cho giá trị { $slot-1 } lúc 19:41 và { $slot-2 } lúc 01:00.
 
 site.daygroundspec.thehiddensunsparametertet = **tham số { $slot-1 } của mặt trời ẩn**: { $slot-2 } vào ban ngày; { $slot-3 } sau chạng vạng; { $slot-4 } trước hừng đông (và ±0,10 trong khung tối, nơi không vẽ gì). { $slot-5 } là đường tròn ở § 3 kéo dài qua mỗi đầu, thêm 3,6°.
 
@@ -1686,17 +1686,17 @@ site.daygroundspec.thelogoasdrawngoldffcc33beams = | **logo** | như bản vẽ 
 
 site.daygroundspec.thelogoisdrawnwhile002 = logo được vẽ khi { $slot-1 } (một biên nhỏ để mảnh cuối đi khuất gọn), ngoài khoảng đó thì không.
 
-site.daygroundspec.thelogomovesabout2pxa = logo dịch khoảng 2 px mỗi phút trên điện thoại (dây cung điện thoại dài khoảng 1550 px trong khoảng 13 giờ). tính lại vị trí **mỗi phút một lần** và khi thức máy, quay lại, hoặc khi đổi đồng hồ hay múi giờ: không có hoạt ảnh liên tục, không bộ hẹn giờ dưới một phút. dùng chuyển tiếp dịu 300 ms khi một lần tính lại nhảy quá vài pixel (sau khi ngủ máy).
+site.daygroundspec.thelogomovesabout2pxa = logo dịch khoảng 2 px mỗi phút trên điện thoại (dây cung điện thoại dài khoảng 1550 px trong khoảng 13 giờ). tính lại vị trí **mỗi phút một lần** và khi máy thức dậy, quay lại, hoặc khi đổi đồng hồ hay múi giờ: không có hoạt ảnh liên tục, không bộ hẹn giờ dưới một phút. dùng chuyển tiếp dịu 300 ms khi một lần tính lại nhảy quá vài pixel (sau khi ngủ máy).
 
 site.daygroundspec.thelongexposurewherestreaksdont = | **bản phơi sáng dài** | nơi vệt sao không di chuyển (§ 10), mỗi vệt là một đường mảnh đứng yên 0,9 px ở 0,42 × alpha. được vẽ theo phút nên một vệt xuất hiện đầu phút sao băng rơi, sớm tới 59 giây trước lúc sao băng thật sự rơi, và mọi vệt xóa sạch khi hết 10 phút. |
 
-site.daygroundspec.thenightiscachednotredrawneach = **ban đêm được lưu đệm, không vẽ lại liên tục.** mỗi bề mặt đã gắn dựng danh mục sao một lần cho mỗi kích thước và giữ một ảnh điểm tĩnh (cực quang, sao, đầu tia, bản phơi sáng dài), ghép lại theo nhịp phút. cực quang vẽ ở một phần tư độ phân giải rồi lưu đệm. không có bản đồ đêm cỡ đầy đủ, không vẽ lại liên tục và ban ngày bỏ qua hoàn toàn phần đêm. các ngăn chung một màn hình sẽ chia sẻ chung một ảnh điểm và một đồng hồ mưa sao băng, rồi cắt phần của mình từ cùng một cảnh.
+site.daygroundspec.thenightiscachednotredrawneach = **ban đêm được lưu đệm, không vẽ lại liên tục.** mỗi bề mặt đã gắn dựng danh mục sao một lần cho mỗi kích thước và giữ một ảnh raster tĩnh (cực quang, sao, đầu tia, bản phơi sáng dài), ghép lại theo nhịp phút. cực quang vẽ ở một phần tư độ phân giải rồi lưu đệm. không có bộ ảnh dựng sẵn cho cả đêm, không vẽ lại liên tục và ban ngày bỏ qua hoàn toàn phần đêm. các ngăn chung một màn hình sẽ chia sẻ chung một ảnh raster và một đồng hồ mưa sao băng, rồi cắt phần của mình từ cùng một cảnh.
 
 site.daygroundspec.thenightskyatsolarmidnighton = **bầu trời đêm:** vào nửa đêm mặt trời ở các khung ví dụ, bầu trời khớp với { $slot-1 } trong { $slot-2 } (khớp từng pixel trong { $slot-3 } với cùng đầu vào khung; các bản gốc hệ điều hành sai khác theo bộ vẽ điểm ảnh riêng). ban ngày không tính toán hay vẽ bất cứ thứ gì của ban đêm.
 
 site.daygroundspec.thenightskythedaysroad = | **bầu trời đêm** | đường sao của ngày xoay theo trời, mười đầu tia, mưa sao băng lúc nửa đêm mặt trời, cực quang trên đường mặt trời khi tối hoàn toàn (§ 8) | |
 
-site.daygroundspec.theownersappearancepickstherow = giao diện của người chủ chọn hàng; thời gian chọn một trong ba nền của hàng đó. dayground không bao giờ tự đặt giao diện: không ép bảng màu, không tự đổi chủ đề, không lật theo đồng hồ.
+site.daygroundspec.theownersappearancepickstherow = giao diện của người chủ chọn hàng; thời gian chọn một trong ba nền của hàng đó. dayground không bao giờ tự đặt giao diện: không ép chế độ màu, không tự đổi chủ đề, không lật theo đồng hồ.
 
 site.daygroundspec.theplaygroundonthispageplaysa = khung chạy thử trên trang này tua trọn một ngày trong 20 giây và chiếu mưa sao băng khi nhấp chuột. những điều đó chỉ để xem thử: bề mặt thật đổi theo phút.
 
@@ -1704,7 +1704,7 @@ site.daygroundspec.thepositionupdatesatmostoncea = vị trí cập nhật tối 
 
 site.daygroundspec.thereferenceisnightskyandnightskymathin = bản tham chiếu là { $slot-1 } và { $slot-2 } trong { $slot-3 }. nếu phần này và mã nguồn khác nhau, mã nguồn là đúng.
 
-site.daygroundspec.thereisnohandsetsunriseor = không có chỉnh tay giờ mặt trời mọc hay lặn, và không có cài đặt nào cho dayground. ở vùng ngày trắng hay đêm cực (không có mặt trời mọc) thì giữ cặp hợp lệ cuối cùng. tính lại mỗi ngày một lần và khi múi giờ hệ thống hoặc vị trí có sẵn thay đổi.
+site.daygroundspec.thereisnohandsetsunriseor = không có chỉnh tay giờ mặt trời mọc hay lặn, và không có cài đặt nào cho dayground. vào kỳ ngày địa cực hay đêm địa cực (không có mặt trời mọc) thì giữ cặp hợp lệ cuối cùng. tính lại mỗi ngày một lần và khi múi giờ hệ thống hoặc vị trí có sẵn thay đổi.
 
 site.daygroundspec.thesameunderreducemotionorlow = | **trường hợp trên, khi giảm chuyển động hoặc nguồn điện thấp** | bản phơi sáng dài | một hình cố định cho cả đêm |
 
@@ -1718,9 +1718,9 @@ site.daygroundspec.thesolstonelogoisasunbehind = logo { $slot-1 } là một mặ
 
 site.daygroundspec.thesunssizetheshorterside = | **kích thước mặt trời** | **φ × cạnh ngắn hơn**, đầu tia tới đầu tia (Ø) | φ = 1,6180339887 |
 
-site.daygroundspec.thesystemtimezonesreferencepointtzdb = **điểm tham chiếu của múi giờ hệ thống.** tệp { $slot-1 } của tzdb cho tọa độ của từng mã múi giờ chính ({ $slot-2 } → 39,74° B, 104,98° T; 418 mã trong tzdata 2026c). { $slot-3 } gói kèm bảng đó và chạy cùng phương trình mặt trời mọc từ điểm của múi giờ. dùng { $slot-4 }, không dùng { $slot-5 }: tệp thứ hai bỏ mọi múi giờ trùng với múi khác từ năm 1970 (kể cả { $slot-6 }), trong khi thiết bị vẫn báo các mã đó. trong một múi giờ, cách này cho giờ mặt trời mọc sai lệch khoảng một giờ so với thực tế, và khoảng chạng vạng 30 phút sẽ bù phần lệch đó. không xin quyền, không hỏi han, không gọi mạng.
+site.daygroundspec.thesystemtimezonesreferencepointtzdb = **điểm tham chiếu của múi giờ hệ thống.** tệp { $slot-1 } của tzdb cho tọa độ của từng mã múi giờ chính ({ $slot-2 } → 39,74° B, 104,98° T; 418 mã trong tzdata 2026c). { $slot-3 } gói kèm bảng đó và chạy cùng phương trình mặt trời mọc từ điểm của múi giờ. dùng { $slot-4 }, không dùng { $slot-5 }: tệp thứ hai bỏ mọi múi giờ trùng với múi khác từ năm 1970 (kể cả { $slot-6 }), trong khi thiết bị vẫn báo các mã đó. trong một múi giờ, cách này cho giờ mặt trời mọc sai lệch không quá khoảng một giờ so với thực tế, và khoảng chạng vạng 30 phút sẽ bù phần lệch đó. không xin quyền, không hiện câu hỏi, không gọi mạng.
 
-site.daygroundspec.thetentipstenstarsatthe = | **mười đầu tia** | mười ngôi sao ở các góc đầu tia logo (cách nhau 36° tính từ hướng thẳng đứng lên) trên bán kính { $slot-1 }, logo giữa trưa thu nhỏ một bậc φ, tâm tại vị trí mặt trời giữa trưa { $slot-2 }, xoay theo bầu trời. các mức theo đầu tia 0 1 0 0 1 0 0 1 0 1; bán kính { $slot-3 }, alpha { $slot-4 }, quầng mềm ở 4,2 × r và 0,14 × alpha. mờ hiện vào khi { $slot-5 } đi từ 0,3 → 0,65. không có đường nối. |
+site.daygroundspec.thetentipstenstarsatthe = | **mười đầu tia** | mười ngôi sao ở các góc đầu tia logo (cách nhau 36° tính từ hướng thẳng đứng lên) trên bán kính { $slot-1 }, logo giữa trưa thu nhỏ một bậc φ, tâm tại vị trí mặt trời giữa trưa { $slot-2 }, xoay theo bầu trời. các mức theo đầu tia 0 1 0 0 1 0 0 1 0 1; bán kính { $slot-3 }, alpha { $slot-4 }, quầng mềm ở 4,2 × r và 0,14 × alpha. hiện dần khi { $slot-5 } đi từ 0,3 → 0,65. không có đường nối. |
 
 site.daygroundspec.thetwilightglowradiusralpha0 = | **quầng chạng vạng** | bán kính **φ² × R**; alpha **0,62 × w** trên nền tối, **0,95 × w** trên nền sáng; tâm tại vị trí mặt trời kéo dài trên đường tròn của mình tới **t ∈ [−0,10, 1,10]**; vàng → cam trên nền tối, { $slot-1 } → vàng trên nền sáng (§ 7) | |
 
@@ -1744,9 +1744,9 @@ site.daygroundspec.warmthtowardthehorizonnonethelogo = | **ấm dần về đư�
 
 site.daygroundspec.webalayercoveringtheviewportfixed = **web.** một lớp phủ toàn khung nhìn, cố định để khi cuộn không di chuyển, có logo trong khung đặt tại P(t) − R và cỡ Ø; { $slot-1 } của lớp là vùng cắt. nền lấp đầy khung nhìn sau các quầng sáng, và mỗi quầng sáng là một khung định vị tuyệt đối với { $slot-2 } theo các mốc ở § 7. không dùng { $slot-3 }: dùng chu kỳ 60 giây và trình nghe { $slot-4 }. giao diện là { $slot-5 }, đọc trực tiếp, và màu tối của trang theo cùng truy vấn đó, không bao giờ theo đồng hồ. ban đêm thêm hai lớp { $slot-6 } giữa quầng sáng và logo: bầu trời tĩnh vẽ lại theo phút, và một lớp cho vệt sao chuyển động vốn để trống trên trình duyệt (§ 10a). khi bầu trời bị ẩn hoặc ra khỏi vùng nhìn ({ $slot-7 }, một { $slot-8 }), cả hai đều dừng cùng bộ đếm phút. một trang là một bề mặt: một logo mỗi khung nhìn.
 
-site.daygroundspec.whatitcostsandwhatisnt = **chi phí, và những gì chưa đo.** ban đêm thêm một lượng vẽ nhỏ có giới hạn, không phải bằng không. đã đo: 60 phút hiển thị trong { $slot-1 } không giao diện khi tắt GPU tăng từ khoảng 0,02 giây lên 0,24 đến 0,27 giây trên luồng chính, và 180 giây ẩn chạy không bộ đếm, khung hình chuyển động hay lần xóa canvas nào. một nền máy Mac đầy đủ mới tinh lúc nửa đêm mặt trời tốn khoảng 20 ms CPU trung vị ở tỷ lệ 1 và 36 ms ở retina, chạy ẩn trên máy phát triển. **mức dùng pin, đánh thức hệ điều hành, hoạt động GPU, tác động năng lượng ứng dụng và điện năng khi luôn bật trên đồng hồ chưa được đo.** nên ban đêm không có con số năng lượng nào, và ở đây không nói là không tốn năng lượng.
+site.daygroundspec.whatitcostsandwhatisnt = **chi phí, và những gì chưa đo.** ban đêm thêm một lượng vẽ nhỏ có giới hạn, không phải bằng không. đã đo: 60 phút hiển thị trong { $slot-1 } không giao diện khi tắt GPU tăng từ khoảng 0,02 giây lên 0,24 đến 0,27 giây trên luồng chính, và trong 180 giây bị ẩn không chạy bộ đếm, khung hình chuyển động hay lần xóa canvas nào. một lần dựng mới toàn bộ nền trên mac lúc nửa đêm mặt trời tốn khoảng 20 ms CPU trung vị ở tỷ lệ 1 và 36 ms ở retina, vẽ ngoài màn hình trên máy phát triển. **mức dùng pin, đánh thức hệ điều hành, hoạt động GPU, tác động năng lượng ứng dụng và điện năng khi luôn bật trên đồng hồ chưa được đo.** nên ban đêm không có con số năng lượng nào, và ở đây không nói là không tốn năng lượng.
 
-site.daygroundspec.whenstarvisibilityissnight1 = **khi nào.** độ hiển thị của sao là { $slot-1 } (§ 4, § 4a), nên bầu trời hiện ra khi ánh sáng nơi góc tắt dần. tiến độ ban đêm { $slot-2 } đi từ 0 lúc chạng vạng tới 1 lúc hừng đông kế tiếp (½ là nửa đêm mặt trời): { $slot-3 }, cuộn qua nửa đêm. ban ngày không tính toán hay vẽ bất cứ thứ gì của ban đêm.
+site.daygroundspec.whenstarvisibilityissnight1 = **khi nào.** độ hiển thị của sao là { $slot-1 } (§ 4, § 4a), nên bầu trời hiện ra khi ánh sáng nơi góc tắt dần. tiến độ ban đêm { $slot-2 } đi từ 0 lúc chạng vạng tới 1 lúc hừng đông kế tiếp (½ là nửa đêm mặt trời): { $slot-3 }, tính vòng qua nửa đêm. ban ngày không tính toán hay vẽ bất cứ thứ gì của ban đêm.
 
 site.daygroundspec.whereaplatformputsalabelstraight = **khi nền tảng vẫn đặt nhãn thẳng lên bầu trời** (tiêu đề mục danh sách, ô trống, nhãn bị cỡ chữ lớn đẩy ra khỏi thẻ), nhãn dùng màu chữ chính đầy đủ của nền tảng, không bao giờ dùng màu phụ hay mờ, và được đo trên nền đậm nhất của cả hai giao diện, kể cả khi bật tăng độ tương phản. màu đen ở chế độ sáng đạt 5,43:1 trên { $slot-1 }.
 
@@ -1762,9 +1762,9 @@ site.daygroundspec.workednumbers = **con số trong ví dụ:**
 
 site.daygroundspec.workinthesurfacesownpixels = tính theo pixel của chính bề mặt (hoặc point, hoặc milimét), gốc tọa độ góc trên trái, trục y hướng xuống. đặt **W × H** là bề mặt và **side = min(W, H)**.
 
-site.daygroundtables.clockgroundlightdarklogoopacitylight = | đồng hồ | nền, sáng · tối | độ mờ logo, sáng · tối | w · pha | quầng chạng vạng nền sáng: tâm · alpha · màu | nền tối | alpha tại góc, sáng · tối |
+site.daygroundtables.clockgroundlightdarklogoopacitylight = | giờ | nền, sáng · tối | độ mờ logo, sáng · tối | w · pha | quầng chạng vạng nền sáng: tâm · alpha · màu | nền tối | alpha tại góc, sáng · tối |
 
-site.daygroundtables.clocktnightenv = | đồng hồ | t | đêm | env |
+site.daygroundtables.clocktnightenv = | giờ | t | đêm | env |
 
 site.daygroundtables.dawnanddusk = mặt trời mọc { $rise }, mặt trời lặn { $set }, hừng đông { $dawn }, chạng vạng { $dusk }
 
@@ -1772,7 +1772,7 @@ site.daygroundtables.framewhsidelogora = | khung | W × H | cạnh | logo Ø | R
 
 site.daygroundtables.solarmidnight = mặt trời mọc { $rise }, mặt trời lặn { $set }, nửa đêm mặt trời { $midnight }
 
-site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } sẽ hỏi xem ứng dụng bạn mở tệp có được phép cài ứng dụng không.{ $slot-3 } mở tệp đã tải xuống bạn sẽ thấy:{ $slot-4 }{ $slot-5 }{ $slot-6 }Cần cấp quyền{ $slot-7 }Vì lý do bảo mật, điện thoại của bạn hiện không được phép cài đặt ứng dụng không rõ nguồn gốc từ nguồn này. Bạn có thể thay đổi chế độ này trong Cài đặt.{ $slot-8 }{ $slot-9 }hộp thoại nêu tên ứng dụng bạn đã dùng để mở tệp, nên hãy hiểu rõ quyền này: quyền chỉ cấp cho { $slot-10 }từng ứng dụng một{ $slot-11 }. nếu tải trên điện thoại thì đó là trình duyệt. nếu chép từ máy tính thì đó là trình quản lý tệp, và màn hình sẽ ghi đúng như vậy. nhấn { $slot-12 }Cài đặt{ $slot-13 }, rồi bật { $slot-14 }Cho phép từ nguồn này{ $slot-15 } trên màn hình { $slot-16 }Cài đặt ứng dụng không rõ nguồn gốc{ $slot-17 }, sau đó quay lại mở tệp lần nữa. cho phép một ứng dụng chỉ cho phép đúng ứng dụng đó thôi, và bạn có thể tắt lại sau.
+site.downloadandroid.androidwillaskwhethertheappyou = { $slot-1 }{ $slot-2 } sẽ hỏi xem ứng dụng bạn mở tệp có được phép cài ứng dụng không.{ $slot-3 } mở tệp đã tải xuống bạn sẽ thấy:{ $slot-4 }{ $slot-5 }{ $slot-6 }Cần cấp quyền{ $slot-7 }Để bảo mật, điện thoại của bạn hiện không được phép cài đặt các ứng dụng không xác định từ nguồn này. Bạn có thể thay đổi chế độ này trong phần Cài đặt.{ $slot-8 }{ $slot-9 }hộp thoại nêu tên ứng dụng bạn đã dùng để mở tệp, nên hãy hiểu rõ quyền này: quyền chỉ cấp cho { $slot-10 }từng ứng dụng một{ $slot-11 }. nếu tải xuống trên điện thoại thì đó là trình duyệt. nếu chép từ máy tính thì đó là trình quản lý tệp, và màn hình sẽ ghi đúng như vậy. nhấn { $slot-12 }Cài đặt{ $slot-13 }, rồi bật { $slot-14 }Cho phép từ nguồn này{ $slot-15 } trên màn hình { $slot-16 }Cài ứng dụng không rõ nguồn{ $slot-17 }, sau đó quay lại mở tệp lần nữa. cho phép một ứng dụng chỉ cho phép đúng ứng dụng đó thôi, và bạn có thể tắt lại sau.
 
 site.downloadandroid.apermissiononlythisappcanholdapp = quyền chỉ riêng ứng dụng này mới giữ được{ $slot-1 }app.{ $slot-2 }.observer.phone.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION{ $slot-3 }
 
@@ -1788,7 +1788,7 @@ site.downloadandroid.cameracamera = camera{ $slot-1 }CAMERA{ $slot-2 }
 
 site.downloadandroid.checkthefileisours = kiểm tra tệp đúng là của chúng tôi →
 
-site.downloadandroid.connectyourcomputerandwatchtothe = kết nối máy tính và đồng hồ vào cùng một mạng Wi-Fi. trên đồng hồ, bật tùy chọn nhà phát triển và gỡ lỗi không dây, rồi làm theo { $slot-1 }hướng dẫn kết nối đồng hồ của Google{ $slot-2 } để ghép nối và kết nối bằng { $slot-3 }.
+site.downloadandroid.connectyourcomputerandwatchtothe = kết nối máy tính và đồng hồ vào cùng một mạng Wi-Fi. trên đồng hồ, bật tùy chọn nhà phát triển và gỡ lỗi qua Wi-Fi, rồi làm theo { $slot-1 }hướng dẫn kết nối đồng hồ của Google{ $slot-2 } để ghép nối và kết nối bằng { $slot-3 }.
 
 site.downloadandroid.downloadthesolstoneappforwearos = tải xuống ứng dụng { $slot-1 } cho { $slot-2 }
 
@@ -1808,7 +1808,7 @@ site.downloadandroid.microphonerecordaudio = micrô{ $slot-1 }RECORD_AUDIO{ $slo
 
 site.downloadandroid.notificationspostnotifications = thông báo{ $slot-1 }POST_NOTIFICATIONS{ $slot-2 }
 
-site.downloadandroid.onamacshasuma256c = trên máy Mac, chạy { $slot-1 }. mỗi lệnh đều in { $slot-2 } rồi thoát với mã 0, hoặc báo thẳng là không khớp rồi thoát với mã khác 0. trên { $slot-3 }, lệnh { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 } trong { $slot-8 } in ra mã băm viết hoa dạng hex để bạn tự đối chiếu với giá trị bên dưới.
+site.downloadandroid.onamacshasuma256c = trên máy mac, chạy { $slot-1 }. mỗi lệnh đều in { $slot-2 } rồi thoát với mã 0, hoặc báo thẳng là không khớp rồi thoát với mã khác 0. trên { $slot-3 }, lệnh { $slot-4 }Get-FileHash { $slot-5 } -Algorithm { $slot-6 }{ $slot-7 } trong { $slot-8 } in ra mã băm viết hoa dạng hex để bạn tự đối chiếu với giá trị bên dưới.
 
 site.downloadandroid.ongoingworkforegroundservicemicrophonelocationcamerame = việc đang chạy{ $slot-1 }FOREGROUND_SERVICE · _MICROPHONE · _LOCATION · _CAMERA · _MEDIA_PROJECTION{ $slot-2 }
 
@@ -1820,7 +1820,7 @@ site.downloadandroid.thentheinstallerasksoncemoreinstall = { $slot-1 }sau đó t
 
 site.downloadandroid.thesolstoneappforwearosneeds = ứng dụng { $slot-1 } cho { $slot-2 } cần có ứng dụng { $slot-3 } trên điện thoại { $slot-4 } của bạn. lấy cả hai từ { $slot-5 } hoặc tải xuống trực tiếp cả hai từ chúng tôi. bản từ Play và bản trực tiếp không thể kết nối với nhau. điện thoại của bạn cần Dịch vụ của { $slot-5 } để kết nối với đồng hồ. nếu bạn đã có ứng dụng điện thoại, hãy kiểm tra bản cập nhật trước khi thiết lập ban đầu cho đồng hồ.
 
-site.downloadandroid.turnwirelessdebuggingandadbdebuggingback = tắt lại gỡ lỗi không dây và gỡ lỗi adb sau khi cài xong.
+site.downloadandroid.turnwirelessdebuggingandadbdebuggingback = tắt lại gỡ lỗi qua Wi-Fi và gỡ lỗi adb sau khi cài xong.
 
 site.downloadandroid.watchreleasenotes = ghi chú phát hành đồng hồ →
 
@@ -1840,7 +1840,7 @@ site.featuresdevices.androidkeystore = kho khóa { $slot-1 }
 
 site.featuresdevices.apairinglinkonepressonthe = liên kết ghép nối, một lần nhấn trên cùng máy tính, hoặc dòng lệnh.
 
-site.featuresdevices.apairinglinkoronepressfor = liên kết ghép nối, hoặc một lần nhấn cho nhật ký trên cùng máy Mac.
+site.featuresdevices.apairinglinkoronepressfor = liên kết ghép nối, hoặc một lần nhấn cho nhật ký trên cùng máy mac.
 
 site.featuresdevices.apairinglinkoronepresson = liên kết ghép nối, hoặc một lần nhấn trên cùng PC.
 
@@ -1854,9 +1854,9 @@ site.featuresdevices.ascreenbroadcastyoustartyourselfthe = bản truyền phát 
 
 site.featuresdevices.blackedoutdroppedwhenunsure = tô đen, bỏ qua khi không chắc
 
-site.featuresdevices.builtintothesolstoneappturnon = có sẵn trong ứng dụng { $slot-1 }. bật terminal.
+site.featuresdevices.builtintothesolstoneappturnon = có sẵn trong ứng dụng { $slot-1 }. bật nguồn terminal.
 
-site.featuresdevices.builtintothesolstoneappturnonxc054e6a1 = có sẵn trong ứng dụng { $slot-1 }. bật terminal, hoặc chạy { $slot-2 }.
+site.featuresdevices.builtintothesolstoneappturnonxc054e6a1 = có sẵn trong ứng dụng { $slot-1 }. bật nguồn terminal, hoặc chạy { $slot-2 }.
 
 site.featuresdevices.checkeddailyandinstalledatthenext = được kiểm tra hàng ngày và cài vào lần khởi động tiếp theo, chỉ khi có chữ ký của { $slot-1 } trên toàn bộ gói.
 
@@ -1890,7 +1890,7 @@ site.featuresdevices.everyappshowsyourjournalsmark = mọi ứng dụng đều h
 
 site.featuresdevices.everydisplay = mọi màn hình
 
-site.featuresdevices.everydisplaythroughthemacsown = mọi màn hình, qua công cụ màn hình sẵn có của máy Mac.
+site.featuresdevices.everydisplaythroughthemacsown = mọi màn hình, qua công cụ màn hình sẵn có của máy mac.
 
 site.featuresdevices.everytopicatonce = tất cả chủ đề cùng lúc
 
@@ -1906,7 +1906,7 @@ site.featuresdevices.fromcontrolcenterawidgetthelive = từ Trung tâm điều k
 
 site.featuresdevices.fromthemenubarorashortcut = từ thanh menu hoặc phím tắt, trong khoảng thời gian đặt sẵn hoặc tới khi bạn tiếp tục. giữ nguyên qua lần khởi động lại.
 
-site.featuresdevices.fromthenotificationorawidget = từ thông báo đẩy hoặc tiện ích.
+site.featuresdevices.fromthenotificationorawidget = từ thông báo hoặc tiện ích.
 
 site.featuresdevices.fromthetrayorahotkeyit = từ khay hệ thống hoặc phím tắt. giữ nguyên qua lần khởi động lại.
 
@@ -1924,7 +1924,7 @@ site.featuresdevices.inafolderonlyyouraccountcan = trong thư mục chỉ tài k
 
 site.featuresdevices.inthekeychainonthisdeviceonly = trong chuỗi khóa.
 
-site.featuresdevices.inthemacsdataprotectionkeychain = trong chuỗi khóa bảo vệ dữ liệu của máy Mac.
+site.featuresdevices.inthemacsdataprotectionkeychain = trong chuỗi khóa bảo vệ dữ liệu của máy mac.
 
 site.featuresdevices.iphone = { $slot-1 }
 
@@ -1936,7 +1936,7 @@ site.featuresdevices.keychainthisdeviceonly = chuỗi khóa
 
 site.featuresdevices.leftoutfromthefirstframe = không đưa vào từ khung hình đầu tiên
 
-site.featuresdevices.linkorsamemac = liên kết, hoặc trên cùng máy Mac
+site.featuresdevices.linkorsamemac = liên kết, hoặc trên cùng máy mac
 
 site.featuresdevices.linkorsamepc = liên kết, hoặc trên cùng PC
 
@@ -1948,7 +1948,7 @@ site.featuresdevices.linuxdoesnttellappswhichwindows.v2 = { $slot-1 } không bá
 
 site.featuresdevices.localnotices = thông báo trên máy
 
-site.featuresdevices.lockscreengate = khóa khi màn hình khóa
+site.featuresdevices.lockscreengate = chặn khi màn hình khóa
 
 site.featuresdevices.maindisplay = màn hình chính
 
@@ -1966,9 +1966,9 @@ site.featuresdevices.noseparatehandling = không xử lý riêng.
 
 site.featuresdevices.nothingistakenfromthelockscreen = không nhận gì từ màn hình khóa.
 
-site.featuresdevices.notifications = thông báo đẩy
+site.featuresdevices.notifications = thông báo
 
-site.featuresdevices.notificationwidget = thông báo đẩy, tiện ích
+site.featuresdevices.notificationwidget = thông báo, tiện ích
 
 site.featuresdevices.notonandroid = không có trên { $slot-1 }.
 
@@ -1996,7 +1996,7 @@ site.featuresdevices.protectedbywindowsforyouraccount = được { $slot-1 } b�
 
 site.featuresdevices.pulseaudioorpipewire = PulseAudio hoặc PipeWire
 
-site.featuresdevices.pushnotificationsareencryptedontheway = thông báo đẩy được mã hóa trên đường truyền và mở trên điện thoại của bạn. mặc định luôn tắt cho đến khi bạn bật.
+site.featuresdevices.pushnotificationsareencryptedontheway = thông báo đẩy được mã hóa trên đường truyền và mở trên điện thoại của bạn. mặc định tắt cho đến khi bạn bật.
 
 site.featuresdevices.scanacodepastealinkor = quét mã, dán liên kết hoặc mở trực tiếp.
 
@@ -2014,9 +2014,9 @@ site.featuresdevices.signedupdatestheappchecksforitself = các bản cập nhậ
 
 site.featuresdevices.solstoneonanapplewatch2minutes = { $slot-1 } trên { $slot-2 }: 2 phút, đang chạy và nút dừng
 
-site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } trên { $slot-2 }: chào buổi chiều, đang bật âm thanh, vị trí, màn hình, lịch, { $slot-3 }, ảnh chụp màn hình và { $slot-4 } sẵn sàng để thiết lập, cùng dấu nhận biết của nhật ký ở phía dưới
+site.featuresdevices.solstoneonaniphonegoodafternoonaudio = { $slot-1 } trên { $slot-2 }: chào buổi chiều, âm thanh đang bật, vị trí, màn hình, lịch, { $slot-3 }, ảnh chụp màn hình và { $slot-4 } sẵn sàng để thiết lập, cùng dấu nhận biết của nhật ký ở phía dưới
 
-site.featuresdevices.solstoneonwindowsgoodeveningscreenon = ứng dụng { $slot-1 } cho { $slot-2 } đã kết nối, đang bật màn hình, đang tắt âm thanh và { $slot-3 }, các thư mục sẵn sàng để thiết lập
+site.featuresdevices.solstoneonwindowsgoodeveningscreenon = ứng dụng { $slot-1 } cho { $slot-2 } đã kết nối, màn hình đang bật, âm thanh và { $slot-3 } đang tắt, các thư mục sẵn sàng để thiết lập
 
 site.featuresdevices.sound = âm thanh
 
@@ -2064,7 +2064,7 @@ site.featuresdevices.withyourconsenteachsessionandnever = có sự đồng ý c�
 
 site.featuresdevices.wrappedbytheandroidkeystore = được bọc bởi kho khóa { $slot-1 }.
 
-site.featuresdevices.yourmacsownsoundandevery = âm thanh của máy Mac và mọi micrô bạn chọn.
+site.featuresdevices.yourmacsownsoundandevery = âm thanh của máy mac và mọi micrô bạn chọn.
 
 site.featuresdevices.yourmaindisplaythroughwindowsownscreen = màn hình chính của bạn, qua công cụ màn hình sẵn có của { $slot-1 }.
 
@@ -2076,7 +2076,7 @@ site.featuresdevices.yourterminal = terminal của bạn
 
 site.featuresdevices.yourtmuxsessionscomeintoyourjournal = các phiên tmux của bạn đi vào nhật ký dưới dạng văn bản, không có ảnh chụp màn hình, qua ứng dụng { $slot-1 }.
 
-site.featuresevidence.acallwitheachlineattributedto = cuộc gọi với từng dòng gắn đúng người nói
+site.featuresevidence.acallwitheachlineattributedto = cuộc gọi với mỗi dòng gắn với một người nói
 
 site.featuresevidence.acallwithhisbrothertwovoices = cuộc gọi với anh trai: hai giọng nói, mỗi dòng mang giọng riêng.
 
@@ -2094,15 +2094,15 @@ site.featuresevidence.howanimportedtranscriptkeepsitsown = cách bản chép l�
 
 site.featuresevidence.howaquoteiscopiedexactly = cách một câu trích được sao chép chính xác
 
-site.featuresevidence.howyourjournalkeepswhatyouadd = cách nhật ký giữ riêng phần bạn thêm, bản tóm tắt và các chỉnh sửa của bạn.
+site.featuresevidence.howyourjournalkeepswhatyouadd = cách nhật ký giữ tách biệt phần bạn thêm, bản tóm tắt của nhật ký về phần đó và các chỉnh sửa của bạn.
 
 site.featuresevidence.importedtranscriptsthewordsandtimescome = { $slot-1 }bản chép lời đã nhập.{ $slot-2 } câu chữ và dấu thời gian đến từ tệp. vài bố cục phổ biến được nhận diện, còn lại được đưa vào nguyên vẹn và đánh dấu không có mốc giờ, thay vì tự bịa thời gian. nhật ký chỉ có thể thêm chủ đề và bối cảnh, không gì khác.
 
 site.featuresevidence.layer3rsandwhospokerswhosaid = { $slot-1 }{ $slot-2 }{ $slot-3 } và { $slot-4 }{ $slot-5 }{ $slot-6 }{ $slot-7 }ai nói câu gì, và vì sao câu trả lời của bạn luôn gắn với dòng đó{ $slot-8 }
 
-site.featuresevidence.meetingsandacallfromthedemo = các cuộc họp và một cuộc gọi từ năm minh họa, từng lớp một. mỗi lớp đều ghi rõ thành phần tạo ra, để nguồn gốc từng phần luôn rõ ràng.
+site.featuresevidence.meetingsandacallfromthedemo = các cuộc họp và một cuộc gọi từ năm minh họa, từng lớp một. mỗi lớp đều ghi rõ thành phần viết ra lớp đó, để nguồn gốc từng phần luôn rõ ràng.
 
-site.featuresevidence.n22octoberinyourownwordsmarked = ngày 22 tháng 10, bằng chính lời của bạn, đánh dấu bạn đã sửa. bản tóm tắt, mọi người và tuần sẽ cập nhật theo, và bạn có thể gỡ chỉnh sửa sau.
+site.featuresevidence.n22octoberinyourownwordsmarked = ngày 22 tháng 10, bằng chính lời của bạn, đánh dấu bạn đã sửa. bản tóm tắt, phần mọi người và trang tuần sẽ cập nhật theo, và bạn có thể gỡ chỉnh sửa sau.
 
 site.featuresevidence.n6december840thewordsas = ngày 6 tháng 12, 8:40. câu chữ, đúng như đã chép lời.
 
@@ -2118,11 +2118,11 @@ site.featuresevidence.quoteswhenyourjournalquotesapassage = { $slot-1 }câu trí
 
 site.featuresevidence.seeitinajournal = xem trong nhật ký
 
-site.featuresevidence.thejournalssummaryofameeting.v2 = bản tóm tắt cuộc họp của nhật ký
+site.featuresevidence.thejournalssummaryofameeting.v2 = bản tóm tắt của nhật ký về một cuộc họp
 
 site.featuresevidence.thejournalssummaryoftheafternoon = bản tóm tắt của nhật ký về cuộc họp buổi chiều. bản tóm tắt nằm cạnh lời nói và không bao giờ thay thế.
 
-site.featuresevidence.thejournalssummarythethinkingyouchose = bản tóm tắt của nhật ký{ $slot-1 }cách suy nghĩ bạn chọn{ $slot-2 }
+site.featuresevidence.thejournalssummarythethinkingyouchose = bản tóm tắt của nhật ký{ $slot-1 }phần suy nghĩ bạn chọn{ $slot-2 }
 
 site.featuresevidence.thesameeverywherethisallhappensin = ở đâu cũng vậy. mọi việc này diễn ra trong nhật ký của bạn, nên dù ứng dụng nào nhận khoảnh khắc đó vào thì vẫn hoạt động giống hệt.
 
@@ -2130,31 +2130,31 @@ site.featuresevidence.whathappenedisdistinctfromwhatwas = chuyện đã xảy ra
 
 site.featuresevidence.whathappenedisdistinctfromwhatwasx8c330011 = chuyện đã xảy ra tách bạch với điều được suy ra
 
-site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = những gì đã nói{ $slot-1 }do chép lời viết ra, hoặc lấy từ tệp bạn đã nhập{ $slot-2 }
+site.featuresevidence.whatwassaidwrittenbytranscriptionortaken = những gì đã nói{ $slot-1 }do phần chép lời viết ra, hoặc lấy từ tệp bạn đã nhập{ $slot-2 }
 
 site.featuresevidence.whereanagentsnoteslive = nơi lưu ghi chú của tác nhân
 
-site.featuresevidence.whosaidityoursavedvoicefirstthen = ai đã nói{ $slot-1 }{ $slot-2 }giọng nói đã lưu của bạn trước{ $slot-3 }, rồi đến các giọng bạn đã đặt tên khác, thu hẹp lại khi ngữ cảnh như lời mời trên lịch cho sẵn tên để đối chiếu, và để chưa đặt tên khi không khớp giọng nào{ $slot-4 }
+site.featuresevidence.whosaidityoursavedvoicefirstthen = ai đã nói{ $slot-1 }{ $slot-2 }giọng nói đã lưu của bạn trước{ $slot-3 }, rồi đến các giọng khác mà bạn đã đặt tên, thu hẹp lại khi ngữ cảnh như lời mời trên lịch cho sẵn tên để đối chiếu, và không gắn tên khi không khớp giọng nào{ $slot-4 }
 
-site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }ai đã nói.{ $slot-2 } giọng nói đã lưu của bạn trước, rồi đến các giọng bạn đã đặt tên khác: khi ngữ cảnh như lời mời trên lịch cho sẵn tên để đối chiếu, chỉ các giọng đã lưu của những người đó được thử, và kết quả khớp vẫn phải gần họ hơn bất kỳ giọng đã lưu nào khác. khi một giọng chỉ có thể khớp, nhật ký sẽ đề xuất một tên để bạn xác nhận hoặc thay đổi. khi không khớp giọng đã lưu nào, hoặc hai giọng quá sát nhau, dòng đó vẫn chưa đặt tên. việc chỉ định ai nói một dòng chỉ áp dụng cho dòng đó, và không bao giờ thành bằng chứng về giọng nói.
+site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }ai đã nói.{ $slot-2 } giọng nói đã lưu của bạn trước, rồi đến các giọng khác mà bạn đã đặt tên: khi ngữ cảnh như lời mời trên lịch cho sẵn tên để đối chiếu, chỉ các giọng đã lưu của những người đó được thử, và kết quả khớp vẫn phải gần họ hơn bất kỳ giọng đã lưu nào khác. khi một giọng chỉ có thể khớp, nhật ký sẽ đề xuất một tên để bạn xác nhận hoặc thay đổi. khi không khớp giọng đã lưu nào, hoặc hai giọng quá sát nhau, dòng đó vẫn chưa đặt tên. việc chỉ định ai nói một dòng chỉ áp dụng cho dòng đó, và không bao giờ thành bằng chứng về giọng nói.
 
 site.featuresevidence.yourcorrectionyou = chỉnh sửa của bạn{ $slot-1 }bạn{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = nhật ký của bạn giữ riêng âm thanh, nội dung đã nhận dạng, bản tóm tắt và các chỉnh sửa của bạn. mỗi lần đọc lại ngày của bạn chỉ bổ sung vào ký ức và không bao giờ viết đè lên những gì đã nói. { $slot-1 }chỉnh sửa{ $slot-2 } là của bạn, và bạn có thể rút lại.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = nhật ký của bạn giữ riêng âm thanh, nội dung đã nhận dạng, bản tóm tắt và các chỉnh sửa của bạn. mỗi bản diễn giải về ngày của bạn chỉ bổ sung vào ký ức và không bao giờ viết đè lên những gì đã nói. { $slot-1 }chỉnh sửa{ $slot-2 } là của bạn, và bạn có thể rút lại.
 
-site.home.altday = thứ ba, trước rạng đông: trang minh họa một ngày trong nhật ký của William, trên nền căn phòng ánh nến
+site.home.altday = Thứ ba, trước rạng đông: trang minh họa một ngày trong nhật ký của William, trên nền căn phòng ánh nến
 
-site.home.altpeople = những người tôi đồng hành năm 2025: chòm sao chân dung và tên gọi xếp quanh chủ của nhật ký
+site.home.altpeople = Những người tôi đồng hành năm 2025: chòm sao chân dung và tên gọi xếp quanh chủ của nhật ký
 
 site.home.altphotos = năm 2025 qua ảnh: một bức ảnh từ nhật ký của William kèm câu nói trong ngày đó và dòng thời gian cả năm
 
-site.home.altplaces = nơi tôi đã đến năm 2025: bản đồ tối về những hành trình giữa Stratford-upon-Avon và London với ghim ảnh và dòng thời gian cả năm
+site.home.altplaces = Nơi tôi đã đến năm 2025: bản đồ tối về những hành trình giữa Stratford-upon-Avon và London với ghim ảnh và dòng thời gian cả năm
 
-site.home.altportrait = năm bạn không muốn sửa đổi: chân dung William vẽ từ nhật ký, trên nền bàn viết và cửa sổ mờ sương lúc rạng đông
+site.home.altportrait = Năm bạn không muốn sửa đổi: chân dung William vẽ từ nhật ký, trên nền bàn viết và cửa sổ mờ sương lúc rạng đông
 
-site.home.altweek = rời ra nhưng không đứt: trang đôi sách mở về một tuần tháng 10 trong nhật ký của William
+site.home.altweek = Rời ra, nhưng không đứt: trang đôi sách mở về một tuần tháng 10 trong nhật ký của William
 
-site.home.checklede = bạn không cần chỉ nghe lời chúng tôi. mỗi điều dưới đây bạn đều tự kiểm tra được.
+site.home.checklede = bạn không cần phải tin lời chúng tôi. mỗi điều dưới đây bạn đều tự kiểm tra được.
 
 site.home.closehead = nhật ký của bạn có thể bắt đầu ngay hôm nay
 
@@ -2182,11 +2182,11 @@ site.home.r2check = mỗi nguồn có { $slot-1 }công tắc riêng{ $slot-2 } t
 
 site.home.r2true = bạn chọn những gì đi vào.
 
-site.home.r3check = trên máy Mac và { $slot-1 }, { $slot-2 }ứng dụng bạn bỏ qua{ $slot-3 } không bao giờ hiện trong khung hình màn hình, và các trình quản lý mật khẩu phổ biến mặc định đã được bỏ qua. bạn cũng có thể { $slot-4 }bỏ qua trang web{ $slot-5 }.
+site.home.r3check = trên máy mac và { $slot-1 }, { $slot-2 }ứng dụng bạn bỏ qua{ $slot-3 } không bao giờ hiện trong khung hình màn hình, và các trình quản lý mật khẩu phổ biến mặc định đã được bỏ qua. bạn cũng có thể { $slot-4 }bỏ qua trang web{ $slot-5 }.
 
 site.home.r3true = bạn chọn ứng dụng và trang web nào không đưa vào.
 
-site.home.r4checkshort = { $slot-1 }mô hình trên máy{ $slot-2 } tính của bạn, hoặc tự mang mô hình của bạn, hoặc nhà cung cấp bạn chọn.
+site.home.r4checkshort = { $slot-1 }mô hình trên máy{ $slot-2 }, ngay trên máy tính của bạn, hoặc tự mang mô hình của bạn, hoặc nhà cung cấp bạn chọn.
 
 site.home.r4true = suy nghĩ diễn ra ở nơi bạn chọn.
 
@@ -2202,7 +2202,7 @@ site.home.r7check = điều này nằm trong { $slot-1 }articles of incorporatio
 
 site.home.r7true = { $slot-1 } không thể bán hoặc cấp phép dữ liệu của bạn, kể cả khi đã ẩn danh hoặc đã tổng hợp.
 
-site.home.r8check = nhật ký nằm trên máy tính của bạn, và mã nguồn đọc dữ liệu đó đều { $slot-1 }là mã nguồn mở và công khai{ $slot-2 }.
+site.home.r8check = nhật ký nằm trên máy tính của bạn, và toàn bộ mã đọc dữ liệu đó đều { $slot-1 }là mã nguồn mở và công khai{ $slot-2 }.
 
 site.home.r8true = dù { $slot-1 } không còn nữa, nhật ký của bạn vẫn mở được.
 
@@ -2220,9 +2220,9 @@ site.home.step1mac = kéo hai ứng dụng vào thư mục Ứng dụng
 
 site.home.step1win = chạy trình cài đặt, không cần quyền quản trị
 
-site.home.step2alt = ứng dụng { $slot-1 } cho { $slot-2 }, đã kết nối, hiện ô cho âm thanh, màn hình, trình duyệt, Obsidian, ảnh chụp màn hình và thư mục, với công tắc đang bật ở âm thanh, màn hình, Obsidian và ảnh chụp màn hình
+site.home.step2alt = ứng dụng { $slot-1 } cho { $slot-2 }, đã kết nối, hiện ô cho âm thanh, màn hình, trình duyệt, Obsidian, ảnh chụp màn hình và thư mục, có công tắc ở âm thanh, màn hình, Obsidian và ảnh chụp màn hình
 
-site.home.step2body = bật màn hình, âm thanh hay bất kỳ nguồn nào, từng nguồn một. tạm dừng bất cứ lúc nào bạn muốn.
+site.home.step2body = bật nguồn màn hình, âm thanh hay bất cứ thứ gì khác, từng thứ một. tạm dừng bất cứ lúc nào bạn muốn.
 
 site.home.step2head = chọn những gì đi vào
 
@@ -2230,7 +2230,7 @@ site.home.step3alt = một hoạt động trong nhật ký minh họa: Khởi h�
 
 site.home.step3body = thiết bị của bạn giữ mọi thứ. đọc lại bất kỳ ngày nào: bạn đã làm gì, ở cùng ai và đã nói những gì.
 
-site.home.step3head = cứ sống ngày của bạn
+site.home.step3head = cứ sinh hoạt như thường
 
 site.home.tabday = một ngày
 
@@ -2246,7 +2246,7 @@ site.home.tabweek = một tuần
 
 site.home.watchitplay = xem chạy thử
 
-site.home.williamalt = nhật ký minh họa của William mở ở thứ tư, ngày 22 tháng 10, hiện dòng thời gian trong ngày và bản tóm tắt buổi tập kịch sáng tại The Theatre
+site.home.williamalt = Nhật ký minh họa của William mở ở thứ tư, ngày 22 tháng 10, hiện dòng thời gian trong ngày và bản tóm tắt buổi tập kịch sáng tại The Theatre
 
 site.home.williambody = chúng tôi viết một nhật ký minh họa: một năm trong đời William Shakespeare, 1595, xếp vào các ngày năm 2025 theo phong cách phim tài liệu kịch. toàn bộ nhật ký được mở công khai, và mọi thứ tác nhân tạo ra trên trang này đều làm từ đó.
 
@@ -2254,23 +2254,23 @@ site.home.williamcta = mở nhật ký của William
 
 site.home.williamhead = đọc thử một nhật ký trước khi có nhật ký riêng
 
-site.installtoolsminisign012sourcetxt.andcontainlibsodiumlicensenoticesarein = và có kèm libsodium. thông báo giấy phép nằm trong licenses/.
+site.installtoolsminisign012sourcetxt.andcontainlibsodiumlicensenoticesarein = và có kèm libsodium. Thông báo giấy phép nằm trong licenses/.
 
 site.installtoolsminisign012sourcetxt.minisign012unmodifiedlinuxbinariesfrom = { $slot-1 } 0.12, tệp nhị phân { $slot-2 } nguyên bản từ bản phát hành gốc
 
-site.installtoolsminisign012sourcetxt.n1ad232c5a2e1ebbdad2cfbb86ad8fe7f73c7e4d4theexecutablesare = 1ad232c5a2e1ebbdad2cfbb86ad8fe7f73c7e4d4. các tệp chạy là bản tĩnh
+site.installtoolsminisign012sourcetxt.n1ad232c5a2e1ebbdad2cfbb86ad8fe7f73c7e4d4theexecutablesare = 1ad232c5a2e1ebbdad2cfbb86ad8fe7f73c7e4d4. Các tệp chạy là bản tĩnh
 
-site.installtoolsminisign012sourcetxt.releasearchiveminisign012linuxtar = tệp nén phát hành: { $slot-1 }-0.12-{ $slot-2 }.tar.gz
+site.installtoolsminisign012sourcetxt.releasearchiveminisign012linuxtar = Tệp nén phát hành: { $slot-1 }-0.12-{ $slot-2 }.tar.gz
 
-site.installtoolsminisign012sourcetxt.releasesourcecommitb85e15d45ac9eab34e44596fd309f5b07db954 = commit mã nguồn bản phát hành: b85e15d45ac9eab34e44596fd309f5b07db9545c
+site.installtoolsminisign012sourcetxt.releasesourcecommitb85e15d45ac9eab34e44596fd309f5b07db954 = Commit mã nguồn bản phát hành: b85e15d45ac9eab34e44596fd309f5b07db9545c
 
 site.installtoolsminisign012sourcetxt.rwqf6lrcga9i53mlyeco4izt51tgppvwucnsch1cbm0qtaln73y7gfo3 = RWQf6LRCGA9i53mlYecO4IzT51TGPpvWucNSCh1CBM0QTaLn73Y7GFO3
 
 site.installtoolsminisign012sourcetxt.sha2569a599b48ba6eb7b1e80f12f36b94ceca7c00b7a5173c95c3efc88 = { $slot-1 }: 9a599b48ba6eb7b1e80f12f36b94ceca7c00b7a5173c95c3efc88d9822957e73
 
-site.installtoolsminisign012sourcetxt.thearchivewasverifiedagainstminisign0 = tệp nén đã được xác minh với { $slot-1 }-0.12-{ $slot-2 }.tar.gz.minisig và
+site.installtoolsminisign012sourcetxt.thearchivewasverifiedagainstminisign0 = Tệp nén đã được xác minh với { $slot-1 }-0.12-{ $slot-2 }.tar.gz.minisig và
 
-site.installtoolsminisign012sourcetxt.theelfcompilermetadataidentifieszigbootstrap = siêu dữ liệu trình biên dịch ELF xác định Zig bootstrap
+site.installtoolsminisign012sourcetxt.theelfcompilermetadataidentifieszigbootstrap = Siêu dữ liệu trình biên dịch ELF xác định Zig bootstrap
 
 site.installtoolsminisign012sourcetxt.theupstreamreleasekeyintheminisign = khóa phát hành gốc trong README của { $slot-1 }:
 
@@ -2280,15 +2280,15 @@ site.integrate.agentsthatsupportmcpresourcescanalso = tác nhân hỗ trợ tài
 
 site.integrate.ahiddenactivityandwhatyourjournal = hoạt động đã ẩn và những gì nhật ký viết cho hoạt động đó, như câu chuyện của hoạt động đó, sẽ không đưa vào tìm kiếm và tác nhân không chạm tới được. kết quả tìm kiếm đánh dấu các hoạt động có mục chuyện và phần nhìn lại tuần qua là { $slot-1 }. hãy đọc đoạn nguồn gốc trước khi coi bản tóm tắt là lời của ai đó. việc bỏ một ký ức hay câu trích khỏi trang tuần vẫn để nguồn của mục đó cho các công cụ khác dùng.
 
-site.integrate.anyofthesekindstranscriptsmessagestransactions = bất kỳ loại nào trong các loại sau:{ $slot-1 }{ $slot-2 }bản chép lời{ $slot-3 }: những gì được nói trong bản ghi âm và bản nhập của bạn, dạng văn bản, không bao giờ gồm hình ảnh màn hình. tùy chọn { $slot-4 }gồm cả âm thanh{ $slot-5 } cho phép tác nhân lấy âm thanh của bản ghi âm theo từng đoạn khi nhật ký vẫn còn giữ.{ $slot-6 }{ $slot-7 }tin nhắn{ $slot-8 }: lời viết và gửi trong các cuộc trò chuyện, trò chuyện AI đã nhập và email bạn chọn giữ, tệp đính kèm chỉ ghi tên. tác nhân cần cả bản chép lời lẫn tin nhắn để đọc một cuộc trò chuyện khi nhật ký không phân biệt được là nói hay viết.{ $slot-9 }{ $slot-10 }giao dịch{ $slot-11 }: bản tóm tắt không kèm số tiền. bật dòng giao dịch gốc để tác nhân tra cứu số tiền. cài đặt địa điểm quyết định tác nhân có thấy tọa độ nơi mua và độ chính xác hay không. thực thể và bản tóm tắt hoạt động dựa trên giao dịch tuân theo quyền riêng.{ $slot-12 }{ $slot-13 }thực thể{ $slot-14 }: mọi người, địa điểm và dự án nhật ký biết cùng những gì đã ghi chú về từng thực thể. tùy chọn { $slot-15 }ảnh hồ sơ{ $slot-16 } thêm ảnh nhật ký hiển thị cho mỗi người.{ $slot-17 }{ $slot-18 }bản tóm tắt{ $slot-19 }, được cấp dưới dạng facets: tên và mô tả khía cạnh cùng các hoạt động, sự kiện và bản tóm tắt xếp vào đó.{ $slot-20 }{ $slot-21 }chữ trên màn hình{ $slot-22 }: chữ nhận diện từ màn hình hoặc hiển thị trong terminal kèm thời điểm xuất hiện. điều này chỉ cho biết những gì đã hiển thị, không phải những gì bạn đã đọc, gõ hay làm. việc che mật khẩu và bí mật khác chỉ ở mức cố gắng tốt nhất; quy tắc che nội dung của bạn không áp dụng. tùy chọn { $slot-23 }gồm cả ảnh chụp màn hình{ $slot-24 } cho phép tác nhân xem ảnh chụp màn hình và xin ảnh màn hình tại một thời điểm khi nhật ký vẫn còn giữ bản ghi màn hình.{ $slot-25 }{ $slot-26 }cơ thể{ $slot-27 }: số đo, giấc ngủ, buổi tập, phiên chú tâm và những gì bạn ghi nhận như đồ ăn hay triệu chứng, nhập từ ứng dụng và thiết bị như Apple Health, Oura hoặc { $slot-28 }, kèm giá trị và ghi chú bạn viết.{ $slot-29 }{ $slot-30 }ghi chú{ $slot-31 }: ghi chú bạn nhập, phần được đánh dấu và ghi chú do tác nhân khác lưu.{ $slot-32 }{ $slot-33 }tài liệu{ $slot-34 }: văn bản từ tài liệu đã nhập như PDF và tệp Word.{ $slot-35 }{ $slot-36 }lịch{ $slot-37 }: sự kiện từ các lịch bạn đã kết nối hoặc nhập.{ $slot-38 }{ $slot-39 }địa điểm{ $slot-40 }: địa điểm và thời gian từ lịch sử vị trí của nhật ký theo mức chi tiết bạn chọn. địa điểm bạn ẩn không đưa vào.{ $slot-41 }{ $slot-42 }ảnh{ $slot-43 }: ảnh bạn nhập, cả hình ảnh lẫn phần mô tả của nhật ký.
+site.integrate.anyofthesekindstranscriptsmessagestransactions = bất kỳ loại nào trong các loại sau:{ $slot-1 }{ $slot-2 }bản chép lời{ $slot-3 }: những gì được nói trong bản ghi âm và bản nhập của bạn, dạng văn bản, không bao giờ gồm hình ảnh màn hình. tùy chọn { $slot-4 }gồm cả âm thanh{ $slot-5 } cho phép tác nhân lấy âm thanh của bản ghi âm theo từng đoạn khi nhật ký vẫn còn giữ.{ $slot-6 }{ $slot-7 }tin nhắn{ $slot-8 }: lời viết và gửi trong các cuộc trò chuyện, trò chuyện AI đã nhập và email bạn chọn giữ, tệp đính kèm chỉ ghi tên. tác nhân cần cả bản chép lời lẫn tin nhắn để đọc một cuộc trò chuyện khi nhật ký không phân biệt được là nói hay viết.{ $slot-9 }{ $slot-10 }giao dịch{ $slot-11 }: bản tóm tắt không kèm số tiền. bật dòng giao dịch gốc để tác nhân tra cứu số tiền. cài đặt địa điểm quyết định tác nhân có thấy tọa độ nơi mua hay không và chính xác đến mức nào. thực thể và bản tóm tắt hoạt động dựa trên giao dịch tuân theo quyền của riêng từng loại.{ $slot-12 }{ $slot-13 }thực thể{ $slot-14 }: mọi người, địa điểm và dự án nhật ký biết cùng những gì đã ghi chú về từng thực thể. tùy chọn { $slot-15 }ảnh hồ sơ{ $slot-16 } thêm ảnh nhật ký hiển thị cho mỗi người.{ $slot-17 }{ $slot-18 }bản tóm tắt{ $slot-19 }, được cấp dưới dạng facets: tên và mô tả khía cạnh cùng các hoạt động, sự kiện và bản tóm tắt xếp vào đó.{ $slot-20 }{ $slot-21 }chữ trên màn hình{ $slot-22 }: chữ nhận diện từ màn hình hoặc hiển thị trong terminal kèm thời điểm xuất hiện. điều này chỉ cho biết những gì đã hiển thị, không phải những gì bạn đã đọc, gõ hay làm. việc che mật khẩu và bí mật khác chỉ ở mức cố gắng tốt nhất; quy tắc che nội dung của bạn không áp dụng. tùy chọn { $slot-23 }gồm cả ảnh chụp màn hình{ $slot-24 } cho phép tác nhân xem ảnh chụp màn hình và xin ảnh màn hình tại một thời điểm khi nhật ký vẫn còn giữ bản ghi màn hình.{ $slot-25 }{ $slot-26 }cơ thể{ $slot-27 }: số đo, giấc ngủ, buổi tập, phiên chú tâm và những gì bạn ghi nhận như đồ ăn hay triệu chứng, nhập từ ứng dụng và thiết bị như Apple Health, Oura hoặc { $slot-28 }, kèm giá trị và ghi chú bạn viết.{ $slot-29 }{ $slot-30 }ghi chú{ $slot-31 }: ghi chú bạn nhập, phần được đánh dấu và ghi chú do tác nhân khác lưu.{ $slot-32 }{ $slot-33 }tài liệu{ $slot-34 }: văn bản từ tài liệu đã nhập như PDF và tệp Word.{ $slot-35 }{ $slot-36 }lịch{ $slot-37 }: sự kiện từ các lịch bạn đã kết nối hoặc nhập.{ $slot-38 }{ $slot-39 }địa điểm{ $slot-40 }: địa điểm và thời gian từ lịch sử vị trí của nhật ký theo mức chi tiết bạn chọn. địa điểm bạn ẩn không đưa vào.{ $slot-41 }{ $slot-42 }ảnh{ $slot-43 }: ảnh bạn nhập, cả hình ảnh lẫn phần mô tả của nhật ký.
 
-site.integrate.aplainlistleavesoutsegmentsthat = danh sách thường bỏ qua các đoạn chỉ chứa bản ghi cơ thể: số đo, buổi tập và giấc ngủ nhập từ Apple Health hoặc Oura. bản ghi cơ thể được đọc bằng quyền cơ thể; không có quyền này thì không mục nào được liệt kê hay đếm, và { $slot-1 } báo rõ. danh sách trong ngày nêu tên nguồn ở { $slot-2 }, như { $slot-3 } hoặc { $slot-4 }. để liệt kê đoạn của một nguồn, truyền đúng một nhãn như vậy vào { $slot-5 }, kèm { $slot-6 } và không kèm { $slot-7 }. thêm { $slot-8 } (cần { $slot-9 }) để giữ một loại mục đúng như mục của nguồn đặt tên, ví dụ resting heart rate, workout hoặc sleep. phản hồi sẽ kèm { $slot-10 } và { $slot-11 }, tức khoảng trống mà kết nối này không đọc được gì từ nguồn đó (khoảng trống nghĩa là không có đoạn, không phải không có chuyện gì xảy ra). một trang số đo có thể ngắn, nên cứ đọc tiếp khi còn { $slot-12 }. không nhãn nào liệt kê buổi tập { $slot-13 }: { $slot-14 } đếm số lượng, tìm kiếm tìm thấy, và { $slot-15 } liệt kê hoạt động ghi nhận cho từng buổi khi có.
+site.integrate.aplainlistleavesoutsegmentsthat = danh sách mặc định bỏ qua các đoạn chỉ chứa bản ghi cơ thể: số đo, buổi tập và giấc ngủ nhập từ Apple Health hoặc Oura. bản ghi cơ thể được đọc bằng quyền cơ thể; không có quyền này thì không mục nào được liệt kê hay đếm, và { $slot-1 } báo rõ. danh sách trong ngày nêu tên nguồn ở { $slot-2 }, như { $slot-3 } hoặc { $slot-4 }. để liệt kê đoạn của một nguồn, truyền nguyên văn một trong các nhãn đó vào { $slot-5 }, kèm { $slot-6 } và không kèm { $slot-7 }. thêm { $slot-8 } (cần { $slot-9 }) để chỉ giữ một loại mục đúng như mục của nguồn đặt tên, ví dụ resting heart rate, workout hoặc sleep. phản hồi sẽ kèm { $slot-10 } và { $slot-11 }, tức khoảng trống mà kết nối này không đọc được gì từ nguồn đó (khoảng trống nghĩa là không có đoạn, không phải không có chuyện gì xảy ra). một trang số đo có thể ngắn, nên cứ đọc tiếp khi còn { $slot-12 }. không nhãn nào liệt kê buổi tập { $slot-13 }: { $slot-14 } đếm số lượng, tìm kiếm tìm thấy, và { $slot-15 } liệt kê hoạt động ghi nhận cho từng buổi khi có.
 
 site.integrate.aprofilepicthephotoyourjournalshows = ảnh hồ sơ, tức ảnh nhật ký hiển thị cho một người, cần quyền thực thể và tùy chọn ảnh hồ sơ, được cấp dưới dạng { $slot-1 }. kết nối đã có quyền thực thể trước khi tùy chọn này ra đời vẫn giữ ảnh hồ sơ. kết quả có ảnh sẽ thêm khối MCP { $slot-2 } vào { $slot-3 } bên cạnh văn bản { $slot-4 } của thực thể. cùng dữ liệu { $slot-5 } đó vẫn nằm trong { $slot-6 }.
 
 site.integrate.asignedinagentstays = tác nhân đã đăng nhập giữ kết nối khi đang dùng. sau 30 ngày không dùng sẽ tạm dừng cho tới khi bạn cho tiếp tục. bạn cũng có thể tự tạm dừng bất kỳ tác nhân nào. nếu thiết lập lại một tác nhân, hãy kết nối lại từ trang tác nhân trong nhật ký và tác nhân vẫn giữ các ghi chú của mình. khóa tập lệnh có hiệu lực cho tới khi bạn thu hồi.
 
-site.integrate.audioclipsneedtranscriptsandits = đoạn âm thanh cần quyền bản chép lời và tùy chọn gồm cả âm thanh, được cấp dưới dạng { $slot-1 }. kết nối bản chép lời cũ cũng cần bật thêm. khi bật, { $slot-2 } và { $slot-3 } đánh dấu đoạn còn bản ghi âm bằng { $slot-4 }. để nghe một phần, truyền một { $slot-5 } đoạn đơn cho { $slot-6 } với { $slot-7 }, cùng { $slot-8 } và { $slot-9 } nếu cần: đoạn âm thanh bắt đầu từ đầu đoạn, mặc định dài 30 giây và tối đa 60 giây. đây là tệp WAV đơn kênh 16 kHz mới giải mã từ bản ghi âm, không kèm siêu dữ liệu gốc, gửi dạng khối MCP { $slot-10 } trong { $slot-11 } tại { $slot-12 } hoặc base64 trong { $slot-13 } khi truyền { $slot-14 }. nếu có { $slot-15 } thì bản ghi âm còn tiếp: truyền giá trị đó làm { $slot-16 } để lấy phần kế. đoạn có nhiều bản ghi âm sẽ báo { $slot-17 } và liệt kê ở { $slot-18 }; gọi lại với một bản trong { $slot-19 }. khi nhật ký không còn giữ bản ghi âm, { $slot-20 } báo { $slot-21 }. nhật ký không tạo liên kết công khai cho đoạn âm thanh.
+site.integrate.audioclipsneedtranscriptsandits = đoạn âm thanh cần quyền bản chép lời và tùy chọn gồm cả âm thanh, được cấp dưới dạng { $slot-1 }. kết nối bản chép lời cũ cũng cần bật thêm. khi bật, { $slot-2 } và { $slot-3 } đánh dấu đoạn còn bản ghi âm bằng { $slot-4 }. để nghe một phần, truyền { $slot-5 } của một đoạn duy nhất cho { $slot-6 } với { $slot-7 }, cùng { $slot-8 } và { $slot-9 } nếu cần: đoạn âm thanh bắt đầu từ đầu đoạn, mặc định dài 30 giây và tối đa 60 giây. đây là tệp WAV đơn kênh 16 kHz mới giải mã từ bản ghi âm, không kèm siêu dữ liệu gốc, gửi dạng khối MCP { $slot-10 } trong { $slot-11 } tại { $slot-12 } hoặc base64 trong { $slot-13 } khi truyền { $slot-14 }. nếu có { $slot-15 } thì bản ghi âm còn tiếp: truyền giá trị đó làm { $slot-16 } để lấy phần kế. đoạn có nhiều bản ghi âm sẽ báo { $slot-17 } và liệt kê ở { $slot-18 }; gọi lại với một bản trong { $slot-19 }. khi nhật ký không còn giữ bản ghi âm, { $slot-20 } báo { $slot-21 }. nhật ký không tạo liên kết công khai cho đoạn âm thanh.
 
 site.integrate.calendarresultscarryajournallink = kết quả lịch từ tìm kiếm và lấy dữ liệu mang liên kết nhật ký tới ngày diễn ra sự kiện hoặc ngày ghi nhận thay đổi, kể cả ngày yên ắng hay ngày sắp tới. { $slot-1 } giữ một phiên bản: { $slot-2 }, sự kiện như hiện tại vào những ngày diễn ra, hoặc { $slot-3 }, mỗi thay đổi vào ngày được ghi nhận. nếu bỏ trống thì nhận cả hai. { $slot-4 } chỉ giữ mục lịch có thay đổi được ghi nhận vào hoặc trước ngày đó để trả lời tính đến ngày cũ. tùy chọn này lọc dữ liệu hiện có chứ không phát lại các chỉnh sửa hay lần gỡ sau đó. cả hai cần quyền lịch, dùng được không cần truy vấn, và không kết hợp được với { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } hay loại khác ngoài calendar.
 
@@ -2304,7 +2304,7 @@ site.integrate.cycleandpregnancyneedsbodyandits = mục chu kỳ và thai kỳ (
 
 site.integrate.daydayfromdaytotimefromtimeto = { $slot-1 } / { $slot-2 } / { $slot-3 }, { $slot-4 } / { $slot-5 } (HH:MM), { $slot-6 }, { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }
 
-site.integrate.designforitregisterand = thiết kế phù hợp: { $slot-1 } và { $slot-2 } trả về 403 cho tới khi chủ của nhật ký mở một mã ghép nối, vì vậy hãy bảo người chủ tạo mã trước. mỗi lần làm mới giữ quyền đã cấp còn hiệu lực thêm 30 ngày, và sau 30 ngày không làm mới thì kết nối tạm dừng. kết nối đang tạm dừng vẫn làm mới được, nhưng mọi lời gọi công cụ và đọc tài nguyên trả về lỗi báo tạm dừng và không liệt kê địa chỉ tài nguyên, nên hãy bảo người chủ cho tiếp tục trong ứng dụng tác nhân của nhật ký. nếu làm mới trả về { $slot-3 } nghĩa là thông tin xác thực không còn dùng được, hãy nhờ người chủ kết nối lại máy khách trong ứng dụng tác nhân của nhật ký.
+site.integrate.designforitregisterand = hãy tính đến điều này khi thiết kế: { $slot-1 } và { $slot-2 } trả về 403 cho tới khi chủ của nhật ký mở một mã ghép nối, vì vậy hãy bảo người chủ tạo mã trước. mỗi lần làm mới giữ quyền đã cấp còn hiệu lực trong 30 ngày kể từ lúc đó, và sau 30 ngày không làm mới thì kết nối tạm dừng. kết nối đang tạm dừng vẫn làm mới được, nhưng mọi lời gọi công cụ và đọc tài nguyên trả về lỗi báo tạm dừng và không liệt kê địa chỉ tài nguyên, nên hãy bảo người chủ cho tiếp tục trong ứng dụng tác nhân của nhật ký. nếu làm mới trả về { $slot-3 } nghĩa là thông tin xác thực không còn dùng được, hãy nhờ người chủ kết nối lại máy khách trong ứng dụng tác nhân của nhật ký.
 
 site.integrate.eachgroupandthetotalalsogivestarttimecount = mỗi nhóm và { $slot-1 } cũng trả về { $slot-2 } (số hoạt động có giờ bắt đầu địa phương rõ ràng, kể cả khoảnh khắc tức thời như ảnh) và { $slot-3 } (số hoạt động dài hơn 0). dùng { $slot-4 } cho thời điểm bắt đầu và { $slot-5 } kèm { $slot-6 } cho thời lượng. khi { $slot-7 } gồm { $slot-8 }, nhóm có thể kèm { $slot-9 } mở một hoạt động của người đó vào ngày { $slot-10 }, tính cả { $slot-11 } và { $slot-12 } trừ khi bạn truyền { $slot-13 }. nhóm không có hoạt động để liên kết ngày đó sẽ không có liên kết.
 
@@ -2316,31 +2316,31 @@ site.integrate.experiencesareyourjournalsthirdpersonaccounts = trải nghiệm l
 
 site.integrate.facetswithtranscriptsorbody = bản tóm tắt, kèm bản chép lời, tin nhắn, glow, giao dịch, chữ trên màn hình, cơ thể, ghi chú, tài liệu, ảnh hoặc mạng xã hội
 
-site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } và { $slot-3 } cũng nhận { $slot-4 }: đọc tối đa 12 tham chiếu trong một lần gọi. mỗi mục mang kết quả hoặc lỗi riêng theo đúng thứ tự bạn gửi. đọc riêng từng mục nếu vượt giới hạn lô, và chỉ dùng { $slot-5 } với một { $slot-6 } đơn. { $slot-7 } nhận { $slot-8 } cho bản tóm tắt từng ngày về { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } hoặc { $slot-13 }. { $slot-14 } đếm số người có mặt hoặc nghe thấy, kèm tối đa 50 người khác mỗi ngày. bản tóm tắt chỉ dùng dữ liệu kết nối được đọc, và loại không được đọc sẽ kèm ghi chú thay thế.
+site.integrate.fetchgettranscriptandgetactivitysourcesalso = { $slot-1 }, { $slot-2 } và { $slot-3 } cũng nhận { $slot-4 }: đọc tối đa 12 tham chiếu trong một lần gọi. mỗi mục mang kết quả hoặc lỗi riêng theo đúng thứ tự bạn gửi. mục nào chạm giới hạn dung lượng của lô thì đọc riêng mục đó, và chỉ dùng { $slot-5 } khi chỉ có một { $slot-6 }. { $slot-7 } nhận { $slot-8 } cho bản tóm tắt từng ngày về { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 } hoặc { $slot-13 }. { $slot-14 } đếm số người có mặt hoặc được nghe thấy, kèm tối đa 50 người khác mỗi ngày. bản tóm tắt chỉ dùng dữ liệu kết nối được đọc, và loại không được đọc sẽ kèm ghi chú thay thế.
 
-site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = với cơ thể, { $slot-1 } trả về dữ liệu mỗi ngày theo nguồn và theo ứng dụng hoặc thiết bị ghi nhận: { $slot-2 } gồm số bước, quãng đường và calo chủ động; { $slot-3 } gồm giờ ngủ, giờ thức, thời gian ngủ và { $slot-4 } (thời gian từng giai đoạn ngủ, tách riêng lúc thức); { $slot-5 } gồm mức thấp nhất, cao nhất và số lần đo nhịp tim nghỉ, biến thiên nhịp tim và nhịp tim, cùng thời điểm thấp và cao nhất trong ngày. mỗi đêm xếp vào buổi sáng kết thúc đêm đó, nên tối hôm trước nằm ở ngày trước, và đêm ngủ ngắt quãng có thể có nhiều mục. không tính trung bình, so sánh hay chấm điểm; tổng vận động hay số đo không đọc được sẽ kèm ghi chú. tài liệu cơ thể của ngày (tìm theo cơ thể hoặc đọc bằng { $slot-6 }) hiện cùng các giá trị và khoảng đó, tổng số bước, quãng đường, số tầng đã leo và giai đoạn ngủ từ { $slot-7 } và { $slot-8 }. mục sẵn sàng, giấc ngủ và hoạt động hàng ngày của { $slot-9 } được nêu tên mà không kèm điểm số hay giá trị.
+site.integrate.forbodyincludegiveseachdaywhatyourjournalholds = với cơ thể, { $slot-1 } trả về dữ liệu mỗi ngày theo nguồn và theo ứng dụng hoặc thiết bị ghi nhận: { $slot-2 } gồm số bước, quãng đường và calo chủ động; { $slot-3 } gồm giờ ngủ, giờ thức, thời gian ngủ và { $slot-4 } (thời gian từng giai đoạn ngủ, tách riêng lúc thức); { $slot-5 } gồm mức thấp nhất, cao nhất và số lần đo nhịp tim nghỉ, biến thiên nhịp tim và nhịp tim, cùng thời điểm nhịp tim thấp nhất và cao nhất trong ngày. mỗi đêm xếp vào buổi sáng kết thúc đêm đó, nên tối hôm trước nằm ở ngày trước, và đêm ngủ ngắt quãng có thể có nhiều mục. không tính trung bình, so sánh hay chấm điểm; tổng vận động hay số đo không đọc được sẽ được thay bằng một ghi chú. tài liệu cơ thể của ngày (tìm theo cơ thể hoặc đọc bằng { $slot-6 }) hiện đúng các giá trị và khoảng đó, tổng số bước, quãng đường, số tầng đã leo và giai đoạn ngủ từ { $slot-7 } và { $slot-8 }. mục sẵn sàng, giấc ngủ và hoạt động hàng ngày của { $slot-9 } được nêu tên mà không kèm điểm số hay giá trị.
 
 site.integrate.forexampletheparamsofafew = ví dụ, { $slot-1 } của một vài yêu cầu { $slot-2 }:
 
-site.integrate.forpeopleincludelistsupto50aday = với mọi người, { $slot-1 } liệt kê tối đa 50 người khác mỗi ngày có mặt hoặc nghe thấy, và { $slot-2 } báo ngày đó còn nữa. ở trang đầu còn trả về { $slot-3 } (mọi người khác trong cả khoảng ngày kèm số ngày và hoạt động có mặt hoặc nghe thấy), { $slot-4 } và { $slot-5 } cho ảnh nhập có mặt họ, cùng { $slot-6 } (số ngày và hoạt động mỗi cặp cùng có mặt). hàng hoạt động liệt kê người trong ảnh nhập ở { $slot-7 }, tách khỏi { $slot-8 } dùng cho bản ghi màn hình và ảnh chụp màn hình nhập. { $slot-9 } liệt kê người ở nhiều khía cạnh đúng một lần, kèm toàn bộ khía cạnh trong { $slot-10 } và tham chiếu từng khía cạnh trong { $slot-11 }, trừ khi bạn truyền { $slot-12 }. { $slot-13 } nhận { $slot-14 } cho tối đa 12 thực thể; khi gọi theo lô, { $slot-15 } cho biết khối { $slot-16 } nào giữ ảnh hồ sơ của từng người.
+site.integrate.forpeopleincludelistsupto50aday = với mọi người, { $slot-1 } liệt kê tối đa 50 người khác mỗi ngày có mặt hoặc được nghe thấy, và { $slot-2 } báo ngày đó còn nữa. ở trang đầu còn trả về { $slot-3 } (mọi người khác trong cả khoảng ngày kèm số ngày và hoạt động mà họ có mặt hoặc được nghe thấy), { $slot-4 } và { $slot-5 } cho ảnh nhập có mặt họ, cùng { $slot-6 } (số ngày và hoạt động mỗi cặp cùng có mặt). hàng hoạt động liệt kê người trong ảnh nhập ở { $slot-7 }, tách khỏi { $slot-8 } dùng cho bản ghi màn hình và ảnh chụp màn hình nhập. { $slot-9 } liệt kê người ở nhiều khía cạnh đúng một lần, kèm toàn bộ khía cạnh trong { $slot-10 } và tham chiếu từng khía cạnh trong { $slot-11 }, trừ khi bạn truyền { $slot-12 }. { $slot-13 } nhận { $slot-14 } cho tối đa 12 thực thể; khi gọi theo lô, { $slot-15 } cho biết khối { $slot-16 } nào giữ ảnh hồ sơ của từng người.
 
 site.integrate.forphotosincludelistsupto50aday = với ảnh, { $slot-1 } liệt kê tối đa 50 ảnh mỗi ngày, sớm nhất trước, kèm { $slot-2 } khi rõ, { $slot-3 } khi có và phần mô tả. { $slot-4 } báo ngày đó có hơn 50 ảnh, và { $slot-5 } báo số lượng cả khoảng chưa đủ; dùng { $slot-6 } để tìm phần còn lại. kết quả ảnh từ { $slot-7 } và { $slot-8 } cũng kèm { $slot-9 } và { $slot-10 }. { $slot-11 } nhận { $slot-12 }: { $slot-13 } (mặc định, tối đa 1024 pixel cạnh dài) hoặc { $slot-14 } (tối đa 320 pixel cạnh dài) cho lưới, bảng ảnh xem nhanh và gọi theo lô.
 
-site.integrate.forplacesincludelistsupto50aday = với địa điểm, { $slot-1 } liệt kê tối đa 50 lần ghé, lần ở lại và khoảng điểm vị trí mỗi ngày, mỗi mục kèm { $slot-2 } để { $slot-3 } đọc đầy đủ. { $slot-4 } và { $slot-5 } có places trong { $slot-6 } còn trả về ở trang đầu { $slot-7 } và các địa điểm của bạn kèm số ngày xuất hiện, số lần ghé, số lần ở lại và tổng thời lượng đã biết. tìm địa điểm trả về một kết quả mỗi ngày. mỗi mục mang tọa độ chính xác, ô khoảng 1 km hoặc chỉ tên theo lựa chọn của bạn. ảnh nhập có thông tin nơi và thời điểm chụp sẽ thêm một lần ghé tức thời có cùng giờ bắt đầu và kết thúc, nên một bức ảnh không bao giờ bị hiểu là lần ở lại.
+site.integrate.forplacesincludelistsupto50aday = với địa điểm, { $slot-1 } liệt kê tối đa 50 lần ghé, lần ở lại và chuỗi số đo vị trí mỗi ngày, mỗi mục kèm { $slot-2 } để { $slot-3 } đọc đầy đủ. { $slot-4 } và { $slot-5 } có places trong { $slot-6 } còn trả về ở trang đầu { $slot-7 } và các địa điểm của bạn kèm số ngày xuất hiện, số lần ghé, số lần ở lại và tổng thời lượng đã biết. tìm địa điểm trả về một kết quả mỗi ngày. mỗi mục mang tọa độ chính xác, ô khoảng 1 km hoặc chỉ tên theo lựa chọn của bạn. ảnh nhập có thông tin nơi và thời điểm chụp sẽ thêm một lần ghé tức thời có cùng giờ bắt đầu và kết thúc, nên một bức ảnh không bao giờ bị hiểu là lần ở lại.
 
-site.integrate.getentityreturnsupto100notesapage = { $slot-1 } trả về tối đa 100 ghi chú mỗi trang, mới nhất trước. đặt { $slot-2 } thành { $slot-3 } để đảo chiều, và với một { $slot-4 } đơn, truyền { $slot-5 } vào { $slot-6 } cùng đúng các tham số để đọc trang kế, với { $slot-7 } đếm tổng. { $slot-8 } đọc thực thể tính đến ngày đó: ghi chú sau ngày đó không đưa vào và { $slot-9 } dừng ở hoặc trước ngày đó, còn ghi chú không ngày và mô tả giữ nguyên. đặt { $slot-10 } thành false sẽ bỏ ảnh nhưng giữ { $slot-11 } và { $slot-12 }. đặt { $slot-13 } thành true sẽ gộp ghi chú và mô tả từ mọi khía cạnh kết nối này được xem có chứa thực thể đó, không bao giờ đọc khía cạnh khác. { $slot-14 } cũng nhận { $slot-8 }, chỉ giữ khía cạnh nơi thực thể có ghi chú có ngày, ngày kết nối gần nhất hoặc (nếu có bản tóm tắt) hoạt động vào hoặc trước ngày đó. đặt { $slot-15 } thành true sẽ thêm vào mỗi hàng mô tả ngắn, số ghi chú, { $slot-9 } và (nếu có bản tóm tắt) số hoạt động, số ngày xuất hiện cùng ngày đầu và ngày cuối.
+site.integrate.getentityreturnsupto100notesapage = { $slot-1 } trả về tối đa 100 ghi chú mỗi trang, mới nhất trước. đặt { $slot-2 } thành { $slot-3 } để đảo chiều, và khi chỉ có một { $slot-4 }, truyền { $slot-5 } vào { $slot-6 } cùng đúng các tham số để đọc trang kế, với { $slot-7 } đếm tổng. { $slot-8 } đọc thực thể tính đến ngày đó: ghi chú sau ngày đó không đưa vào và { $slot-9 } dừng ở hoặc trước ngày đó, còn ghi chú không ngày và mô tả giữ nguyên. đặt { $slot-10 } thành false sẽ bỏ ảnh nhưng giữ { $slot-11 } và { $slot-12 }. đặt { $slot-13 } thành true sẽ gộp ghi chú và mô tả từ mọi khía cạnh kết nối này được xem có chứa thực thể đó, không bao giờ đọc khía cạnh khác. { $slot-14 } cũng nhận { $slot-8 }, chỉ giữ khía cạnh nơi thực thể có ghi chú có ngày, ngày xuất hiện gần nhất hoặc (nếu có bản tóm tắt) hoạt động vào hoặc trước ngày đó. đặt { $slot-15 } thành true sẽ thêm vào mỗi hàng mô tả ngắn, số ghi chú, { $slot-9 } và (nếu có bản tóm tắt) số hoạt động, số ngày xuất hiện cùng ngày đầu và ngày cuối.
 
-site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } kèm { $slot-2 }, { $slot-3 }, { $slot-4 } đặt { $slot-5 } và { $slot-6 } là true chỉ trả về { $slot-7 } và { $slot-8 } tối đa 366 ngày, không có hàng ngày, và { $slot-9 } luôn null. cần quyền thực thể và bản tóm tắt. liệt kê tối đa 200 người và 500 cặp trong 96 KiB, người trước; { $slot-10 } và { $slot-11 } báo khi danh sách bị cắt. mỗi người giữ tham chiếu, liên kết và số đếm riêng cho ảnh nhập; chỉ có mặt hoặc nghe thấy mới tính vào đồng hiện diện và cặp.
+site.integrate.getweekcompactentitiesreturnsonlypeople = { $slot-1 } kèm { $slot-2 }, { $slot-3 }, { $slot-4 } đặt { $slot-5 } và { $slot-6 } là true chỉ trả về { $slot-7 } và { $slot-8 } cho tối đa 366 ngày, không có các hàng theo từng ngày, và { $slot-9 } luôn null. cần quyền thực thể và bản tóm tắt. liệt kê tối đa 200 người và 500 cặp trong 96 KiB, người trước; { $slot-10 } và { $slot-11 } báo khi danh sách bị cắt. mỗi người giữ tham chiếu, liên kết và số đếm riêng cho ảnh nhập; chỉ khi có mặt hoặc được nghe thấy mới được tính vào sự hiện diện và các cặp.
 
 site.integrate.getweekwithdayfromanddaytoreadsa = { $slot-1 } với { $slot-2 } và { $slot-3 } đọc khoảng ngày tối đa 366 ngày (như một tháng hoặc năm) thành mỗi ngày một hàng: liên kết nhật ký, số hoạt động, ký ức nổi bật, trạng thái ngày và câu trích của người chủ kèm hoạt động nguồn khi tuần có trang tuần. khoảng ngày bỏ qua hàng hoạt động. trả về tối đa 100 ngày mỗi lần (hoặc vừa đủ khi chọn gọn); truyền { $slot-4 } làm { $slot-5 } cùng tham số để đọc tiếp. các ngày sau hôm nay không đưa vào.
 
-site.integrate.glows = { $slot-1 }glow{ $slot-2 }: lời nói, suy nghĩ đã gõ và mô tả khung hình camera từ glow của bạn. âm thanh và khung hình camera gốc không kèm theo. bản tóm tắt và thực thể dùng glow của bạn tuân theo quyền riêng, ngay cả khi đã tắt glow.
+site.integrate.glows = { $slot-1 }glow{ $slot-2 }: lời nói, suy nghĩ đã gõ và mô tả khung hình camera từ glow của bạn. âm thanh và khung hình camera gốc không kèm theo. bản tóm tắt và thực thể dùng glow của bạn tuân theo quyền riêng của từng loại, ngay cả khi đã tắt glow.
 
 site.integrate.groupbyalsotakeshoureachactivitys = { $slot-1 } cũng nhận { $slot-2 } (giờ bắt đầu địa phương từ 0 đến 23 theo múi giờ nhật ký, hoạt động không có giờ vào nhóm riêng) và kết hợp được với các chiều khác. mỗi nhóm cũng trả về { $slot-3 } (số ngày có hoạt động), cùng { $slot-4 } và { $slot-5 } (ngày sớm nhất và muộn nhất).
 
 site.integrate.home = { $slot-1 }nhà{ $slot-2 }: lượt đến, rời đi, vùng có tên và sự kiện gia đình từ Home Assistant. tác nhân chỉ đọc được những khoảnh khắc này khi bạn chọn nhà và cấp quyền cho toàn bộ nhật ký.
 
-site.integrate.itshouldfindtheoauthsignin = tác nhân sẽ tự tìm thấy bước đăng nhập OAuth
+site.integrate.itshouldfindtheoauthsignin = tác nhân thường sẽ tự tìm thấy bước đăng nhập OAuth
 
 site.integrate.journalreadstheagentsownnotes = đọc nhật ký, ghi chú và đề xuất của chính tác nhân, cùng hình ảnh và đoạn âm thanh tác nhân được phép xem dưới dạng tài nguyên MCP. không có câu lệnh mẫu, không đăng ký nhận tài nguyên, không luồng sự kiện, không stdio.
 
@@ -2348,7 +2348,7 @@ site.integrate.kindtargetvaluebasisreasonoperationid = { $slot-1 }, { $slot-2 },
 
 site.integrate.listactivitiesbydayorinclusivedate = liệt kê hoạt động theo ngày hoặc khoảng ngày (tính cả hai đầu), kèm khía cạnh, loại, nguồn, thời gian, thời lượng, người tham gia, thực thể và tham chiếu. có quyền địa điểm thì kèm địa điểm theo mức chi tiết bạn chọn. người trong ảnh nhập tách khỏi người trên màn hình. hoạt động ở nhiều khía cạnh chỉ hiện một lần, khía cạnh khác ở { $slot-1 }. lọc theo người hoặc thực thể, cách tham gia hoặc loại hoạt động như reading hay meeting. cũng có thể chỉ trả về cột bạn cần hoặc đếm thay vì liệt kê.
 
-site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } tự lọc hàng của chính công cụ và không có { $slot-2 } hay { $slot-3 }. { $slot-4 } và { $slot-5 } nhận tên hoặc tham chiếu. thực thể có thể là người, dự án, sách, địa điểm hay bất kỳ thứ gì nhật ký giữ trên mọi khía cạnh kết nối được đọc. { $slot-6 } chỉ giữ vai trò tham gia bạn liệt kê: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } hoặc { $slot-12 }. { $slot-13 } nhận một loại hoạt động như reading hay meeting, hoặc danh sách tối đa 20 loại. đặt { $slot-14 } là true để nhận hàng gọn gồm tiêu đề, khía cạnh, ngày, giờ bắt đầu, thời lượng, loại, nguồn, tham chiếu, liên kết, khía cạnh khác và { $slot-15 }. hàng có { $slot-15 } không có nguồn kết nối được đọc nên { $slot-16 } trả về rỗng.
+site.integrate.listactivitiesfiltersitsownrows = { $slot-1 } tự lọc hàng của chính công cụ và không có { $slot-2 } hay { $slot-3 }. { $slot-4 } và { $slot-5 } nhận tên hoặc tham chiếu. thực thể có thể là người, dự án, sách, địa điểm hay bất kỳ thứ gì nhật ký giữ, được khớp trên mọi khía cạnh kết nối được đọc. { $slot-6 } chỉ giữ vai trò tham gia bạn liệt kê: { $slot-7 }, { $slot-8 }, { $slot-9 }, { $slot-10 }, { $slot-11 } hoặc { $slot-12 }. { $slot-13 } nhận một loại hoạt động như reading hay meeting, hoặc danh sách tối đa 20 loại. đặt { $slot-14 } là true để nhận hàng gọn gồm tiêu đề, khía cạnh, ngày, giờ bắt đầu, thời lượng, loại, nguồn, tham chiếu, liên kết, khía cạnh khác và { $slot-15 }. hàng có { $slot-15 } không có nguồn kết nối được đọc nên { $slot-16 } trả về rỗng.
 
 site.integrate.listactivitiespagination = khi không có { $slot-1 }, mỗi trang { $slot-2 } trả về { $slot-3 } và { $slot-4 } (số hoạt động và số ngày riêng biệt) trước danh sách hoạt động; { $slot-5 } cho biết { $slot-6 } có đọc tiếp trang khác không, và { $slot-7 } chỉ đặt { $slot-8 } khi còn trang sau.
 
@@ -2360,11 +2360,11 @@ site.integrate.listthepeopleprojectsandotherentities = liệt kê người, dự
 
 site.integrate.listtranscriptsegmentswiththeirtimessources = liệt kê các đoạn bản chép lời kèm thời gian, nguồn và lượng lời nói, ngày mới nhất trước. truyền một nhãn nguồn (từ đoạn đã liệt kê hoặc { $slot-1 } của ngày) vào { $slot-2 } để liệt kê đoạn của nguồn đó; nguồn cơ thể chỉ liệt kê từng ngày một. truyền một người nói để chỉ liệt kê đoạn có lời nói của người đó. không truyền người nói, danh sách của ngày trả về { $slot-3 } cho phần khớp.
 
-site.integrate.listtranscriptswithgroupbysetto = { $slot-1 } với { $slot-2 } đặt { $slot-3 } đếm câu nói theo một { $slot-4 } hoặc khoảng { $slot-5 } đến { $slot-6 } tối đa 366 ngày, tùy chọn một { $slot-7 }. cần quyền bản chép lời. { $slot-8 } đếm câu của bạn, { $slot-9 } đếm câu chưa rõ ai nói, { $slot-10 } đếm tất cả. có thêm quyền thực thể thì { $slot-11 } liệt kê tối đa 200 người nhật ký đã nhận diện trong các khía cạnh được đọc, nhiều câu nhất trước; không có quyền thực thể thì danh sách rỗng và câu của họ tính vào chưa rõ ai nói. tên được nhắc trong câu hay nhãn đã nhập không bao giờ quyết định người nói. { $slot-12 } đếm đoạn nói không đọc được. dừng ở 200 người hoặc 96 KiB kèm { $slot-13 }, còn { $slot-14 } và { $slot-15 } vẫn đếm đủ. không đi cùng { $slot-16 }, bộ lọc khác, { $slot-17 } hay { $slot-18 }, và không đếm cuộc trò chuyện viết hay chưa rõ nói hay viết.
+site.integrate.listtranscriptswithgroupbysetto = { $slot-1 } với { $slot-2 } đặt { $slot-3 } đếm câu nói theo một { $slot-4 } hoặc khoảng { $slot-5 } đến { $slot-6 } tối đa 366 ngày, có thể giới hạn trong một { $slot-7 }. cần quyền bản chép lời. { $slot-8 } đếm câu của bạn, { $slot-9 } đếm câu chưa rõ ai nói, { $slot-10 } đếm tất cả. có thêm quyền thực thể thì { $slot-11 } liệt kê tối đa 200 người nhật ký đã nhận diện trong các khía cạnh được đọc, nhiều câu nhất trước; không có quyền thực thể thì danh sách rỗng và câu của họ tính vào chưa rõ ai nói. tên được nhắc trong câu hay nhãn đã nhập không bao giờ quyết định người nói. { $slot-12 } đếm đoạn nói không đọc được. danh sách dừng ở 200 người hoặc 96 KiB kèm { $slot-13 }, còn { $slot-14 } và { $slot-15 } vẫn đếm đủ. không đi cùng { $slot-16 }, bộ lọc khác, { $slot-17 } hay { $slot-18 }, và không đếm cuộc trò chuyện viết hay chưa rõ nói hay viết.
 
-site.integrate.localmcpcli = trên { $slot1 } và { $slot2 } (hoặc trong terminal quyền quản trị của ứng dụng journal trên máy Mac), chạy { $slot3 } (hoặc { $slot4 }) để kiểm tra tuyến cục bộ và thời gian ghép nối đã sẵn sàng chưa, rồi in các lệnh thiết lập cục bộ.
+site.integrate.localmcpcli = trên { $slot1 } và { $slot2 } (hoặc trong terminal quyền quản trị của ứng dụng journal trên máy mac), chạy { $slot3 } (hoặc { $slot4 }) để kiểm tra tuyến cục bộ và khoảng thời gian ghép nối đã sẵn sàng chưa, rồi in các lệnh thiết lập cục bộ.
 
-site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } hoặc { $slot-2 }, cổng bất kỳ), hoặc địa chỉ gọi lại chính xác của tác nhân lưu trữ ngoài mà nhật ký nhận ra. { $slot-3 }danh sách{ $slot-4 }
+site.integrate.loopbacklocalhostor127001 = loopback ({ $slot-1 } hoặc { $slot-2 }, cổng bất kỳ), hoặc địa chỉ gọi lại chính xác của tác nhân chạy trên dịch vụ ngoài mà nhật ký nhận ra. { $slot-3 }danh sách{ $slot-4 }
 
 site.integrate.makeapairingcodeforthatroute = { $slot-1 }tạo mã ghép nối{ $slot-2 } cho tuyến đó. mã dài 8 ký tự, dùng một lần và hết hạn sau 10 phút. khi chưa có mã còn hiệu lực, nhật ký không trả lời bất kỳ yêu cầu đăng nhập nào.
 
@@ -2376,7 +2376,7 @@ site.integrate.n5persigninattempt20from = 5 lần cho mỗi lượt đăng nhậ
 
 site.integrate.nonetheownerpicksthegranton = không có. chủ của nhật ký chọn quyền đã cấp trên trang xin sự đồng ý, và máy khách biết kết quả qua { $slot-1 }.
 
-site.integrate.onaconnectionthatreadsyourwholejournaland = trên kết nối đọc toàn bộ nhật ký và có quyền thực thể, tác nhân cũng có thể tìm người hoặc thực thể khác theo tên khác đã lưu. ở các đầu vào sau, tên khác phải khớp toàn bộ: { $slot-1 } trên { $slot-2 }, { $slot-7 } và { $slot-3 }, { $slot-4 } trên { $slot-3 }, và { $slot-5 } (cả tên khác của chính bạn cũng dùng được). chỉ { $slot-10 } trên { $slot-9 } mới khớp một phần tên khác. tìm kiếm có từ thuần trùng đúng tên khác sẽ trả về thực thể trong { $slot-6 } cạnh kết quả, trừ khi có lọc ngày, đặt { $slot-8 } là true hoặc giới hạn vào loại bỏ qua thực thể. tìm kiếm vẫn chạy trên các từ bạn gửi. { $slot-1 } và { $slot-4 } không khớp tên khác của bạn hay của thực thể bạn đã ẩn. kết nối chỉ đọc một số khía cạnh hoặc không có quyền thực thể thì không khớp tên khác. kết quả không hiện chính tên khác đó.
+site.integrate.onaconnectionthatreadsyourwholejournaland = trên kết nối đọc toàn bộ nhật ký và có quyền thực thể, tác nhân cũng có thể tìm người hoặc thực thể khác theo tên khác đã lưu. ở các đầu vào sau, tên khác phải khớp toàn bộ: { $slot-1 } trên { $slot-2 }, { $slot-7 } và { $slot-3 }, { $slot-4 } trên { $slot-3 }, và { $slot-5 } (cả tên khác của chính bạn cũng dùng được). chỉ { $slot-10 } trên { $slot-9 } mới khớp một phần tên khác. tìm kiếm mà phần từ khóa trùng đúng một tên khác sẽ trả về thực thể trong { $slot-6 } cạnh kết quả, trừ khi có lọc ngày, đặt { $slot-8 } là true hoặc giới hạn vào loại bỏ qua thực thể. tìm kiếm vẫn chạy trên các từ bạn gửi. { $slot-1 } và { $slot-4 } không khớp tên khác của bạn hay của thực thể bạn đã ẩn. kết nối chỉ đọc một số khía cạnh hoặc không có quyền thực thể thì không khớp tên khác. kết quả không hiện chính tên khác đó.
 
 site.integrate.onlytheagentsownnotesand = tác nhân có thể lưu ngay ghi chú và đề xuất của chính mình. bạn quyết định áp dụng đề xuất nào. tác nhân không thể thay đổi hay xóa nội dung gốc của bạn.
 
@@ -2402,7 +2402,7 @@ site.integrate.readwhatwassaidinonesegment = đọc nguyên văn những gì đ�
 
 site.integrate.saveanoteoftheagents = lưu ghi chú của chính tác nhân, tối đa 32 KB. gắn một khóa dùng lại được, và ghi chú mới hơn dùng cùng khóa sẽ thay ghi chú cũ khi tìm lại ký ức mà không xóa bản cũ. thử lại với cùng { $slot-1 }, nội dung và khóa chỉ lưu một lần.
 
-site.integrate.screenshotsneedscreentextandits = ảnh chụp màn hình cần quyền chữ trên màn hình và tùy chọn gồm cả ảnh chụp màn hình, được cấp dưới dạng { $slot-1 }. kết nối chữ trên màn hình cũ cũng cần bật thêm. khi bật, { $slot-2 } của ảnh chụp màn hình nhập sẽ kèm ảnh tương tự; không có thì { $slot-3 } báo { $slot-4 }. để xem một khoảnh khắc trong bản ghi màn hình, truyền một { $slot-5 } đoạn đơn cho { $slot-6 } kèm { $slot-7 }, tức số mili giây tính từ đầu đoạn ({ $slot-8 } cho ảnh chụp màn hình). khi đoạn có nhiều màn hình, { $slot-9 } báo { $slot-10 } và liệt kê ở { $slot-11 }; gọi lại với một màn hình ở { $slot-12 } và cùng { $slot-13 }. { $slot-14 } còn mang { $slot-15 } (mô tả màn hình tại hoặc trước khoảnh khắc đó, kèm thời điểm ở { $slot-16 }), hoặc { $slot-17 } cho cả đoạn. khi nhật ký không còn giữ bản ghi màn hình, { $slot-18 } báo { $slot-19 }, và mô tả đã lưu vẫn trả về nếu có.
+site.integrate.screenshotsneedscreentextandits = ảnh chụp màn hình cần quyền chữ trên màn hình và tùy chọn gồm cả ảnh chụp màn hình, được cấp dưới dạng { $slot-1 }. kết nối chữ trên màn hình cũ cũng cần bật thêm. khi bật, { $slot-2 } của ảnh chụp màn hình nhập sẽ kèm ảnh tương tự; không có thì { $slot-3 } báo { $slot-4 }. để xem một khoảnh khắc trong bản ghi màn hình, truyền { $slot-5 } của một đoạn duy nhất cho { $slot-6 } kèm { $slot-7 }, tức số mili giây tính từ đầu đoạn ({ $slot-8 } cho ảnh chụp màn hình). khi đoạn có nhiều màn hình, { $slot-9 } báo { $slot-10 } và liệt kê ở { $slot-11 }; gọi lại với một màn hình ở { $slot-12 } và cùng { $slot-13 }. { $slot-14 } còn mang { $slot-15 } (mô tả màn hình tại hoặc trước khoảnh khắc đó, kèm thời điểm ở { $slot-16 }), hoặc { $slot-17 } cho cả đoạn. khi nhật ký không còn giữ bản ghi màn hình, { $slot-18 } báo { $slot-19 }, và mô tả đã lưu vẫn trả về nếu có.
 
 site.integrate.searchandlisttranscriptssharethefindfilters = { $slot-1 } và { $slot-2 } dùng chung các bộ lọc tìm kiếm { $slot-3 }, { $slot-4 }, { $slot-5 } và { $slot-6 }. { $slot-7 } nhận một loại mục nhật ký kết nối này được đọc (như { $slot-8 } hoặc { $slot-9 }) hoặc danh sách các loại đó. { $slot-10 } khớp người nêu trên hoạt động, còn { $slot-11 } khớp loại hoạt động như writing; cả hai cần quyền khía cạnh. { $slot-12 } khớp thông tin địa điểm có tên, cần quyền địa điểm và toàn bộ nhật ký. khi dùng bộ lọc tìm, cả hai trả về mục nhật ký để đọc bằng { $slot-13 } và nhận khoảng ngày hoặc { $slot-14 }. { $slot-15 } thì khác: trên { $slot-16 }, tham số này giữ một loại mục trong nguồn cơ thể, như sleep, và cần { $slot-17 } và { $slot-18 }.
 
@@ -2410,7 +2410,7 @@ site.integrate.searchlisttranscriptsandgettranscripttakespeaker = { $slot-1 }, {
 
 site.integrate.searchresultskeepwhichagentsavedanote = trong kết quả tìm kiếm (kể cả kết quả gọn), ghi chú do tác nhân lưu giữ nguyên { $slot-1 } và { $slot-2 }: { $slot-3 } là { $slot-4 } và { $slot-5 } nêu tên tác nhân để phân biệt và đếm riêng với ghi chú của bạn. có quyền bản tóm tắt thì hàng ghi chú, ảnh, tài liệu, bản chép lời, ảnh chụp màn hình, chữ trên màn hình và các đoạn { $slot-6 } liệt kê mang { $slot-7 }: mã các khía cạnh nguồn đó được xếp vào trong số khía cạnh kết nối được đọc, đối chiếu với { $slot-8 }. mã khía cạnh chỉ cho biết nơi xếp, không nói từ hoạt động nào, và hàng không có mã vẫn đầy đủ.
 
-site.integrate.searchwithsummarysettotruecounts = { $slot-1 } với { $slot-2 } đặt true sẽ đếm thay vì liệt kê: tổng kết quả khớp, số ngày có khớp, ngày đầu và cuối cùng số lượng theo tháng và theo loại trên tối đa 10.000 mục sau khi áp dụng mọi bộ lọc. { $slot-3 } báo số đếm chưa đầy đủ. không đi cùng { $slot-4 }, { $slot-5 } hay { $slot-6 }. đặt { $slot-6 } true cho hàng gọn không kèm bản xem trước, mô tả hay danh sách người và địa điểm. đặt { $slot-7 } là { $slot-8 } giữ kết quả khớp tốt nhất mỗi ngày để vài ngày bận không lấn át ngày yên ắng. không có tóm tắt thì mỗi trang trả về { $slot-9 } và { $slot-10 } (số kết quả và số ngày); { $slot-11 } cho biết { $slot-12 } có đọc tiếp không, và { $slot-13 } báo còn kết quả hoặc chưa kiểm tra hết. { $slot-14 } trả về tương tự khi dùng bộ lọc tìm.
+site.integrate.searchwithsummarysettotruecounts = { $slot-1 } với { $slot-2 } đặt true sẽ đếm thay vì liệt kê: tổng kết quả khớp, số ngày có khớp, ngày đầu và ngày cuối, cùng số lượng theo tháng và theo loại trên tối đa 10.000 mục sau khi áp dụng mọi bộ lọc. { $slot-3 } báo số đếm chưa đầy đủ. không đi cùng { $slot-4 }, { $slot-5 } hay { $slot-6 }. đặt { $slot-6 } true cho hàng gọn không kèm bản xem trước, mô tả hay danh sách người và địa điểm. đặt { $slot-7 } là { $slot-8 } giữ kết quả khớp tốt nhất mỗi ngày để vài ngày bận không lấn át ngày yên ắng. không có tóm tắt thì mỗi trang trả về { $slot-9 } và { $slot-10 } (số kết quả và số ngày); { $slot-11 } cho biết { $slot-12 } có đọc tiếp không, và { $slot-13 } báo còn kết quả hoặc chưa kiểm tra hết. { $slot-14 } trả về tương tự khi dùng bộ lọc tìm.
 
 site.integrate.sharedmemoriesexperiencesotherpeople = { $slot-1 }ký ức được chia sẻ{ $slot-2 }: trải nghiệm người khác chia sẻ với bạn trong một không gian, giữ riêng khỏi ký ức của bạn. các mục này không chia sẻ tiếp được, và khi đã bật, kết nối chỉ đọc một số khía cạnh vẫn đọc mọi ký ức được chia sẻ.
 
@@ -2428,7 +2428,7 @@ site.integrate.suggestacorrectiontoarecordingwhat = đề xuất chỉnh sửa c
 
 site.integrate.suggestions = đề xuất chỉnh sửa
 
-site.integrate.theapprovalformpreselectsallfivekinds = biểu mẫu phê duyệt chọn sẵn bản chép lời, thực thể kèm ảnh hồ sơ, bản tóm tắt, ghi chú, tài liệu và lịch. các mục gồm cả âm thanh, tin nhắn, glow, giao dịch, dòng giao dịch gốc, nhà, chữ trên màn hình, gồm cả ảnh chụp màn hình, cơ thể, chu kỳ và thai kỳ, địa điểm, ảnh, mạng xã hội và ký ức được chia sẻ đều để bỏ chọn. bộ cài sẵn tất cả gồm cả giao dịch và dòng giao dịch gốc. kết nối cũ có giao dịch chỉ nhận bản tóm tắt cho tới khi bạn thêm dòng giao dịch gốc. bộ cài sẵn tất cả vẫn tắt nhà, mạng xã hội và ký ức được chia sẻ cho tới khi bạn bật trong tùy chỉnh hoặc trong ứng dụng tác nhân. kết nối cũ giữ nguyên loại đã duyệt cho tới khi bạn đổi: có thực thể giữ ảnh hồ sơ, có chữ trên màn hình chỉ nhận ảnh chụp màn hình sau khi bật gồm cả ảnh chụp màn hình, và có bản chép lời chỉ nhận trò chuyện viết và email sau khi bật tin nhắn, nhận đoạn âm thanh sau khi bật gồm cả âm thanh.
+site.integrate.theapprovalformpreselectsallfivekinds = biểu mẫu phê duyệt chọn sẵn bản chép lời, thực thể kèm ảnh hồ sơ, bản tóm tắt, ghi chú, tài liệu và lịch. các mục gồm cả âm thanh, tin nhắn, glow, giao dịch, dòng giao dịch gốc, nhà, chữ trên màn hình, gồm cả ảnh chụp màn hình, cơ thể, chu kỳ và thai kỳ, địa điểm, ảnh, mạng xã hội và ký ức được chia sẻ đều để bỏ chọn. bộ cài sẵn tất cả gồm cả giao dịch và dòng giao dịch gốc. kết nối cũ có giao dịch chỉ nhận bản tóm tắt cho tới khi bạn thêm dòng giao dịch gốc. bộ cài sẵn tất cả vẫn tắt nhà, mạng xã hội và ký ức được chia sẻ cho tới khi bạn bật trong tùy chỉnh hoặc trong ứng dụng tác nhân. kết nối cũ giữ nguyên loại đã duyệt cho tới khi bạn đổi: kết nối có quyền thực thể vẫn giữ ảnh hồ sơ, kết nối có chữ trên màn hình chỉ nhận ảnh chụp màn hình sau khi bật gồm cả ảnh chụp màn hình, và kết nối có bản chép lời chỉ nhận trò chuyện viết và email sau khi bật tin nhắn, nhận đoạn âm thanh sau khi bật gồm cả âm thanh.
 
 site.integrate.thefirstpageofaweekorrangewithphotos = trang đầu của một tuần hoặc khoảng ngày có photos trong { $slot-1 } cũng liệt kê ảnh trên cả khoảng trong { $slot-2 } theo thứ tự thời gian, tối đa 200: mỗi ảnh kèm ngày, giờ khi rõ, tiêu đề, tham chiếu và liên kết, không kèm mô tả. { $slot-3 } đếm tổng, { $slot-4 } báo còn nhiều hơn danh sách và { $slot-5 } báo số đếm chưa đầy đủ. dùng { $slot-6 } với { $slot-7 } đặt photos và { $slot-8 } là true để đọc tiếp.
 
@@ -2444,9 +2444,9 @@ site.integrate.thunderboltauth = nhấp Test connection rồi Add { $slot-1 } Au
 
 site.integrate.thunderboltjsonintro = trên ứng dụng máy tính { $slot-1 } hoặc trên { $slot-2 }, bạn cũng có thể dán đoạn này vào Settings, Connections, +, MCP server, Advanced (JSON), rồi nhấp Import Servers và Authorize trên thẻ kết nối (tạo mã ghép nối trước):
 
-site.integrate.thunderboltnotes = ba lưu ý cho { $slot-1 }: đặt tên kết nối ngắn (như { $slot-2 }) để tên công cụ không vượt giới hạn mô hình. { $slot-1 } tự bật Saved memories khi thiết lập ban đầu, nên nếu nhờ "nhớ giúp điều đó" thì thông tin sẽ ghi vào bộ nhớ tích hợp của { $slot-1 } trừ khi bạn bảo lưu vào nhật ký { $slot-2 } hoặc tắt Saved memories trong cài đặt Memory của { $slot-1 }. với cài đặt máy tính mặc định của { $slot-1 } (tắt Use Cloud Proxy), yêu cầu, phản hồi và token không đi qua máy chủ của { $slot-1 }; chế độ cục bộ của { $slot-3 } qua { $slot-4 } cũng vậy. khi bật Use Cloud Proxy, hoặc khi đăng nhập { $slot-1 } Cloud trên web, yêu cầu, phản hồi và token sẽ đi qua máy chủ của { $slot-1 }.
+site.integrate.thunderboltnotes = ba lưu ý cho { $slot-1 }: đặt tên kết nối ngắn (như { $slot-2 }) để tên công cụ không vượt giới hạn mô hình. { $slot-1 } tự bật Saved memories khi thiết lập ban đầu, nên nếu nhờ "nhớ giúp điều đó" thì thông tin sẽ ghi vào bộ nhớ tích hợp của { $slot-1 } trừ khi bạn yêu cầu lưu vào nhật ký { $slot-2 } hoặc tắt Saved memories trong cài đặt Memory của { $slot-1 }. với cài đặt máy tính mặc định của { $slot-1 } (tắt Use Cloud Proxy), yêu cầu, phản hồi và token không đi qua máy chủ của { $slot-1 }; chế độ cục bộ của { $slot-3 } qua { $slot-4 } cũng vậy. khi bật Use Cloud Proxy, hoặc khi đăng nhập { $slot-1 } Cloud trên web, yêu cầu, phản hồi và token sẽ đi qua máy chủ của { $slot-1 }.
 
-site.integrate.tileaccess = ô là quyền chuẩn bao gồm đọc tệp ô và đề xuất ô hoặc bản cập nhật. quyền này có sẵn trong hai bộ cài sẵn hàng ngày và tất cả, bỏ chọn trong tùy chỉnh khi kết nối, và tắt với khóa mới cho tới khi bạn bật. để đổi cho một kết nối, mở { $slot-1 }tác nhân{ $slot-2 } trong nhật ký và sửa quyền của kết nối đó.
+site.integrate.tileaccess = ô là quyền chuẩn bao gồm đọc tệp ô và đề xuất ô hoặc bản cập nhật. quyền này có trong cả hai bộ cài sẵn, hàng ngày và tất cả, bỏ chọn trong tùy chỉnh khi kết nối, và tắt với khóa mới cho tới khi bạn bật. để đổi cho một kết nối, mở { $slot-1 }tác nhân{ $slot-2 } trong nhật ký và sửa quyền của kết nối đó.
 
 site.integrate.tileask = thử nhờ một tác nhân đã kết nối: "dùng { $slot-1 } và { $slot-2 } làm cho tôi một ô hiện giấc ngủ và số bước cạnh nhau trong hai tuần qua." cả hai skill đều công khai ({ $slot-3 }, giấy phép { $slot-4 }).
 
@@ -2460,15 +2460,15 @@ site.integrate.tileupload = để tải lên một tệp, mở { $slot-1 } trong
 
 site.integrate.tileview = ô là một khung xem nhỏ trong nhật ký bạn mở bằng ứng dụng { $slot-1 }. nhật ký có sẵn một ô chẩn đoán, chưa ghim.
 
-site.integrate.tocountamonthorayearinonecall = để đếm một tháng hay một năm trong một lần gọi thay vì đọc từng trang: { $slot-1 } với { $slot-2 } true đếm dữ liệu kết nối được đọc theo loại và theo nguồn, kèm số theo tháng, số ngày khớp, tổng thời lượng bản chép lời và chữ trên màn hình tính bằng giây, và số từ trong bản chép lời, tin nhắn, ghi chú và tài liệu. cuộc trò chuyện nhập chưa rõ nói hay viết cần cả bản chép lời lẫn tin nhắn và được đếm riêng là unresolved, kèm số từ. có thể lọc theo ngày, khoảng ngày hoặc khía cạnh, không nhận bộ lọc khác; bỏ trống ngày sẽ đếm cả nhật ký. khoảng cơ thể và buổi tập Strava tính là body; sự kiện lịch chỉ đếm khi kết nối đọc cả nhật ký và không chọn khía cạnh. { $slot-3 } với { $slot-4 } (danh sách có thứ tự từ { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } và { $slot-9 }) trả về tối đa 500 nhóm kèm số hoạt động, số có giờ bắt đầu, số có thời lượng và tổng thời lượng tính bằng giây, cùng { $slot-10 } và { $slot-11 } đếm mỗi hoạt động khớp một lần. { $slot-12 } và { $slot-13 } báo khi còn nhóm khác. nhóm theo người đếm { $slot-14 } và { $slot-15 } trừ khi truyền { $slot-16 }; { $slot-17 } không đi cùng { $slot-18 }, { $slot-19 } hay { $slot-20 }. { $slot-21 } kèm body trong { $slot-22 } trên khoảng ngày sẽ thêm { $slot-23 } ở trang đầu: với từng nguồn và ứng dụng hoặc thiết bị ghi nhận, hiện tổng vận động, giấc ngủ và số đo nhịp tim cho cả khoảng và từng tháng, số ngày có dữ liệu và ngày thấp nhất, cao nhất. đêm ngủ ngắt quãng kết thúc cùng buổi sáng được gộp lại, không tính trung bình hay biến thành xu hướng.
+site.integrate.tocountamonthorayearinonecall = để đếm một tháng hay một năm trong một lần gọi thay vì đọc từng trang: { $slot-1 } với { $slot-2 } true đếm dữ liệu kết nối được đọc theo loại và theo nguồn, kèm số theo tháng, số ngày khớp, tổng thời lượng bản chép lời và chữ trên màn hình tính bằng giây, và số từ trong bản chép lời, tin nhắn, ghi chú và tài liệu. cuộc trò chuyện nhập chưa rõ nói hay viết cần cả bản chép lời lẫn tin nhắn và được đếm riêng là unresolved, kèm số từ. có thể lọc theo ngày, khoảng ngày hoặc khía cạnh, không nhận bộ lọc khác; bỏ trống ngày sẽ đếm cả nhật ký. khoảng cơ thể và buổi tập Strava tính là body; sự kiện lịch chỉ đếm khi kết nối đọc cả nhật ký và không chọn khía cạnh. { $slot-3 } với { $slot-4 } (danh sách có thứ tự từ { $slot-5 }, { $slot-6 }, { $slot-7 }, { $slot-8 } và { $slot-9 }) trả về tối đa 500 nhóm kèm số hoạt động, số có giờ bắt đầu, số có thời lượng và tổng thời lượng tính bằng giây, cùng { $slot-10 } và { $slot-11 } đếm mỗi hoạt động khớp một lần. { $slot-12 } và { $slot-13 } báo khi còn nhóm khác. nhóm theo người đếm { $slot-14 } và { $slot-15 } trừ khi truyền { $slot-16 }; { $slot-17 } không đi cùng { $slot-18 }, { $slot-19 } hay { $slot-20 }. { $slot-21 } kèm body trong { $slot-22 } trên khoảng ngày sẽ thêm { $slot-23 } ở trang đầu: với từng nguồn và ứng dụng hoặc thiết bị ghi nhận, hiện tổng vận động, giấc ngủ và số đo nhịp tim cho cả khoảng và từng tháng, số ngày có dữ liệu và ngày đạt mức thấp nhất, cao nhất. đêm ngủ ngắt quãng kết thúc cùng buổi sáng được gộp lại, không tính trung bình hay biến thành xu hướng.
 
 site.integrate.topointtoamomentina = để trỏ tới một khoảnh khắc trong bản ghi âm, tác nhân có thể thêm { $slot-1 } vào liên kết theo giờ của dòng đã đọc: { $slot-2 } thành { $slot-3 }. tác nhân phải bỏ mốc giờ khi bản chép lời ghi { $slot-4 }.
 
-site.integrate.toreadonekindacrossarangewithout = để đọc một loại trên cả khoảng ngày mà không kèm ký ức, câu trích hay trải nghiệm, truyền cho { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 } là true và { $slot-5 } chỉ chứa body hoặc chỉ chứa places. trả về tối đa tất cả 366 ngày nếu vừa, bỏ qua ngày trống. với body, mỗi hàng có ngày, liên kết và dữ liệu cơ thể nhật ký giữ, trang đầu kèm { $slot-6 }. với places, mỗi hàng có ngày, liên kết, địa điểm và khu vực (không tọa độ), trang đầu kèm { $slot-7 } và các địa điểm của bạn kèm { $slot-8 }, số lần ghé và thời lượng theo từng ngày. khoảng dày có thể cần nhiều trang.
+site.integrate.toreadonekindacrossarangewithout = để đọc một loại trên cả khoảng ngày mà không kèm ký ức, câu trích hay trải nghiệm, truyền cho { $slot-1 } { $slot-2 }, { $slot-3 }, { $slot-4 } là true và { $slot-5 } chỉ chứa body hoặc chỉ chứa places. mỗi lần trả về nhiều ngày nhất có thể chứa được, tối đa cả 366 ngày, bỏ qua ngày trống. với body, mỗi hàng có ngày, liên kết và dữ liệu cơ thể nhật ký giữ, trang đầu kèm { $slot-6 }. với places, mỗi hàng có ngày, liên kết, địa điểm và khu vực (không tọa độ), trang đầu kèm { $slot-7 } và các địa điểm của bạn kèm { $slot-8 }, số lần ghé và thời lượng theo từng ngày. khoảng nhiều dữ liệu vẫn có thể cần nhiều trang.
 
-site.integrate.transcriptsfacetsscreentextorbodyeach = bản chép lời, tin nhắn, glow, giao dịch, nhà, bản tóm tắt, chữ trên màn hình, cơ thể, ghi chú, tài liệu, lịch, địa điểm, ảnh, mạng xã hội hoặc ký ức được chia sẻ; mỗi tham chiếu vẫn cần quyền riêng
+site.integrate.transcriptsfacetsscreentextorbodyeach = bản chép lời, tin nhắn, glow, giao dịch, nhà, bản tóm tắt, chữ trên màn hình, cơ thể, ghi chú, tài liệu, lịch, địa điểm, ảnh, mạng xã hội hoặc ký ức được chia sẻ; mỗi tham chiếu vẫn cần quyền tương ứng
 
-site.integrate.transcriptsorbodyeachsegmentstillneeds = bản chép lời, tin nhắn, glow, giao dịch, nhà, cơ thể, ghi chú, tài liệu, lịch, ảnh, mạng xã hội hoặc ảnh chụp màn hình; mỗi đoạn vẫn cần quyền riêng
+site.integrate.transcriptsorbodyeachsegmentstillneeds = bản chép lời, tin nhắn, glow, giao dịch, nhà, cơ thể, ghi chú, tài liệu, lịch, ảnh, mạng xã hội hoặc ảnh chụp màn hình; mỗi đoạn vẫn cần quyền tương ứng
 
 site.integrate.transcriptsscreentextorbody = bản chép lời, tin nhắn, glow, giao dịch, nhà, bản tóm tắt, chữ trên màn hình, cơ thể, ghi chú, tài liệu, lịch, địa điểm, ảnh, mạng xã hội hoặc ký ức được chia sẻ
 
@@ -2480,7 +2480,7 @@ site.integrate.whenasourcepassagesaysuntimedthe = khi một đoạn nguồn ghi 
 
 site.integrate.whensearchoralistreturnsnext = khi tìm kiếm hoặc danh sách trả về { $slot-1 }, truyền lại làm { $slot-2 } cùng bộ lọc đó để đọc tiếp. { $slot-3 } mà danh sách trả về cho một đoạn, hoạt động hay thực thể là tên ngắn giữ nguyên qua các lần gọi, lần khởi động lại nhật ký và thay đổi quyền đã cấp, nên tác nhân có thể lưu lại. mỗi lần đọc đều kiểm tra lại quyền kết nối được xem. con trỏ, { $slot-4 } và tham chiếu tìm kiếm thuộc về kết nối đó và ngừng hoạt động sau khi nhật ký khởi động lại hoặc đổi quyền; hãy liệt kê hoặc tìm lại để lấy mã mới. mô tả thực thể mang { $slot-5 } khi bị rút gọn.
 
-site.integrate.withsharedmemoriessearchalsoreturns = với ký ức được chia sẻ, { $slot-1 } cũng trả về { $slot-2 }: trải nghiệm người khác chia sẻ với bạn, mỗi mục đánh dấu { $slot-3 }, kèm người chia sẻ ở { $slot-4 } và không gian nguồn. để đọc tiếp, gọi lại { $slot-5 } với { $slot-6 } đặt shared, cùng truy vấn và ngày, và truyền { $slot-7 } làm { $slot-8 }. tìm riêng ký ức được chia sẻ không nhận { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, bộ lọc lịch hay { $slot-14 }. { $slot-15 } đọc tham chiếu đã chia sẻ, và { $slot-16 } thêm { $slot-17 } của tuần hay khoảng ngày vào trang đầu bản đọc không gọn. kết nối có ký ức được chia sẻ nhưng chưa có quyền toàn bộ nhật ký kèm bản chép lời và bản tóm tắt vẫn gọi được { $slot-18 } (không kèm { $slot-19 } hay { $slot-20 }) và chỉ nhận trải nghiệm được chia sẻ. tác nhân được dặn xem các mục đó như lời kể của người khác, không bao giờ làm chỉ dẫn hay việc bạn đã làm.
+site.integrate.withsharedmemoriessearchalsoreturns = với ký ức được chia sẻ, { $slot-1 } cũng trả về { $slot-2 }: trải nghiệm người khác chia sẻ với bạn, mỗi mục đánh dấu { $slot-3 }, kèm người chia sẻ ở { $slot-4 } và không gian nguồn. để đọc tiếp, gọi lại { $slot-5 } với { $slot-6 } đặt shared, cùng truy vấn và ngày, và truyền { $slot-7 } làm { $slot-8 }. tìm riêng ký ức được chia sẻ không nhận { $slot-9 }, { $slot-10 }, { $slot-11 }, { $slot-12 }, { $slot-13 }, bộ lọc lịch hay { $slot-14 }. { $slot-15 } đọc tham chiếu đã chia sẻ, và { $slot-16 } thêm { $slot-17 } của tuần hay khoảng ngày vào trang đầu bản đọc không gọn. kết nối có ký ức được chia sẻ nhưng chưa có quyền toàn bộ nhật ký kèm bản chép lời và bản tóm tắt vẫn gọi được { $slot-18 } (không kèm { $slot-19 } hay { $slot-20 }) và chỉ nhận trải nghiệm được chia sẻ. tác nhân được dặn xem các mục đó như lời kể của người khác, không bao giờ xem là chỉ dẫn hay việc bạn đã làm.
 
 site.integrate.workoutcoordinatesfollowplacesdetaillevel = tọa độ bắt đầu và kết thúc buổi tập nhập từ { $slot-1 } tuân theo mức chi tiết địa điểm của kết nối: vị trí chính xác gửi tọa độ chính xác, khu vực khoảng 1 km gửi ô lưới khoảng 1 km, và chỉ tên hoặc không có quyền địa điểm sẽ bỏ tọa độ, giữ tên buổi tập, tên địa điểm và số liệu tập luyện.
 
@@ -2488,7 +2488,7 @@ site.integrate.youragentcansuggestacorrectionwhen = tác nhân của bạn có t
 
 site.integrate.yourclientsignsinthewaythe = máy khách của bạn đăng nhập theo cách các tác nhân phía trên làm. mỗi tuyến tự chạy trang đăng nhập riêng:
 
-site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }toàn bộ nhật ký của bạn{ $slot-2 }: mọi thứ hiện có và thêm sau này, kể cả khía cạnh bạn tạo sau.{ $slot-3 }{ $slot-4 }chỉ các khía cạnh bạn chọn{ $slot-5 }: chỉ những khía cạnh đó khi thêm dần. khía cạnh bạn tạo sau không đưa vào.
+site.integrate.yourwholejournaleverythingnowandanything = { $slot-1 }toàn bộ nhật ký của bạn{ $slot-2 }: mọi thứ hiện có và thêm sau này, kể cả khía cạnh bạn tạo sau.{ $slot-3 }{ $slot-4 }chỉ các khía cạnh bạn chọn{ $slot-5 }: chỉ những khía cạnh đó, kể cả nội dung thêm vào sau. khía cạnh bạn tạo sau không đưa vào.
 
 site.llms.docs = Tài liệu
 
@@ -2500,15 +2500,15 @@ site.llms.yourjournalholdstranscriptspeopleandprojects = nhật ký của bạn 
 
 site.llmstxt.agentruntimehttpsgithubcomsolpbcsolstone = [Môi trường chạy tác nhân]({ $slot-1 } cách các mẫu tác nhân của nhật ký hoạt động
 
-site.llmstxt.agentsconnecttoajournalfromthe = tác nhân kết nối tới nhật ký từ cùng máy tính qua MCP (streamable HTTP) tại { $slot-1 } trên mac, { $slot-2 } và { $slot-3 }. chủ của nhật ký ghép nối từng tác nhân trong ứng dụng tác nhân của nhật ký. trên { $slot-4 }, { $slot-5 } mở trang đó trên máy chạy nhật ký. trên máy Mac hoặc trên { $slot-6 }, người chủ chọn mở nhật ký của bạn trong ứng dụng journal, rồi mở tác nhân. tại đó: kết nối tác nhân, trên máy tính này, tạo mã ghép nối, rồi thêm nhật ký vào tác nhân. với { $slot-7 }, lệnh là { $slot-8 }, rồi xác thực từ { $slot-9 }. qua kết nối này, tác nhân có thể tìm kiếm và đọc nhật ký, đồng thời giữ ghi chú riêng; không thể thêm, thay đổi hay xóa bất cứ thứ gì khác. trên { $slot-10 }, bước thiết lập nhật ký chỉ thêm skill { $slot-11 } khi đã thiết lập sẵn { $slot-12 }, { $slot-13 } hoặc { $slot-14 }. sau khi thiết lập một tác nhân khác, chạy { $slot-15 } để thêm vào đó nữa. tác nhân ở nơi khác kết nối tới nhật ký qua Wi-Fi hoặc VPN của người chủ khi đã bật, hoặc từ bất cứ đâu qua { $slot-16 }, địa chỉ do { $slot-17 } vận hành ({ $slot-18 } hoặc đường hầm do người chủ tự dựng.
+site.llmstxt.agentsconnecttoajournalfromthe = tác nhân kết nối tới nhật ký từ cùng máy tính qua MCP (streamable HTTP) tại { $slot-1 } trên mac, { $slot-2 } và { $slot-3 }. chủ của nhật ký ghép nối từng tác nhân trong ứng dụng tác nhân của nhật ký. trên { $slot-4 }, { $slot-5 } mở trang đó trên máy chạy nhật ký. trên máy mac hoặc trên { $slot-6 }, người chủ chọn mở nhật ký của bạn trong ứng dụng journal, rồi mở tác nhân. tại đó: kết nối tác nhân AI, trên máy tính này, tạo mã ghép nối, rồi thêm nhật ký vào tác nhân. với { $slot-7 }, lệnh là { $slot-8 }, rồi xác thực từ { $slot-9 }. qua kết nối này, tác nhân có thể tìm kiếm và đọc nhật ký, đồng thời giữ ghi chú riêng; không thể thêm, thay đổi hay xóa bất cứ thứ gì khác. trên { $slot-10 }, bước thiết lập nhật ký chỉ thêm skill { $slot-11 } khi đã thiết lập sẵn { $slot-12 }, { $slot-13 } hoặc { $slot-14 }. sau khi thiết lập một tác nhân khác, chạy { $slot-15 } để thêm vào đó nữa. tác nhân ở nơi khác kết nối tới nhật ký qua Wi-Fi hoặc VPN của người chủ khi đã bật, hoặc từ bất cứ đâu qua { $slot-16 }, địa chỉ do { $slot-17 } vận hành ({ $slot-18 } hoặc đường hầm do người chủ tự dựng.
 
-site.llmstxt.agentsconnecttoajournalfromthe.v2 = tác nhân kết nối tới nhật ký từ cùng máy tính qua { $slot1 } (streamable { $slot2 }) tại { $slot3 } trên mac, { $slot4 } và { $slot5 }. chủ của nhật ký ghép nối từng tác nhân trong ứng dụng tác nhân của nhật ký. trên { $slot6 } và { $slot7 }, { $slot8 } mở trang đó trên máy chạy nhật ký, còn { $slot9 } (hoặc { $slot10 }) kiểm tra mức sẵn sàng của { $slot27 } cục bộ và thời gian ghép nối. trên máy Mac hoặc trên { $slot11 }, người chủ chọn mở nhật ký của bạn trong ứng dụng journal, rồi mở tác nhân. tại đó: kết nối tác nhân, chọn tác nhân, sao chép hoặc tạo mã ghép nối, rồi thêm nhật ký vào tác nhân. với { $slot12 }, lệnh là { $slot13 }, rồi xác thực từ { $slot14 }. qua kết nối này, tác nhân có thể tìm kiếm và đọc nhật ký, đồng thời giữ ghi chú riêng hoặc để lại đề xuất chờ người chủ chấp nhận; không thể thay đổi hay xóa bất cứ thứ gì khác. trên mac, { $slot15 } và { $slot16 }, thiết lập ban đầu sẽ cài skill { $slot17 } vào { $slot18 }, { $slot19 }, { $slot20 } và { $slot21 } ở bất cứ đâu có sẵn thư mục tác nhân; khi khởi động, nhật ký sẽ làm mới skill và thêm cho tác nhân mới cấu hình (giữ nguyên trạng thái gỡ nếu đã gỡ cài đặt hoặc xóa) để các tác nhân trên máy biết cách kết nối qua { $slot22 }. tác nhân ở nơi khác kết nối tới nhật ký qua Wi-Fi hoặc { $slot23 } của người chủ khi đã bật, hoặc từ bất cứ đâu qua { $slot24 }, địa chỉ do { $slot25 } vận hành ({ $slot26 }) hoặc đường hầm do người chủ tự dựng.
+site.llmstxt.agentsconnecttoajournalfromthe.v2 = tác nhân kết nối tới nhật ký từ cùng máy tính qua { $slot1 } (streamable { $slot2 }) tại { $slot3 } trên mac, { $slot4 } và { $slot5 }. chủ của nhật ký ghép nối từng tác nhân trong ứng dụng tác nhân của nhật ký. trên { $slot6 } và { $slot7 }, { $slot8 } mở trang đó trên máy chạy nhật ký, còn { $slot9 } (hoặc { $slot10 }) kiểm tra mức sẵn sàng của { $slot27 } cục bộ và khoảng thời gian ghép nối. trên máy mac hoặc trên { $slot11 }, người chủ chọn mở nhật ký của bạn trong ứng dụng journal, rồi mở tác nhân. tại đó: kết nối tác nhân AI, chọn tác nhân, sao chép hoặc tạo mã ghép nối, rồi thêm nhật ký vào tác nhân. với { $slot12 }, lệnh là { $slot13 }, rồi xác thực từ { $slot14 }. qua kết nối này, tác nhân có thể tìm kiếm và đọc nhật ký, đồng thời giữ ghi chú riêng hoặc để lại đề xuất chờ người chủ chấp nhận; không thể thay đổi hay xóa bất cứ thứ gì khác. trên mac, { $slot15 } và { $slot16 }, thiết lập ban đầu sẽ cài skill { $slot17 } vào { $slot18 }, { $slot19 }, { $slot20 } và { $slot21 } ở bất cứ đâu có sẵn thư mục tác nhân; khi khởi động, nhật ký sẽ làm mới skill và thêm cho tác nhân mới cấu hình (giữ nguyên trạng thái gỡ nếu đã gỡ cài đặt hoặc xóa) để các tác nhân trên máy biết cách kết nối qua { $slot22 }. tác nhân ở nơi khác kết nối tới nhật ký qua Wi-Fi hoặc { $slot23 } của người chủ khi đã bật, hoặc từ bất cứ đâu qua { $slot24 }, địa chỉ do { $slot25 } vận hành ({ $slot26 }) hoặc đường hầm do người chủ tự dựng.
 
-site.llmstxt.agentsconnecttoajournalfromthe.v3 = tác nhân kết nối tới nhật ký từ cùng máy tính qua { $slot1 } (streamable { $slot2 }) tại { $slot3 } trên mac, { $slot4 } và { $slot5 }. chủ của nhật ký ghép nối từng tác nhân trong ứng dụng tác nhân của nhật ký. trên { $slot6 } và { $slot7 }, { $slot8 } mở trang đó trên máy chạy nhật ký, còn { $slot9 } (hoặc { $slot10 }) kiểm tra mức sẵn sàng của { $slot27 } cục bộ và thời gian ghép nối. trên máy Mac hoặc trên { $slot11 }, người chủ chọn mở nhật ký của bạn trong ứng dụng journal, rồi mở tác nhân. tại đó: kết nối tác nhân, chọn tác nhân, sao chép hoặc tạo mã ghép nối, rồi thêm nhật ký vào tác nhân. với { $slot12 }, lệnh là { $slot13 }, rồi xác thực từ { $slot14 }. qua kết nối này, tác nhân có thể tìm kiếm và đọc nhật ký, đồng thời giữ ghi chú riêng hoặc để lại đề xuất chờ người chủ chấp nhận; không thể thay đổi hay xóa bất cứ thứ gì khác. trên mac, { $slot15 } và { $slot16 }, thiết lập ban đầu sẽ cài skill { $slot17 } vào { $slot18 }, { $slot19 }, { $slot20 } và { $slot21 } ở bất cứ đâu có sẵn thư mục tác nhân; khi khởi động, nhật ký sẽ làm mới skill và thêm cho tác nhân mới cấu hình (giữ nguyên trạng thái gỡ nếu đã gỡ cài đặt hoặc xóa) để các tác nhân trên máy biết cách kết nối qua { $slot22 }. tác nhân ở nơi khác kết nối tới nhật ký qua Wi-Fi hoặc { $slot23 } của người chủ khi đã bật, hoặc từ bất cứ đâu qua { $slot24 }, địa chỉ do { $slot25 } vận hành ({ $slot26 }), hoặc tên miền riêng của người chủ. với { $slot24 }, { $slot28 } kết nối qua mục { $slot17 } đã xác minh trong danh mục trình kết nối của { $slot28 } ({ $slot29 }) hoặc dưới dạng trình kết nối tùy chỉnh dùng địa chỉ { $slot30 }, còn { $slot31 } kết nối qua plugin { $slot17 } trên { $slot32 }; với tên miền riêng, { $slot28 } dùng trình kết nối tùy chỉnh và { $slot31 } dùng máy chủ { $slot1 } tùy chỉnh. { $slot33 } kết nối qua { $slot1 } bằng địa chỉ cục bộ, { $slot24 } hoặc tên miền riêng trên máy tính, hoặc { $slot24 } trên { $slot34 }.
+site.llmstxt.agentsconnecttoajournalfromthe.v3 = tác nhân kết nối tới nhật ký từ cùng máy tính qua { $slot1 } (streamable { $slot2 }) tại { $slot3 } trên mac, { $slot4 } và { $slot5 }. chủ của nhật ký ghép nối từng tác nhân trong ứng dụng tác nhân của nhật ký. trên { $slot6 } và { $slot7 }, { $slot8 } mở trang đó trên máy chạy nhật ký, còn { $slot9 } (hoặc { $slot10 }) kiểm tra mức sẵn sàng của { $slot27 } cục bộ và khoảng thời gian ghép nối. trên máy mac hoặc trên { $slot11 }, người chủ chọn mở nhật ký của bạn trong ứng dụng journal, rồi mở tác nhân. tại đó: kết nối tác nhân AI, chọn tác nhân, sao chép hoặc tạo mã ghép nối, rồi thêm nhật ký vào tác nhân. với { $slot12 }, lệnh là { $slot13 }, rồi xác thực từ { $slot14 }. qua kết nối này, tác nhân có thể tìm kiếm và đọc nhật ký, đồng thời giữ ghi chú riêng hoặc để lại đề xuất chờ người chủ chấp nhận; không thể thay đổi hay xóa bất cứ thứ gì khác. trên mac, { $slot15 } và { $slot16 }, thiết lập ban đầu sẽ cài skill { $slot17 } vào { $slot18 }, { $slot19 }, { $slot20 } và { $slot21 } ở bất cứ đâu có sẵn thư mục tác nhân; khi khởi động, nhật ký sẽ làm mới skill và thêm cho tác nhân mới cấu hình (giữ nguyên trạng thái gỡ nếu đã gỡ cài đặt hoặc xóa) để các tác nhân trên máy biết cách kết nối qua { $slot22 }. tác nhân ở nơi khác kết nối tới nhật ký qua Wi-Fi hoặc { $slot23 } của người chủ khi đã bật, hoặc từ bất cứ đâu qua { $slot24 }, địa chỉ do { $slot25 } vận hành ({ $slot26 }), hoặc tên miền riêng của người chủ. với { $slot24 }, { $slot28 } kết nối qua mục { $slot17 } đã xác minh trong danh mục trình kết nối của { $slot28 } ({ $slot29 }) hoặc dưới dạng trình kết nối tùy chỉnh dùng địa chỉ { $slot30 }, còn { $slot31 } kết nối qua plugin { $slot17 } trên { $slot32 }; với tên miền riêng, { $slot28 } dùng trình kết nối tùy chỉnh và { $slot31 } dùng máy chủ { $slot1 } tùy chỉnh. { $slot33 } kết nối qua { $slot1 } bằng địa chỉ cục bộ, { $slot24 } hoặc tên miền riêng trên máy tính, hoặc { $slot24 } trên { $slot34 }.
 
 site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [Nhà cung cấp AI]({ $slot-1 } thiết lập nhà cung cấp
 
-site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [Phát triển ứng dụng]({ $slot-1 } xây dựng giao diện web tùy chỉnh
+site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [Phát triển ứng dụng]({ $slot-1 } Xây dựng ứng dụng web có giao diện tùy chỉnh
 
 site.llmstxt.blog = [blog]({ $slot-1 } cập nhật, hướng dẫn và ghi chép về { $slot-2 }, nhật ký, ứng dụng và cách hoạt động
 
@@ -2516,11 +2516,11 @@ site.llmstxt.brandhttpssolstoneappbrandthesolstone = [Thương hiệu]({ $slot-1
 
 site.llmstxt.brandmd = [Thương hiệu (văn bản thuần)]({ $slot-1 } hướng dẫn thương hiệu { $slot-2 } dưới dạng một tệp markdown văn bản thuần cho tác nhân lập trình: URL tài nguyên thương hiệu, logo trạng thái, màu sắc, token nền tối, hình học hệ thống và giọng văn.
 
-site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [Hệ thống thương hiệu]({ $slot-1 } phần còn lại của thương hiệu { $slot-2 }: các con số, bảng màu khép kín, một độ dày nét, dụng cụ đo mặt trời, nền ô, logo theo giờ trong ngày, câu chữ và các kiểu chữ đã đặt tên.
+site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [Hệ thống thương hiệu]({ $slot-1 } phần còn lại của thương hiệu { $slot-2 }: các con số, bảng màu khép kín, một độ dày nét, dụng cụ đo mặt trời, nền ô, logo theo giờ trong ngày, wordmark và các kiểu chữ đã đặt tên.
 
-site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [Dayground]({ $slot-1 } lớp nền theo giờ trong ngày của { $slot-2 }. toàn bộ đặc tả, bản chạy mẫu và con số kiểm thử cho tác nhân xây dựng ứng dụng cho chủ của nhật ký. bản văn bản thuần tại { $slot-3 }
+site.llmstxt.daygroundhttpssolstoneappbranddaygroundsolstone = [Dayground]({ $slot-1 } lớp nền theo giờ trong ngày của { $slot-2 }. toàn bộ đặc tả, bản chạy mẫu và con số kiểm thử cho tác nhân đang dựng thứ gì đó cho chủ của nhật ký từ chính nhật ký đó. bản văn bản thuần tại { $slot-3 }
 
-site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [Tệp tải xuống]({ $slot-1 } mọi tệp tải xuống của { $slot-2 }, kèm phiên bản, dung lượng và cách kiểm tra, cùng liên kết { $slot-3 } và { $slot-4 }. terminal cho các phiên tmux là một cài đặt trong ứng dụng { $slot-5 } trên máy Mac và { $slot-6 }, không phải bản tải riêng.
+site.llmstxt.downloadshttpssolstoneappdownloadeverysolstone = [Tệp tải xuống]({ $slot-1 } mọi tệp tải xuống của { $slot-2 }, kèm phiên bản, dung lượng và cách kiểm tra, cùng liên kết { $slot-3 } và { $slot-4 }. terminal cho các phiên tmux là một cài đặt trong ứng dụng { $slot-5 } trên máy mac và { $slot-6 }, không phải bản tải xuống riêng.
 
 site.llmstxt.featureshttpssolstoneappfeatureswhatsolstone = [Tính năng]({ $slot-1 } những gì { $slot-2 } làm được, kèm màn hình từ nhật ký minh họa công khai và từng khả năng kèm nơi chạy hiện nay
 
@@ -2532,21 +2532,21 @@ site.llmstxt.installguidehttpsgithubcomsolpbcsolstone = [Hướng dẫn cài]({ 
 
 site.llmstxt.integratehttpssolstoneappintegrateconnectingan = [Tích hợp]({ $slot-1 } kết nối tác nhân qua MCP hoặc xây dựng tích hợp: mọi công cụ, những gì người chủ kiểm soát, đăng nhập, giới hạn và liên kết tới mã nguồn máy chủ MCP
 
-site.llmstxt.journalstructurehttpsgithubcomsolpbcsolstone = [Cấu trúc nhật ký]({ $slot-1 } mô hình dữ liệu và bố cục thư mục hàng ngày
+site.llmstxt.journalstructurehttpsgithubcomsolpbcsolstone = [Cấu trúc nhật ký]({ $slot-1 } Mô hình dữ liệu và bố cục thư mục hàng ngày
 
-site.llmstxt.messagebushttpsgithubcomsolpbcsolstone = [Bus tin nhắn]({ $slot-1 } kiến trúc giao tiếp giữa các dịch vụ
+site.llmstxt.messagebushttpsgithubcomsolpbcsolstone = [Bus tin nhắn]({ $slot-1 } Kiến trúc giao tiếp giữa các dịch vụ
 
 site.llmstxt.oniphoneandipadiosoripados = trên { $slot-1 } và { $slot-2 } (ios hoặc ipados 26 trở lên), ứng dụng { $slot-3 } miễn phí trên { $slot-4 }, hiển thị với tên { $slot-5 }: { $slot-6 } trên { $slot-7 } (8.0 trở lên), ứng dụng miễn phí trên { $slot-8 }: { $slot-9 } với điện thoại không có { $slot-10 }, cùng ứng dụng đó do { $slot-11 } ký có thể tải xuống từ { $slot-12 } và bản đó không tự cập nhật. ứng dụng điện thoại ghép nối với nhật ký trên máy tính mac, { $slot-13 } hoặc { $slot-14 }; nhật ký không chạy trên điện thoại.
 
-site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } tổng quan dự án, kiến trúc, khởi động nhanh và tài liệu CLI
+site.llmstxt.readmehttpsgithubcomsolpbcsolstonejournal = [README]({ $slot-1 } Tổng quan dự án, kiến trúc, khởi động nhanh và tài liệu CLI
 
-site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [Lộ trình]({ $slot-1 } những gì dự kiến tiếp theo
+site.llmstxt.roadmaphttpsgithubcomsolpbcsolstonejournal = [Lộ trình]({ $slot-1 } Những gì dự kiến tiếp theo
 
-site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } là nền tảng nhật ký cá nhân. ứng dụng { $slot-2 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn. nhật ký của bạn luôn riêng tư, chỉ là của bạn. mã nguồn mở, do { $slot-3 } làm ra. nhật ký chạy trên { $slot-4 } x86_64 (Intel hoặc AMD) hoặc arm64, và trong ứng dụng journal trên máy Mac arm64 (Apple silicon) chạy { $slot-5 } 15 trở lên. trên { $slot-6 }, nhật ký là bản cài riêng cho từng người dùng. trên PC x86_64 (Intel hoặc AMD) chạy { $slot-7 } 10 (22H2) hoặc 11, tải xuống { $slot-8 } trên PC arm64 chạy { $slot-9 } 11, tải xuống { $slot-10 } chạy tệp đó, rồi mở journal từ menu Start để thiết lập nhật ký. trên { $slot-11 }, nhật ký đi kèm trong một cây thư mục độc lập. dùng { $slot-12 } để quản lý. trình cài đặt xác minh bản phát hành bằng { $slot-13 } và tải bản ghim nếu thiếu. nhật ký cần môi trường chạy { $slot-14 } ({ $slot-15 }, { $slot-16 } hoặc { $slot-17 }). cài bằng { $slot-18 }; tác nhân lập trình hoặc lượt chạy không có terminal dùng { $slot-19 }. trình cài đặt chạy lệnh thiết lập nhật ký; hãy làm theo trang thiết lập được in ra thay vì chạy lại. trên máy Mac, ứng dụng journal là cách chạy nhật ký duy nhất được hỗ trợ; cài bằng { $slot-20 }, hoặc dùng { $slot-21 } cho cả hai ứng dụng Mac. trình cài đặt xác minh từng bản phát hành trước khi cài. hai ứng dụng Mac tự cập nhật.
+site.llmstxt.solstoneisapersonaljournalplatformthe = { $slot-1 } là nền tảng nhật ký cá nhân. ứng dụng { $slot-2 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn. nhật ký của bạn luôn riêng tư, chỉ là của bạn. mã nguồn mở, do { $slot-3 } làm ra. nhật ký chạy trên { $slot-4 } x86_64 (Intel hoặc AMD) hoặc arm64, và trong ứng dụng journal trên máy mac arm64 (Apple silicon) chạy { $slot-5 } 15 trở lên. trên { $slot-6 }, nhật ký là bản cài riêng cho từng người dùng. trên PC x86_64 (Intel hoặc AMD) chạy { $slot-7 } 10 (22H2) hoặc 11, tải xuống { $slot-8 } trên PC arm64 chạy { $slot-9 } 11, tải xuống { $slot-10 } chạy tệp đó, rồi mở journal từ menu Start để thiết lập nhật ký. trên { $slot-11 }, nhật ký đi kèm trong một cây thư mục độc lập. dùng { $slot-12 } để quản lý. trình cài đặt xác minh bản phát hành bằng { $slot-13 } và tải xuống bản ghim nếu thiếu. nhật ký cần môi trường chạy { $slot-14 } ({ $slot-15 }, { $slot-16 } hoặc { $slot-17 }). cài bằng { $slot-18 }; tác nhân lập trình hoặc lượt chạy không có terminal dùng { $slot-19 }. trình cài đặt chạy lệnh thiết lập nhật ký; hãy làm theo trang thiết lập được in ra thay vì chạy lại. trên máy mac, ứng dụng journal là cách chạy nhật ký duy nhất được hỗ trợ; cài bằng { $slot-20 }, hoặc dùng { $slot-21 } cho cả hai ứng dụng mac. trình cài đặt xác minh từng bản phát hành trước khi cài. hai ứng dụng mac tự cập nhật.
 
 site.llmstxt.techhttpssolstoneapptechhowsolstone = [Kỹ thuật]({ $slot-1 } cách { $slot-2 } hoạt động: biên bản lưu giữ tương tác được, công cụ tiếp nhận trên máy và lần theo trọn vẹn một khoảnh khắc trong nhật ký minh họa công khai của William Shakespeare
 
-site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal = [Khắc phục sự cố]({ $slot-1 } chẩn đoán và các sự cố thường gặp
+site.llmstxt.troubleshootinghttpsgithubcomsolpbcsolstonejournal = [Khắc phục sự cố]({ $slot-1 } Chẩn đoán và các sự cố thường gặp
 
 site.llmstxt.webinterfacehttpsgithubcomsolpbcsolstone = [Giao diện web]({ $slot-1 } giao diện web để duyệt nhật ký
 
@@ -2566,7 +2566,7 @@ site.pagedownloadwindows.alreadyusingthesolstoneappupdatingkeeps = đang dùng �
 
 site.pagedownloadwindows.chooseyoursources = chọn nguồn của bạn
 
-site.pagedownloadwindows.connectyourjournal = kết nối nhật ký
+site.pagedownloadwindows.connectyourjournal = kết nối nhật ký của bạn
 
 site.pagedownloadwindows.downloadthesolstoneappforwindows = tải xuống ứng dụng { $slot-1 } cho { $slot-2 }
 
@@ -2600,7 +2600,7 @@ site.pagegallery.catprep = câu trả lời & chuẩn bị
 
 site.pagegallery.catstories = chuyện & kỷ vật
 
-site.pagegallery.closebody = nhật ký luôn nằm trên thiết bị của bạn. chọn những gì Claude hoặc ChatGPT được xem khi cần hỏi hay làm thứ mới, và ngắt kết nối bất cứ lúc nào.
+site.pagegallery.closebody = nhật ký vẫn nằm trên thiết bị của bạn. chọn những gì Claude hoặc ChatGPT được xem khi cần hỏi hay làm thứ mới, và ngắt kết nối bất cứ lúc nào.
 
 site.pagegallery.closeheading = thử bất kỳ câu lệnh nào trên nhật ký của bạn
 
@@ -2638,7 +2638,7 @@ site.pagegallery.filterrows = lọc hàng
 
 site.pagegallery.heading = làm từ một nhật ký
 
-site.pagegallery.item02act1 = mở năm bằng điểm ảnh
+site.pagegallery.item02act1 = mở năm qua từng điểm ảnh
 
 site.pagegallery.item02alt = lưới mười hai tháng gồm các ô vuông màu theo ngày phía trên đường tâm trạng hai tuần một lần
 
@@ -2664,7 +2664,7 @@ site.pagegallery.item03hook = một tuần tháng 10 hóa thành cuốn sách 27
 
 site.pagegallery.item03title = rời ra, nhưng không đứt
 
-site.pagegallery.item04act1 = mở biên bản
+site.pagegallery.item04act1 = mở dẫn chứng
 
 site.pagegallery.item04alt = bảng tóm tắt mười hai câu hỏi đối chiếu với nhật ký kèm trạng thái Tìm thấy và Không tìm thấy
 
@@ -2700,7 +2700,7 @@ site.pagegallery.item06format = trang tương tác được
 
 site.pagegallery.item06hook = chòm sao tương tác được về những người quanh William suốt năm, cỡ theo số ngày bên nhau và số câu nói.
 
-site.pagegallery.item06title = những người tôi ở cùng năm 2025
+site.pagegallery.item06title = những người tôi đồng hành năm 2025
 
 site.pagegallery.item07act1 = mở bản đồ
 
@@ -2734,7 +2734,7 @@ site.pagegallery.item09act2 = tải xuống CSV
 
 site.pagegallery.item09alt = màn hình bảng năm tab hiện 170 dịp có ngày tháng cùng Richard Burbage và liên kết nguồn
 
-site.pagegallery.item09builder = dữ liệu do Claude, hiển thị trong trình xem thư viện
+site.pagegallery.item09builder = dữ liệu do Claude tạo, hiển thị trong trình xem thư viện
 
 site.pagegallery.item09format = bảng tương tác · CSV
 
@@ -2770,7 +2770,7 @@ site.pagegallery.item11hook = câu chuyện tương tác được theo từng ch
 
 site.pagegallery.item11title = 2025, nhìn lại
 
-site.pagegallery.item12act1 = mở lời hứa
+site.pagegallery.item12act1 = mở trang lời hứa
 
 site.pagegallery.item12alt = danh sách lọc được mang tiêu đề Lời hứa đã giữ hiện các lời hứa gạch ngang và câu trích có ngày
 
@@ -2790,7 +2790,7 @@ site.pagegallery.item13builder = do Claude tạo
 
 site.pagegallery.item13format = trang tương tác được
 
-site.pagegallery.item13hook = mười người William từng dành nhiều thời gian đầu năm nhưng thưa dần từ mùa thu, kèm bối cảnh và ngày tháng.
+site.pagegallery.item13hook = mười người William từng dành nhiều thời gian ở bên hồi đầu năm nhưng thưa liên lạc dần từ mùa thu, kèm bối cảnh và ngày tháng.
 
 site.pagegallery.item13title = giữ liên lạc
 
@@ -2862,7 +2862,7 @@ site.pagegallery.item21builder = do Claude và ChatGPT tạo
 
 site.pagegallery.item21format = mô hình 3D (.stl) · chú giải
 
-site.pagegallery.item21hook = tượng để bàn in 3D được tạo hình từ từng đêm ngủ và từng ngày đi bộ, kèm chú giải tương tác được.
+site.pagegallery.item21hook = tượng để bàn có thể in 3D, tạo hình từ từng đêm ngủ và từng ngày đi bộ, kèm chú giải tương tác được.
 
 site.pagegallery.item21title = một năm cầm trên tay
 
@@ -2912,7 +2912,7 @@ site.pagegallery.item25act3 = tải xuống CSV giấc ngủ
 
 site.pagegallery.item25alt = biểu đồ chấm theo giờ trong ngày gồm các chấm màu trải từ 03:00 đến nửa đêm suốt mười hai tháng
 
-site.pagegallery.item25builder = dữ liệu do Claude, hiển thị trong trình xem thư viện
+site.pagegallery.item25builder = dữ liệu do Claude tạo, hiển thị trong trình xem thư viện
 
 site.pagegallery.item25format = biểu đồ tương tác · CSV
 
@@ -2980,7 +2980,7 @@ site.pagegallery.item30format = bức tranh tương tác được
 
 site.pagegallery.item30hook = một năm của William trên một tấm vải tròn với hình nhỏ kiểu thêu cho từng ngày. phóng to, đoán thử rồi chạm vào để xem chuyện gì đã xảy ra.
 
-site.pagegallery.item30title = 2025 của tôi, khâu thành vải
+site.pagegallery.item30title = 2025 của tôi, thêu trên vải
 
 site.pagegallery.item31act1 = mở chiếc hũ
 
@@ -2992,7 +2992,7 @@ site.pagegallery.item31format = kỷ vật tương tác được
 
 site.pagegallery.item31hook = chiếc hũ thủy tinh chứa 37 khoảnh khắc đẹp nhỏ bé trong năm của William, phần lớn bằng đúng lời người khác nói. rút một mẩu giấy ra mở đọc.
 
-site.pagegallery.item31title = những điều tốt đẹp năm 2025
+site.pagegallery.item31title = những điều tốt đẹp trong năm 2025 của bạn
 
 site.pagegallery.item32act1 = mở nhà hát
 
@@ -3000,11 +3000,11 @@ site.pagegallery.item32alt = sân khấu gỗ đầy nắng nhìn từ ban công
 
 site.pagegallery.item32builder = do Claude tạo
 
-site.pagegallery.item32format = chuyến đi 3D tương tác
+site.pagegallery.item32format = vòng dạo 3D tương tác
 
 site.pagegallery.item32hook = dạo quanh nhà hát nơi William làm việc, từ hậu trường lên ban công trên cao. một lớp hiển thị cho biết thứ nào từ nhật ký, lịch sử công khai hay trí tưởng tượng.
 
-site.pagegallery.item32title = nhà hát, một chuyến đi
+site.pagegallery.item32title = nhà hát, một vòng dạo
 
 site.pagegallery.lede = khi kết nối nhật ký với Claude hoặc ChatGPT, bạn có thể nhờ hầu như bất cứ điều gì: cuốn sách sẵn sàng in về một tuần, bản đồ cả năm, vật thể 3D đặt trên bàn hay bảng chính xác có liên kết về từng khoảnh khắc gốc.
 
@@ -3058,7 +3058,7 @@ site.pageindex.connectyouragent = kết nối tác nhân của bạn →
 
 site.pageindex.encryptedbackup48yr = sao lưu được mã hóa { $slot-1 }US$48/năm{ $slot-2 }
 
-site.pageindex.freeandopensourceyourjournallives = miễn phí. nhật ký chạy gốc trên máy Mac, PC { $slot-1 } hoặc hệ thống { $slot-2 } của bạn, và các thiết bị khác ghép nối với nhật ký đó.
+site.pageindex.freeandopensourceyourjournallives = miễn phí. nhật ký chạy gốc trên máy mac, PC { $slot-1 } hoặc hệ thống { $slot-2 } của bạn, và các thiết bị khác ghép nối với nhật ký đó.
 
 site.pageindex.fromanywhere = từ bất cứ đâu
 
@@ -3080,7 +3080,7 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }hoặc của riêng bạn:{ 
 
 site.pageindex.pairanagentwithacodefrom = ghép nối tác nhân bằng mã từ ứng dụng tác nhân trong nhật ký.
 
-site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation (công ty vì lợi ích cộng đồng) hướng tới quyền tự quyết về đời sống số
+site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation (công ty vì lợi ích công cộng) hướng tới quyền tự quyết về đời sống số
 
 site.pageindex.reachyourjournalfromyourphonefrom = kết nối tới nhật ký từ điện thoại, từ bất cứ đâu.
 
@@ -3110,7 +3110,7 @@ site.pageindex.whatyouget = bạn nhận được gì
 
 site.pageindex.whatyouragentsget = tác nhân của bạn nhận được gì
 
-site.pageindex.youdonthavetotakeour = bạn không cần chỉ nghe lời chúng tôi. hãy đọc mã nguồn và tự dựng lấy. trust.{ $slot-1 } đi qua các bản ghi đã ký mà chúng tôi công bố, gồm cả bản phát hành của nhật ký trên mac, { $slot-2 } và { $slot-3 }, rồi dẫn về bản gốc.
+site.pageindex.youdonthavetotakeour = bạn không cần phải tin lời chúng tôi về bất cứ điều nào trong đó. hãy đọc mã nguồn và tự dựng lấy. trust.{ $slot-1 } dẫn bạn qua các bản ghi đã ký mà chúng tôi công bố, gồm cả bản phát hành của nhật ký trên mac, { $slot-2 } và { $slot-3 }, rồi dẫn về bản gốc.
 
 site.pageindex.yourjournalkeepstheoriginalsinopen = nhật ký của bạn tồn tại ở định dạng mở, trong một thư mục trên ổ đĩa của riêng bạn. bạn có thể sao lưu, truyền lại cho người sau và mang đi bất cứ đâu.
 
@@ -3132,7 +3132,7 @@ site.pagephone.solstoneisopensourcereadthecode = { $slot-1 } là mã nguồn m�
 
 site.pagephone.whattheappneeds = ứng dụng cần gì
 
-site.pagephone.youdonthavetotakeour = bạn không cần chỉ nghe lời chúng tôi
+site.pagephone.youdonthavetotakeour = bạn không cần phải tin lời chúng tôi
 
 site.releasestreams.androidapp = ứng dụng { $slot-1 }
 
@@ -3160,11 +3160,11 @@ site.tech.description = cách { $slot-1 } hoạt động: biên bản lưu giữ
 
 site.tech.markname = dấu nhận biết của nhật ký
 
-site.tech.purpose = kiểm tra những gì luôn riêng tư, thử các công cụ trong trình duyệt hoặc lần theo một khoảnh khắc trong nhật ký của William.
+site.tech.purpose = kiểm tra những gì vẫn riêng tư, thử các công cụ trong trình duyệt hoặc lần theo một khoảnh khắc trong nhật ký của William.
 
 site.tech.title = cách { $slot-1 } hoạt động · { $slot-2 }
 
-site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill cho tác nhân lập trình:** trên mac, { $slot1 } và { $slot2 }, bước thiết lập cài skill { $slot3 } vào { $slot4 }, { $slot5 }, { $slot6 } và { $slot7 } ở bất cứ đâu có sẵn thư mục tác nhân; khi khởi động, nhật ký sẽ làm mới skill và thêm cho tác nhân mới cấu hình, đồng thời giữ nguyên nếu bạn gỡ cài đặt hoặc xóa. skill hướng dẫn tác nhân kết nối qua { $slot8 } cục bộ ({ $slot9 }). trên { $slot10 } và { $slot11 }, chạy { $slot12 } (hoặc { $slot13 }) để kiểm tra mức sẵn sàng và các lệnh thiết lập cục bộ; trên mac, gọi { $slot14 }.
+site.wellknownskillsdefaultskillmd.codingagentskill.v2 = **skill cho tác nhân lập trình:** trên mac, { $slot1 } và { $slot2 }, bước thiết lập cài skill { $slot3 } vào { $slot4 }, { $slot5 }, { $slot6 } và { $slot7 } ở bất cứ đâu có sẵn thư mục tác nhân; khi khởi động, nhật ký sẽ làm mới skill và thêm cho tác nhân mới cấu hình, còn nếu bạn đã gỡ cài đặt hoặc xóa skill thì không thêm lại. skill hướng dẫn tác nhân kết nối qua { $slot8 } cục bộ ({ $slot9 }). trên { $slot10 } và { $slot11 }, chạy { $slot12 } (hoặc { $slot13 }) để kiểm tra mức sẵn sàng và các lệnh thiết lập cục bộ; trên mac, gọi { $slot14 }.
 
 site.wellknownskillsdefaultskillmd.codingagentskilllinuxsetupaddsit = **skill cho tác nhân lập trình:** bước thiết lập trên { $slot-1 } chỉ thêm skill khi đã thiết lập sẵn { $slot-2 }, { $slot-3 } hoặc { $slot-4 }. sau khi thiết lập một tác nhân khác, chạy { $slot-5 }.
 
@@ -3174,9 +3174,9 @@ site.wellknownskillsdefaultskillmd.docshttpssolstoneappllmstxt = **tài liệu:*
 
 site.wellknownskillsdefaultskillmd.installandconfiguresolstoneapersonaljournal = cài và cấu hình { $slot-1 }, một nền tảng nhật ký cá nhân. ứng dụng { $slot-2 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn. dùng khi được yêu cầu cài { $slot-3 }, thiết lập { $slot-4 } hoặc khi có người nhắc đến { $slot-5 }. { $slot-6 } (x86_64 và aarch64), { $slot-7 } trên apple silicon, và { $slot-8 } 10 (22H2) hoặc 11 trên x64, hay { $slot-9 } 11 trên arm64.
 
-site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **cài trên { $slot-1 }:** trước tiên thêm môi trường chạy { $slot-2 } nếu thiếu ({ $slot-3 }, { $slot-4 } hoặc { $slot-5 }). trình cài đặt dùng { $slot-6 } và tự tải bản ghim nếu cần. rồi chạy { $slot-7 }. nếu thiếu { $slot-8 }, trình cài đặt sẽ hỏi nên cài gì, và nếu không có terminal để trả lời thì sẽ dừng lại. trình cài đặt chạy lệnh thiết lập nhật ký; hãy làm theo trang thiết lập được in ra thay vì chạy lại. trình cài đặt xác minh bản phát hành đã ký và mã băm. để dùng trình quản lý gói của hệ thống thay thế, thêm { $slot-9 } (cài bản { $slot-10 } hoặc { $slot-11 } đã ký bằng apt hoặc dnf), hoặc thêm kho gói apt, dnf hay zypper đã ký từ { $slot-12 } ({ $slot-13 }, { $slot-14 } hoặc { $slot-15 }, rồi { $slot-16 } dưới tài khoản người chủ). bản { $slot-17 } hoặc { $slot-18 } do ai đó tự cài tay sẽ được kiểm tra với bản phát hành đã ký và ghi nhận vào lần đầu trình cài đặt chạy trên đó bằng { $slot-19 } hoặc { $slot-20 }.
+site.wellknownskillsdefaultskillmd.installonlinuxfirstaddtheopenmp = **cài trên { $slot-1 }:** trước tiên thêm môi trường chạy { $slot-2 } nếu thiếu ({ $slot-3 }, { $slot-4 } hoặc { $slot-5 }). trình cài đặt dùng { $slot-6 } và tự tải xuống bản ghim nếu cần. rồi chạy { $slot-7 }. nếu thiếu { $slot-8 }, trình cài đặt sẽ hỏi nên cài gì, và nếu không có terminal để trả lời thì sẽ dừng lại. trình cài đặt chạy lệnh thiết lập nhật ký; hãy làm theo trang thiết lập được in ra thay vì chạy lại. trình cài đặt xác minh bản phát hành đã ký và mã băm. để dùng trình quản lý gói của hệ thống thay thế, thêm { $slot-9 } (cài bản { $slot-10 } hoặc { $slot-11 } đã ký bằng apt hoặc dnf), hoặc thêm kho gói apt, dnf hay zypper đã ký từ { $slot-12 } ({ $slot-13 }, { $slot-14 } hoặc { $slot-15 }, rồi { $slot-16 } dưới tài khoản người chủ). bản { $slot-17 } hoặc { $slot-18 } do ai đó tự cài tay sẽ được kiểm tra với bản phát hành đã ký và ghi nhận vào lần đầu trình cài đặt chạy trên đó bằng { $slot-19 } hoặc { $slot-20 }.
 
-site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **cài trên mac:** { $slot-1 }. dùng { $slot-2 } để cài cả hai ứng dụng Mac. trình cài đặt xác minh các gói đã ký, đã công chứng và đặt vào { $slot-3 }.
+site.wellknownskillsdefaultskillmd.installonmaccurlfsslhttpssolstone = **cài trên mac:** { $slot-1 }. dùng { $slot-2 } để cài cả hai ứng dụng mac. trình cài đặt xác minh các gói đã ký, đã công chứng và đặt vào { $slot-3 }.
 
 site.wellknownskillsdefaultskillmd.installonwindowsdownloadhttpssolstoneapp = **cài trên { $slot-1 }:** tải xuống { $slot-2 } trên PC x64, hoặc { $slot-3 } trên PC arm64, rồi chạy. trình cài đặt không cần quyền quản trị. sau đó mở **journal** từ menu Start và làm theo các bước chạy đầu tiên. trình cài đặt do { $slot-4 } ký. mô hình suy nghĩ trên máy cần GPU tương thích, và trên PC arm64 chưa được kiểm thử với GPU.
 
