@@ -30,6 +30,7 @@ import {
   withWithdrawal,
   tPlain,
 } from '../../i18n/account.mjs';
+import { privacySlug, withPrivacyLanguage } from '../../i18n/privacy.mjs';
 
 const enT = (id, values) => english(() => t(id, values));
 
@@ -93,11 +94,15 @@ function brandbar() {
   return `<div class="brandbar">${MARK_SVG}<span class="wordmark">solstone</span></div>`;
 }
 
-// What is still in English. Where the Terms are translated, the line stops naming them.
-const englishNoticeText = () => htmlText(englishNoticeId()).replace('support.solstone.app', () => {
+// What is still in English, or '' where nothing is. Where the Terms are translated, the line stops
+// naming them.
+const englishNoticeText = () => {
+  const id = englishNoticeId();
+  return id === null ? '' : htmlText(id).replace('support.solstone.app', () => {
     const lang = explicitLocaleSlug();
     return `<a href="https://support.solstone.app/${lang ? '?lang=' + escAttr(lang) : ''}">support.solstone.app</a>`;
   });
+};
 
 // During an active deletion, a session only reaches /account/delete* and, while
 // the hold is open, the export carve-out (getValidSession). Portal links that
@@ -105,7 +110,8 @@ const englishNoticeText = () => htmlText(englishNoticeId()).replace('support.sol
 // pages leave out the footer links to /transparency and /support.
 function portalEnglishNotice(style = 'margin:0 0 16px') {
   if (accountLocale() === 'en-US') return '';
-  return `\n<p class="disclosure english-notice" style="${style}">${englishNoticeText()}</p>`;
+  const text = englishNoticeText();
+  return text ? `\n<p class="disclosure english-notice" style="${style}">${text}</p>` : '';
 }
 
 function languagePicker({ pickerHref = null } = {}) {
@@ -141,9 +147,10 @@ function languagePicker({ pickerHref = null } = {}) {
 function footer({ terms = false, deletionActive = false, showPicker = true, pickerHref = null } = {}) {
   const portalLinks = deletionActive ? '' : '<a href="/transparency">' + htmlText('account.deletion.datatransparency') + '</a><a href="/support">' + htmlText('account.portal.support') + '</a>';
   const picker = showPicker ? languagePicker({ pickerHref }) : '';
-  const notice = !terms || !termsTranslated() || accountLocale() === 'en-US'
-    ? ''
-    : `<p class="footer-english-notice english-notice" style="flex:1 0 100%;margin:4px 0 0;color:var(--ink-faint);font-size:0.84rem">${englishNoticeText()}</p>`;
+  const noticeText = !terms || !termsTranslated() || accountLocale() === 'en-US' ? '' : englishNoticeText();
+  const notice = noticeText
+    ? `<p class="footer-english-notice english-notice" style="flex:1 0 100%;margin:4px 0 0;color:var(--ink-faint);font-size:0.84rem">${noticeText}</p>`
+    : '';
   return `<footer class="footer">${portalLinks}<a href="https://status.solstone.app">${htmlText('account.portal.servicestatus')}</a><a href="/terms">${htmlText('account.portal.terms')}</a><a href="https://solpbc.org/privacy">${htmlText('account.portal.howweearnyourtrust')} ${EXT_SVG}</a><a href="https://solstone.app">${htmlText('account.portal.solstoneapp')}</a>${picker}${notice}</footer>`;
 }
 
@@ -219,7 +226,7 @@ export function layout({ title, body, afterMain = '', showFooter = true, showPic
   const heading = body.search(/<h1[ >]/);
   const jump = heading > 0 ? `<a class="page-jump" href="#content">↓ ${esc(title)}</a>` : '';
   if (jump) body = body.slice(0, heading) + '<span id="content" tabindex="-1"></span>' + body.slice(heading);
-  return `<!DOCTYPE html>
+  const page = `<!DOCTYPE html>
 <html lang="${htmlLang()}" dir="${localeDir()}">
 <head>
   <meta charset="UTF-8">
@@ -246,6 +253,8 @@ export function layout({ title, body, afterMain = '', showFooter = true, showPic
   <script src="${SUNARC_JS_SRC}" defer></script>
 </body>
 </html>`;
+  // Every privacy link on the page follows the reader's language where the policy is published in it.
+  return withPrivacyLanguage(page, privacySlug(accountLocale(), explicitLocaleSlug()));
 }
 
 // Why no sign-in code was sent, by outcome. handleSigninStart decides every one of these without

@@ -12,6 +12,7 @@ import {
   websiteText,
   websiteTextFor,
 } from '../i18n/website.mjs';
+import { PRIVACY_LOCALES } from '../i18n/privacy.mjs';
 
 test('websiteEnglishNoticeId selects privacyonly, somesteps, or base fallback with privacyonly precedence', () => {
   const tiers = { privacyOnly: ['xx-priv', 'xx-both'], someSteps: ['xx-some', 'xx-both'] };
@@ -25,8 +26,8 @@ test('websiteTemplate omits English notice in en-US and injects escaped tier not
   const sample = '<html lang="en"><body><footer>links</footer></body></html>';
   assert.equal(websiteTemplate(sample, websiteText, SOURCE_LOCALE), sample);
 
-  assert.ok(SITE_PRIVACY_ONLY_LOCALES.length > 0);
-  const privacyLocale = SITE_PRIVACY_ONLY_LOCALES[0];
+  const privacyLocale = SITE_PRIVACY_ONLY_LOCALES.find((locale) => !PRIVACY_LOCALES.includes(locale));
+  assert.ok(privacyLocale, 'a fully translated language whose privacy policy is still English');
   const sentinel = 'notice <tag> & support.solstone.app';
   const renderedPrivacy = websiteTemplate(
     sample,
@@ -60,7 +61,8 @@ test('websiteTemplate omits English notice in en-US and injects escaped tier not
 test('every packaged non-English locale resolves its selected footer notice to a non-English translation', () => {
   for (const locale of PACKAGED_LOCALES) {
     if (locale === SOURCE_LOCALE) continue;
-    const id = websiteEnglishNoticeId(locale);
+    // every message stays translated, including where the published policy leaves no line to draw
+    const id = websiteEnglishNoticeId(locale, { published: [] });
     const localized = websiteTextFor(locale, id);
     const english = websiteTextFor(SOURCE_LOCALE, id);
     assert.ok(localized.length > 0, `${locale} ${id} is non-empty`);

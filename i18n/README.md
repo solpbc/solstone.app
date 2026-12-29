@@ -91,6 +91,14 @@ make check
 Run `npm test` in `account/` for portal changes. Commit the catalog and
 generated output together.
 
+## The privacy policy
+
+The policy lives on solpbc.org. Once `https://solpbc.org/<slug>/privacy` answers
+in a language, add that locale to `PRIVACY_LOCALES` in [privacy.mjs](privacy.mjs).
+Privacy links on pages in that language then point there, and the line saying the
+policy is in English comes off. A language with other steps still in English also
+needs a line that says so without naming the policy.
+
 ## Draft locales
 
 Any future draft locale registered in the pinned locale registry (`tier: "draft"`; `development` released, `production` withheld) keeps its draft translations in `catalog/translations/<locale>.ftl` (or sharded files under `catalog/translations/<locale>/`), and production builds exclude it. The thirteen translated locales (`de`, `es-419`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `my`, `pt-BR`, `te`, `th` and `zh-Hans`) are released in production alongside `en-US`. Unapproved legal and statutory messages stay absent from translation files for draft and ordinary release locales and fall back to English in development and production builds. When editing English prose, run `i18n-catalog lock i18n/catalog` to refresh `source-lock.json`, copy each changed `source` hash into its sidecar `source_revision`, and do not pass `--acknowledge <locale>` for any locale whose translation you have not updated: leaving prior acknowledgments untouched marks edited entries stale until a translator updates them.

@@ -21,6 +21,7 @@ import {
   withRequestLocale,
 } from '../../i18n/account.mjs';
 import { CANCEL_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { PRIVACY_LOCALES } from '../../i18n/privacy.mjs';
 import worker, { html, redirect } from '../src/index.js';
 import { canonicalJson, decryptEmail, framedHmacSha256Base64Url } from '../src/crypto.js';
 import { signConsentDisclosure, verifyConsentDisclosure } from '../src/enable.js';
@@ -921,7 +922,7 @@ describe('the services Terms in the reader\'s language', () => {
       text: doc.replace(CONTENTS_SUMMARY, '$1$2'),
       footer: footer.replace(/<\/?a[^>]*>/g, ''),
       full: htmlText('account.portal.english.notice'),
-      withTerms: htmlText(englishNoticeId()),
+      withTerms: englishNoticeId() && htmlText(englishNoticeId()),
     };
   });
   const en = read(SOURCE_LOCALE);
@@ -941,7 +942,8 @@ describe('the services Terms in the reader\'s language', () => {
       expect(page.text).not.toBe(en.text);
       expect(page.text).not.toMatch(ISOLATE_RE);
       expect(page.underHeading).toBe(false);
-      expect(page.footer).toContain(page.withTerms);
+      if (PRIVACY_LOCALES.includes(locale)) expect(page.footer).not.toContain('english-notice');
+      else expect(page.footer).toContain(page.withTerms);
       expect(page.footer).not.toContain(page.full);
     } else {
       expect(page.title).toBe(en.title);

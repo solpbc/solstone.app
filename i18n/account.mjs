@@ -2,6 +2,7 @@ import { AsyncLocalStorage } from 'node:async_hooks';
 import { cardinal, negotiateAcceptLanguage, render } from './generated/esm/account/api.mjs';
 import { CATALOGS } from './generated/esm/account/catalogs.mjs';
 import { noticeId, STRIPE_LOCALES } from './contracts.mjs';
+import { PRIVACY_LOCALES } from './privacy.mjs';
 import { CANCEL_LOCALES, CHECKOUT_LOCALES, RENEWAL_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from './generated/terms-locales.mjs';
 
 export const SOURCE_LOCALE = 'en-US';
@@ -229,9 +230,12 @@ export function withRenewal(fn, locale = accountLocale()) {
   return requestContext.run({ ...requestContext.getStore(), locale: renewalLocale(locale) }, fn);
 }
 
+// The message that says what is still in English, or null where nothing is left to say.
 export function englishNoticeId() {
   if (!termsTranslated()) return 'account.portal.english.notice';
-  return noticeId(withdrawalLocale() !== SOURCE_LOCALE, cancelLocale() !== SOURCE_LOCALE, checkoutLocale() !== SOURCE_LOCALE);
+  const id = noticeId(withdrawalLocale() !== SOURCE_LOCALE, cancelLocale() !== SOURCE_LOCALE, checkoutLocale() !== SOURCE_LOCALE);
+  // With every step translated the line names only the privacy policy.
+  return id === noticeId(true, true, true) && PRIVACY_LOCALES.includes(accountLocale()) ? null : id;
 }
 
 // Resolve labels before switching to the language of a particular step.

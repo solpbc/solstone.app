@@ -129,7 +129,9 @@ describe('billing stripe core', () => {
     });
     for (const locale of ['es-419', 'hi']) await withRequestLocale({ locale }, async () => {
       const page = renderServicesSpb({ menu: {}, csrf: 'x', entitlement: null, startNowBox: true, keyInfo: true });
-      expect(page).toContain(locale === 'hi' ? 'TEST-CHECKOUT' : 'TEST-POLICY');
+      // es-419 has every step and the privacy policy, so nothing is left to say in English
+      if (locale === 'hi') expect(page).toContain('TEST-CHECKOUT');
+      else expect(page).not.toContain('english-notice');
       expect(page).toContain(locale === 'hi' ? 'start my service now' : 'TEST-START');
       expect(page).toContain('<em>TEST-CANCEL</em>');
       const terms = renderServicesTerms();

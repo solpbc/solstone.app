@@ -1,6 +1,7 @@
 import { negotiateAcceptLanguage, render } from './generated/esm/website/api.mjs';
 import { CATALOGS } from './generated/esm/website/catalogs.mjs';
 import { SITE_PRIVACY_ONLY_LOCALES, SITE_SOME_STEPS_LOCALES } from './generated/terms-locales.mjs';
+import { PRIVACY_LOCALES, privacySlug, withPrivacyLanguage } from './privacy.mjs';
 
 export const SOURCE_LOCALE = 'en-US';
 export const PACKAGED_LOCALES = Object.keys(CATALOGS);
@@ -197,11 +198,14 @@ export function escapeJsString(text) {
   return JSON.stringify(String(text)).slice(1, -1).replace(/'/g, "\\'").replace(/</g, '\\x3C');
 }
 
+// The footer line that says what is still in English, or null where nothing is left to say.
 export function websiteEnglishNoticeId(
   targetLocale = defaultLocale,
-  { privacyOnly = SITE_PRIVACY_ONLY_LOCALES, someSteps = SITE_SOME_STEPS_LOCALES } = {},
+  { privacyOnly = SITE_PRIVACY_ONLY_LOCALES, someSteps = SITE_SOME_STEPS_LOCALES, published = PRIVACY_LOCALES } = {},
 ) {
-  if (privacyOnly.includes(targetLocale)) return 'site.chrome.english.notice.privacyonly';
+  if (privacyOnly.includes(targetLocale)) {
+    return published.includes(targetLocale) ? null : 'site.chrome.english.notice.privacyonly';
+  }
   if (someSteps.includes(targetLocale)) return 'site.chrome.english.notice.somesteps';
   return 'site.chrome.english.notice';
 }
@@ -225,8 +229,9 @@ export function websiteTemplate(source, message = websiteText, activeLocale = de
     if (rendered.includes('<html lang="en">')) {
       rendered = rendered.replace('<html lang="en">', `<html lang="${escapeHtml(activeLocale)}">`);
     }
-    if (rendered.includes('</footer>') && !rendered.includes('footer-english-notice')) {
-      const notice = escapeHtml(message(websiteEnglishNoticeId(activeLocale)));
+    const noticeId = websiteEnglishNoticeId(activeLocale);
+    if (noticeId && rendered.includes('</footer>') && !rendered.includes('footer-english-notice')) {
+      const notice = escapeHtml(message(noticeId));
       const noticeHtml = `<p class="footer-english-notice">${notice}</p>`;
       const footerStart = rendered.lastIndexOf('<footer class="site-footer">');
       const footerEnd = footerStart !== -1 ? rendered.indexOf('</footer>', footerStart) : -1;
@@ -447,5 +452,6 @@ export function finalizeWebsitePage(html, {
     out = insertPicker(out, picker, pickerPlacement);
   }
 
-  return out;
+  // Privacy links follow the page's language where the policy is published in it.
+  return withPrivacyLanguage(out, privacySlug(activeLocale, explicit ? websiteLocaleSlug(activeLocale) : null));
 }
