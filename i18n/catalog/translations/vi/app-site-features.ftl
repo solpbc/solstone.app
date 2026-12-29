@@ -896,7 +896,7 @@ site.features.thatsnotrightchangesthejournal = "chưa đúng" thay đổi nhật
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "chưa đúng" thay đổi nhật ký{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = âm thanh, những gì nhật ký nhận dạng được, bản tóm tắt của nhật ký và các chỉnh sửa của bạn được giữ riêng biệt.
+site.features.theaudiowhatyourjournalrecognizedin = những gì đã nói, ai đã nói, bản tóm tắt của nhật ký và các chỉnh sửa của bạn được giữ riêng biệt.
 
 site.features.thedemojournals2025asa.v2 = năm 2025 của nhật ký mẫu dưới dạng lưới ngày, mỗi ngày tô màu theo số hoạt động
 
@@ -948,7 +948,7 @@ site.features.thesolstoneappforlinuxtakesin = ứng dụng { $slot-1 } cho { $sl
 
 site.features.thesolstoneextensiontakesintextnot = tiện ích mở rộng { $slot-1 } nhận văn bản, không nhận hình ảnh{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = các nguồn bạn thêm vào nhật ký được giữ nguyên văn, còn bản tóm tắt được tạo ra luôn tách riêng.
+site.features.thesourcesyouaddtoyourjournal = bản tóm tắt được tạo ra luôn tách riêng và không bao giờ viết lại những gì nhật ký giữ từ các nguồn của bạn.
 
 site.features.thethatsnotrightmenuon.v2 = menu { $slot-1 }chưa đúng{ $slot-2 } trên một cuộc họp, kèm ba lựa chọn
 
