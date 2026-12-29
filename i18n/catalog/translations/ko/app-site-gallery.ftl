@@ -464,7 +464,7 @@ site.brand.w1.iconlightnote = 가장자리까지 꽉 찬 tile cream #FCF3E4 정�
 
 site.brand.w1.iconsquircle = squircle
 
-site.brand.w1.iconsquirclenote = 설치된 아이콘 모양: tile cream #FCF3E4 squircle, 97% 배율, 모서리는 투명. 슬라이드, 문서, 미리 보기용.
+site.brand.w1.iconsquirclenote = 설치된 아이콘 모양: tile cream #FCF3E4 squircle, 97% 배율, 모서리는 투명. 슬라이드, 문서, 미리보기용.
 
 site.brand.w1.icontransparent = 투명
 
@@ -548,7 +548,7 @@ site.brand.w1.qrcreamtitle = QR, 크림색
 
 site.brand.w1.qrheading = QR 코드
 
-site.brand.w1.qrintro = 디코더 두 개로 스캔을 검증했고, { $slot-1 } 주소를 담고 있어요. 인쇄할 때는 2 cm(0.8 in) 이상으로 하고, 여백 영역을 유지하고, 색을 바꾸거나 자르지 마세요. 크림색 타일은 크림색과 중간색 표면용 표준 버전이고, 흰색 타일은 순백색 표면에만 써요. #B06A1A 색인 모서리의 눈은 스캐너가 읽을 대비를 위해 둔 유일한 기능상 예외예요.
+site.brand.w1.qrintro = 디코더 두 개로 스캔을 검증했고, { $slot-1 } 주소를 담고 있어요. 인쇄할 때는 2 cm(0.8 in) 이상으로 하고, 여백 영역을 유지하고, 색을 바꾸거나 자르지 마세요. 크림색 타일은 크림색과 중간색 표면용 표준 버전이고, 흰색 타일은 순백색 표면에만 써요. #B06A1A 색으로 된 모서리의 눈은 스캐너가 읽을 대비를 위해 둔 유일한 기능상 예외예요.
 
 site.brand.w1.qrwhitenote = 보조: 순백색 표면에만 사용.
 
@@ -566,9 +566,9 @@ site.brand.w1.ramp68 = 편집물 및 대표 영역
 
 site.brand.w1.readylines = 바로 복사해 쓰는 문구
 
-site.brand.w1.resbrandmd = 코딩 에이전트를 위해 일반 텍스트 마크다운 파일 하나로 만든 이 브랜드 가이드
+site.brand.w1.resbrandmd = 코딩 에이전트를 위해 일반 텍스트 Markdown 파일 하나로 만든 이 브랜드 가이드
 
-site.brand.w1.resdayground = dayground 명세, 참조 엔진(dayground.js), 계산이 끝난 테스트 수치(dayground.json)
+site.brand.w1.resdayground = dayground 명세, 참조 엔진(dayground.js), 계산 예시 테스트 수치(dayground.json)
 
 site.brand.w1.restokenscss = 라이트 팔레트, 타이포그래피, 간격, 모서리 반지름, 터치 영역
 
@@ -650,7 +650,7 @@ site.brand.w1.statusintro = 상태 로고는 여섯 개이고, 일곱 번째는 
 
 site.brand.w1.stconnecting = 연결 중
 
-site.brand.w1.stconnectingnote = 곧 알게 돼요. 움직이는 틈이 고리의 절반을 차지하고 1.0 s에 한 바퀴 돌아요. 동작 줄이기에서는 정지 프레임을 보여 주세요.
+site.brand.w1.stconnectingnote = 곧 알게 돼요. 움직이는 틈이 고리의 절반을 차지하고 1.0초에 한 바퀴 돌아요. 동작 줄이기에서는 정지 프레임을 보여 주세요.
 
 site.brand.w1.sterror = 오류
 
@@ -782,7 +782,7 @@ site.brand.w2.cmperrtitle = 내 저널에 연결하지 못했어요
 
 site.brand.w2.cmpintro = 소유자의 타일, 함께 쓰는 화면, 웹 도구를 위한 군더더기 없는 구성 요소예요. 아래의 모든 예시는 이 페이지에서 복사한 것과 같은 tokens.css와 tokens-dark.css를 써요.
 
-site.brand.w2.cmplinkbody = 색만으로 링크를 표시하지 않아요. 문장과 바닥글 줄의 링크는 평소에도 밑줄을 유지해요(1 px, 0.18 em 간격, 마우스를 올리면 2 px). 내비게이션 막대, 옆쪽 목차, 링크 목록, 테두리가 있는 버튼, 꺾쇠가 있는 행은 예외예요. 구획의 유일한 텍스트 동작은 평소에도 자체 1 px 밑줄을 유지해요.
+site.brand.w2.cmplinkbody = 색만으로 링크를 표시하지 않아요. 문장과 바닥글 줄의 링크는 평소에도 밑줄을 유지해요(1 px, 0.18 em 간격, 마우스를 올리면 2 px). 탐색 막대, 옆쪽 목차, 링크 목록, 테두리가 있는 버튼, 꺾쇠가 있는 행은 예외예요. 구획의 유일한 텍스트 동작은 평소에도 자체 1 px 밑줄을 유지해요.
 
 site.brand.w2.cmplinktitle = 본문 링크 규칙
 
@@ -790,11 +790,11 @@ site.brand.w2.cmpmotionbody = 움직임에는 그럴 만한 이유가 있어야 
 
 site.brand.w2.cmpmotionhead = 차분한 움직임
 
-site.brand.w2.cmpmotionlive = 실시간 움직임(1.0 s/회전)
+site.brand.w2.cmpmotionlive = 실시간 움직임(1.0초/회전)
 
 site.brand.w2.cmpmotionstatic = 동작 줄이기(정지 프레임)
 
-site.brand.w2.cmpmotiontoggle = 동작 줄이기 미리 보기
+site.brand.w2.cmpmotiontoggle = 동작 줄이기 미리보기
 
 site.brand.w2.cmppanelhead = 불투명한 패널 및 묶인 행
 
@@ -906,7 +906,7 @@ site.brand.w2.laybpdesktop = 데스크톱
 
 site.brand.w2.laybpdesktopdesc = 1280 x 800에서 테스트. 콘텐츠 폭 1120 px, 읽기 단 640 px
 
-site.brand.w2.laybphead = 중단점 및 터치 영역 하한
+site.brand.w2.laybphead = 중단점 및 조작 영역 하한
 
 site.brand.w2.laybpmobile = 모바일
 
@@ -922,7 +922,7 @@ site.brand.w2.layiconbody = 인터페이스 아이콘은 차분하고 가는 선
 
 site.brand.w2.layiconhead = 아이콘
 
-site.brand.w2.layintro = 여덟 단계의 간격 척도, 세 가지 레이아웃 중단점, 분명한 터치 영역 하한, 그리고 몇 가지 모서리 반지름이에요.
+site.brand.w2.layintro = 여덟 단계의 간격 척도, 세 가지 레이아웃 중단점, 분명한 조작 영역 하한, 그리고 몇 가지 모서리 반지름이에요.
 
 site.brand.w2.laypointer = 포인터 전용 하한
 
@@ -990,7 +990,7 @@ site.brand.w2.secfoundations = 기본 요소
 
 site.brand.w2.seclayout = 레이아웃, 간격 및 모양
 
-site.brand.w2.studioalt = { $slot-1 } 배경 이미지 미리 보기
+site.brand.w2.studioalt = { $slot-1 } 배경 이미지 미리보기
 
 site.brand.w2.studiodownloadok = 다운로드됨
 
@@ -2678,7 +2678,7 @@ site.llmstxt.blog = [블로그]({ $slot-1 } { $slot-2 }, 저널, 앱과 그 작�
 
 site.llmstxt.brandhttpssolstoneappbrandthesolstone = [브랜드]({ $slot-1 } { $slot-2 } 로고, 로고 조합, 상태 로고, 앱 아이콘, 색상, 브랜드 시스템, 어조, 디자인 토큰. 무료로 쓸 수 있고, 계정도 허락을 구하는 이메일도 필요 없어요.
 
-site.llmstxt.brandmd = [브랜드(일반 텍스트)]({ $slot-1 } 코딩 에이전트를 위해 일반 텍스트 마크다운 파일 하나로 만든 { $slot-2 } 브랜드 가이드: 자료 URL, 상태 로고, 색상, 다크 토큰, 시스템 도형, 어조.
+site.llmstxt.brandmd = [브랜드(일반 텍스트)]({ $slot-1 } 코딩 에이전트를 위해 일반 텍스트 Markdown 파일 하나로 만든 { $slot-2 } 브랜드 가이드: 자료 URL, 상태 로고, 색상, 다크 토큰, 시스템 도형, 어조.
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [브랜드 시스템]({ $slot-1 } { $slot-2 } 브랜드의 나머지: 숫자, 정해진 팔레트, 한 가지 선 굵기, 태양 계기, 배경 면, 하루 중 시간대별 로고, 단어, 이름을 붙인 텍스트 스타일.
 

@@ -4718,7 +4718,7 @@
   "catalog/translations/ko/app-notices.ftl": "c5c4e6fb51105e3cd8251f920040b2fce3dc155f83eec0cb62cb484a1e5edbbb",
   "catalog/translations/ko/app-renewal.ftl": "c704807982bc09f654929fbb8d267fcd4a67cece2d06c0c980d064818706b2b4",
   "catalog/translations/ko/app-site-features.ftl": "beafbdb98c52abb8484b31baa165af5b359e489abf69e781c1c4369e24ca24bf",
-  "catalog/translations/ko/app-site-gallery.ftl": "e9f91e6ff4113439952628394dd49bff91e5277ed1ac484888fdbcb3bbb13b67",
+  "catalog/translations/ko/app-site-gallery.ftl": "e0633767c43e11ef159c4cce37c421e283acfeea956a02aeaa711f76f8c0231c",
   "catalog/translations/ko/app-terms.ftl": "302bf6bb4e849d38af8c023e8f6b360b47027afda9a73f0aa6ec08794b34ba2c",
   "catalog/translations/ko/app-withdrawal.ftl": "9216d8a7712143ae7f2e8ae28f18d64ac5829a296d129b28b281410b7d9c4804",
   "catalog/translations/mr/app-account-tail.ftl": "eb3b6294c1d5d81f89ef120fba8babc9d30de505304ccafb00dbc2fd9ed32dce",
@@ -4813,6 +4813,6 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "f7cee1335cbc51fe67aa0b091a35a839f28038375f0bb37022c0ac4730278b0b",
-  "generated/esm/website/catalogs.mjs": "f9266bc5d10176d11cc30dd8aba2497601b47267541604f6c56d110183f347b8",
+  "generated/esm/website/catalogs.mjs": "9cc1da3ad4fe84f03070ada31ee6a964d60aa2e1f344b452564974bb16cf0e3f",
   "generated/terms-locales.mjs": "c1b1aea0933d076328f50534a25d861baa3d8c7e96c74e5d9cfb4906677e3209"
 }
