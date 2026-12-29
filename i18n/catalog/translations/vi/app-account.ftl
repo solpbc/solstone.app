@@ -8,7 +8,7 @@ account.billing.billingmanagementdidntopentryagain2 = không mở được trang
 
 account.billing.billingmanagementisavailableafterencryptedbackup = trang quản lý thanh toán chỉ mở sau khi sao lưu được mã hóa bắt đầu.
 
-account.billing.billingmanagementisavailableafterhostingstarts = trang quản lý thanh toán chỉ mở sau khi việc lưu trữ bắt đầu.
+account.billing.billingmanagementisavailableafterhostingstarts = trang quản lý thanh toán chỉ mở sau khi dịch vụ bắt đầu.
 
 account.billing.billingmanagementisavailableoncepaymenthas = trang quản lý thanh toán chỉ mở sau khi có khoản thanh toán.
 
@@ -282,11 +282,11 @@ account.enable.alreadyusedorconflict = yêu cầu đó đã được dùng hoặ
 
 account.enable.confidentialprocessing = xử lý bảo mật
 
-account.enable.confidentialprocessingisavailableapprovedscoutsyou = xử lý bảo mật chỉ dành cho scout đã được phê duyệt. hồ sơ đăng nhập của bạn hiện chưa được phê duyệt nên không có gì để bật ở đây.
+account.enable.confidentialprocessingisavailableapprovedscoutsyou = xử lý bảo mật dành cho scout đã được phê duyệt. hồ sơ đăng nhập của bạn hiện chưa được phê duyệt nên không có gì để bật ở đây.
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = xử lý bảo mật cần gói đăng ký đang hoạt động để bật. sự đồng ý của bạn đã được lưu. hãy mua gói đăng ký, rồi nhật ký của bạn sẽ tự bật xong trong lúc còn chờ, tối đa một giờ.
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = xử lý bảo mật gửi lượt suy nghĩ ra khỏi thiết bị của bạn, không bao giờ gửi nhật ký của bạn, vì nhật ký luôn ở trên thiết bị chạy nhật ký. việc này chạy trên mô hình do { $slot-1 } tự chạy và không giữ lại gì: không giữ nội dung, không ai xem lại, không dùng để huấn luyện. nhật ký của bạn phải xác minh dịch vụ trước khi gửi bất kỳ thứ gì. nếu không xác minh được thì không gửi gì cả. không có nhà cung cấp AI bên thứ ba nào ở giữa.
+account.enable.confidentialprocessingsendsyourthinkingoffyour = xử lý bảo mật gửi phần suy nghĩ ra khỏi thiết bị của bạn, không bao giờ gửi nhật ký của bạn, vì nhật ký luôn ở trên thiết bị chạy nhật ký. việc này chạy trên mô hình do { $slot-1 } tự chạy và không giữ lại gì: không giữ nội dung, không ai xem lại, không dùng để huấn luyện. nhật ký của bạn phải xác minh dịch vụ trước khi gửi bất kỳ thứ gì. nếu không xác minh được thì không gửi gì cả. không có nhà cung cấp AI bên thứ ba nào ở giữa.
 
 account.enable.continuewithscout = tiếp tục với scout
 
@@ -320,7 +320,7 @@ account.enable.nothingisselectedyet = chưa chọn gì.
 
 account.enable.nothingissentincludingrecordingswaiting = không có gì được gửi đi, kể cả các bản ghi âm đang chờ chép lời, và ứng dụng solstone sẽ cho bạn biết lý do.
 
-account.enable.onesubscriptioncoversonejournalandyours = một gói đăng ký chỉ gồm một nhật ký, và gói của bạn đang gồm nhật ký khác rồi, nên không bật gì cho nhật ký bạn vừa mở từ đó.
+account.enable.onesubscriptioncoversonejournalandyours = một gói đăng ký chỉ gồm một nhật ký, và gói của bạn đang gồm nhật ký khác rồi, nên không bật gì cho nhật ký đã đưa bạn đến đây.
 
 account.enable.onlyonejournalattimecanback = cho phép truy cập ở đây giúp bạn xem các điểm khôi phục bằng khóa khôi phục mà không thay đổi bản sao lưu. nhật ký khác vẫn có thể tiếp tục sao lưu vào bản đó cho đến khi nhật ký đang khôi phục hoàn tất và tiếp nhận việc sao lưu.
 
@@ -354,11 +354,11 @@ account.enable.seeyoursubscription = xem gói đăng ký của bạn
 
 account.enable.serviceunavailabletryagain = không hoàn tất được yêu cầu đó ngay lúc này. thử lại sau ít phút.
 
-account.enable.shared.ack = tôi hiểu rằng bản ghi công khai của các địa chỉ solstone.me thuộc nhật ký của tôi sẽ giữ công khai vĩnh viễn.
+account.enable.shared.ack = tôi hiểu rằng bản ghi công khai của các địa chỉ solstone.me thuộc nhật ký của tôi sẽ vẫn công khai vĩnh viễn.
 
 account.enable.shared.privacy = nhật ký của bạn tự giữ khóa TLS riêng. sol pbc thấy đã có kết nối được mã hóa cùng địa chỉ mạng, thời điểm và lưu lượng. chi tiết nằm trong chính sách quyền riêng tư.
 
-account.enable.shared.public = các địa chỉ solstone.me của nhật ký sẽ công khai ngay khi cấp, và sự tồn tại của các địa chỉ này giữ công khai vĩnh viễn, kể cả sau khi bạn tắt, hủy hoặc đóng hồ sơ đăng nhập của bạn. khi tắt một khả năng trong nhật ký, địa chỉ đó vẫn được giữ chỗ để lúc bật lại sẽ dùng đúng địa chỉ cũ.
+account.enable.shared.public = các địa chỉ solstone.me của nhật ký sẽ công khai ngay khi cấp, và sự tồn tại của các địa chỉ này vẫn công khai vĩnh viễn, kể cả sau khi bạn tắt, hủy hoặc đóng hồ sơ đăng nhập của bạn. khi tắt một khả năng trong nhật ký, địa chỉ đó vẫn được giữ chỗ để lúc bật lại sẽ dùng đúng địa chỉ cũ.
 
 account.enable.shared.reach = cấp cho nhật ký của bạn các địa chỉ dưới solstone.me để các tác nhân AI của riêng bạn hoặc ứng dụng Atmosphere có thể kết nối tới nhật ký từ bất cứ đâu, với những khả năng bạn bật. mỗi khả năng giữ nút điều khiển riêng ngay trong nhật ký của bạn.
 
@@ -428,7 +428,7 @@ account.enable.youchoosewhatitmaysee = bạn chọn những gì tác nhân đư�
 
 account.enable.yourjournalchecksthenonlysends = nhật ký của bạn kiểm tra dịch vụ ở đầu kia trước khi gửi bất kỳ thứ gì, và chỉ gửi nếu bước kiểm tra đó đạt.
 
-account.enable.yourjournalgetsanaddressandwhatwesee = nhật ký của bạn có một địa chỉ trên internet. yêu cầu từ tác nhân được mã hóa tới tận nhật ký của bạn và chỉ được mở ở đó. { $slot-1 } vận hành máy chủ chuyển tiếp ở giữa và không thể đọc dữ liệu đi qua. { $slot-2 } thấy được địa chỉ mạng mà nhật ký và tác nhân kết nối tới, việc hai bên đã liên lạc, thời điểm và lượng dữ liệu đã truyền. phần còn lại nằm trong
+account.enable.yourjournalgetsanaddressandwhatwesee = nhật ký của bạn có một địa chỉ trên internet. yêu cầu từ tác nhân được mã hóa tới tận nhật ký của bạn và chỉ được mở ở đó. { $slot-1 } vận hành máy chủ chuyển tiếp ở giữa và không thể đọc dữ liệu đi qua. { $slot-2 } thấy được địa chỉ mạng mà nhật ký và tác nhân dùng để kết nối tới máy chủ chuyển tiếp, việc hai bên đã liên lạc, thời điểm và lượng dữ liệu đã truyền. phần còn lại nằm trong
 
 account.enable.yourjournalmustverifybeforeitsends = nhật ký phải xác minh trước khi gửi
 
@@ -732,7 +732,7 @@ account.portal.actioninprogresswait1second = thao tác này vẫn đang chạy. 
 
 account.portal.all = tất cả
 
-account.portal.arein = có trong
+account.portal.arein = mục đều có trong
 
 account.portal.article8ofourarticlesofincorporation = Article 8 trong articles of incorporation (văn bản thành lập công ty) của chúng tôi
 
@@ -778,7 +778,7 @@ account.portal.dayago = { $count ->
 
 account.portal.directlyinanewbrowsertabandrequestanewcode = trực tiếp trong tab trình duyệt mới và yêu cầu mã mới.
 
-account.portal.downloadbelowcarrieseachthemsupportrequests = tệp tải xuống bên dưới gồm từng mục trong đó, kể cả yêu cầu hỗ trợ, và bỏ qua địa chỉ IP đầy đủ, chi tiết trình duyệt đầy đủ cùng các khóa, mã và bước kiểm tra ngắn hạn bảo vệ hồ sơ đăng nhập của bạn.
+account.portal.downloadbelowcarrieseachthemsupportrequests = tệp tải xuống bên dưới gồm từng mục trong đó, kể cả yêu cầu hỗ trợ, và không đưa vào địa chỉ IP đầy đủ, chi tiết trình duyệt đầy đủ cùng các khóa, mã và bước kiểm tra ngắn hạn bảo vệ hồ sơ đăng nhập của bạn.
 
 account.portal.downloadfile = tải xuống tệp
 
@@ -864,7 +864,7 @@ account.portal.n72hoursareupsothiscan = đã hết 72 giờ nên không dừng l
 
 account.portal.needsanactivesubscriptionbeforeitcanturnonyour = cần gói đăng ký đang hoạt động để có thể bật. sự đồng ý của bạn đã được lưu; hãy mua gói đăng ký, rồi bật lại
 
-account.portal.newest = mới nhất
+account.portal.newest = đang hiển thị
 
 account.portal.no = không
 
@@ -872,7 +872,7 @@ account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = không phân tí
 
 account.portal.noticeversion = phiên bản thông báo
 
-account.portal.of = trong tổng số
+account.portal.of = mục mới nhất trong tổng số
 
 account.portal.off = đang tắt
 
@@ -954,7 +954,7 @@ account.portal.sessionsactive = { $count ->
 
 account.portal.setup = thiết lập
 
-account.portal.shown = được hiển thị.
+account.portal.shown = mục.
 
 account.portal.signedin = · đã đăng nhập
 
@@ -982,7 +982,7 @@ account.portal.thatlinkdidntwork = liên kết đó không hoạt động
 
 account.portal.thecodeexpiresin10minutes = mã hết hạn sau 10 phút.
 
-account.portal.thecovenants = các cam kết:
+account.portal.thecovenants = các cam kết ràng buộc:
 
 account.portal.thedownload = tệp tải xuống
 
@@ -1020,7 +1020,7 @@ account.portal.verifywithpasskey = xác minh bằng passkey
 
 account.portal.verifywithpasskey2 = xác minh bằng passkey
 
-account.portal.weneverholdareadablecopyofyourjournalandwedont = sol pbc không bao giờ giữ bản sao đọc được của nhật ký, và không thu thập số điện thoại. địa chỉ mạng của mỗi phiên được giữ ở dạng đã mã hóa và trang này chỉ hiển thị bản rút gọn. nếu bạn trả phí cho một dịch vụ, { $slot-1 } giữ thông tin thẻ, tên trên thẻ và địa chỉ thanh toán của bạn. để giải đáp thắc mắc về thanh toán, người vận hành có thể xem các chi tiết như loại thẻ, bốn chữ số cuối, tên và địa chỉ thanh toán trong trang quản lý của { $slot-2 }. trang quản lý dịch vụ và các dịch vụ lưu trữ không bao giờ yêu cầu { $slot-3 } cung cấp hoặc lưu giữ chi tiết thẻ của bạn;
+account.portal.weneverholdareadablecopyofyourjournalandwedont = sol pbc không bao giờ giữ bản sao đọc được của nhật ký, và không thu thập số điện thoại. địa chỉ mạng của mỗi phiên được giữ ở dạng đã mã hóa và trang này chỉ hiển thị bản rút gọn. nếu bạn trả phí cho một dịch vụ, { $slot-1 } giữ thông tin thẻ, tên trên thẻ và địa chỉ thanh toán của bạn. để giải đáp thắc mắc về thanh toán, người vận hành có thể xem các chi tiết như loại thẻ, bốn chữ số cuối, tên và địa chỉ thanh toán trong trang quản lý của { $slot-2 }. trang quản lý dịch vụ và các dịch vụ chúng tôi vận hành không bao giờ yêu cầu { $slot-3 } cung cấp chi tiết thẻ của bạn, cũng không lưu giữ các chi tiết đó;
 
 account.portal.whatleavesyourdevice = những gì rời khỏi thiết bị của bạn
 
@@ -1044,7 +1044,7 @@ account.portal.youallowed2 = bạn đã cho phép
 
 account.portal.youcanturnitofffromthejournalanytime = bạn có thể tắt từ nhật ký lúc nào cũng được.
 
-account.portal.youneverhavepayusyourjournal = bạn không bao giờ phải trả tiền cho chúng tôi. nhật ký của bạn có thể suy nghĩ ngay trên máy tính với mô hình trên máy hoặc bằng mô hình của riêng bạn, và { $slot-1 } không nằm trong đường đi dù theo cách nào. gói đăng ký chỉ dành cho phần cứng bảo mật mà { $slot-2 } vận hành cho bạn.
+account.portal.youneverhavepayusyourjournal = bạn không bao giờ phải trả tiền cho chúng tôi. nhật ký của bạn có thể suy nghĩ ngay trên máy tính với mô hình trên máy hoặc bằng mô hình của riêng bạn, và { $slot-1 } không nằm trên đường truyền dù theo cách nào. gói đăng ký chỉ dành cho phần cứng bảo mật mà { $slot-2 } vận hành cho bạn.
 
 account.portal.yourjournalisalwaysprivateonlyyours = nhật ký của bạn luôn riêng tư, chỉ là của bạn.
 
@@ -1224,7 +1224,7 @@ account.services.complimentaryforapprovedscoutsturniton = miễn phí cho scout 
 
 account.services.complimentarywhileyoureanapprovedscout2 = miễn phí khi bạn là scout đã được phê duyệt.
 
-account.services.confidentialgpusinmicrosoftazurethatsol = GPU bảo mật trên { $slot-1 } do { $slot-2 } vận hành. ranh giới phần cứng giữ nhà cung cấp đám mây nằm ngoài dữ liệu đang xử lý, và mô hình chạy trên đó là mô hình riêng của { $slot-3 }. không có nhà cung cấp AI bên thứ ba nào ở giữa.
+account.services.confidentialgpusinmicrosoftazurethatsol = GPU bảo mật trên { $slot-1 } do { $slot-2 } vận hành. ranh giới phần cứng ngăn nhà cung cấp đám mây tiếp cận dữ liệu đang xử lý, và mô hình chạy trên đó là mô hình riêng của { $slot-3 }. không có nhà cung cấp AI bên thứ ba nào ở giữa.
 
 account.services.confidentialprocessing = xử lý bảo mật
 
@@ -1242,11 +1242,11 @@ account.services.confidentialprocessingsends = xử lý bảo mật gửi
 
 account.services.confidentialprocessingsends2 = xử lý bảo mật gửi
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = xử lý bảo mật gửi lượt suy nghĩ ra khỏi thiết bị của bạn, không bao giờ gửi nhật ký của bạn, vì nhật ký luôn ở trên thiết bị chạy nhật ký. việc này chạy trên phần cứng bảo mật do { $slot-1 } vận hành, dùng mô hình do { $slot-2 } tự chạy và không có nhà cung cấp AI bên thứ ba nào ở giữa.
+account.services.confidentialprocessingsendsyourthinkingoffyour = xử lý bảo mật gửi phần suy nghĩ ra khỏi thiết bị của bạn, không bao giờ gửi nhật ký của bạn, vì nhật ký luôn ở trên thiết bị chạy nhật ký. việc này chạy trên phần cứng bảo mật do { $slot-1 } vận hành, dùng mô hình do { $slot-2 } tự chạy và không có nhà cung cấp AI bên thứ ba nào ở giữa.
 
-account.services.confirmscoutcovenant = xác nhận cam kết scout
+account.services.confirmscoutcovenant = xác nhận cam kết ràng buộc cho scout
 
-account.services.covenants = các cam kết
+account.services.covenants = các cam kết ràng buộc
 
 account.services.covered = được gồm
 
@@ -1266,7 +1266,7 @@ account.services.encryptedbeforeitleaves = mã hóa trước khi rời khỏi m�
 
 account.services.firstturnedon = bật lần đầu
 
-account.services.freefromusyourjournalwalksyou = miễn phí từ chúng tôi. nhật ký hướng dẫn từng bước và kiểm tra mỗi bước, để bạn kết nối tới nhật ký qua một địa chỉ trên tên miền của riêng bạn và { $slot-1 } hoàn toàn không nằm trong đường đi. bạn tự trả tiền cho tên miền và một máy chủ nhỏ của riêng bạn, tổng cộng tốn hơn { $slot-2 }. thiết lập trong ứng dụng tác nhân của nhật ký.
+account.services.freefromusyourjournalwalksyou = miễn phí từ chúng tôi. nhật ký hướng dẫn từng bước và kiểm tra mỗi bước, để bạn kết nối tới nhật ký qua một địa chỉ trên tên miền của riêng bạn và { $slot-1 } hoàn toàn không nằm trên đường truyền. bạn tự trả tiền cho tên miền và một máy chủ nhỏ của riêng bạn, tổng cộng tốn hơn { $slot-2 }. thiết lập trong ứng dụng tác nhân của nhật ký.
 
 account.services.freewhileyoureanapprovedscout2 = miễn phí khi bạn là scout đã được phê duyệt.
 
@@ -1280,7 +1280,7 @@ account.services.howitworks = cách hoạt động
 
 account.services.ifyourerestoringajournalreturntoitandstartther = nếu bạn đang khôi phục một nhật ký, hãy quay lại nhật ký và bắt đầu khôi phục lại. bạn sẽ nhập khóa khôi phục thêm một lần nữa.
 
-account.services.ifyourjournalcantverifyservice = nếu nhật ký không xác minh được dịch vụ, việc chép lời sẽ chờ trên thiết bị của bạn. dữ liệu không bao giờ đi đâu khác và không bao giờ âm thầm chuyển sang nơi khác.
+account.services.ifyourjournalcantverifyservice = nếu nhật ký không xác minh được dịch vụ, việc chép lời sẽ chờ trên thiết bị của bạn. dữ liệu không bao giờ đi đâu khác và không bao giờ âm thầm chuyển sang phương án dự phòng.
 
 account.services.iunderstand = tôi hiểu
 
@@ -1292,13 +1292,13 @@ account.services.modelissameeitherwayparakeettdt = nhật ký của bạn có th
 
 account.services.modelsolpbcrunsitselfnothird = mô hình do { $slot-1 } tự chạy. không có nhà cung cấp AI bên thứ ba nào ở giữa.
 
-account.services.modelsolpbcrunsitselfwithno = mô hình do { $slot-1 } tự chạy, không có nhà cung cấp AI bên thứ ba nào ở giữa. mô hình chạy trên GPU bảo mật trong { $slot-2 } do { $slot-3 } vận hành, nơi ranh giới phần cứng giữ nhà cung cấp đám mây nằm ngoài dữ liệu đang xử lý.
+account.services.modelsolpbcrunsitselfwithno = mô hình do { $slot-1 } tự chạy, không có nhà cung cấp AI bên thứ ba nào ở giữa. mô hình chạy trên GPU bảo mật trong { $slot-2 } do { $slot-3 } vận hành, nơi ranh giới phần cứng ngăn nhà cung cấp đám mây tiếp cận dữ liệu đang xử lý.
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }xử lý bảo mật có sẵn cho hồ sơ đăng nhập này
 
 account.services.nbspconfidentialprocessingisnotavailabletothis = { $slot-1 }xử lý bảo mật không có sẵn cho hồ sơ đăng nhập này
 
-account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }thanh toán của bạn đang đầy đủ
+account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }bạn đã thanh toán đầy đủ
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }mạng riêng của bạn đang bật
 
@@ -1306,7 +1306,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , không bao g
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , không bao giờ gửi nhật ký của bạn, vì nhật ký luôn ở trên thiết bị chạy nhật ký. việc này chạy trên phần cứng bảo mật do { $slot-1 } vận hành, dùng mô hình do { $slot-2 } tự chạy và không có nhà cung cấp AI bên thứ ba nào ở giữa. không giữ nội dung · không ai xem lại · không dùng để huấn luyện.
 
-account.services.noanalyticsnobehavioralprofilingandno = không phân tích dữ liệu sử dụng, không lập hoặc dùng hồ sơ hành vi, và không có bên thứ ba nào ở giữa ngoài dịch vụ thông báo đẩy của điện thoại và, với iPhone, { $slot-1 }, nơi chặng chuyển của chúng tôi chạy. thông báo không bao giờ trở thành cách để theo dõi bạn.
+account.services.noanalyticsnobehavioralprofilingandno = không phân tích dữ liệu sử dụng, không lập hoặc dùng hồ sơ hành vi, và không có bên thứ ba nào ở giữa ngoài dịch vụ thông báo đẩy của điện thoại và, với iPhone, { $slot-1 } (chặng chuyển tiếp của chúng tôi chạy trên mạng của họ). thông báo không bao giờ trở thành cách để theo dõi bạn.
 
 account.services.nocontentisretainednohumanreviews = không giữ nội dung · không ai xem lại · không dùng để huấn luyện
 
@@ -1326,7 +1326,7 @@ account.services.notifications = thông báo
 
 account.services.notificationsarebuiltintoappturnthem = thông báo được tích hợp sẵn trong ứng dụng. hãy bật hoặc tắt cho từng thiết bị ngay trong ứng dụng, không phải ở đây.
 
-account.services.notificationscomewithsolstonefreewithno = thông báo đi kèm solstone, miễn phí, không cần bật dịch vụ lưu trữ nào. bạn bật thông báo cho từng thiết bị và chọn những gì gửi đến bạn.
+account.services.notificationscomewithsolstonefreewithno = thông báo đi kèm solstone, miễn phí, không cần bật dịch vụ nào do chúng tôi vận hành. bạn bật thông báo cho từng thiết bị và chọn những gì gửi đến bạn.
 
 account.services.notificationsreachyouonyourdeviceswhen = thông báo gửi đến thiết bị của bạn khi có điều đáng xem: chỉ là một lưu ý ngắn, không bao giờ gửi toàn bộ nội dung.
 
@@ -1338,13 +1338,13 @@ account.services.nottrackingsurface = không phải nơi theo dõi bạn
 
 account.services.off = đang tắt
 
-account.services.offuntilyouturnitonturn = tắt cho đến khi bạn bật; tắt từ nhật ký lúc nào cũng được; không có gì bị kẹt lại (vì không có gì được giữ để kẹt).
+account.services.offuntilyouturnitonturn = tắt cho đến khi bạn bật; tắt từ nhật ký lúc nào cũng được; không có gì bị kẹt lại (vì vốn không giữ lại gì).
 
 account.services.on2 = đang bật
 
 account.services.onhardwaresolpbcruns = trên phần cứng do { $slot-1 } chạy
 
-account.services.onsamewifioroveryourown = trên cùng Wi-Fi hoặc qua VPN của riêng bạn, các thiết bị kết nối trực tiếp tới nhật ký. { $slot-1 } không bao giờ nằm trong đường đi.
+account.services.onsamewifioroveryourown = trên cùng Wi-Fi hoặc qua VPN của riêng bạn, các thiết bị kết nối trực tiếp tới nhật ký. { $slot-1 } không bao giờ nằm trên đường truyền.
 
 account.services.onyourdevices = trên các thiết bị của bạn
 
@@ -1364,7 +1364,7 @@ account.services.or999monthtaxincludedper = hoặc US$9,99 / tháng · đã gồ
 
 account.services.oruseyourowndomain = hoặc dùng tên miền của riêng bạn
 
-account.services.pointsolstoneatyourownstoragebackblaze = kết nối solstone với nơi lưu trữ của riêng bạn: Backblaze B2, S3 hay bất kỳ bucket nào. { $slot-1 } không bao giờ nằm trong đường đi.
+account.services.pointsolstoneatyourownstoragebackblaze = kết nối solstone với nơi lưu trữ của riêng bạn: Backblaze B2, S3 hay bất kỳ bucket nào. { $slot-1 } không bao giờ nằm trên đường truyền.
 
 account.services.privacypolicy = chính sách quyền riêng tư
 
@@ -1560,7 +1560,7 @@ account.services.yourlastpaymentneedsattention = lần thanh toán gần nhất 
 
 account.services.yourownbucketalwaysfree = bucket của riêng bạn, luôn miễn phí
 
-account.services.yourownmachineholdsprivatekeyand = máy của bạn tự giữ khóa riêng và kết thúc mã hóa, nên máy chủ chuyển tiếp không thể đọc dù một byte dữ liệu đi qua. { $slot-1 } thấy được địa chỉ mạng mà nhật ký và tác nhân kết nối tới, việc hai bên đã liên lạc, thời điểm và lượng dữ liệu đã truyền.
+account.services.yourownmachineholdsprivatekeyand = máy của bạn tự giữ khóa riêng và kết thúc mã hóa, nên máy chủ chuyển tiếp không thể đọc dù một byte dữ liệu đi qua. { $slot-1 } thấy được địa chỉ mạng mà nhật ký và tác nhân dùng để kết nối tới máy chủ chuyển tiếp, việc hai bên đã liên lạc, thời điểm và lượng dữ liệu đã truyền.
 
 account.services.yourownnetworkalwaysfree = mạng của bạn, luôn miễn phí
 
@@ -1728,7 +1728,7 @@ account.support.inprogress = đang thực hiện
 
 account.support.istillneedhelp = tôi vẫn cần trợ giúp
 
-account.support.iunderstandthatsupportservicepermanentlyremoves = tôi hiểu rằng dịch vụ hỗ trợ sẽ xóa hẳn vĩnh viễn các chi tiết yêu cầu đã gửi, gồm tiêu đề, tin nhắn, tệp và phân loại xử lý. một tệp đánh dấu đã đóng tối giản, các bản ghi tối thiểu về quyền sở hữu và việc đóng để hiển thị lại cho tôi, cùng các bản ghi giới hạn về việc gửi và thử lại vẫn được giữ lại.
+account.support.iunderstandthatsupportservicepermanentlyremoves = tôi hiểu rằng dịch vụ hỗ trợ sẽ xóa vĩnh viễn các chi tiết yêu cầu đã gửi, gồm tiêu đề, tin nhắn, tệp và phân loại xử lý. một tệp đánh dấu đã đóng tối giản, các bản ghi tối thiểu về quyền sở hữu và việc đóng để hiển thị lại cho tôi, cùng các bản ghi giới hạn về việc gửi và thử lại vẫn được giữ lại.
 
 account.support.messages = tin nhắn
 
@@ -1814,7 +1814,7 @@ account.support.thisearlieractionispermanentlysuppressedreview = thao tác trư�
 
 account.support.thisrequestchangedbeforethisactioncould = yêu cầu này đã thay đổi trước khi thao tác này kịp hoàn tất.
 
-account.support.thissolvedit = việc này đã xong
+account.support.thissolvedit = cách này đã giải quyết được
 
 account.support.thosefilesdonotmatchearlierbatch = những tệp đó không khớp với lô trước. xem lại thao tác đính kèm mới.
 
