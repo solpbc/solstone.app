@@ -1054,7 +1054,7 @@ site.brandsystem.thesolarinstrumentcreamlinesonink = das Sonneninstrument: Creme
 
 site.brandsystem.thesolarinstrumentinklinesoncream = das Sonneninstrument: Tintenlinien auf Creme, das Logo in der Mitte des Himmels
 
-site.brandsystem.thesolarinstrumentisachartof = das Sonneninstrument ist eine Karte davon, wohin die Sonne über Denver in einem Jahr wirklich zieht, mit dem Logo im Zenit, dem höchsten Punkt des Himmels.
+site.brandsystem.thesolarinstrumentisachartof = das Sonneninstrument ist eine Karte davon, wo die Sonne im Laufe eines Jahres über Denver wirklich verläuft, mit dem Logo im Zenit, dem höchsten Punkt des Himmels.
 
 site.brandsystem.thesolstoneapptakesinwhatyou = die { $slot-1 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal.
 
@@ -1140,7 +1140,7 @@ site.custodybrowser.alreadyheld = bereits vorhanden
 
 site.custodybrowser.answeredalreadyheld = Antwort: bereits vorhanden
 
-site.custodybrowser.answeredreceivednotwritten = Antwort: empfangen, nicht geschrieben
+site.custodybrowser.answeredreceivednotwritten = wartet auf Antwort
 
 site.custodybrowser.answeredwritten = Antwort: geschrieben
 
@@ -1148,13 +1148,13 @@ site.custodybrowser.audio1405to1410 = Audio, 14:05 bis 14:10
 
 site.custodybrowser.checking = wird geprüft
 
-site.custodybrowser.eachfilegoestoyourjournalwith = jede Datei wird mit ihrem Fingerabdruck an dein Journal gesendet. auch wenn der Upload abgeschlossen ist, steht die Antwort noch aus. deshalb bleiben alle drei Dateien auf dem Telefon.
+site.custodybrowser.eachfilegoestoyourjournalwith = in diesem Beispiel sendet das Telefon die drei Dateien getrennt. es behält jede einzelne, während es auf einen Bericht deines Journals wartet.
 
 site.custodybrowser.fiveminutesaretakeninandwait = fünf Minuten Material werden entgegengenommen und bleiben auf dem Telefon, bis dein Journal erreichbar ist. noch wurde nichts gesendet.
 
 site.custodybrowser.held = vorhanden
 
-site.custodybrowser.keptgoesagainlater = behalten, wird später erneut gesendet
+site.custodybrowser.keptgoesagainlater = auf dem Telefon behalten
 
 site.custodybrowser.noanswerkept = keine Antwort, behalten
 
@@ -1164,13 +1164,13 @@ site.custodybrowser.onitswaystillhere = unterwegs, noch hier
 
 site.custodybrowser.onthisphone = auf diesem Telefon
 
-site.custodybrowser.receivednotwritten = empfangen, nicht geschrieben
+site.custodybrowser.receivednotwritten = noch keine Antwort
 
 site.custodybrowser.removedfromthephone = vom Telefon entfernt
 
 site.custodybrowser.screen1405to1410 = Bildschirm, 14:05 bis 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = das Telefon prüft erneut seine eigenen Kopien und entfernt dann die zwei Dateien, die dein Journal schon hat. die Bildschirmdatei bleibt auf dem Telefon und wird später erneut gesendet.
+site.custodybrowser.thephonechecksitsowncopiesagain = die Fingerabdrücke der Audio- und der Ortsdatei stimmen überein, also entfernt das Telefon diese Kopien. es behält die Bildschirmdatei, weil es noch keine Antwort gibt.
 
 site.custodybrowser.whereyouwere1405to14 = wo du warst, 14:05 bis 14:10
 
@@ -1178,7 +1178,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = ohne Antwort wird n
 
 site.custodybrowser.written = geschrieben
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = dein Journal berichtet über jede Datei. den Ort hatte es schon, und die Bildschirmdatei ist angekommen, aber geschrieben wurde sie nicht.
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = dein Journal hat das Audio gespeichert und hatte die Ortsdatei bereits. das Telefon wartet noch auf eine Antwort zur Bildschirmdatei.
 
 site.daygroundplayground.afternoon = Nachmittag
 
@@ -2126,23 +2126,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = der Sender von { $slo
 
 site.featurescustody.anillustrationoffiveminutesona = eine Darstellung von fünf Minuten auf einem Telefon, kein Bildschirm aus der App
 
-site.featurescustody.anythingelsestaysandgoesagainlater = alles andere bleibt, wo es ist, und wird später erneut gesendet
+site.featurescustody.anythingelsestaysandgoesagainlater = ohne Übereinstimmung bleibt die Kopie
 
 site.featurescustody.aquickcheckthatafilelooks = eine schnelle Prüfung, ob eine Datei unverändert aussieht, hilft bei der Entscheidung, was gesendet wird. sie gilt nie als Beweis, dass das Journal die Datei hält. auch wenn die Verbindung klappt, das Hochladen abgeschlossen ist oder keine Antwort kommt, bleibt die Kopie, wo sie ist.
 
-site.featurescustody.areportoneveryfile = ein Bericht über jede Datei
+site.featurescustody.areportoneveryfile = ein Bericht mit dem Fingerabdruck jeder Datei
 
 site.featurescustody.available = verfügbar
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = vor dem Senden prüft die { $slot-1 }-App für { $slot-2 }, ob sie noch mit demselben Journal gekoppelt ist. ein begonnener Versand wird nie abgebrochen.
 
-site.featurescustody.checkseachfileagainst = prüft jede Datei gegen
+site.featurescustody.checkseachfileagainst = berechnet den Fingerabdruck jeder empfangenen Datei
 
-site.featurescustody.checksitsowncopyagain = prüft seine eigene Kopie noch einmal
+site.featurescustody.checksitsowncopyagain = vergleicht die Fingerabdrücke
 
-site.featurescustody.eachfilegoestoyourjournalwith = jede Datei geht mit ihrem Fingerabdruck an dein Journal.
+site.featurescustody.eachfilegoestoyourjournalwith = das Gerät sendet die Dateien an dein Journal.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = jede Datei bekommt auf dem Gerät einen Fingerabdruck mit { $slot-1 }. dein Journal prüft jede Datei anhand ihres Fingerabdrucks, bevor es sie schreibt, wenn es kann, und berichtet über jede Datei mit einem von drei Zuständen: { $slot-2 }, { $slot-3 } (es hatte genau diese Datei schon) oder { $slot-4 }. nur bei den ersten beiden darf das Gerät seine Kopie entfernen, und bevor es das tut, prüft das Gerät, dass seine eigene Datei noch mit dem Fingerabdruck übereinstimmt, den es gesendet hat.
+site.featurescustody.eachfileisfingerprintedwithsha256 = in diesem Beispiel erstellen das Gerät und dein Journal mit { $slot-1 } getrennte Fingerabdrücke für jede Datei. dein Journal sendet seinen Fingerabdruck, die Dateigröße und eine von drei Antworten zurück. { $slot-2 } bedeutet, dass es die Datei gespeichert hat. { $slot-3 } bedeutet, dass es sie bereits hatte. { $slot-4 } bedeutet, dass es die Datei empfangen, aber nicht gespeichert hat. das Gerät zählt die Datei nur dann als zugestellt, wenn Größe und Fingerabdruck übereinstimmen und dein Journal eine der ersten beiden Antworten gegeben hat. wenn mehrere Dateien zusammen übertragen werden, muss die ganze Gruppe diese Prüfung bestehen.
 
 site.featurescustody.eachfiletheapptakesinwaits = jede Datei, die die App entgegennimmt, wartet auf dem Computer, bis dein Journal sie bestätigt hat.
 
@@ -2172,11 +2172,11 @@ site.featurescustody.ifyouunpairormovetoanother = wenn du das Gerät entkoppelst
 
 site.featurescustody.inyourjournal = in deinem Journal
 
-site.featurescustody.itremovesonlywhatwaswrittenor = das Gerät entfernt nur, was das Journal geschrieben hat oder bereits hatte. alles andere bleibt liegen und wird später erneut gesendet.
+site.featurescustody.itremovesonlywhatwaswrittenor = das Gerät behält seine Kopie, es sei denn, die Fingerabdrücke stimmen überein und dein Journal bestätigt, dass es die Datei hat.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = es berichtet über jede Datei: geschrieben, bereits vorhanden oder empfangen, nicht geschrieben.
+site.featurescustody.itreportsoneveryfilewrittenalready = es sendet jeden Fingerabdruck zurück und meldet, ob es die Datei geschrieben hat, sie bereits hatte oder sie empfangen hat, ohne sie zu schreiben.
 
-site.featurescustody.itsfingerprintthenwritesitifit = ihren Fingerabdruck, dann schreibt es sie, wenn es kann
+site.featurescustody.itsfingerprintthenwritesitifit = und schreibt sie, wenn es kann
 
 site.featurescustody.macwindowslinux = Mac, { $slot-1 }, { $slot-2 }
 
@@ -2208,21 +2208,21 @@ site.featurescustody.stepthroughit = geh es schrittweise durch
 
 site.featurescustody.thedevice = das Gerät
 
-site.featurescustody.thedeviceandyourjournalcompareeach = das Gerät und dein Journal vergleichen jede Datei anhand ihres Fingerabdrucks. dein Journal berichtet über jede Datei, und das Gerät prüft seine eigene Kopie noch einmal, bevor es etwas entfernt.
+site.featurescustody.thedeviceandyourjournalcompareeach = woher weiß dein Gerät, dass dieselbe Datei angekommen ist? dein Journal sendet einen Fingerabdruck der empfangenen Datei zurück. dein Gerät prüft, ob dieser mit dem Fingerabdruck der gesendeten Datei übereinstimmt.
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }das Gerät{ $slot-2 } prüft seine eigene Kopie noch einmal.
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }das Gerät{ $slot-2 } vergleicht die beiden Fingerabdrücke für jede Datei.
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }das Gerät{ $slot-2 } berechnet den Fingerabdruck jeder Datei.
 
 site.featurescustody.theexactaccount = die genaue Schilderung
 
-site.featurescustody.thefileseachwithitsfingerprint = die Dateien, jede mit ihrem Fingerabdruck
+site.featurescustody.thefileseachwithitsfingerprint = die Dateien
 
 site.featurescustody.thesameoniphoneandipad = dasselbe auf { $slot-1 } und { $slot-2 }
 
 site.featurescustody.thewatchshandofftothe = die Übergabe der Uhr an das Telefon
 
-site.featurescustody.twolanesthedeviceandyourjournal = zwei Bahnen: das Gerät und dein Journal. das Gerät berechnet für jede Datei einen Fingerabdruck und sendet beides an dein Journal. dein Journal prüft jede Datei, schreibt sie, wenn es kann, und meldet für jede Datei einen Status: geschrieben, bereits vorhanden oder empfangen, aber nicht geschrieben. das Gerät prüft seine eigene Kopie noch einmal und entfernt dann nur Dateien, für die es die Antwort "geschrieben" oder "bereits vorhanden" erhalten hat. alles andere bleibt liegen und wird später erneut gesendet.
+site.featurescustody.twolanesthedeviceandyourjournal = das Gerät berechnet den Fingerabdruck jeder Datei und sendet die Dateien an dein Journal. dein Journal erstellt für jede Datei seinen eigenen Fingerabdruck und meldet, ob es die Datei geschrieben hat, sie bereits hatte oder sie empfangen hat, ohne sie zu schreiben. das Gerät vergleicht die Fingerabdrücke. stimmen sie überein, kann das Gerät seine Kopie einer Datei entfernen, die dein Journal geschrieben hat oder bereits hatte.
 
 site.featurescustody.whatasolstoneapptakesinwaits = was eine { $slot-1 }-App entgegennimmt, bleibt auf dem Gerät, bis dein Journal für jede Datei bestätigt, dass sie dort vorliegt.
 
@@ -2234,7 +2234,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = geschrieben · berei
 
 site.featurescustody.yourjournal = dein Journal
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }dein Journal{ $slot-2 } prüft jede Datei anhand ihres Fingerabdrucks und schreibt sie dann, wenn es kann.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }dein Journal{ $slot-2 } erstellt für jede empfangene Datei seinen eigenen Fingerabdruck und schreibt die Datei, wenn es kann.
 
 site.featuresdevices.abroadcastyoustart = eine Übertragung, die du startest
 
@@ -2918,7 +2918,7 @@ site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [KI-Anbieter]({ $slot-1 }
 
 site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [App-Entwicklung]({ $slot-1 } Eigene Web-UI-Apps bauen
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [Marke]({ $slot-1 } das Logo von { $slot-2 }, Lockups, das App-Symbol, Farben und Wörter. frei verwendbar, ohne Konto und ohne E-Mail für eine Erlaubnis.
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [Marke]({ $slot-1 } das Logo, Lockups, Statuslogos, App-Symbole, Farben, Markensystem, Stimme und Design-Tokens von { $slot-2 }. frei verwendbar, ohne Anmeldung und ohne E-Mail für eine Erlaubnis.
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [Markensystem]({ $slot-1 } der Rest der Marke von { $slot-2 }: die Zahlen, die geschlossene Palette, eine Strichstärke, das Solarinstrument, das Feld, das Logo zu einer Tageszeit, das Wort und die benannten Textstile.
 
@@ -4802,3 +4802,897 @@ site.pagegallery.day = Tag
 site.pagegallery.month = Monat
 
 site.brand.thesolstonelogostackedoversolstoneapp.v3 = das { $slot-1 }-Logo gestapelt über { $slot-2 }{ $slot-3 }{ $slot-4 }, gesetzt in Comfortaa Bold: das erste Lockup im System, für Kleidung, Aufkleber und Druck. verwende Vollfarbe auf jeder Fläche (das Markenorange hält auf Creme { $slot-5 } hellem Grund) und Weiß auf dunkler Kleidung. halte die Strahlen und die URL zusammen. schneide nicht zu.
+
+site.brand.w1.altattention = { $slot-1 }-Statuslogo: Achtung
+
+site.brand.w1.altconnecting = { $slot-1 }-Statuslogo: wird verbunden
+
+site.brand.w1.alterror = { $slot-1 }-Statuslogo: Fehler
+
+site.brand.w1.alticondark = { $slot-1 }-App-Symbol, dunkles Quadrat
+
+site.brand.w1.alticonwatch = { $slot-1 }-App-Symbol, Uhr
+
+site.brand.w1.altjournalicon = Journal-App-Symbol, Wartekachel
+
+site.brand.w1.altoffline = { $slot-1 }-Statuslogo: offline
+
+site.brand.w1.altpaused = { $slot-1 }-Statuslogo: pausiert
+
+site.brand.w1.animsvg = animiertes SVG
+
+site.brand.w1.appiconheading = das { $slot-1 }-App-Symbol
+
+site.brand.w1.appiconintro = jedes { $slot-1 }-App-Symbol nutzt das flache Logo (Strahlen in #FFCC33 und Ring in #E8913A) ohne eingebettete innere Verläufe oder Schlagschatten. nimm für Folien und Dokumente vorrangig das Squircle; nutze das randfüllende Quadrat für iOS und Google Play, wo das Betriebssystem seine eigene Maske anlegt; nutze die dunkle, die Uhren- und die transparente Vorlage auf ihren passenden Untergründen.
+
+site.brand.w1.auroraexc = die einzige Ausnahme in der Markenpalette sind das Grün (#6CF0A8) und das Violett (#A27CFF) der Nordlichter des dayground, die nur bei echter Dunkelheit erscheinen.
+
+site.brand.w1.ba1bad = schreib nicht: "Solstone schaut auf deinen Bildschirm und überwacht deine Aktivität den ganzen Tag."
+
+site.brand.w1.ba1good = die { $slot-1 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal.
+
+site.brand.w1.ba1why = Kleinschreibung, beide Teile benannt, keine Überwachungsverben, und das Journal kommt noch im selben Satz vor.
+
+site.brand.w1.ba2bad = schreib nicht: "Registriere dich für ein kostenloses Solstone-Konto, um deine Cloud-Datenbank zu synchronisieren."
+
+site.brand.w1.ba2good = installiere { $slot-1 } auf deinem Gerät. dein Journal ist immer lokal, immer privat, nur deins.
+
+site.brand.w1.ba2why = keine Anmeldeschranke, dein Journal statt einer Cloud-Datenbank und die lokale Speicherung klar benannt.
+
+site.brand.w1.ba3bad = schreib nicht: "Unsere Datenschutzerklärung verspricht, dass wir deine Daten niemals verkaufen werden."
+
+site.brand.w1.ba3good = Article 8 der articles of incorporation von { $slot-1 } verbietet den Verkauf deiner Daten; er lässt sich nicht ohne die persönliche Unterschrift des Gründers ändern, und nach seiner Zeit kann der Wortlaut nur stärker werden, nie schwächer.
+
+site.brand.w1.ba3why = eine bindende Regel in der Gründungsurkunde statt eines Versprechens in der Datenschutzerklärung, mit Angabe dazu, wie sie sich ändern lässt und wie nicht.
+
+site.brand.w1.beforeafter = vorher & nachher
+
+site.brand.w1.brassrole = Material: nur Beschläge und Gravur, nie eine Tinte
+
+site.brand.w1.cardlogo = Logo
+
+site.brand.w1.cardlogoink = Logo, Tinte
+
+site.brand.w1.cardlogoinknote = einfarbige Tinte (#1A1A1A), für einfarbigen und farbreduzierten Druck.
+
+site.brand.w1.cardlogonote = Vollfarbe: Strahlen in Gold #FFCC33 und Ring in Orange #E8913A, für helle Untergründe.
+
+site.brand.w1.cardlogowhite = Logo, Weiß
+
+site.brand.w1.cardlogowhitenote = einfarbiges Weiß, für dunkle Untergründe.
+
+site.brand.w1.cdd1do = dunkle Tinte #1A1A1A auf flachem #E8913A
+
+site.brand.w1.cdd1dobody = primäre Schaltflächen nutzen flaches sol-Orange mit dunkler Tinte (7,08:1) in hell und dunkel.
+
+site.brand.w1.cdd1dont = weißer Text auf #E8913A oder Verlaufsfüllungen
+
+site.brand.w1.cdd1dontbody = Weiß auf sol-Orange fällt mit 2,46:1 durch, und Schaltflächen nutzen nie Verläufe.
+
+site.brand.w1.cdd2do = #A15F17 für hellen Orangetext, #F2A451 für dunklen
+
+site.brand.w1.cdd2dobody = jeder orangefarbene Link in normaler Größe erreicht AA auf seinem passenden Untergrund.
+
+site.brand.w1.cdd2dont = #E8913A für Text auf hellen Untergründen
+
+site.brand.w1.cdd2dontbody = sol-Orange erreicht 2,40:1 auf Flächen-Creme und 2,23:1 auf Kachel-Creme.
+
+site.brand.w1.chipaction = braucht deine Aktion
+
+site.brand.w1.chipactiondesc = Markenorange (--orange-wash #FBEFDD mit Tinte #1A1A1A im hellen Erscheinungsbild, weil #A15F17 auf der Tönung 4,44:1 erreicht; #F2A451 auf #493524 im dunklen, über 5,6:1)
+
+site.brand.w1.chipcaution = Vorsicht / ausstehend
+
+site.brand.w1.chipcautiondesc = Goldbernstein (--warn #C99A2E, Tinte #7C4A0C auf #FBF1D6 hell; #CEA245 auf #443622 dunkel)
+
+site.brand.w1.chiperror = Fehler / destruktiv
+
+site.brand.w1.chiperrordesc = warmes Rot (--danger #9F2D2D auf #F8E9E6 hell; #D7998C auf #3F271F dunkel)
+
+site.brand.w1.chiphealthy = in Ordnung / erledigt
+
+site.brand.w1.chiphealthydesc = Grün (--success #3F9D6A, Tinte #166534 auf #E7F1E9 hell; #7AB58B auf #333729 dunkel)
+
+site.brand.w1.chipsheading = semantische Statuschips
+
+site.brand.w1.chipsintro = Statuschips sind ausschließlich warm, ganz ohne kühles Blau im gesamten System. jede Familie folgt derselben Struktur: einer Grundfarbe für Symbole und Rahmen, barrierefreier Tinte für Text (mindestens 4,5:1 auf jedem hellen Untergrund und auf ihrer eigenen Tönung, mit aufgehellten Tinten für dunkle Flächen) und einer zarten Tönung für Badges und Bänder.
+
+site.brand.w1.chipwaiting = wartend / neutral
+
+site.brand.w1.chipwaitingdesc = neutraler Chip (--ink-soft auf --cream-bright mit Rahmen --hairline-2; auf Zeitachsen, auf denen der Farbton bereits Bedeutung trägt, wird ein wartendes Element als hohle Kontur gezeichnet)
+
+site.brand.w1.clearobject = auf einem Objekt enden Linien etwa 3 mm hinter den Spitzen, ein Richtwert, den du am echten Gegenstand anpasst. nichts wird aus einem Muster ausgestanzt, um Platz zu schaffen.
+
+site.brand.w1.clearscreen = halte auf einem Bildschirm einen Ringradius Freiraum hinter den Spitzen des Logos (etwa das 0,48-Fache des Spitzenradius). darin liegt nur Untergrund. Statuslogos unter 32 px in der Oberfläche einer Plattform nutzen eine Untergrenze von 8 % der angezeigten Größe.
+
+site.brand.w1.colorddheading = Farbe: tun · lassen
+
+site.brand.w1.colorsintro = die Markenpalette ist geschlossen: zwei Logofarbtöne, zwei barrierefreie Orangetöne für den hellen Modus, vier Untergründe, zwei Töne und ein Material (Statusfarben für die Oberfläche und der dunkle Modus stehen weiter unten). klicke auf ein Farbfeld, um seinen Hex-Wert zu kopieren.
+
+site.brand.w1.colrole = Rolle & dunkler Kontrast
+
+site.brand.w1.coltoken = Token
+
+site.brand.w1.copyanimsvg = animiertes SVG kopieren
+
+site.brand.w1.copycallout = kopiere diese Dateien in das, was du baust. verlinke nicht darauf. ein Link würde die Anfragen der Person mit dem Journal an unseren Server senden, und deine App braucht nie ein Netzwerk, um unsere Tokens zu nutzen.
+
+site.brand.w1.copyhex1a1a1a = Hex #1A1A1A kopieren
+
+site.brand.w1.copyhexa15f17 = Hex #A15F17 kopieren
+
+site.brand.w1.copyhexe4d6bc = Hex #E4D6BC kopieren
+
+site.brand.w1.copyhexefe4cf = Hex #EFE4CF kopieren
+
+site.brand.w1.copyhexfbefdd = Hex #FBEFDD kopieren
+
+site.brand.w1.copyhexffffff = Hex #FFFFFF kopieren
+
+site.brand.w1.copytokenscss = tokens.css kopieren
+
+site.brand.w1.copytokensdark = tokens-dark.css kopieren
+
+site.brand.w1.ctabrowse = Logos & Symbole ansehen
+
+site.brand.w1.ctakit = Markenpaket herunterladen (.zip)
+
+site.brand.w1.darkappearance = dunkles Erscheinungsbild
+
+site.brand.w1.darkheading = Tokens für helles & dunkles Erscheinungsbild
+
+site.brand.w1.darkintro = Oberflächen folgen dem System-Erscheinungsbild der Person, der das Journal gehört, nie der Uhrzeit. jeder dunkle Wert ist eine OKLab-Mischung aus Markenfarben: Text wird Kachel-Creme #FCF3E4, Container werden mit steigender Ebene heller (#221C19 zu #2B231C zu #332820), und dunkler Orangetext wird auf #F2A451 angehoben, sodass Links und Fokus 7:1 übertreffen.
+
+site.brand.w1.dd1do = den mittleren Ring offen halten
+
+site.brand.w1.dd1dobody = die offene Mitte ist das Logo; sie braucht keine Buchstaben, Initialen oder Fläche dahinter.
+
+site.brand.w1.dd1dont = nichts in den Ring setzen
+
+site.brand.w1.dd1dontbody = setze nie Wörter, Symbole oder Badges in den offenen Kreis.
+
+site.brand.w1.dd2do = Markenfarben, Weiß oder Tinte verwenden
+
+site.brand.w1.dd2dobody = behalte Strahlen in #FFCC33 und Ring in #E8913A auf hellem Grund; wechsle auf dunklem Grund zu Weiß.
+
+site.brand.w1.dd2dont = das Logo nicht umfärben
+
+site.brand.w1.dd2dontbody = verschiebe nie Farbtöne, töne nie die Strahlen um und übertrage keine Orangetextfarben aufs Logo.
+
+site.brand.w1.dd3do = das Logo aufrecht und flach halten
+
+site.brand.w1.dd3dobody = verwende die unveränderte Vektorgrafik ohne Schatten, Leuchten oder Verläufe auf dem Logo.
+
+site.brand.w1.dd3dont = nicht strecken, drehen oder Effekte hinzufügen
+
+site.brand.w1.dd3dontbody = Strecken, Kippen oder Schlagschatten brechen die Symmetrie der zehn Strahlen.
+
+site.brand.w1.dd4do = das Logo auf ruhigem Untergrund stehen lassen
+
+site.brand.w1.dd4dobody = setze es direkt auf Creme, Weiß oder Tinte, mit Freiraum um die Spitzen.
+
+site.brand.w1.dd4dont = das Logo nicht in ein Badge sperren
+
+site.brand.w1.dd4dontbody = sperre das Logo nie in einen orangefarbenen Block oder ein eng umrahmtes Kästchen.
+
+site.brand.w1.dd5do = { $slot-1 } kleinschreiben
+
+site.brand.w1.dd5dobody = { $slot-1 }, { $slot-2 } und { $slot-3 } bleiben überall kleingeschrieben, auch am Satzanfang.
+
+site.brand.w1.dd5dont = nicht großschreiben
+
+site.brand.w1.dd5dontbody = schreib in Fließtext oder Überschriften nie Solstone, SOLSTONE oder SolStone.
+
+site.brand.w1.dd6do = aus SVG in der Zielgröße rendern
+
+site.brand.w1.dd6dobody = exportiere direkt aus der Vektorvorlage in den genau benötigten Pixelmaßen.
+
+site.brand.w1.dd6dont = kein großes PNG herunterskalieren
+
+site.brand.w1.dd6dontbody = ein PNG mit 1024 px auf 16 px herunterzuskalieren macht die zehn Strahlen unscharf.
+
+site.brand.w1.deepdives = weiterführende Leitfäden
+
+site.brand.w1.dltokenscss = tokens.css herunterladen
+
+site.brand.w1.dltokensdark = tokens-dark.css herunterladen
+
+site.brand.w1.dontmodify = verändere die Logos nicht: kein Umfärben (verwende die bereitgestellten Dateien in Vollfarbe, Weiß oder Tinte), kein Strecken, kein Drehen und kein Hinzufügen von Effekten
+
+site.brand.w1.downloadkit = { $slot-1 }alles von { $slot-2 } herunterladen (.zip){ $slot-3 }: jedes Logo, jede Statusvariante, jedes Lockup, jedes App-Symbol, das Journal-App-Symbol, den QR-Code, die ganze PNG-Reihe (16 bis 1024 px), Vektor-PDFs und README.txt.
+
+site.brand.w1.fourrules = vier Regeln für die Stimme
+
+site.brand.w1.goldrole = Logostrahlen; Farbton 45°; nur Dekoration
+
+site.brand.w1.groundsheading = Untergründe, Töne & Material
+
+site.brand.w1.groundsintro = die beiden Cremetöne sind verschieden und nicht austauschbar. Kachel-Creme ist wärmer, damit ein Symbol oder eine QR-Kachel wie ein Gegenstand wirkt; Flächen-Creme ist fast weiß für Webseiten und nie ein Symboluntergrund. Tinte ist ein voller Untergrund, kein dunkler Modus.
+
+site.brand.w1.herolede = das { $slot-1 }-Logo, Lockups, Statuslogos, App-Symbole, Farben, System und Wörter. nimm, was du brauchst: für die Presse, zum Schreiben über { $slot-2 } oder um zu zeigen, dass dein Projekt damit funktioniert. keine Anmeldung, kein Formular, keine Erlaubnis-E-Mail.
+
+site.brand.w1.horizintro = das Logo neben { $slot-1 }, ohne Domain-Endung und größer skaliert, passend zur Wortmarke. nutze es für Sponsorenwände, Partnerübersichten und jede Logoreihe, in der das gestapelte Lockup neben den Namen anderer Marken zu schwach wirkt.
+
+site.brand.w1.horizlockup = horizontales Lockup
+
+site.brand.w1.horizlockupnote = Vollfarbe, für helle Untergründe.
+
+site.brand.w1.horizlockupwhite = horizontales Lockup, Weiß
+
+site.brand.w1.horizlockupwhitenote = ganz weiß, für dunkle Untergründe.
+
+site.brand.w1.icondark = dunkles Quadrat
+
+site.brand.w1.icondarknote = randfüllendes Quadrat in #221C19 mit 97 % Skalierung. für den dunklen Systemmodus auf iOS, macOS und Android.
+
+site.brand.w1.iconlight = helles Quadrat
+
+site.brand.w1.iconlightnote = randfüllendes Quadrat in Kachel-Creme #FCF3E4 mit 97 % Skalierung. für iOS, Google Play und apple-touch-icon (das Betriebssystem maskiert die Ecken).
+
+site.brand.w1.iconsquircle = Squircle
+
+site.brand.w1.iconsquirclenote = wie das installierte Symbol aussieht: Squircle in Kachel-Creme #FCF3E4 mit 97 % Skalierung, transparente Ecken. für Folien, Dokumente und Vorschauen.
+
+site.brand.w1.icontransparent = transparent
+
+site.brand.w1.icontransparentnote = offene Mitte, 100 % randabfallend auf Transparenz. für Windows, Linux, Browser-Erweiterungen, Favicons und Garmin.
+
+site.brand.w1.iconwatch = Uhr
+
+site.brand.w1.iconwatchnote = randfüllendes OLED-Schwarz #000000 mit 95 % Skalierung. für runde Launcher auf watchOS und Wear OS.
+
+site.brand.w1.idheading = Identität & Orangetext
+
+site.brand.w1.inkrole = Haupttext auf hellem Grund und voller dunkler Grafikuntergrund
+
+site.brand.w1.journaliconcard = Journal-App-Symbol
+
+site.brand.w1.journaliconheading = das Journal-App-Symbol
+
+site.brand.w1.journaliconintro = die Journal-App trägt nicht das Sonnenlogo. ihr Symbol ist die mark deines Journals: zwei Chips über zwei kleingeschriebenen Wörtern auf Kachel-Creme #FCF3E4. bei der Installation und vor der Ersteinrichtung zeigt die Journal-App die allgemeine Wartekachel ("your" über "journal", mit zwei gestrichelten leeren Chips). sobald dein Journal seine mark hat, setzt die Journal-App deine eigenen zwei Chips und zwei Wörter lokal zusammen, damit du dein Journal auf einen Blick erkennst.
+
+site.brand.w1.journaliconnote = allgemeine Wartekachel auf Kachel-Creme #FCF3E4: gestrichelte Chips in #B06A1A und #A57F0E auf Flächen-Creme #FEFCF8, Wörter in Comfortaa Bold in #3F3830.
+
+site.brand.w1.jumptosection = zu Abschnitt springen
+
+site.brand.w1.labeldo = tun
+
+site.brand.w1.labeldont = lassen
+
+site.brand.w1.labelinsteadof = statt
+
+site.brand.w1.labelwhy = warum
+
+site.brand.w1.labelwrite = schreib
+
+site.brand.w1.lightappearance = helles Erscheinungsbild
+
+site.brand.w1.lineagent = { $slot-1 }Agenten-Slogan{ $slot-2 }ein Gedächtnis, mit dem deine Agenten arbeiten können. auf deinem Gerät, gehört dir.
+
+site.brand.w1.linehomehead = { $slot-1 }Startseiten-Überschrift{ $slot-2 }das Journal, das du dir immer gewünscht hast, für dich behalten.
+
+site.brand.w1.linehomesub = { $slot-1 }Startseiten-Unterzeile{ $slot-2 }immer lokal · 100 % quelloffen · nur deins
+
+site.brand.w1.linepress = { $slot-1 }Pressetext{ $slot-2 }{ $slot-3 } ist eine public benefit corporation in Colorado, die quelloffene, datenschutzfreundliche Werkzeuge für digitale Selbstbestimmung entwickelt: damit Menschen ihre persönlichen Daten selbst direkt sammeln und daraus Erkenntnisse gewinnen können. das Hauptprodukt des Unternehmens ist { $slot-4 }, eine quelloffene Plattform für persönliche Journale nach dem Prinzip "lokal zuerst". die { $slot-4 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal, ein Gedächtnis, mit dem die KI-Agenten arbeiten können, die du nutzt, immer privat, nur deins. bindende Verpflichtungen in Article 8 der articles of incorporation von { $slot-3 } verankern ihre Datenschutzzusagen fest: wer nachfolgt, muss Verpflichtungen übernehmen, die keinen geringeren Schutz bieten, und deine Daten werden niemals verkauft. die Verpflichtungen können nicht ohne die persönliche Unterschrift des Gründers geändert werden, und nach seiner Zeit kann der Wortlaut nur stärker werden, nie schwächer. gegründet 2026 von jeremie miller (Erfinder von XMPP/Jabber).
+
+site.brand.w1.lockups = Lockups
+
+site.brand.w1.lockupsintro = zwei Lockups, beide in Comfortaa Bold als Konturen angelegt, sodass keine Schriftdatei nötig ist. halte Strahlen und Buchstaben zusammen und beschneide nichts.
+
+site.brand.w1.logofiles = Logodateien
+
+site.brand.w1.metadesc = das { $slot-1 }-Logo, Lockups, Statuslogos, App-Symbole, Farben, System, Stimme und Design-Tokens. frei verwendbar, keine Anmeldung und keine Erlaubnis-E-Mail. diese Seite lädt nichts von fremden Servern.
+
+site.brand.w1.neutralbody = warme Tinten (#5B5246 weich, #6E6453 zart) gehören auf warme cremefarbene Untergründe, zusammen mit warmen Haarlinien (#ECE3D0 und #E2D7BF). auf reinweißen Papieruntergründen wirkt warme Tinte staubig, nutze dort also neutrale Tinten (#555555 weich, #767676 zart). die Haupttinte #1A1A1A funktioniert auf beiden.
+
+site.brand.w1.neutralheading = warme vs. neutrale Papiertinten
+
+site.brand.w1.nobluerule = Hinweis- und Wartezustände bekommen nie eine Farbe, und es gibt kein Info-Blau. Markenorange markiert nur einen einzigen Zustand: etwas wartet auf deine Aktion.
+
+site.brand.w1.oncream = auf Creme
+
+site.brand.w1.onink = auf Tinte
+
+site.brand.w1.orangeink31 = Orangetinte (3:1)
+
+site.brand.w1.orangeink31role = Fokusringe, UI-Elemente ohne Text und großer Text auf hellem Grund; schafft 3:1, nicht 4,5:1
+
+site.brand.w1.orangerole = Logoring und flache Füllung primärer Schaltflächen; Farbton 30°; nur Dekoration, nie Text
+
+site.brand.w1.orangetextaa = Orangetext (AA)
+
+site.brand.w1.orangetextaarole = orangefarbener Text in normaler Größe und Links auf hellem Grund; schafft 4,5:1 auf Weiß, Flächen-Creme und Kachel-Creme
+
+site.brand.w1.orangewash = Orange-Tönung
+
+site.brand.w1.orangewashrole = zarte Tönung für warme Bänder und Pillen; auf hellem Grund mit Tinte #1A1A1A kombinieren
+
+site.brand.w1.printheading = Druck & Sonderfarbe
+
+site.brand.w1.qrcreamnote = kanonisch: kodiert { $slot-1 }, per Scan überprüft.
+
+site.brand.w1.qrcreamtitle = QR, Creme
+
+site.brand.w1.qrheading = QR-Code
+
+site.brand.w1.qrintro = mit zwei Decodern per Scan überprüft, kodiert { $slot-1 }. halte ihn im Druck mindestens 2 cm (0,8 in) groß, erhalte die Ruhezone und färbe ihn nicht um und beschneide ihn nicht. die cremefarbene Kachel ist kanonisch für Creme- und Neutraluntergründe; die weiße Kachel ist nur für reinweiße Flächen. seine Positionsmarken in #B06A1A sind die einzige funktionale Ausnahme für Scanner-Kontrast.
+
+site.brand.w1.qrwhitenote = sekundär: nur für reinweiße Flächen.
+
+site.brand.w1.qrwhitetitle = QR, Weiß
+
+site.brand.w1.ramp16 = nur Favicon-SVG
+
+site.brand.w1.ramp22 = Untergrenze Statuslogo
+
+site.brand.w1.ramp32 = Minimum schlichtes Logo
+
+site.brand.w1.ramp48 = UI & Badges
+
+site.brand.w1.ramp68 = Editorial & Hero
+
+site.brand.w1.readylines = Textbausteine zum Kopieren
+
+site.brand.w1.resbrandmd = dieser Markenleitfaden als einzelne Markdown-Textdatei für Coding-Agenten
+
+site.brand.w1.resdayground = dayground-Spezifikation, Referenz-Engine (dayground.js) und geprüfte Testwerte (dayground.json)
+
+site.brand.w1.restokenscss = helle Palette, Typografie, Abstände, Radien und Tippflächen
+
+site.brand.w1.restokensdark = optionale Tokens fürs dunkle Erscheinungsbild gemäß prefers-color-scheme
+
+site.brand.w1.rule1body = Überschriften, Beschriftungen, Schaltflächen und Satzanfänge bleiben kleingeschrieben. nur formelle Rechtsdokumente folgen der normalen Groß- und Kleinschreibung am Satzanfang. { $slot-1 }, { $slot-2 } und { $slot-3 } bleiben kleingeschrieben; Namen Dritter, Ortsnamen und übliche Abkürzungen behalten ihre eigene Schreibung.
+
+site.brand.w1.rule1title = überall Kleinschreibung
+
+site.brand.w1.rule2body = Menschen, die { $slot-1 } nutzen, besitzen ihr Journal und ihre Schlüssel selbst, deshalb nennen wir sie "owners" (nicht "users"). in Produkt- und Pressetexten verwenden wir den Begriff "Kundschaft" nur für eine bezahlte Dienstbeziehung (formelle Rechtsdokumente nutzen den weiter gefassten definierten Begriff aus den articles of incorporation von { $slot-2 }), und wir nennen nie eine Zahl von Personen mit eigenem Journal, weil wir die Software so gebaut haben, dass sie das nicht zählt.
+
+site.brand.w1.rule2title = "owners", nicht "users"
+
+site.brand.w1.rule3body = { $slot-1 } ist die Plattform und die App, die du auf einem Gerät installierst. dein Journal ist das Gedächtnis, das hält, was du teilst. jede Aussage darüber, was die App entgegennimmt, nennt dein Journal im selben Atemzug.
+
+site.brand.w1.rule3title = zwei Teile: die { $slot-1 }-App und dein Journal
+
+site.brand.w1.rule4body = die { $slot-1 }-App nimmt entgegen, was du mit ihr teilst, und dein Journal hält, behält und bewahrt es. wir beschreiben Aufbewahrung und Mechanismus schlicht statt als Zusehen, Überwachen oder versteckte Telemetrie.
+
+site.brand.w1.rule4title = ehrliche Verben, kein Überwachungsrahmen
+
+site.brand.w1.secappicons = App-Symbole & QR
+
+site.brand.w1.secstatus = Status
+
+site.brand.w1.secthelogo = das Logo
+
+site.brand.w1.sectokens = Tokens & Agenten
+
+site.brand.w1.sectokensheading = Design-Tokens & für Agenten
+
+site.brand.w1.sectypography = Typografie
+
+site.brand.w1.secvoice = Stimme & Wörter
+
+site.brand.w1.seelogobuilt = sieh dir an, wie das Logo gebaut ist →
+
+site.brand.w1.sixstatus = die sechs Statuslogos
+
+site.brand.w1.sizeclear = Größe & Freiraum
+
+site.brand.w1.sizerampintro = eine Geometrie funktioniert in jeder Größe. rendere immer aus SVG in der Zielpixelgröße; skaliere nie ein großes PNG herunter oder ein kleines hoch.
+
+site.brand.w1.specagents = für Agenten
+
+site.brand.w1.specappearances = Erscheinungsbilder
+
+site.brand.w1.specappearancesval = hell · dunkel (folgt deinem System)
+
+site.brand.w1.speccookies = Cookies
+
+site.brand.w1.spechosts = fremde Hosts
+
+site.brand.w1.speclanguages = Sprachen
+
+site.brand.w1.speclanguagesval = mehrsprachig · ohne Cookies
+
+site.brand.w1.specsurfaces = Flächen
+
+site.brand.w1.specsurfacesval = Web, Mac, Windows, Linux, iPhone, iPad, Android, Uhren
+
+site.brand.w1.stackedlockup = gestapeltes Lockup
+
+site.brand.w1.stackedlockupnote = das Logo über { $slot-1 }, für Kleidung, Aufkleber und Druck. Vollfarbe funktioniert auf warmem Creme und auf Tinte.
+
+site.brand.w1.stackedlockupwhite = gestapeltes Lockup, Weiß
+
+site.brand.w1.stackedlockupwhitenote = ganz weiß, für dunkle Untergründe und dunkle Kleidung.
+
+site.brand.w1.staticsvg = statisches SVG
+
+site.brand.w1.stattention = Achtung
+
+site.brand.w1.stattentionnote = ja, aber etwas braucht dich. ein zulaufendes Ausrufezeichen ersetzt den offenen Ring.
+
+site.brand.w1.statusfloor = offline ist die ehrliche Untergrenze: eine Oberfläche zeigt nie "in Ordnung", solange sie den Pfad nicht bestätigt hat. unter 22 px lassen sich offline und Fehler an der Form nicht mehr unterscheiden, daher ist 22 px die Mindestgröße für die Statusfamilie.
+
+site.brand.w1.statusintro = sechs Statuslogos, und kein siebtes. jedes beantwortet eine einzige Frage: empfängt dein Journal gerade, was du teilst?
+
+site.brand.w1.stconnecting = wird verbunden
+
+site.brand.w1.stconnectingnote = gleich Gewissheit. eine wandernde Lücke nimmt den halben Ring ein, mit 1,0 s pro Umdrehung; bei reduzierter Bewegung zeige den statischen Zustand.
+
+site.brand.w1.sterror = Fehler
+
+site.brand.w1.sterrornote = nein, weil etwas kaputt ist. ein facettiertes X ersetzt den Ring.
+
+site.brand.w1.sthealthy = in Ordnung
+
+site.brand.w1.sthealthynote = ja. dein Journal empfängt, was du teilst. das ist das schlichte Logo selbst.
+
+site.brand.w1.stoffline = offline
+
+site.brand.w1.stofflinenote = nein, und nicht weil du das gewählt hast. ein Blitz sitzt zwischen zwei 110°-Ringstücken.
+
+site.brand.w1.stpaused = pausiert
+
+site.brand.w1.stpausednote = nein, weil du die Annahme pausiert oder die Ersteinrichtung nicht abgeschlossen hast. ein waagerechter Balken mit runden Enden.
+
+site.brand.w1.surfacecreamrole = Untergrund für Seiten und Webflächen; nie ein Symboluntergrund
+
+site.brand.w1.sysintro = alles, womit { $slot-1 } über das Logo selbst hinaus gezeichnet wird: ein paar Zahlen, eine Strichstärke, eine Zeichnung, ein Feld und eine Regel für jedes Objekt. das meiste kommt aus der eigenen Geometrie des Logos; die Zeichnung kommt vom Himmel über Denver.
+
+site.brand.w1.tilecreamrole = Untergrund für Symbole und QR-Kacheln; Farbton 37,5°
+
+site.brand.w1.tokcream = Seite / vertieftes Panel (Tinte 15,3:1 dunkel)
+
+site.brand.w1.tokcreambright = Karte, Eingabefeld, Abschnittspanel (Tinte 14,0:1 dunkel)
+
+site.brand.w1.tokdanger = Fehlertext und -tönung (6,0:1 auf dunklem Papier)
+
+site.brand.w1.tokensintro = baust du eine Kachel, eine Begleit-App oder eine Integration für eine Person aus ihrem Journal? nimm die exakten Stylesheets und die reine Textspezifikation.
+
+site.brand.w1.tokhairline = Trennlinien und Rahmen
+
+site.brand.w1.tokink = Haupttext
+
+site.brand.w1.tokinkfaint = Metadaten und Bildunterschriften auf warmen Untergründen (6,0:1+ dunkel)
+
+site.brand.w1.tokinksoft = Sekundärtext auf warmen Untergründen (8,5:1+ dunkel)
+
+site.brand.w1.tokonbrand = Text auf flachen Füllungen in #E8913A oder #FFCC33 (in beiden Modi fest, 7,08:1 / 11,55:1)
+
+site.brand.w1.tokondanger = Beschriftung auf gefüllter Fehlerfläche (7,27:1 hell, 7,31:1 dunkel)
+
+site.brand.w1.tokorange = Orangetext, Links und Fokus (7,0:1 auf dunklem Papier)
+
+site.brand.w1.tokorangewash = warme Badge-Tönung (Tinte 10,5:1, #F2A451 5,6:1 dunkel)
+
+site.brand.w1.tokpanel = Container über dem dayground
+
+site.brand.w1.tokpaper = angehobene Karte, gruppierte Zeile (Tinte 13,0:1 dunkel)
+
+site.brand.w1.toksuccess = Status in Ordnung / erledigt (6,0:1 auf dunklem Papier)
+
+site.brand.w1.tokwarn = Status Vorsicht / ausstehend (6,1:1 auf dunklem Papier)
+
+site.brand.w1.tone1 = Ton 1
+
+site.brand.w1.tone2 = Ton 2
+
+site.brand.w1.tonesrole = aus Kachel-Creme für Tiefprägung und Ton-Texturen abgeleitet; ein Ton zählt als Untergrund
+
+site.brand.w1.tsaction = { $slot-1 }Textaktion{ $slot-2 } · Inter Bold, 16 px, Orangetext, 1 px Unterstreichung, 3 px darunter
+
+site.brand.w1.tsbody = { $slot-1 }Fließtext{ $slot-2 } · Inter, 17 px im Web (16 px in Apps), Tinte
+
+site.brand.w1.tsdisplay = { $slot-1 }Display{ $slot-2 } · Comfortaa Bold, kleingeschrieben
+
+site.brand.w1.tseyebrow = { $slot-1 }Dachzeile{ $slot-2 } · Inter Bold, 13 px, Orangetext (#A15F17 hell / #F2A451 dunkel), nach einer kurzen orangefarbenen Linie. kein Zeichenabstand, keine Großbuchstaben.
+
+site.brand.w1.typeintro = zwei Schriften: Comfortaa für Display und Inter für Text. beide sind quelloffen und selbst gehostet von { $slot-1 }, nie von einem Schrift-CDN. alles ist kleingeschrieben, also tragen Größe, Gewicht und Farbe die Hierarchie durch sieben benannte Stile.
+
+site.brand.w1.voiceintro = kopierfertige Beschreibungen und die vier Regeln fürs Schreiben über { $slot-1 }.
+
+site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-1 }#FFFFFF{ $slot-2 } · 2,46:1 · { $slot-3 }fällt als Text durch{ $slot-4 }; nur für Logo und Füllungen mit dunkler Tinte
+
+site.brand.w1.wcag2 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-1 }#FEFCF8{ $slot-2 } (Flächen-Creme) · 2,40:1 · { $slot-3 }fällt als Text durch{ $slot-4 }; nutze #A15F17 (4,92:1) oder #B06A1A für großen Text/Fokus (4,16:1)
+
+site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-1 }#FCF3E4{ $slot-2 } (Kachel-Creme) · 2,23:1 · { $slot-3 }fällt als Text durch{ $slot-4 }; nutze #A15F17 (4,58:1) oder #B06A1A für großen Text/Fokus (3,88:1)
+
+site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } auf { $slot-1 }#E8913A{ $slot-2 } (primäre Schaltfläche) · 7,08:1 · { $slot-3 }bestanden (AAA){ $slot-4 } in hell und dunkel
+
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } auf { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (Orangetext im dunklen Modus) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }bestanden (AA/AAA){ $slot-4 }
+
+site.brand.w1.wcagbody = das { $slot-1 }-Logo hat auf jeder Oberfläche dasselbe Rezept: Ring in #E8913A mit Strahlen in #FFCC33. weil das Logo eine Grafik und kein Text ist, gelten die WCAG-Textkontrastregeln nicht dafür, und sol-Orange hält auf Creme und Weiß. bei Orangetext ist es anders. auf Weiß, Flächen-Creme und Kachel-Creme nutzen orangefarbener Text in normaler Größe und Links #A15F17 (schafft 4,5:1 auf allen dreien; nutze #1A1A1A auf Orange-Tönung und Tönen), während Fokusringe und großer Text #B06A1A nutzen dürfen (schafft 3:1). auf reiner Tinte #1A1A1A als Grafikuntergrund erreicht #E8913A 7,08:1 für Logo und Dekoration, während beide hellen Textorangetöne 4,5:1 verfehlen (#B06A1A mit 4,08:1, #A15F17 mit 3,45:1), also nutzt Text auf reiner Tinte Weiß #FFFFFF. im dunklen Modus von Web und App nutzen Orangetext und Fokus #F2A451 (7,0:1 auf #332820, 7,5:1 auf #2B231C, 8,2:1 auf #221C19), und primäre Schaltflächen behalten immer dunkle Tinte #1A1A1A auf flachem #E8913A (7,08:1).
+
+site.brand.w1.wcagheading = Orange: Logo vs. Text & WCAG-Kontrast
+
+site.brand.w1.white = Weiß
+
+site.brand.w1.whiterole = Papieruntergründe und angehobene Karten
+
+site.brand.w1.whybody = das { $slot-1 }-Logo ist die Sonne selbst: zehn nach innen gebogene Strahlen um einen offenen Ring, mit nichts darin. die Wortmarke von { $slot-2 } nutzt dieselben Strahlen und denselben Ring, breiter gezeichnet, damit "pbc" hineinpasst. der Ring von { $slot-3 } bleibt mit Absicht offen: er braucht weder Kästchen noch Fläche dahinter.
+
+site.brand.w2.cmpbtn1label = primäre Schaltfläche
+
+site.brand.w2.cmpbtn1spec = flache Füllung #E8913A, Tinte #1A1A1A (7,08:1 in beiden Modi), Hover #DB8330
+
+site.brand.w2.cmpbtn2label = sekundäre Schaltfläche
+
+site.brand.w2.cmpbtn2spec = transparente Füllung, Rahmen 1,5 px --hairline-2, Text --ink
+
+site.brand.w2.cmpbtn2text = Doku ansehen
+
+site.brand.w2.cmpbtn3label = Gefahren-Schaltfläche
+
+site.brand.w2.cmpbtn3spec = gefüllt mit --danger (#9F2D2D hell / #D7998C dunkel) und --ink-on-danger (#FFFFFF hell 7,27:1 / #1A1A1A dunkel 7,31:1)
+
+site.brand.w2.cmpbtn3text = Kachel entfernen
+
+site.brand.w2.cmpbtn4label = Textaktion
+
+site.brand.w2.cmpbtn4spec = höchstens ein Pfeillink zum nächsten Schritt pro Band; setze nie Pfeile auf jede Karte
+
+site.brand.w2.cmpbtn4text = Leitfaden lesen →
+
+site.brand.w2.cmpbtnshead = Schaltflächen & Links
+
+site.brand.w2.cmpcopycss = CSS kopieren
+
+site.brand.w2.cmpcsshead = reduzierte Bewegung beachten
+
+site.brand.w2.cmperrbody = prüfe, ob dein Journal auf diesem Computer läuft, und versuch es noch einmal.
+
+site.brand.w2.cmperrhead = Fehlerfeld
+
+site.brand.w2.cmperrnote = nutzt Füllung --danger-wash und Text --danger (über 4,5:1 in beiden Erscheinungsbildern). nenne schlicht, was fehlgeschlagen ist, und den nächsten Schritt.
+
+site.brand.w2.cmperrtitle = dein Journal war nicht erreichbar
+
+site.brand.w2.cmpintro = schlanke Bausteine für Kacheln, Begleitansichten und Webwerkzeuge. jedes Muster unten nutzt genau dieselben tokens.css und tokens-dark.css von dieser Seite.
+
+site.brand.w2.cmplinkbody = Farbe allein kennzeichnet nie einen Link. Links in Fließtext und Fußzeilen bleiben auch in Ruhe unterstrichen (1 px, 0,18 em Versatz, 2 px beim Überfahren). Navigationsleisten, Inhaltsverzeichnis-Spalten, Linklisten, umrahmte Schaltflächen und Zeilen mit Pfeil sind ausgenommen; die einzelne Textaktion eines Bands behält ihre eigene 1 px Unterstreichung in Ruhe.
+
+site.brand.w2.cmplinktitle = Regel für Inline-Links
+
+site.brand.w2.cmpmotionbody = Bewegung muss sich lohnen: sofortige Rückmeldung auf eine Aktion oder Bewegung, die echten Zustand zeigt (wie das Statuslogo "wird verbunden", das sich einmal pro Sekunde dreht, oder der dayground, der einmal pro Minute weiterspringt). verzichte auf Einblendungen beim Scrollen, Karten, die sich beim Überfahren anheben, und dekorative Schleifen, und beachte immer prefers-reduced-motion.
+
+site.brand.w2.cmpmotionhead = ruhige Bewegung
+
+site.brand.w2.cmpmotionlive = volle Bewegung (1,0 s/Umdr.)
+
+site.brand.w2.cmpmotionstatic = reduzierte Bewegung (Standbild)
+
+site.brand.w2.cmpmotiontoggle = Vorschau: reduzierte Bewegung
+
+site.brand.w2.cmppanelhead = deckendes Panel & gruppierte Zeilen
+
+site.brand.w2.cmppanelnote = ein deckendes Panel pro Band, mit durch Haarlinien getrennten Zeilen darin und nichts tiefer verschachtelt.
+
+site.brand.w2.cmprow1k = Journal-Adresse
+
+site.brand.w2.cmprow1v = lokal auf diesem Computer
+
+site.brand.w2.cmprow2k = Erscheinungsbild
+
+site.brand.w2.cmprow2v = folgt dem System
+
+site.brand.w2.cmprow3k = Aktualisierungen
+
+site.brand.w2.cmprow3v = vor der Installation überprüft
+
+site.brand.w2.cmpsettingshead = Einstellungs-Panel
+
+site.brand.w2.dlpng = PNG herunterladen
+
+site.brand.w2.dlpng2048 = PNG herunterladen (2048 px)
+
+site.brand.w2.dlsvg = SVG herunterladen
+
+site.brand.w2.doseconstruction = Konstruktion (außen)
+
+site.brand.w2.dosefull = voll (innen)
+
+site.brand.w2.dosehalf = halb (innen)
+
+site.brand.w2.dosesparse = spärlich (innen)
+
+site.brand.w2.fielddosearia = Felddosis
+
+site.brand.w2.fieldguidance = nur die Konstruktionsdosis (Konturen, keine Füllung) gehört nach außen auf ein Objekt. die spärliche, halbe und volle Dosis sind für Innenflächen wie Futter, Vorsatzpapiere und Farbschnitte.
+
+site.brand.w2.fndcolground = Untergrund & Akzent
+
+site.brand.w2.fndcollogo = Logo & Schrift
+
+site.brand.w2.fndcolsurf = Flächen
+
+site.brand.w2.fndcoltier = Stufe
+
+site.brand.w2.fndintro = warum { $slot-1 } so aussieht und sich so anfühlt, und wie sich die Marke über verschiedene Flächen erstreckt, ohne abzudriften.
+
+site.brand.w2.fndnamebody = { $slot-1 } hat seinen Namen vom mittelalterlichen Sonnenstein (isländisch: sólarsteinn), dem Navigationskristall, mit dem Seefahrer an bewölkten Tagen die Sonne fanden. die Idee ist dieselbe: klares Signal durch die Wolken finden.
+
+site.brand.w2.fndnamehead = der Name
+
+site.brand.w2.fndp1body = jede Fläche spiegelt wider, wie { $slot-1 } gebaut ist: keine Tracker Dritter, selbst gehostete oder Systemschriften, überprüfbare Dateien und schlichte Aussagen.
+
+site.brand.w2.fndp1title = strukturelles Vertrauen
+
+site.brand.w2.fndp2body = getrennte deckende Papier-Panels, Haarlinien als Trennung, flache Markenfüllungen und keine verschachtelten Kartenstapel. Bewegung erscheint nur als Antwort auf eine Aktion oder, um echten Zustand zu zeigen.
+
+site.brand.w2.fndp2title = Zurückhaltung im Layout
+
+site.brand.w2.fndp3body = der dayground folgt der Sonne im System-Erscheinungsbild der Person, der das Journal gehört, und schaltet nie nach der Uhrzeit um. der dunkle Modus mischt warme Erde und Tinte statt kaltem Grau.
+
+site.brand.w2.fndp3title = Tageslicht und warmes Dunkel
+
+site.brand.w2.fndp4body = gebaut für Menschen mit eigenem Journal statt für Aufmerksamkeit: keine Countdowns, keine Werbe-Badges, kein Info-Blau und keine Dark Patterns.
+
+site.brand.w2.fndp4title = ruhig im Ruhezustand
+
+site.brand.w2.fndprinhead = vier Gestaltungsprinzipien
+
+site.brand.w2.fndt1ground = warmes Creme oder Papierweiß; flache Orangefüllungen und barrierefreier Orangetext
+
+site.brand.w2.fndt1logo = dayground oder Hero-Logo; Comfortaa Bold für Display, Inter für Fließtext
+
+site.brand.w2.fndt1name = Stufe 1 · markenbetont
+
+site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
+
+site.brand.w2.fndt2ground = warmes Creme oder neutraler Untergrund; eigene Facettenfarben in Journal-Ansichten erlaubt
+
+site.brand.w2.fndt2logo = volle Stimme bei Ersteinrichtung und Einstiegsansichten; kleines, ruhiges Lockup in Arbeitsansichten
+
+site.brand.w2.fndt2name = Stufe 2 · Produktoberfläche
+
+site.brand.w2.fndt2surf = Journal-Dashboard, { $slot-1 }
+
+site.brand.w2.fndt3ground = eigene Palette; die { $slot-1 }-Sonne bleibt bewusst außen vor
+
+site.brand.w2.fndt3logo = eigenes Logo oder eigene Wortmarke und eigene Schrift; teilt kleingeschriebene Stimme und Zurückhaltung
+
+site.brand.w2.fndt3name = Stufe 3 · Geschwistermarken
+
+site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndt4ground = Papier oder Flächen-Creme; nur barrierefreier Orangetext, keine erfundenen Akzente
+
+site.brand.w2.fndt4logo = kleines Lockup oder keines; System-Fließtextstapel akzeptabel
+
+site.brand.w2.fndt4name = Stufe 4 · Dienstprogramme & Portale
+
+site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndtiershead = vier Flächenstufen
+
+site.brand.w2.fndtiersintro = Ausrichtung ist nicht Einheitlichkeit. jede Webfläche teilt kleingeschriebene Texte und Zurückhaltung, jede { $slot-1 }-Fläche teilt ein gemeinsames Token- und Kontrastgerüst, und jede gehört zu einer von vier Stufen.
+
+site.brand.w2.groundaria = Untergrund
+
+site.brand.w2.laybpdesktop = Desktop
+
+site.brand.w2.laybpdesktopdesc = getestet bei 1280 × 800; Inhaltsspur 1120 px, Lesespalte 640 px
+
+site.brand.w2.laybphead = Breakpoints & Mindestgrößen
+
+site.brand.w2.laybpmobile = mobil
+
+site.brand.w2.laybpmobiledesc = Mobile-first-CSS; getestet bei 390 × 844
+
+site.brand.w2.laybptablet = Tablet
+
+site.brand.w2.laybptabletdesc = getestet bei 768 × 1024
+
+site.brand.w2.layddhead = Form: tun · lassen
+
+site.brand.w2.layiconbody = Oberflächensymbole bleiben klare, einheitlich starke Liniensymbole mit runden Enden, passend zum ruhigen Haarlinien-System. reserviere die { $slot-1 }-Sonne für das Markenlogo, die Statusanzeige und den dayground, statt Funktionszeilen mit dekorativen Symbolkacheln zu füllen.
+
+site.brand.w2.layiconhead = Symbolik
+
+site.brand.w2.layintro = eine achtstufige Abstandsskala, drei Layout-Breakpoints, klare Mindestgrößen und ein kleines Radien-Set.
+
+site.brand.w2.laypointer = Mindestgröße für Mauszeiger
+
+site.brand.w2.laypointerdesc = Desktop-Menüleisten, Popups der Browser-Erweiterung und kompakte Hilfsfenster; im Zweifel 44 px nutzen
+
+site.brand.w2.layrad1desc = deckende Papierbänder über dem dayground
+
+site.brand.w2.layrad1title = Abschnitts-Panels
+
+site.brand.w2.layrad2title = Karten, Gruppen & Menüs
+
+site.brand.w2.layrad3title = Schaltflächen & Eingaben
+
+site.brand.w2.layrad4desc = Radius 0,225 × Seite, Eckenglättung 0,6; eine gemeinsame Kurve, damit jede Kachel zusammenpasst
+
+site.brand.w2.layrad4title = App-Symbole & QR-Kacheln
+
+site.brand.w2.layrad4val = durchgehendes Squircle
+
+site.brand.w2.layshapehead = Form & Radien
+
+site.brand.w2.laysp1 = enger Inline-Abstand
+
+site.brand.w2.laysp2 = Abstand Element & Symbol
+
+site.brand.w2.laysp3 = kompakter Kartenabstand
+
+site.brand.w2.laysp4 = Standardrhythmus für Felder & Listen
+
+site.brand.w2.laysp5 = Panel-Innenabstand (mobil) & Gruppenlücke
+
+site.brand.w2.laysp6 = Abschnitts-Unterblöcke
+
+site.brand.w2.laysp7 = große Inhaltsabstände
+
+site.brand.w2.laysp8 = Luft um Bänder & Hero
+
+site.brand.w2.layspacehead = Abstandsskala
+
+site.brand.w2.layspaceintro = die Layout-Abstandsskala besteht aus acht eigenen CSS-Eigenschaften ({ $slot-1 }--space-1{ $slot-2 } bis { $slot-1 }--space-8{ $slot-2 } in { $slot-1 }tokens.css{ $slot-2 }):
+
+site.brand.w2.laytouch = Mindestgröße für Tippflächen
+
+site.brand.w2.laytouchdesc = 46 px für primäre mobile Schaltflächen und Eingaben; gilt für jede Fläche, die ein Finger erreicht
+
+site.brand.w2.sdd1do = deckende Papier-Panels getrennt über dem dayground
+
+site.brand.w2.sdd1dobody = lass die Sonne in den Lücken zwischen den Panels scheinen, nie hinter Text.
+
+site.brand.w2.sdd1dont = kein Milchglas und keine verschachtelten Kartenstapel
+
+site.brand.w2.sdd1dontbody = vermeide Panels mit backdrop-filter-Unschärfe und Karten in Karten.
+
+site.brand.w2.sdd2do = echte Artefakte mit ruhiger Haarlinie rahmen
+
+site.brand.w2.sdd2dobody = zeige echte Bildschirme und echte Ausgaben neben schlichten Beschriftungen.
+
+site.brand.w2.sdd2dont = keine unechten Fensterpunkte oder nummerierten Kreise
+
+site.brand.w2.sdd2dontbody = verzichte auf dekorative Ampelpunkte, Verlaufskarten und getönte Schrittkreise.
+
+site.brand.w2.seccomponents = Komponenten & Bewegung
+
+site.brand.w2.secfoundations = Grundlagen
+
+site.brand.w2.seclayout = Layout, Abstände & Form
+
+site.brand.w2.studioalt = { $slot-1 }-Hintergrundvorschau
+
+site.brand.w2.studiodownloadok = heruntergeladen
+
+site.brand.w2.studiogink = Tinte (#1A1A1A)
+
+site.brand.w2.studiogsurface = Flächen-Creme (#FEFCF8)
+
+site.brand.w2.studiogtile = Kachel-Creme (#FCF3E4)
+
+site.brand.w2.studiohead = { $slot-1 }-Hintergrund erstellen
+
+site.brand.w2.studiointro = stelle einen exportfertigen Hintergrund für Social-Karten, Folien oder Quadrate direkt in deinem Browser zusammen. alles wird lokal gezeichnet, ohne Netzwerkanfragen.
+
+site.brand.w2.studiolblground = Untergrund
+
+site.brand.w2.studiolbllockup = Lockup
+
+site.brand.w2.studiolblmotif = Motiv
+
+site.brand.w2.studiolblsize = Größe
+
+site.brand.w2.studiolhoriz = { $slot-1 } (horizontal)
+
+site.brand.w2.studiolnone = keins
+
+site.brand.w2.studiolstacked = { $slot-1 } (gestapelt)
+
+site.brand.w2.studiomdayevening = dayground: Abend
+
+site.brand.w2.studiomdaymidday = dayground: Mittag
+
+site.brand.w2.studiomdaymorning = dayground: Morgen
+
+site.brand.w2.studiomfconst = das Feld: Konstruktion
+
+site.brand.w2.studiomffull = das Feld: voll
+
+site.brand.w2.studiomfhalf = das Feld: halb
+
+site.brand.w2.studiomfsparse = das Feld: spärlich
+
+site.brand.w2.studiomsolar = Sonneninstrument
+
+site.brand.w2.studionojs = schalte JavaScript ein, um eigene Hintergründe lokal in deinem Browser zusammenzustellen und zu exportieren.
+
+site.brand.w2.studionote = lokal in deinem Browser erstellt. nichts wird an irgendeinen Server gesendet.
+
+site.brand.w2.studiosizeslide = Folie (1920 × 1080)
+
+site.brand.w2.studiosizesocial = Social-Karte (1200 × 630)
+
+site.brand.w2.studiosizesquare = Quadrat (1080 × 1080)
+
+site.brand.w2.tdd1do = Comfortaa für Display-Titel und Lockups reservieren
+
+site.brand.w2.tdd1dobody = lass Inter Überschriften, Absätze, Schaltflächen und Beschriftungen tragen.
+
+site.brand.w2.tdd1dont = keinen Fließtext und keine Schaltflächen in Comfortaa
+
+site.brand.w2.tdd1dontbody = gerundete geometrische Display-Schriften verlieren in Fließtextgrößen an Lesbarkeit.
+
+site.brand.w2.tdd2do = kleingeschriebene Dachzeile mit oranger Linie nutzen
+
+site.brand.w2.tdd2dobody = Inter Bold 13 px in barrierefreiem Orange nach einem 18 × 2 px Balken, ohne zusätzlichen Zeichenabstand.
+
+site.brand.w2.tdd2dont = keine gesperrten Versal-Dachzeilen oder dekorativen Pillen-Dachzeilen
+
+site.brand.w2.tdd2dontbody = gesperrte Beschriftungen in Großbuchstaben und dekorative Pillen-Dachzeilen sind ausgemustert.
+
+site.brand.w2.typeappbody = App-Fließtext
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }, kompakte Oberfläche in nativen Apps und im Journal-Dashboard
+
+site.brand.w2.typeddhead = Schrift: tun · lassen
+
+site.brand.w2.typefloor = feste Untergrenze
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; nichts kleiner als 12 px irgendwo im Web oder in einer App
+
+site.brand.w2.typeintro = zwei Markenschriften plus System-Monospace. Comfortaa und Inter sind quelloffen und selbst gehostet von { $slot-1 }, nie von einem Schrift-CDN geladen. alles ist kleingeschrieben, also tragen Größe, Gewicht und Farbe die Hierarchie.
+
+site.brand.w2.typemultibody = Website und Apps von { $slot-1 } erscheinen in mehreren Schriftsystemen mit selbst gehosteten lateinischen Schriften, System-Ersatzschriften und schriftspezifischen Typografieregeln. Birmanisch hebt die Zeilenhöhe von Überschriften auf 1,65 an, damit gestapelte Diakritika nie zusammenstoßen; Koreanisch setzt word-break: keep-all an der Wurzel, damit Zeilen an Leerzeichen umbrechen statt Silben zu trennen; und die hauseigene Kleinschreibung wird direkt geschrieben statt über CSS text-transform erzwungen, damit Eigennamen und nicht-lateinische Schriften natürlich erscheinen.
+
+site.brand.w2.typemultihead = mehrsprachiges Handwerk
+
+site.brand.w2.typenamedhead = sieben benannte Webstile
+
+site.brand.w2.typepairact = lies, wie es funktioniert →
+
+site.brand.w2.typepairbody = alles bleibt in datierten Ordnern auf einem Computer, der dir gehört. du kannst es sichern, exportieren oder die KI-Agenten verbinden, die du schon nutzt.
+
+site.brand.w2.typepaircap = wie die benannten Stile in einem deckenden Papier-Panel zusammensitzen:
+
+site.brand.w2.typepaireye = dein Journal
+
+site.brand.w2.typepairh = alle Personen, Notizen und Transkripte durchsuchen
+
+site.brand.w2.typepairhead = Schriftpaarung in der Praxis
+
+site.brand.w2.typepairlede = die { $slot-1 }-App nimmt entgegen, was du mit ihr teilst, und alles davon geht in dein Journal.
+
+site.brand.w2.typepairmeta = Mac, Windows und Linux · quelloffen · keine Anmeldung nötig
+
+site.brand.w2.typescalehead = Skala & Untergrenze
+
+site.brand.w2.typestack1face = Comfortaa Bold (700)
+
+site.brand.w2.typestack1role = Display
+
+site.brand.w2.typestack1use = erforderlich, wo immer die Marke spricht: Seitentitel, Hero-Überschriften und Lockups in Konturen. nie für Absätze oder Oberflächen-Text.
+
+site.brand.w2.typestack2face = Inter (400 / 600 / 700)
+
+site.brand.w2.typestack2role = Fließtext & UI
+
+site.brand.w2.typestack2use = bevorzugt für Abschnittsüberschriften, Fließtext und Steuerelemente; fällt auf Utility-Flächen ohne gebündeltes Inter sauber auf den serifenlosen Systemstapel zurück.
+
+site.brand.w2.typestack3face = System-Monospace
+
+site.brand.w2.typestack3role = Code & Daten
+
+site.brand.w2.typestack3use = Hex-Werte, Dateinamen, Terminalbefehle, SHA-256-Digests und eigene CSS-Eigenschaften.
+
+site.brand.w2.typestackshead = die drei Schriftstapel
+
+site.brand.w2.typewebbody = Web-Fließtext
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, line-height 1.6
+
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }Farben.{ $slot-2 } wie viele ein Objekt verwenden darf, steht unter { $slot-3 }Farben{ $slot-4 }. für den Druck rechne aus Hex um, wie { $slot-5 }die Markenseite{ $slot-6 } sagt. wo ein Anbieter Sonderfarben braucht, haben unsere Proofs sol-Orange an PMS 144 C und sol-Gold an PMS 123 C angeglichen. prüfe sie auf einem Proof anhand des Hex-Werts.
+
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = wie { $slot-1 }das Markensystem{ $slot-2 } auf physische Dinge kommt: Shirts, Taschen, Notizbücher, die Telefonhülle, der Becher, Tücher und Anhänger. es ist eine Arbeitsreferenz und wird sich weiter ändern.
+
+site.brandsystem.onanobjectthewordcomesfrom.v2 = auf einem Objekt kommt das Wort aus einem der beiden Lockups, als Konturen, nie in einer Schrift getippt. es ist immer kleingeschrieben, nie mit einem Slogan oder einer zweiten Schrift. welches Lockup wohin kommt, und die Dateien stehen unter { $slot-1 }das Logo{ $slot-2 }.
+
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = der dayground beschneidet das Logo mit Absicht und lässt es verblassen, und ein Objekt, das [einen Moment des dayground]({ $slot-1 } trägt, beschneidet das Logo ebenfalls. überall sonst lass das Logo, wie es ist.
+
+site.llmstxt.brandmd = [Marke (reiner Text)]({ $slot-1 } der { $slot-2 }-Markenleitfaden als einzelne Markdown-Textdatei für Coding-Agenten: Asset-URLs, Statuslogos, Farben, dunkle Tokens, Systemgeometrie und Stimme.

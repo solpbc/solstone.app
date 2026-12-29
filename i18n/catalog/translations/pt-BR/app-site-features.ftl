@@ -502,7 +502,7 @@ site.brandsystem.thesolarinstrumentcreamlinesonink = o instrumento solar: linhas
 
 site.brandsystem.thesolarinstrumentinklinesoncream = o instrumento solar: linhas em tinta sobre creme, o logotipo no centro do céu
 
-site.brandsystem.thesolarinstrumentisachartof = o instrumento solar é um gráfico de por onde o sol de fato passa sobre denver num ano, com o logotipo no zênite, o alto do céu.
+site.brandsystem.thesolarinstrumentisachartof = o instrumento solar é um gráfico de por onde o sol de fato passa sobre Denver num ano, com o logotipo no zênite, o alto do céu.
 
 site.brandsystem.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que você compartilha com ele, e tudo isso vai para o seu diário.
 
@@ -1106,23 +1106,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = o envio no { $slot-1 
 
 site.featurescustody.anillustrationoffiveminutesona = uma ilustração de cinco minutos num celular, não uma tela do app
 
-site.featurescustody.anythingelsestaysandgoesagainlater = qualquer outra coisa fica, e vai de novo mais tarde
+site.featurescustody.anythingelsestaysandgoesagainlater = sem correspondência, a cópia fica
 
 site.featurescustody.aquickcheckthatafilelooks = uma conferência rápida de que um arquivo parece inalterado serve para decidir o que enviar, e nunca é tratada como prova de que o diário o guarda. uma conexão que dá certo, um envio que termina e uma resposta que nunca chega deixam a cópia onde está.
 
-site.featurescustody.areportoneveryfile = um relatório de cada arquivo
+site.featurescustody.areportoneveryfile = um relatório com a impressão digital de cada arquivo
 
 site.featurescustody.available = disponível
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = antes de enviar qualquer coisa, o app { $slot-1 } para { $slot-2 } confere se continua pareado com o mesmo diário, e um envio que já começou nunca é cancelado.
 
-site.featurescustody.checkseachfileagainst = confere cada arquivo com
+site.featurescustody.checkseachfileagainst = calcula a impressão digital de cada arquivo que recebe
 
-site.featurescustody.checksitsowncopyagain = confere a própria cópia de novo
+site.featurescustody.checksitsowncopyagain = compara as impressões digitais
 
-site.featurescustody.eachfilegoestoyourjournalwith = cada arquivo vai para o seu diário com a sua impressão digital.
+site.featurescustody.eachfilegoestoyourjournalwith = o dispositivo envia os arquivos para o seu diário.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = cada arquivo recebe uma impressão digital com { $slot-1 } no dispositivo. o seu diário confere cada arquivo com a impressão digital antes de gravá-lo, se puder, e informa o resultado de cada arquivo com um de três estados: { $slot-2 }, { $slot-3 } (já guardava este arquivo exato) ou { $slot-4 }. só os dois primeiros deixam o dispositivo remover a própria cópia, e antes disso o dispositivo confere se o próprio arquivo ainda bate com a impressão digital que enviou.
+site.featurescustody.eachfileisfingerprintedwithsha256 = neste exemplo, o dispositivo e o seu diário usam { $slot-1 } para gerar impressões digitais separadas de cada arquivo. o seu diário envia de volta a impressão digital dele, o tamanho do arquivo e uma de três respostas. { $slot-2 } significa que ele salvou o arquivo. { $slot-3 } significa que ele já o tinha. { $slot-4 } significa que ele recebeu o arquivo, mas não o salvou. o dispositivo considera o arquivo entregue só se o tamanho e a impressão digital corresponderem e o seu diário tiver dado uma das duas primeiras respostas. se vários arquivos viajarem juntos, todo o grupo precisa passar nesta verificação.
 
 site.featurescustody.eachfiletheapptakesinwaits = cada arquivo que o app recebe espera no computador até o seu diário confirmar que o tem.
 
@@ -1152,11 +1152,11 @@ site.featurescustody.ifyouunpairormovetoanother = se você desparear ou mudar pa
 
 site.featurescustody.inyourjournal = no seu diário
 
-site.featurescustody.itremovesonlywhatwaswrittenor = remove só o que foi gravado ou do qual já há uma cópia. qualquer outra coisa fica, e vai de novo mais tarde.
+site.featurescustody.itremovesonlywhatwaswrittenor = o dispositivo mantém a cópia dele a menos que as impressões digitais correspondam e o seu diário confirme que tem o arquivo.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = informa o resultado de cada arquivo: gravado, já há uma cópia, ou recebido, mas não gravado.
+site.featurescustody.itreportsoneveryfilewrittenalready = ele envia de volta cada impressão digital e informa se gravou o arquivo, se já o tinha ou se o recebeu sem gravá-lo.
 
-site.featurescustody.itsfingerprintthenwritesitifit = a impressão digital, e depois grava se puder
+site.featurescustody.itsfingerprintthenwritesitifit = e o grava se puder
 
 site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 
@@ -1188,21 +1188,21 @@ site.featurescustody.stepthroughit = percorrer o passo a passo
 
 site.featurescustody.thedevice = o dispositivo
 
-site.featurescustody.thedeviceandyourjournalcompareeach = o dispositivo e o seu diário comparam cada arquivo pela impressão digital. o seu diário informa o resultado de cada arquivo, e o dispositivo confere a própria cópia de novo antes de remover qualquer coisa.
+site.featurescustody.thedeviceandyourjournalcompareeach = como o seu dispositivo sabe que o mesmo arquivo chegou? o seu diário envia de volta uma impressão digital do arquivo que recebeu. o seu dispositivo verifica se ela corresponde à impressão digital do arquivo que enviou.
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }o dispositivo{ $slot-2 } confere a própria cópia de novo.
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }o dispositivo{ $slot-2 } compara as duas impressões digitais de cada arquivo.
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }o dispositivo{ $slot-2 } tira a impressão digital de cada arquivo.
 
 site.featurescustody.theexactaccount = a descrição exata
 
-site.featurescustody.thefileseachwithitsfingerprint = os arquivos, cada um com a sua impressão digital
+site.featurescustody.thefileseachwithitsfingerprint = os arquivos
 
 site.featurescustody.thesameoniphoneandipad = o mesmo no { $slot-1 } e no { $slot-2 }
 
 site.featurescustody.thewatchshandofftothe = a transferência do relógio para o celular
 
-site.featurescustody.twolanesthedeviceandyourjournal = duas vias, o dispositivo e o seu diário. o dispositivo tira a impressão digital de cada arquivo, cada arquivo vai para o seu diário com a impressão digital, o seu diário confere cada um e grava se puder, e depois informa o resultado de cada arquivo: gravado, já há uma cópia, ou recebido e não gravado. o dispositivo confere a própria cópia de novo e depois remove só os arquivos respondidos como gravados ou dos quais já há uma cópia. qualquer outro arquivo fica e vai de novo mais tarde.
+site.featurescustody.twolanesthedeviceandyourjournal = o dispositivo gera a impressão digital de cada arquivo e envia os arquivos para o seu diário. o seu diário gera a própria impressão digital de cada arquivo e informa se gravou o arquivo, se já o tinha ou se o recebeu sem gravá-lo. o dispositivo compara as impressões digitais. se corresponderem, o dispositivo pode remover a cópia dele de um arquivo que o seu diário gravou ou do qual já há uma cópia.
 
 site.featurescustody.whatasolstoneapptakesinwaits = o que um app { $slot-1 } recebe espera nesse dispositivo até o seu diário confirmar que guarda cada arquivo.
 
@@ -1214,7 +1214,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = gravado · já há u
 
 site.featurescustody.yourjournal = seu diário
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }o seu diário{ $slot-2 } confere cada arquivo com a impressão digital e depois grava, se puder.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }o seu diário{ $slot-2 } gera a própria impressão digital de cada arquivo que recebe e grava o arquivo se puder.
 
 site.index.adaysactivitieswiththeafternoonofthe = as atividades de um dia no diário de demonstração, com um resumo sobre fazer três barquinhos de casca de árvore, a correção do William e um link de lugar para Clopton Bridge
 

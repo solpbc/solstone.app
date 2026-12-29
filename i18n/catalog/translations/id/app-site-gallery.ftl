@@ -617,7 +617,7 @@ site.custodybrowser.alreadyheld = sudah ada salinannya
 
 site.custodybrowser.answeredalreadyheld = dijawab: sudah ada salinannya
 
-site.custodybrowser.answeredreceivednotwritten = dijawab: diterima, tidak ditulis
+site.custodybrowser.answeredreceivednotwritten = menunggu jawaban
 
 site.custodybrowser.answeredwritten = dijawab: ditulis
 
@@ -625,13 +625,13 @@ site.custodybrowser.audio1405to1410 = audio, 14.05 hingga 14.10
 
 site.custodybrowser.checking = memeriksa
 
-site.custodybrowser.eachfilegoestoyourjournalwith = setiap file dikirim ke jurnal Anda bersama sidik jarinya. unggahan yang selesai bukan jawaban, jadi ketiganya tetap berada di ponsel.
+site.custodybrowser.eachfilegoestoyourjournalwith = dalam contoh ini, ponsel mengirim ketiga file secara terpisah. ponsel tetap menyimpan masing-masing file sambil menunggu laporan dari jurnal Anda.
 
 site.custodybrowser.fiveminutesaretakeninandwait = lima menit diterima dan menunggu di ponsel untuk jurnal Anda. belum ada yang dikirim ke mana pun.
 
 site.custodybrowser.held = disimpan
 
-site.custodybrowser.keptgoesagainlater = tetap disimpan, dikirim lagi nanti
+site.custodybrowser.keptgoesagainlater = tetap disimpan di ponsel
 
 site.custodybrowser.noanswerkept = tanpa jawaban, tetap disimpan
 
@@ -641,13 +641,13 @@ site.custodybrowser.onitswaystillhere = sedang dikirim, masih di sini
 
 site.custodybrowser.onthisphone = di ponsel ini
 
-site.custodybrowser.receivednotwritten = diterima, tidak ditulis
+site.custodybrowser.receivednotwritten = belum ada jawaban
 
 site.custodybrowser.removedfromthephone = dihapus dari ponsel
 
 site.custodybrowser.screen1405to1410 = layar, 14.05 hingga 14.10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = ponsel memeriksa kembali salinannya sendiri, lalu menghapus dua salinan yang sudah disimpan jurnal Anda. file layar tetap disimpan dan dikirim lagi nanti.
+site.custodybrowser.thephonechecksitsowncopiesagain = sidik jari untuk file audio dan lokasi cocok, jadi ponsel menghapus salinan tersebut. ponsel tetap menyimpan file layar karena belum ada jawaban.
 
 site.custodybrowser.whereyouwere1405to14 = lokasi Anda, 14.05 hingga 14.10
 
@@ -655,7 +655,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = tanpa jawaban, tida
 
 site.custodybrowser.written = ditulis
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = jurnal Anda melaporkan status setiap file. jurnal sudah memiliki lokasinya, dan file layar tiba tetapi tidak ditulis.
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = jurnal Anda menyimpan file audio dan sudah memiliki file lokasi. ponsel masih menunggu jawaban tentang file layar.
 
 site.daygroundplayground.afternoon = sore
 
@@ -1781,7 +1781,7 @@ site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [Pengembangan aplikasi
 
 site.llmstxt.blog = [blog]({ $slot-1 } pembaruan, panduan, dan catatan tentang { $slot-2 }, jurnal, aplikasi, dan cara kerjanya
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [Merek]({ $slot-1 } logo, susunan logo, ikon aplikasi, warna, dan kata-kata { $slot-2 }. bebas digunakan, tanpa akun atau email izin.
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [Merek]({ $slot-1 } logo, susunan logo, logo status, ikon aplikasi, warna, sistem merek, suara merek, dan token desain { $slot-2 }. bebas digunakan, tanpa akun atau email izin.
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [Sistem merek]({ $slot-1 } bagian lain merek { $slot-2 }: angka, palet tertutup, satu ketebalan garis, instrumen surya, bidang pola, logo pada satu waktu dalam sehari, tulisan, dan gaya teks bernama.
 
@@ -2464,3 +2464,897 @@ site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **aplika
 site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = instruksi ini ditujukan bagi agen pemrograman dan manusia yang bekerja bersama. { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda. jurnal Anda selalu pribadi, hanya milik Anda. sumber terbuka, dibuat oleh { $slot-3 }.
 
 site.brand.thesolstonelogostackedoversolstoneapp.v3 = logo { $slot-1 } yang ditumpuk di atas { $slot-2 }{ $slot-3 }{ $slot-4 }, ditulis dengan huruf Comfortaa Bold: susunan logo pertama dalam sistem, untuk pakaian, stiker, dan materi cetak. gunakan warna penuh di setiap permukaan (oranye merek tetap tampil baik pada latar krem { $slot-5 } terang) dan warna putih di pakaian gelap. jaga agar sinar dan URL tetap bersama. jangan potong.
+
+site.brand.w1.altattention = logo status { $slot-1 }: perlu perhatian
+
+site.brand.w1.altconnecting = logo status { $slot-1 }: menghubungkan
+
+site.brand.w1.alterror = logo status { $slot-1 }: kesalahan
+
+site.brand.w1.alticondark = ikon aplikasi { $slot-1 }, persegi gelap
+
+site.brand.w1.alticonwatch = ikon aplikasi { $slot-1 }, jam tangan
+
+site.brand.w1.altjournalicon = ikon aplikasi jurnal, petak tunggu
+
+site.brand.w1.altoffline = logo status { $slot-1 }: offline
+
+site.brand.w1.altpaused = logo status { $slot-1 }: dijeda
+
+site.brand.w1.animsvg = SVG animasi
+
+site.brand.w1.appiconheading = ikon aplikasi { $slot-1 }
+
+site.brand.w1.appiconintro = setiap ikon aplikasi { $slot-1 } memakai logo datar (sinar #FFCC33 dan cincin #E8913A) tanpa gradien internal atau bayangan jatuh bawaan. utamakan squircle untuk slide dan dokumen; gunakan persegi penuh sampai tepi untuk ios dan Google Play tempat OS menerapkan potongannya sendiri; gunakan master gelap, jam tangan, dan transparan pada permukaan yang sesuai.
+
+site.brand.w1.auroraexc = satu-satunya pengecualian pada palet merek adalah hijau (#6CF0A8) dan ungu (#A27CFF) pada cahaya utara latar hari, yang muncul hanya di gelap murni.
+
+site.brand.w1.ba1bad = jangan tulis: "Solstone mengawasi layar Anda dan memantau aktivitas Anda sepanjang hari."
+
+site.brand.w1.ba1good = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda.
+
+site.brand.w1.ba1why = huruf kecil, kedua bagian disebutkan, tanpa kata kerja pengawasan, dan jurnal muncul di kalimat yang sama.
+
+site.brand.w1.ba2bad = jangan tulis: "Daftar akun Solstone gratis untuk menyinkronkan basis data cloud Anda."
+
+site.brand.w1.ba2good = instal { $slot-1 } di perangkat Anda. jurnal Anda selalu lokal, selalu pribadi, hanya milik Anda.
+
+site.brand.w1.ba2why = tanpa keharusan mendaftar, jurnal Anda sebagai ganti basis data cloud, dan penyimpanan lokal dinyatakan dengan lugas.
+
+site.brand.w1.ba3bad = jangan tulis: "Kebijakan privasi kami berjanji tidak akan pernah menjual data Anda."
+
+site.brand.w1.ba3good = article 8 pada articles of incorporation milik { $slot-1 } (dokumen pendirian perusahaan di Colorado) melarang penjualan data Anda; ketentuan ini tidak dapat diubah tanpa tanda tangan pribadi pendiri, dan setelah beliau, ketentuannya hanya dapat diperkuat, tidak pernah diperlemah.
+
+site.brand.w1.ba3why = aturan piagam perusahaan yang mengikat, bukan sekadar janji kebijakan privasi, yang menyatakan bagaimana aturan tersebut dapat dan tidak dapat diubah.
+
+site.brand.w1.beforeafter = sebelum dan sesudah
+
+site.brand.w1.brassrole = bahan: hanya untuk perangkat keras dan ukiran, tidak pernah sebagai tinta
+
+site.brand.w1.cardlogo = logo
+
+site.brand.w1.cardlogoink = logo, tinta
+
+site.brand.w1.cardlogoinknote = tinta satu warna (#1A1A1A), untuk cetak monokrom dan warna terbatas.
+
+site.brand.w1.cardlogonote = warna penuh: sinar emas #FFCC33 dan cincin oranye #E8913A, untuk dasar terang.
+
+site.brand.w1.cardlogowhite = logo, putih
+
+site.brand.w1.cardlogowhitenote = putih satu warna, untuk dasar gelap.
+
+site.brand.w1.cdd1do = tinta gelap #1A1A1A di atas #E8913A datar
+
+site.brand.w1.cdd1dobody = tombol utama memakai sol orange datar dengan tinta gelap (7,08:1) di mode terang maupun gelap.
+
+site.brand.w1.cdd1dont = teks putih di atas #E8913A, atau isian gradien
+
+site.brand.w1.cdd1dontbody = putih di atas sol orange gagal pada 2,46:1, dan tombol tidak pernah memakai gradien.
+
+site.brand.w1.cdd2do = #A15F17 untuk teks oranye mode terang, #F2A451 untuk mode gelap
+
+site.brand.w1.cdd2dobody = setiap tautan oranye ukuran normal lolos AA pada dasar yang sesuai.
+
+site.brand.w1.cdd2dont = #E8913A untuk teks di atas dasar terang
+
+site.brand.w1.cdd2dontbody = sol orange terukur 2,40:1 di atas krem permukaan dan 2,23:1 di atas krem petak.
+
+site.brand.w1.chipaction = perlu tindakan Anda
+
+site.brand.w1.chipactiondesc = oranye merek (--orange-wash #FBEFDD dengan teks tinta #1A1A1A di mode terang, karena #A15F17 terukur 4,44:1 di atas sapuan tersebut; #F2A451 di atas #493524 di mode gelap, lolos 5,6:1)
+
+site.brand.w1.chipcaution = hati-hati / menunggu
+
+site.brand.w1.chipcautiondesc = kuning emas-amber (--warn #C99A2E, tinta #7C4A0C di atas #FBF1D6 mode terang; #CEA245 di atas #443622 mode gelap)
+
+site.brand.w1.chiperror = kesalahan / destruktif
+
+site.brand.w1.chiperrordesc = merah hangat (--danger #9F2D2D di atas #F8E9E6 mode terang; #D7998C di atas #3F271F mode gelap)
+
+site.brand.w1.chiphealthy = berfungsi baik / selesai
+
+site.brand.w1.chiphealthydesc = hijau (--success #3F9D6A, tinta #166534 di atas #E7F1E9 mode terang; #7AB58B di atas #333729 mode gelap)
+
+site.brand.w1.chipsheading = chip status semantik
+
+site.brand.w1.chipsintro = chip status hanya memakai warna hangat, tanpa biru dingin di bagian mana pun dalam sistem. setiap keluarga mengikuti satu struktur: warna dasar untuk ikon dan batas, tinta aksesibel untuk teks (lolos 4,5:1 di setiap dasar terang dan di atas sapuannya sendiri, dengan tinta yang dinaikkan untuk permukaan gelap), dan sapuan lembut untuk badge dan bidang pita.
+
+site.brand.w1.chipwaiting = menunggu / netral
+
+site.brand.w1.chipwaitingdesc = chip netral (--ink-soft di atas --cream-bright dengan batas --hairline-2; pada linimasa tempat rona sudah membawa arti, item menunggu digambar sebagai garis tepi berongga)
+
+site.brand.w1.clearobject = pada benda, garis berhenti sekitar 3 mm di luar ujung sinar, sebagai panduan awal yang Anda sesuaikan pada benda aslinya. tidak ada yang dipotong dari pola untuk memberi ruang.
+
+site.brand.w1.clearscreen = pada layar, sisakan ruang bebas selebar satu jari-jari cincin di luar ujung sinar logo (sekitar 0,48 kali jari-jari ujung). hanya dasar yang boleh berada di dalamnya. logo status di bawah 32 px pada antarmuka platform memakai batas minimum 8% dari ukuran tampil.
+
+site.brand.w1.colorddheading = warna: lakukan · jangan
+
+site.brand.w1.colorsintro = palet merek ini tertutup: dua rona logo, dua oranye mode terang yang aksesibel, empat dasar, dua nada sewarna, dan satu bahan (warna status UI dan mode gelap ada di bawah). klik contoh warna mana pun untuk menyalin nilai hex-nya.
+
+site.brand.w1.colrole = peran dan kontras gelap
+
+site.brand.w1.coltoken = token
+
+site.brand.w1.copyanimsvg = salin SVG animasi
+
+site.brand.w1.copycallout = salin file-file ini ke dalam apa yang Anda bangun. jangan menautkannya dari sana. tautan akan mengirim permintaan pemilik ke server kami, dan aplikasi Anda tidak pernah memerlukan jaringan untuk memakai token kami.
+
+site.brand.w1.copyhex1a1a1a = salin hex #1A1A1A
+
+site.brand.w1.copyhexa15f17 = salin hex #A15F17
+
+site.brand.w1.copyhexe4d6bc = salin hex #E4D6BC
+
+site.brand.w1.copyhexefe4cf = salin hex #EFE4CF
+
+site.brand.w1.copyhexfbefdd = salin hex #FBEFDD
+
+site.brand.w1.copyhexffffff = salin hex #FFFFFF
+
+site.brand.w1.copytokenscss = salin tokens.css
+
+site.brand.w1.copytokensdark = salin tokens-dark.css
+
+site.brand.w1.ctabrowse = lihat logo dan ikon
+
+site.brand.w1.ctakit = unduh paket merek (.zip)
+
+site.brand.w1.darkappearance = tampilan gelap
+
+site.brand.w1.darkheading = token tampilan terang dan gelap
+
+site.brand.w1.darkintro = permukaan mengikuti tampilan sistem pemilik, tidak pernah mengikuti jam. setiap nilai gelap adalah campuran OKLab dari warna merek: teks berubah menjadi krem petak #FCF3E4, wadah makin terang saat posisinya naik (#221C19 ke #2B231C ke #332820), dan teks oranye mode gelap naik ke #F2A451 agar tautan dan fokus lolos 7:1.
+
+site.brand.w1.dd1do = biarkan cincin tengah tetap terbuka
+
+site.brand.w1.dd1dobody = bagian tengah terbuka adalah logo itu sendiri; tidak memerlukan huruf, inisial, atau pelat di belakangnya.
+
+site.brand.w1.dd1dont = jangan letakkan apa pun di dalam cincin
+
+site.brand.w1.dd1dontbody = jangan pernah menaruh kata, simbol, atau badge di dalam lingkaran terbuka.
+
+site.brand.w1.dd2do = pakai warna merek, putih, atau tinta
+
+site.brand.w1.dd2dobody = pertahankan sinar #FFCC33 dan cincin #E8913A di dasar terang; ganti ke putih di dasar gelap.
+
+site.brand.w1.dd2dont = jangan ubah warna logo
+
+site.brand.w1.dd2dontbody = jangan pernah menggeser rona, memberi tint pada sinar, atau memakai warna teks oranye pada logo.
+
+site.brand.w1.dd3do = biarkan logo tetap tegak dan datar
+
+site.brand.w1.dd3dobody = gunakan vektor yang tidak diubah tanpa bayangan, kilau, atau gradien pada logo.
+
+site.brand.w1.dd3dont = jangan regangkan, putar, atau tambahkan efek
+
+site.brand.w1.dd3dontbody = peregangan, kemiringan, atau bayangan jatuh merusak simetri sepuluh sinar.
+
+site.brand.w1.dd4do = biarkan logo berada di atas dasar bersih
+
+site.brand.w1.dd4dobody = letakkan langsung di atas krem, putih, atau tinta dengan ruang bebas di sekitar ujung sinarnya.
+
+site.brand.w1.dd4dont = jangan kurung logo dalam badge
+
+site.brand.w1.dd4dontbody = jangan pernah menjebak logo di dalam blok oranye atau kotak sempit berbatas garis.
+
+site.brand.w1.dd5do = tulis { $slot-1 } dengan huruf kecil
+
+site.brand.w1.dd5dobody = { $slot-1 }, { $slot-2 }, dan { $slot-3 } tetap huruf kecil di mana pun, bahkan di awal kalimat.
+
+site.brand.w1.dd5dont = jangan pakai huruf besar atau huruf kapital tiap kata
+
+site.brand.w1.dd5dontbody = jangan pernah menulis Solstone, SOLSTONE, atau SolStone di teks isi atau judul.
+
+site.brand.w1.dd6do = render dari SVG sesuai ukuran target
+
+site.brand.w1.dd6dobody = ekspor langsung dari master vektor pada dimensi piksel persis yang diperlukan.
+
+site.brand.w1.dd6dont = jangan perkecil PNG berukuran besar
+
+site.brand.w1.dd6dontbody = memperkecil PNG 1024 px ke 16 px mengubah sepuluh sinar menjadi kabur.
+
+site.brand.w1.deepdives = panduan pendamping
+
+site.brand.w1.dltokenscss = unduh tokens.css
+
+site.brand.w1.dltokensdark = unduh tokens-dark.css
+
+site.brand.w1.dontmodify = jangan ubah logo: tidak boleh mengubah warna (pakai file warna penuh, putih, atau tinta yang disediakan), meregangkan, memutar, atau menambahkan efek
+
+site.brand.w1.downloadkit = { $slot-1 }unduh semua { $slot-2 } (.zip){ $slot-3 }: setiap logo, varian status, susunan logo, ikon aplikasi, ikon aplikasi jurnal, kode QR, rangkaian lengkap PNG (16 hingga 1024 px), PDF vektor, dan README.txt.
+
+site.brand.w1.fourrules = empat aturan suara merek
+
+site.brand.w1.goldrole = sinar logo; rona 45°; hanya untuk dekorasi
+
+site.brand.w1.groundsheading = dasar, nada sewarna, dan bahan
+
+site.brand.w1.groundsintro = kedua krem itu berbeda dan tidak dapat saling menggantikan. krem petak lebih hangat agar ikon atau petak QR terbaca sebagai benda; krem permukaan mendekati putih untuk halaman web dan tidak pernah menjadi dasar ikon. tinta adalah dasar penuh, bukan mode gelap.
+
+site.brand.w1.herolede = logo, susunan logo, logo status, ikon aplikasi, warna, sistem, dan kata-kata { $slot-1 }. ambil yang Anda perlukan: untuk pers, untuk menulis tentang { $slot-2 }, atau untuk menunjukkan bahwa proyek Anda bekerja dengannya. tanpa akun, tanpa formulir, tanpa email izin.
+
+site.brand.w1.horizintro = logo di samping { $slot-1 }, tanpa akhiran domain dan dengan logo diperbesar agar sebanding dengan wordmark. gunakan untuk dinding sponsor, kisi mitra, dan deretan logo mana pun tempat susunan logo bertumpuk terasa kurang menonjol di samping nama merek lain.
+
+site.brand.w1.horizlockup = susunan logo horizontal
+
+site.brand.w1.horizlockupnote = warna penuh, untuk dasar terang.
+
+site.brand.w1.horizlockupwhite = susunan logo horizontal, putih
+
+site.brand.w1.horizlockupwhitenote = putih seluruhnya, untuk dasar gelap.
+
+site.brand.w1.icondark = persegi gelap
+
+site.brand.w1.icondarknote = persegi #221C19 penuh sampai tepi pada skala 97%. untuk mode gelap OS di ios, macos, dan android.
+
+site.brand.w1.iconlight = persegi terang
+
+site.brand.w1.iconlightnote = persegi krem petak #FCF3E4 penuh sampai tepi pada skala 97%. untuk ios, Google Play, dan apple-touch-icon (OS memotong sudutnya).
+
+site.brand.w1.iconsquircle = squircle
+
+site.brand.w1.iconsquirclenote = tampilan ikon terinstal: squircle krem petak #FCF3E4 pada skala 97%, sudut transparan. untuk slide, dokumen, dan pratinjau.
+
+site.brand.w1.icontransparent = transparan
+
+site.brand.w1.icontransparentnote = tengah terbuka, 100% tepi ke tepi di atas transparan. untuk windows, linux, ekstensi browser, favicon, dan Garmin.
+
+site.brand.w1.iconwatch = jam tangan
+
+site.brand.w1.iconwatchnote = hitam OLED #000000 penuh sampai tepi pada skala 95%. untuk peluncur melingkar di watchos dan wear os.
+
+site.brand.w1.idheading = identitas dan teks oranye
+
+site.brand.w1.inkrole = teks utama di dasar terang, dan dasar grafis gelap penuh
+
+site.brand.w1.journaliconcard = ikon aplikasi jurnal
+
+site.brand.w1.journaliconheading = ikon aplikasi jurnal
+
+site.brand.w1.journaliconintro = aplikasi jurnal tidak memakai logo matahari. ikonnya adalah tanda jurnal milik pemilik: dua chip di atas dua kata huruf kecil di atas krem petak #FCF3E4. saat instalasi dan sebelum penyiapan, aplikasi jurnal menampilkan petak tunggu generik ("jurnal" di atas "Anda", dengan dua chip kosong bergaris putus-putus). setelah jurnal Anda memiliki tandanya, aplikasi jurnal menggabungkan dua chip dan dua kata milik Anda secara lokal agar Anda dapat mengenali jurnal Anda sekilas.
+
+site.brand.w1.journaliconnote = petak tunggu generik di atas krem petak #FCF3E4: chip #B06A1A dan #A57F0E bergaris putus-putus di atas krem permukaan #FEFCF8, kata Comfortaa Bold berwarna #3F3830.
+
+site.brand.w1.jumptosection = lompat ke bagian
+
+site.brand.w1.labeldo = lakukan
+
+site.brand.w1.labeldont = jangan
+
+site.brand.w1.labelinsteadof = bukan
+
+site.brand.w1.labelwhy = mengapa
+
+site.brand.w1.labelwrite = tulis
+
+site.brand.w1.lightappearance = tampilan terang
+
+site.brand.w1.lineagent = { $slot-1 }tagline agen{ $slot-2 }ingatan tempat agen Anda dapat bekerja. di perangkat Anda, milik Anda sendiri.
+
+site.brand.w1.linehomehead = { $slot-1 }judul beranda{ $slot-2 }jurnal yang selalu Anda inginkan, dijaga untuk Anda.
+
+site.brand.w1.linehomesub = { $slot-1 }subjudul beranda{ $slot-2 }selalu lokal · 100% sumber terbuka · hanya milik Anda
+
+site.brand.w1.linepress = { $slot-1 }teks standar pers{ $slot-2 }{ $slot-3 } adalah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) yang membangun alat sumber terbuka dan menghormati privasi untuk hak menentukan sendiri urusan digital: memungkinkan setiap individu secara langsung mengumpulkan dan memperoleh wawasan dari data pribadinya. produk unggulan perusahaan ini adalah { $slot-4 }, platform jurnal pribadi sumber terbuka yang mengutamakan lokal. aplikasi { $slot-4 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda, ingatan tempat agen AI yang Anda gunakan dapat bekerja, selalu pribadi, hanya milik Anda. komitmen yang mengikat dalam article 8 pada articles of incorporation milik { $slot-3 } (dokumen pendirian perusahaan di Colorado) mengunci janji privasinya: setiap penerus wajib mengambil alih komitmen yang memberikan perlindungan setidaknya setara, dan data Anda tidak pernah dijual. komitmen tersebut tidak dapat diubah tanpa tanda tangan pribadi pendiri, dan setelah beliau, ketentuannya hanya dapat diperkuat, tidak pernah diperlemah. didirikan oleh jeremie miller (pencipta XMPP/Jabber) pada tahun 2026.
+
+site.brand.w1.lockups = susunan logo
+
+site.brand.w1.lockupsintro = dua susunan logo, keduanya disusun dalam Comfortaa Bold sebagai jalur garis luar sehingga file font tidak diperlukan. pertahankan sinar dan huruf tetap bersama, dan jangan dipotong.
+
+site.brand.w1.logofiles = file logo
+
+site.brand.w1.metadesc = logo, susunan logo, logo status, ikon aplikasi, warna, sistem, suara merek, dan token desain { $slot-1 }. bebas digunakan, tanpa akun atau email izin. halaman ini tidak memuat apa pun dari server pihak lain.
+
+site.brand.w1.neutralbody = tinta hangat (#5B5246 lembut, #6E6453 samar) cocok pada dasar krem hangat, dipadukan dengan garis rambut hangat (#ECE3D0 dan #E2D7BF). pada dasar kertas putih murni, tinta hangat terlihat berdebu, jadi gunakan tinta netral (#555555 lembut, #767676 samar). tinta utama #1A1A1A cocok di keduanya.
+
+site.brand.w1.neutralheading = tinta netral hangat vs. kertas
+
+site.brand.w1.nobluerule = status informasi dan menunggu tidak pernah memakai warna khusus, dan tidak ada biru informasi. oranye merek hanya menandai satu status: sesuatu yang menunggu tindakan Anda.
+
+site.brand.w1.oncream = di atas krem
+
+site.brand.w1.onink = di atas tinta
+
+site.brand.w1.orangeink31 = tinta oranye (3:1)
+
+site.brand.w1.orangeink31role = cincin fokus, UI nonteks, dan teks besar pada dasar terang; lolos 3:1, bukan 4,5:1
+
+site.brand.w1.orangerole = cincin logo dan isian tombol utama datar; rona 30°; hanya untuk dekorasi, tidak pernah untuk teks
+
+site.brand.w1.orangetextaa = teks oranye (AA)
+
+site.brand.w1.orangetextaarole = teks dan tautan oranye ukuran normal pada dasar terang; lolos 4,5:1 di atas putih, krem permukaan, dan krem petak
+
+site.brand.w1.orangewash = sapuan oranye
+
+site.brand.w1.orangewashrole = rona lembut untuk bidang pita hangat dan pil; padukan dengan teks tinta #1A1A1A pada dasar terang
+
+site.brand.w1.printheading = cetak dan warna spot
+
+site.brand.w1.qrcreamnote = kanonis: menyandikan { $slot-1 }, terverifikasi dengan pemindaian.
+
+site.brand.w1.qrcreamtitle = QR, krem
+
+site.brand.w1.qrheading = kode QR
+
+site.brand.w1.qrintro = terverifikasi pemindaian dengan dua dekoder, menyandikan { $slot-1 }. pertahankan ukuran minimal 2 cm (0,8 in) pada cetak, jaga area kosong di sekelilingnya, dan jangan ubah warna atau potong. petak krem bersifat kanonis untuk permukaan krem dan netral; petak putih hanya untuk permukaan putih murni. titik pencari #B06A1A adalah satu-satunya pengecualian fungsional demi kontras pemindai.
+
+site.brand.w1.qrwhitenote = sekunder: hanya untuk permukaan putih murni.
+
+site.brand.w1.qrwhitetitle = QR, putih
+
+site.brand.w1.ramp16 = hanya SVG favicon
+
+site.brand.w1.ramp22 = batas minimum logo status
+
+site.brand.w1.ramp32 = minimum logo polos
+
+site.brand.w1.ramp48 = UI dan badge
+
+site.brand.w1.ramp68 = editorial dan hero
+
+site.brand.w1.readylines = kalimat siap salin
+
+site.brand.w1.resbrandmd = panduan merek ini sebagai satu file Markdown teks biasa untuk agen pemrograman
+
+site.brand.w1.resdayground = spesifikasi latar hari, mesin acuan (dayground.js), dan angka pengujian (dayground.json)
+
+site.brand.w1.restokenscss = palet terang, tipografi, spasi, radius, dan target sentuh
+
+site.brand.w1.restokensdark = token tampilan gelap opsional yang mengikuti prefers-color-scheme
+
+site.brand.w1.rule1body = judul, label, tombol, dan awal kalimat tetap huruf kecil. hanya dokumen hukum resmi yang memakai huruf kapital di awal kalimat. { $slot-1 }, { $slot-2 }, dan { $slot-3 } tetap huruf kecil; nama pihak ketiga, nama tempat, dan akronim standar tetap menggunakan huruf besar-kecilnya masing-masing.
+
+site.brand.w1.rule1title = huruf kecil di mana pun
+
+site.brand.w1.rule2body = orang yang menjalankan { $slot-1 } memiliki jurnal dan kuncinya, jadi kami menyebut mereka pemilik. dalam teks produk dan pers, kami menyebut pelanggan hanya untuk hubungan layanan berbayar (dokumen hukum resmi memakai istilah terdefinisi yang lebih luas dari articles of incorporation milik { $slot-2 }), dan kami tidak pernah mengklaim jumlah pemilik yang memang kami bangun perangkat lunaknya agar tidak melacaknya.
+
+site.brand.w1.rule2title = pemilik, bukan pengguna
+
+site.brand.w1.rule3body = { $slot-1 } adalah platform dan aplikasi yang Anda instal di perangkat. jurnal Anda adalah ingatan yang menyimpan apa yang Anda bagikan. setiap pernyataan tentang apa yang diterima aplikasi harus menyebutkan jurnal Anda dalam kalimat yang sama.
+
+site.brand.w1.rule3title = dua bagian: aplikasi { $slot-1 } dan jurnal Anda
+
+site.brand.w1.rule4body = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya, dan jurnal Anda menyimpan, menjaga, dan mempertahankannya. kami menjelaskan penitipan dan mekanismenya secara lugas, bukan sebagai tindakan mengawasi, memantau, atau telemetri tersembunyi.
+
+site.brand.w1.rule4title = kata kerja jujur, tanpa bingkai pengawasan
+
+site.brand.w1.secappicons = ikon aplikasi dan QR
+
+site.brand.w1.secstatus = status
+
+site.brand.w1.secthelogo = logo
+
+site.brand.w1.sectokens = token dan agen
+
+site.brand.w1.sectokensheading = token desain dan untuk agen
+
+site.brand.w1.sectypography = tipografi
+
+site.brand.w1.secvoice = suara merek dan kata
+
+site.brand.w1.seelogobuilt = lihat cara logo dibuat →
+
+site.brand.w1.sixstatus = enam logo status
+
+site.brand.w1.sizeclear = ukuran dan ruang bebas
+
+site.brand.w1.sizerampintro = satu geometri bekerja pada setiap ukuran. selalu render dari SVG sesuai ukuran piksel target; jangan pernah memperkecil PNG besar atau memperbesar PNG kecil.
+
+site.brand.w1.specagents = untuk agen
+
+site.brand.w1.specappearances = tampilan
+
+site.brand.w1.specappearancesval = terang · gelap (mengikuti sistem Anda)
+
+site.brand.w1.speccookies = cookie
+
+site.brand.w1.spechosts = host pihak ketiga
+
+site.brand.w1.speclanguages = bahasa
+
+site.brand.w1.speclanguagesval = multibahasa · tanpa cookie
+
+site.brand.w1.specsurfaces = permukaan
+
+site.brand.w1.specsurfacesval = web, mac, windows, linux, iphone, ipad, android, jam tangan
+
+site.brand.w1.stackedlockup = susunan logo bertumpuk
+
+site.brand.w1.stackedlockupnote = logo bertumpuk di atas { $slot-1 }, untuk pakaian, stiker, dan cetak. warna penuh tetap kuat baik di atas krem hangat maupun tinta.
+
+site.brand.w1.stackedlockupwhite = susunan logo bertumpuk, putih
+
+site.brand.w1.stackedlockupwhitenote = putih seluruhnya, untuk dasar gelap dan pakaian gelap.
+
+site.brand.w1.staticsvg = SVG statis
+
+site.brand.w1.stattention = perlu perhatian
+
+site.brand.w1.stattentionnote = ya, tetapi ada hal yang memerlukan Anda. tanda seru meruncing menggantikan cincin terbuka.
+
+site.brand.w1.statusfloor = offline adalah batas kejujuran: suatu permukaan tidak pernah menampilkan status berfungsi baik kecuali sudah memastikan jalurnya. di bawah 22 px, offline dan kesalahan tidak lagi terbedakan dari bentuknya, jadi 22 px adalah ukuran minimum untuk keluarga status.
+
+site.brand.w1.statusintro = enam logo status, dan tidak ada yang ketujuh. setiap logo menjawab satu pertanyaan: apakah jurnal Anda sedang menerima apa yang Anda bagikan sekarang?
+
+site.brand.w1.stconnecting = menghubungkan
+
+site.brand.w1.stconnectingnote = sebentar lagi akan diketahui. celah bergerak menempati setengah cincin pada kecepatan 1,0 dtk per putaran; saat gerakan dikurangi, tampilkan frame statis.
+
+site.brand.w1.sterror = kesalahan
+
+site.brand.w1.sterrornote = tidak, karena ada yang rusak. tanda X berfaset menggantikan cincin.
+
+site.brand.w1.sthealthy = berfungsi baik
+
+site.brand.w1.sthealthynote = ya. jurnal Anda sedang menerima apa yang Anda bagikan. ini adalah logo polosnya sendiri.
+
+site.brand.w1.stoffline = offline
+
+site.brand.w1.stofflinenote = tidak, dan bukan karena Anda memilih begitu. tanda petir berada di antara dua potongan cincin 110°.
+
+site.brand.w1.stpaused = dijeda
+
+site.brand.w1.stpausednote = tidak, karena Anda menjeda penerimaan atau belum menyelesaikan penyiapan. satu garis horizontal berujung bulat.
+
+site.brand.w1.surfacecreamrole = dasar halaman dan permukaan web; tidak pernah menjadi dasar ikon
+
+site.brand.w1.sysintro = segala hal yang dipakai { $slot-1 } di luar logo itu sendiri: beberapa angka, satu ketebalan garis, satu gambar, satu bidang pola, dan satu aturan untuk setiap benda. sebagian besar berasal dari geometri logo itu sendiri; gambarnya berasal dari langit di atas Denver.
+
+site.brand.w1.tilecreamrole = dasar ikon dan petak QR; rona 37,5°
+
+site.brand.w1.tokcream = halaman / panel cekung (tinta 15,3:1 gelap)
+
+site.brand.w1.tokcreambright = kartu, input, panel bagian (tinta 14,0:1 gelap)
+
+site.brand.w1.tokdanger = teks dan sapuan kesalahan (6,0:1 pada kertas gelap)
+
+site.brand.w1.tokensintro = sedang membangun petak, aplikasi pendamping, atau integrasi untuk pemilik dari jurnalnya? ambil lembar gaya persisnya dan spesifikasi teks biasa.
+
+site.brand.w1.tokhairline = pembatas dan garis tepi
+
+site.brand.w1.tokink = teks utama
+
+site.brand.w1.tokinkfaint = meta dan keterangan pada dasar hangat (6,0:1+ gelap)
+
+site.brand.w1.tokinksoft = teks sekunder pada dasar hangat (8,5:1+ gelap)
+
+site.brand.w1.tokonbrand = teks pada isian datar #E8913A atau #FFCC33 (tetap di kedua mode, 7,08:1 / 11,55:1)
+
+site.brand.w1.tokondanger = label pada permukaan kesalahan terisi (7,27:1 terang, 7,31:1 gelap)
+
+site.brand.w1.tokorange = teks oranye, tautan, dan fokus (7,0:1 pada kertas gelap)
+
+site.brand.w1.tokorangewash = sapuan badge hangat (tinta 10,5:1, #F2A451 5,6:1 gelap)
+
+site.brand.w1.tokpanel = wadah di atas latar hari
+
+site.brand.w1.tokpaper = kartu terangkat, baris berkelompok (tinta 13,0:1 gelap)
+
+site.brand.w1.toksuccess = status berfungsi baik / selesai (6,0:1 pada kertas gelap)
+
+site.brand.w1.tokwarn = status hati-hati / menunggu (6,1:1 pada kertas gelap)
+
+site.brand.w1.tone1 = nada sewarna 1
+
+site.brand.w1.tone2 = nada sewarna 2
+
+site.brand.w1.tonesrole = diturunkan dari krem petak untuk embos dalam dan tekstur nada sewarna; nada sewarna dihitung sebagai dasar
+
+site.brand.w1.tsaction = { $slot-1 }tindakan teks{ $slot-2 } · Inter Bold, 16 px, teks oranye, garis bawah 1 px berjarak 3 px di bawah
+
+site.brand.w1.tsbody = { $slot-1 }teks isi{ $slot-2 } · Inter, 17 px di web (16 px di aplikasi), tinta
+
+site.brand.w1.tsdisplay = { $slot-1 }display{ $slot-2 } · Comfortaa Bold, huruf kecil
+
+site.brand.w1.tseyebrow = { $slot-1 }eyebrow{ $slot-2 } · Inter Bold, 13 px, teks oranye (#A15F17 terang / #F2A451 gelap), setelah garis oranye pendek. tanpa spasi antarhuruf, tanpa huruf kapital.
+
+site.brand.w1.typeintro = dua font: Comfortaa untuk display dan Inter untuk teks. keduanya sumber terbuka dan di-host sendiri dari { $slot-1 }, tidak pernah dari CDN font. semuanya huruf kecil, jadi ukuran, ketebalan, dan warna membentuk hierarki melalui tujuh gaya bernama.
+
+site.brand.w1.voiceintro = deskripsi siap salin dan empat aturan untuk menulis tentang { $slot-1 }.
+
+site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } di atas { $slot-1 }#FFFFFF{ $slot-2 } · 2,46:1 · { $slot-3 }gagal sebagai teks{ $slot-4 }; hanya untuk logo dan isian bertinta gelap
+
+site.brand.w1.wcag2 = { $slot-1 }#E8913A{ $slot-2 } di atas { $slot-1 }#FEFCF8{ $slot-2 } (krem permukaan) · 2,40:1 · { $slot-3 }gagal sebagai teks{ $slot-4 }; gunakan #A15F17 (4,92:1) atau #B06A1A untuk teks besar/fokus (4,16:1)
+
+site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } di atas { $slot-1 }#FCF3E4{ $slot-2 } (krem petak) · 2,23:1 · { $slot-3 }gagal sebagai teks{ $slot-4 }; gunakan #A15F17 (4,58:1) atau #B06A1A untuk teks besar/fokus (3,88:1)
+
+site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } di atas { $slot-1 }#E8913A{ $slot-2 } (tombol utama) · 7,08:1 · { $slot-3 }lolos (AAA){ $slot-4 } di mode terang maupun gelap
+
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } di atas { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (teks oranye mode gelap) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }lolos (AA/AAA){ $slot-4 }
+
+site.brand.w1.wcagbody = logo { $slot-1 } memakai satu resep di setiap permukaan: cincin #E8913A dengan sinar #FFCC33. karena logo adalah grafis dan bukan teks, aturan kontras teks WCAG tidak berlaku untuknya, dan sol orange tetap digunakan di atas krem maupun putih. teks oranye berbeda. di atas putih, krem permukaan, dan krem petak, teks dan tautan oranye ukuran normal memakai #A15F17 (lolos 4,5:1 di ketiganya; gunakan #1A1A1A di atas sapuan oranye dan nada sewarna), sedangkan cincin fokus dan teks besar boleh memakai #B06A1A (lolos 3:1). di atas tinta murni #1A1A1A sebagai dasar grafis, #E8913A lolos 7,08:1 untuk logo dan dekorasi sedangkan kedua warna teks oranye terang gagal 4,5:1 (#B06A1A pada 4,08:1, #A15F17 pada 3,45:1), sehingga teks di atas tinta murni memakai putih #FFFFFF. pada mode gelap web dan aplikasi, teks oranye dan fokus memakai #F2A451 (7,0:1 di atas #332820, 7,5:1 di atas #2B231C, 8,2:1 di atas #221C19), dan tombol utama selalu mempertahankan tinta gelap #1A1A1A di atas #E8913A datar (7,08:1).
+
+site.brand.w1.wcagheading = oranye: logo vs. teks dan kontras WCAG
+
+site.brand.w1.white = putih
+
+site.brand.w1.whiterole = dasar kertas dan kartu terangkat
+
+site.brand.w1.whybody = logo { $slot-1 } adalah matahari itu sendiri: sepuluh sinar yang melengkung ke dalam mengelilingi cincin terbuka, tanpa apa pun di dalamnya. wordmark perusahaan untuk { $slot-2 } memakai sinar dan cincin yang sama, digambar lebih lebar untuk memuat "pbc" di dalamnya. cincin { $slot-3 } sengaja dibiarkan terbuka: tidak memerlukan kotak atau pelat di belakangnya.
+
+site.brand.w2.cmpbtn1label = tombol utama
+
+site.brand.w2.cmpbtn1spec = isian #E8913A datar, tinta #1A1A1A (7,08:1 di kedua mode), saat disorot #DB8330
+
+site.brand.w2.cmpbtn2label = tombol sekunder
+
+site.brand.w2.cmpbtn2spec = isian transparan, garis tepi 1,5 px --hairline-2, teks --ink
+
+site.brand.w2.cmpbtn2text = lihat dokumen
+
+site.brand.w2.cmpbtn3label = tombol bahaya
+
+site.brand.w2.cmpbtn3spec = terisi --danger (#9F2D2D terang / #D7998C gelap) dengan --ink-on-danger (#FFFFFF terang 7,27:1 / #1A1A1A gelap 7,31:1)
+
+site.brand.w2.cmpbtn3text = keluarkan petak
+
+site.brand.w2.cmpbtn4label = tindakan teks
+
+site.brand.w2.cmpbtn4spec = maksimal satu tautan panah langkah berikutnya per bidang pita; jangan pernah menaruh panah di setiap kartu
+
+site.brand.w2.cmpbtn4text = baca panduan →
+
+site.brand.w2.cmpbtnshead = tombol dan tautan
+
+site.brand.w2.cmpcopycss = salin CSS
+
+site.brand.w2.cmpcsshead = menghormati pengurangan gerakan
+
+site.brand.w2.cmperrbody = periksa apakah jurnal Anda berjalan di komputer ini, lalu coba lagi.
+
+site.brand.w2.cmperrhead = kotak kesalahan
+
+site.brand.w2.cmperrnote = memakai isian --danger-wash dan teks --danger (lolos 4,5:1 di kedua tampilan). nyatakan apa yang gagal dan tindakan berikutnya dengan lugas.
+
+site.brand.w2.cmperrtitle = tidak dapat terhubung ke jurnal Anda
+
+site.brand.w2.cmpintro = blok penyusun ramping untuk petak pemilik, tampilan pendamping, dan alat web. setiap contoh di bawah memakai tokens.css dan tokens-dark.css yang sama yang disalin dari halaman ini.
+
+site.brand.w2.cmplinkbody = warna tidak pernah menandai tautan sendirian. tautan di teks isi dan baris footer tetap bergaris bawah saat diam (1 px, offset 0,18 em, 2 px saat disorot). bilah navigasi, panel TOC, daftar tautan, tombol bergaris tepi, dan baris chevron dikecualikan; satu tindakan teks per bidang pita mempertahankan garis bawah 1 px miliknya saat diam.
+
+site.brand.w2.cmplinktitle = aturan tautan sebaris
+
+site.brand.w2.cmpmotionbody = gerakan harus beralasan: umpan balik langsung atas tindakan pemilik, atau gerakan yang menunjukkan status langsung (seperti logo menghubungkan yang berputar sekali per detik, atau latar hari yang bergeser sekali per menit). lewati animasi muncul saat digulir, kartu yang terangkat saat disorot, dan putaran dekoratif, serta selalu hormati prefers-reduced-motion.
+
+site.brand.w2.cmpmotionhead = gerakan tenang
+
+site.brand.w2.cmpmotionlive = gerakan langsung (1,0 dtk/putaran)
+
+site.brand.w2.cmpmotionstatic = gerakan dikurangi (frame statis)
+
+site.brand.w2.cmpmotiontoggle = pratinjau gerakan dikurangi
+
+site.brand.w2.cmppanelhead = panel padat dan baris berkelompok
+
+site.brand.w2.cmppanelnote = satu panel padat per bidang pita, dengan baris yang dipisahkan garis rambut di dalamnya dan tanpa tumpukan lebih dalam.
+
+site.brand.w2.cmprow1k = alamat jurnal
+
+site.brand.w2.cmprow1v = lokal di komputer ini
+
+site.brand.w2.cmprow2k = tampilan
+
+site.brand.w2.cmprow2v = mengikuti sistem
+
+site.brand.w2.cmprow3k = pembaruan
+
+site.brand.w2.cmprow3v = diverifikasi sebelum instalasi
+
+site.brand.w2.cmpsettingshead = panel pengaturan
+
+site.brand.w2.dlpng = unduh PNG
+
+site.brand.w2.dlpng2048 = unduh PNG (2048 px)
+
+site.brand.w2.dlsvg = unduh SVG
+
+site.brand.w2.doseconstruction = goresan (luar)
+
+site.brand.w2.dosefull = isian (dalam)
+
+site.brand.w2.dosehalf = setengah (dalam)
+
+site.brand.w2.dosesparse = jarang (dalam)
+
+site.brand.w2.fielddosearia = dosis bidang pola
+
+site.brand.w2.fieldguidance = hanya versi goresan (garis tepi, tanpa isian) yang boleh berada di bagian luar benda. versi jarang, setengah, dan isian ditujukan untuk permukaan dalam seperti pelapis, halaman dalam sampul, dan tepi buku yang disemprot warna.
+
+site.brand.w2.fndcolground = dasar dan aksen
+
+site.brand.w2.fndcollogo = logo dan tipografi
+
+site.brand.w2.fndcolsurf = permukaan
+
+site.brand.w2.fndcoltier = tingkat
+
+site.brand.w2.fndintro = alasan tampilan dan nuansa { $slot-1 }, serta cara merek membentang di berbagai permukaan tanpa menyimpang.
+
+site.brand.w2.fndnamebody = { $slot-1 } mengambil namanya dari batu matahari abad pertengahan (bahasa Islandia: sólarsteinn), kristal navigasi yang digunakan pelaut untuk menemukan matahari saat hari mendung. gagasannya sama: menemukan sinyal jernih di balik awan.
+
+site.brand.w2.fndnamehead = namanya
+
+site.brand.w2.fndp1body = setiap permukaan mencerminkan cara { $slot-1 } dibangun: nol pelacak pihak ketiga, font yang di-host sendiri atau font sistem, file yang dapat diverifikasi, dan pernyataan lugas.
+
+site.brand.w2.fndp1title = kepercayaan struktural
+
+site.brand.w2.fndp2body = panel kertas padat yang terpisah, pembatas garis rambut, isian merek datar, dan tanpa tumpukan kartu bersarang. gerakan muncul hanya untuk menjawab tindakan atau membawa status nyata.
+
+site.brand.w2.fndp2title = kesederhanaan tata letak
+
+site.brand.w2.fndp3body = latar hari mengikuti matahari dalam tampilan sistem pemilik, tidak pernah berubah menurut jam. mode gelap memadukan nuansa bumi hangat dan tinta, bukan abu-abu dingin.
+
+site.brand.w2.fndp3title = cahaya siang dan gelap hangat
+
+site.brand.w2.fndp4body = dibangun untuk pemilik, bukan untuk mengejar interaksi: tanpa hitung mundur, tanpa badge promosi, tanpa biru informasi, dan tanpa pola gelap.
+
+site.brand.w2.fndp4title = tenang saat diam
+
+site.brand.w2.fndprinhead = empat prinsip desain
+
+site.brand.w2.fndt1ground = krem hangat atau putih kertas; isian oranye datar dan teks oranye aksesibel
+
+site.brand.w2.fndt1logo = latar hari atau logo hero; display Comfortaa Bold, teks isi Inter
+
+site.brand.w2.fndt1name = tingkat 1 · menonjolkan merek
+
+site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
+
+site.brand.w2.fndt2ground = krem hangat atau dasar netral; warna per faset diizinkan di dalam tampilan jurnal
+
+site.brand.w2.fndt2logo = suara merek penuh pada orientasi awal dan tampilan masuk; susunan logo kecil dan tenang pada tampilan kerja
+
+site.brand.w2.fndt2name = tingkat 2 · antarmuka produk
+
+site.brand.w2.fndt2surf = dasbor jurnal, { $slot-1 }
+
+site.brand.w2.fndt3ground = palet sendiri; matahari { $slot-1 } memang tidak disertakan sesuai rancangan
+
+site.brand.w2.fndt3logo = logo atau wordmark sendiri, dan font sendiri; berbagi suara huruf kecil dan kesederhanaan
+
+site.brand.w2.fndt3name = tingkat 3 · merek serumpun
+
+site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndt4ground = kertas atau krem permukaan; hanya teks oranye aksesibel, tanpa aksen buatan sendiri
+
+site.brand.w2.fndt4logo = susunan logo kecil atau tanpa susunan logo; font sistem untuk teks isi dapat diterima
+
+site.brand.w2.fndt4name = tingkat 4 · utilitas dan portal
+
+site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndtiershead = empat tingkat permukaan
+
+site.brand.w2.fndtiersintro = keselarasan bukan keseragaman. setiap permukaan web berbagi teks huruf kecil dan kesederhanaan, setiap permukaan { $slot-1 } berbagi satu rangkaian token dan kontras, dan masing-masing masuk ke salah satu dari empat tingkat.
+
+site.brand.w2.groundaria = dasar
+
+site.brand.w2.laybpdesktop = desktop
+
+site.brand.w2.laybpdesktopdesc = diuji pada 1280 x 800; jalur konten 1120 px, kolom baca 640 px
+
+site.brand.w2.laybphead = titik henti dan batas minimum target
+
+site.brand.w2.laybpmobile = ponsel
+
+site.brand.w2.laybpmobiledesc = CSS mengutamakan ponsel; diuji pada 390 x 844
+
+site.brand.w2.laybptablet = tablet
+
+site.brand.w2.laybptabletdesc = diuji pada 768 x 1024
+
+site.brand.w2.layddhead = bentuk: lakukan · jangan
+
+site.brand.w2.layiconbody = ikon antarmuka tetap tajam, berupa glif garis dengan satu ketebalan dan ujung membulat yang selaras dengan sistem garis rambut yang tenang. simpan matahari { $slot-1 } untuk logo merek, indikator status, dan latar hari daripada memenuhi baris fitur dengan petak ikon dekoratif.
+
+site.brand.w2.layiconhead = ikonografi
+
+site.brand.w2.layintro = skala spasi delapan langkah, tiga titik henti tata letak, batas minimum target yang jelas, dan serangkaian kecil radius.
+
+site.brand.w2.laypointer = batas minimum penunjuk
+
+site.brand.w2.laypointerdesc = bilah menu desktop, jendela pop-up ekstensi browser, dan panel utilitas ringkas; jika ragu, gunakan 44 px
+
+site.brand.w2.layrad1desc = bidang pita kertas padat di atas latar hari
+
+site.brand.w2.layrad1title = panel bagian
+
+site.brand.w2.layrad2title = kartu, grup, dan menu
+
+site.brand.w2.layrad3title = tombol dan input
+
+site.brand.w2.layrad4desc = radius 0,225 x sisi, penghalusan sudut 0,6; satu kurva bersama agar setiap petak serasi
+
+site.brand.w2.layrad4title = ikon aplikasi dan petak QR
+
+site.brand.w2.layrad4val = squircle kontinu
+
+site.brand.w2.layshapehead = bentuk dan radius
+
+site.brand.w2.laysp1 = celah sebaris rapat
+
+site.brand.w2.laysp2 = celah kontrol dan ikon
+
+site.brand.w2.laysp3 = padding kartu ringkas
+
+site.brand.w2.laysp4 = ritme kolom dan daftar default
+
+site.brand.w2.laysp5 = padding panel (ponsel) dan celah grup
+
+site.brand.w2.laysp6 = subblok bagian
+
+site.brand.w2.laysp7 = spasi konten utama
+
+site.brand.w2.laysp8 = ruang napas bidang pita dan hero
+
+site.brand.w2.layspacehead = skala spasi
+
+site.brand.w2.layspaceintro = skala spasi tata letak disediakan sebagai delapan properti kustom CSS ({ $slot-1 }--space-1{ $slot-2 } hingga { $slot-1 }--space-8{ $slot-2 } di { $slot-1 }tokens.css{ $slot-2 }):
+
+site.brand.w2.laytouch = batas minimum target sentuh
+
+site.brand.w2.laytouchdesc = 46 px pada tombol dan input utama di ponsel; mengikat setiap permukaan yang dapat dijangkau jari
+
+site.brand.w2.sdd1do = pisahkan panel kertas padat di atas latar hari
+
+site.brand.w2.sdd1dobody = biarkan matahari tampak di celah antarpanel, tidak pernah menembus di belakang teks.
+
+site.brand.w2.sdd1dont = jangan pakai kaca buram atau tumpukan kartu bersarang
+
+site.brand.w2.sdd1dontbody = hindari panel blur backdrop-filter dan kartu yang ditumpuk di dalam kartu.
+
+site.brand.w2.sdd2do = bingkai artefak asli dengan garis rambut yang tenang
+
+site.brand.w2.sdd2dobody = tampilkan layar nyata dan output nyata di samping keterangan lugas.
+
+site.brand.w2.sdd2dont = jangan tambahkan titik jendela palsu atau lingkaran bernomor
+
+site.brand.w2.sdd2dontbody = lewati lampu lalu lintas dekoratif, kartu gradien, dan cakram langkah berwarna.
+
+site.brand.w2.seccomponents = komponen dan gerakan
+
+site.brand.w2.secfoundations = fondasi
+
+site.brand.w2.seclayout = tata letak, spasi, dan bentuk
+
+site.brand.w2.studioalt = pratinjau latar belakang { $slot-1 }
+
+site.brand.w2.studiodownloadok = diunduh
+
+site.brand.w2.studiogink = tinta (#1A1A1A)
+
+site.brand.w2.studiogsurface = krem permukaan (#FEFCF8)
+
+site.brand.w2.studiogtile = krem petak (#FCF3E4)
+
+site.brand.w2.studiohead = buat latar belakang { $slot-1 }
+
+site.brand.w2.studiointro = susun latar belakang siap ekspor untuk kartu sosial, slide, atau persegi langsung di browser Anda. semuanya digambar secara lokal tanpa permintaan jaringan.
+
+site.brand.w2.studiolblground = dasar
+
+site.brand.w2.studiolbllockup = susunan logo
+
+site.brand.w2.studiolblmotif = motif
+
+site.brand.w2.studiolblsize = ukuran
+
+site.brand.w2.studiolhoriz = { $slot-1 } (horizontal)
+
+site.brand.w2.studiolnone = tidak ada
+
+site.brand.w2.studiolstacked = { $slot-1 } (bertumpuk)
+
+site.brand.w2.studiomdayevening = latar hari: sore
+
+site.brand.w2.studiomdaymidday = latar hari: tengah hari
+
+site.brand.w2.studiomdaymorning = latar hari: pagi
+
+site.brand.w2.studiomfconst = bidang pola: goresan
+
+site.brand.w2.studiomffull = bidang pola: isian
+
+site.brand.w2.studiomfhalf = bidang pola: setengah
+
+site.brand.w2.studiomfsparse = bidang pola: jarang
+
+site.brand.w2.studiomsolar = instrumen surya
+
+site.brand.w2.studionojs = aktifkan JavaScript untuk menyusun dan mengekspor latar belakang kustom secara lokal di browser Anda.
+
+site.brand.w2.studionote = dirender secara lokal di browser Anda. tidak ada yang dikirim ke server mana pun.
+
+site.brand.w2.studiosizeslide = slide (1920 x 1080)
+
+site.brand.w2.studiosizesocial = kartu sosial (1200 x 630)
+
+site.brand.w2.studiosizesquare = persegi (1080 x 1080)
+
+site.brand.w2.tdd1do = pertahankan Comfortaa untuk judul display dan susunan logo
+
+site.brand.w2.tdd1dobody = biarkan Inter membawakan judul bagian, paragraf, tombol, dan label.
+
+site.brand.w2.tdd1dont = jangan pakai Comfortaa untuk teks berjalan atau tombol
+
+site.brand.w2.tdd1dontbody = font display geometris membulat berkurang keterbacaannya pada ukuran teks isi.
+
+site.brand.w2.tdd2do = pakai eyebrow huruf kecil bergaris oranye
+
+site.brand.w2.tdd2dobody = Inter Bold 13 px berwarna oranye aksesibel setelah garis 18 x 2 px, tanpa spasi antarhuruf.
+
+site.brand.w2.tdd2dont = jangan pakai eyebrow huruf kapital berspasi lebar atau eyebrow pil dekoratif
+
+site.brand.w2.tdd2dontbody = label huruf kapital berspasi lebar dan eyebrow pil dekoratif sudah dihentikan.
+
+site.brand.w2.typeappbody = teks isi aplikasi
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }, antarmuka ringkas di seluruh aplikasi native dan dasbor jurnal
+
+site.brand.w2.typeddhead = tipografi: lakukan · jangan
+
+site.brand.w2.typefloor = batas minimum tegas
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; tidak ada yang lebih kecil dari 12 px di mana pun di web maupun di aplikasi
+
+site.brand.w2.typeintro = dua font merek ditambah monospace sistem. Comfortaa dan Inter bersumber terbuka dan di-host sendiri dari { $slot-1 }, tidak pernah dimuat dari CDN font. semuanya huruf kecil, jadi ukuran, ketebalan, dan warna membentuk hierarki.
+
+site.brand.w2.typemultibody = situs dan aplikasi { $slot-1 } hadir dalam berbagai aksara dengan font Latin yang di-host sendiri, font cadangan aksara sistem, dan aturan tipografi khusus per aksara. bahasa Burma menaikkan tinggi baris judul menjadi 1,65 agar diakritik bertumpuk tidak pernah bertabrakan; bahasa Korea menetapkan word-break: keep-all di root agar baris terpotong pada spasi alih-alih memenggal suku kata; dan huruf kecil ciri khas ditulis langsung, tidak dipaksa lewat text-transform CSS, agar nama diri dan aksara non-Latin tampil wajar.
+
+site.brand.w2.typemultihead = kerapian multibahasa
+
+site.brand.w2.typenamedhead = tujuh gaya web bernama
+
+site.brand.w2.typepairact = baca cara kerjanya →
+
+site.brand.w2.typepairbody = semuanya tetap berada di folder bertanggal pada komputer milik Anda. Anda dapat mencadangkan, mengekspor, atau menghubungkan agen AI yang sudah Anda gunakan.
+
+site.brand.w2.typepaircap = cara gaya-gaya bernama tersebut tampil bersama di dalam satu panel kertas padat:
+
+site.brand.w2.typepaireye = jurnal Anda
+
+site.brand.w2.typepairh = cari di seluruh orang, catatan, dan transkrip
+
+site.brand.w2.typepairhead = pemadanan dalam praktik
+
+site.brand.w2.typepairlede = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda.
+
+site.brand.w2.typepairmeta = mac, windows, dan linux · sumber terbuka · tanpa perlu akun
+
+site.brand.w2.typescalehead = skala dan batas minimum
+
+site.brand.w2.typestack1face = Comfortaa Bold (700)
+
+site.brand.w2.typestack1role = display
+
+site.brand.w2.typestack1use = wajib di mana pun merek berbicara: judul halaman, judul utama hero, dan susunan logo garis luar. tidak pernah dipakai untuk paragraf atau UI teks isi.
+
+site.brand.w2.typestack2face = Inter (400 / 600 / 700)
+
+site.brand.w2.typestack2role = teks isi dan UI
+
+site.brand.w2.typestack2use = diutamakan untuk judul bagian, teks berjalan, dan kontrol; beralih rapi ke font sans sistem pada permukaan utilitas yang tidak menyertakan Inter.
+
+site.brand.w2.typestack3face = monospace sistem
+
+site.brand.w2.typestack3role = kode dan data
+
+site.brand.w2.typestack3use = nilai hex, nama file, perintah terminal, hash SHA-256, dan properti kustom CSS.
+
+site.brand.w2.typestackshead = tiga tumpukan font
+
+site.brand.w2.typewebbody = teks isi web
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, line-height 1,6
+
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }warna.{ $slot-2 } berapa banyak warna yang boleh digunakan suatu objek tercantum di { $slot-3 }warna{ $slot-4 }. untuk cetak, konversi dari hex seperti yang dijelaskan { $slot-5 }halaman merek{ $slot-6 }. jika vendor memerlukan warna spot, bukti cetak kami mencocokkan sol orange dengan PMS 144 C dan sol gold dengan PMS 123 C. cocokkan dengan nilai hex pada bukti cetak.
+
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = cara { $slot-1 }sistem merek{ $slot-2 } diterapkan pada benda fisik: kaus, tas, buku catatan, casing ponsel, cangkir, kain, dan label. ini referensi kerja, dan akan terus berubah.
+
+site.brandsystem.onanobjectthewordcomesfrom.v2 = pada benda, kata diambil dari salah satu dari dua susunan logo, sebagai kontur vektor, tidak pernah diketik dengan font. kata selalu huruf kecil, tidak pernah disertai tagline atau font kedua. susunan logo mana yang digunakan, dan file yang tersedia, ada di bagian { $slot-1 }logo{ $slot-2 }.
+
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = latar hari memotong dan memudarkan logo secara sengaja, dan objek yang membawa [satu momen latar hari]({ $slot-1 } juga memotong logo. di tempat lain, biarkan logo apa adanya.
+
+site.llmstxt.brandmd = [Merek (teks biasa)]({ $slot-1 } panduan merek { $slot-2 } sebagai satu file Markdown teks biasa untuk agen pemrograman: URL aset, logo status, warna, token gelap, geometri sistem, dan suara merek.

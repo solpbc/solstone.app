@@ -1054,7 +1054,7 @@ site.brandsystem.thesolarinstrumentcreamlinesonink = เครื่องบอ
 
 site.brandsystem.thesolarinstrumentinklinesoncream = เครื่องบอกเวลาจากดวงอาทิตย์ เส้นสีหมึกบนพื้นครีม มีโลโก้กลางท้องฟ้า
 
-site.brandsystem.thesolarinstrumentisachartof = เครื่องบอกเวลาจากดวงอาทิตย์เป็นแผนภาพเส้นทางจริงของดวงอาทิตย์เหนือ denver ตลอดปี โลโก้อยู่ที่จุดเหนือศีรษะบนสุดของท้องฟ้า
+site.brandsystem.thesolarinstrumentisachartof = เครื่องบอกเวลาจากดวงอาทิตย์เป็นแผนภาพเส้นทางจริงของดวงอาทิตย์เหนือ Denver ตลอดปี โดยโลโก้อยู่ที่จุดเหนือศีรษะซึ่งเป็นจุดสูงสุดของท้องฟ้า
 
 site.brandsystem.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ
 
@@ -1140,7 +1140,7 @@ site.custodybrowser.alreadyheld = เก็บไว้แล้ว
 
 site.custodybrowser.answeredalreadyheld = ตอบแล้ว: เก็บไว้แล้ว
 
-site.custodybrowser.answeredreceivednotwritten = ตอบแล้ว: รับแล้ว ยังไม่ได้เขียน
+site.custodybrowser.answeredreceivednotwritten = รอคำตอบ
 
 site.custodybrowser.answeredwritten = ตอบแล้ว: เขียนแล้ว
 
@@ -1148,13 +1148,13 @@ site.custodybrowser.audio1405to1410 = เสียง 14:05 ถึง 14:10
 
 site.custodybrowser.checking = กำลังตรวจสอบ
 
-site.custodybrowser.eachfilegoestoyourjournalwith = แต่ละไฟล์ส่งไปยัง journal ของคุณพร้อมลายนิ้วมือของไฟล์ การอัปโหลดเสร็จยังไม่ถือเป็นคำตอบ ทั้งสามไฟล์จึงยังอยู่บนโทรศัพท์
+site.custodybrowser.eachfilegoestoyourjournalwith = ในตัวอย่างนี้ โทรศัพท์ส่งทั้งสามไฟล์แยกกัน และเก็บแต่ละไฟล์ไว้ระหว่างรอรายงานผลจาก journal ของคุณ
 
 site.custodybrowser.fiveminutesaretakeninandwait = โทรศัพท์รับข้อมูลช่วงห้านาทีและเก็บรอส่งไปยัง journal ของคุณ ยังไม่ได้ส่งไปที่ไหน
 
 site.custodybrowser.held = เก็บไว้แล้ว
 
-site.custodybrowser.keptgoesagainlater = เก็บไว้ ส่งอีกครั้งภายหลัง
+site.custodybrowser.keptgoesagainlater = เก็บไว้บนโทรศัพท์
 
 site.custodybrowser.noanswerkept = ยังไม่ได้คำตอบ จึงเก็บไว้
 
@@ -1164,13 +1164,13 @@ site.custodybrowser.onitswaystillhere = กำลังส่งและยั�
 
 site.custodybrowser.onthisphone = บนโทรศัพท์เครื่องนี้
 
-site.custodybrowser.receivednotwritten = รับแล้ว ยังไม่ได้เขียน
+site.custodybrowser.receivednotwritten = ยังไม่มีคำตอบ
 
 site.custodybrowser.removedfromthephone = นำออกจากโทรศัพท์แล้ว
 
 site.custodybrowser.screen1405to1410 = หน้าจอ 14:05 ถึง 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = โทรศัพท์ตรวจสำเนาของตัวเองอีกครั้ง แล้วนำสองไฟล์ที่ journal ของคุณเก็บแล้วออก ไฟล์หน้าจอยังอยู่และจะส่งอีกครั้งภายหลัง
+site.custodybrowser.thephonechecksitsowncopiesagain = ลายนิ้วมือของไฟล์เสียงและไฟล์ตำแหน่งตรงกัน โทรศัพท์จึงนำสำเนาเหล่านั้นออก แต่ยังเก็บไฟล์หน้าจอไว้เพราะยังไม่มีคำตอบ
 
 site.custodybrowser.whereyouwere1405to14 = สถานที่ที่คุณอยู่ 14:05 ถึง 14:10
 
@@ -1178,7 +1178,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = หากไม่�
 
 site.custodybrowser.written = เขียนแล้ว
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = journal ของคุณรายงานผลทุกไฟล์ มีข้อมูลตำแหน่งอยู่แล้ว ส่วนไฟล์หน้าจอมาถึงแล้วแต่ยังไม่ได้เขียน
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = journal ของคุณบันทึกไฟล์เสียงไว้แล้วและมีไฟล์ตำแหน่งอยู่แล้ว ส่วนไฟล์หน้าจอ โทรศัพท์ยังรอคำตอบอยู่
 
 site.daygroundplayground.afternoon = ช่วงบ่าย
 
@@ -2126,23 +2126,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = ตัวส่งข
 
 site.featurescustody.anillustrationoffiveminutesona = ภาพอธิบายห้านาทีบนโทรศัพท์ ไม่ใช่ภาพหน้าจอแอป
 
-site.featurescustody.anythingelsestaysandgoesagainlater = ไฟล์อื่นยังอยู่และจะส่งอีกครั้งภายหลัง
+site.featurescustody.anythingelsestaysandgoesagainlater = หากไม่ตรงกัน สำเนาจะยังอยู่
 
 site.featurescustody.aquickcheckthatafilelooks = ระบบตรวจคร่าว ๆ ว่าไฟล์ดูเหมือนเดิมเพื่อเลือกไฟล์ที่จะส่ง การตรวจนี้ใช้ยืนยันไม่ได้ว่า journal เก็บไฟล์แล้ว แม้เชื่อมต่อได้ อัปโหลดเสร็จ หรือไม่ได้รับคำตอบ สำเนายังอยู่ที่เดิม
 
-site.featurescustody.areportoneveryfile = รายงานผลทุกไฟล์
+site.featurescustody.areportoneveryfile = รายงานผลพร้อมลายนิ้วมือของแต่ละไฟล์
 
 site.featurescustody.available = พร้อมใช้งาน
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = ก่อนส่ง แอป { $slot-1 } สำหรับ { $slot-2 } จะตรวจว่ายังจับคู่กับ journal เดิม การส่งที่เริ่มแล้วจะไม่ถูกยกเลิก
 
-site.featurescustody.checkseachfileagainst = ตรวจแต่ละไฟล์เทียบกับ
+site.featurescustody.checkseachfileagainst = คำนวณลายนิ้วมือของแต่ละไฟล์ที่ได้รับ
 
-site.featurescustody.checksitsowncopyagain = ตรวจสำเนาของตัวเองอีกครั้ง
+site.featurescustody.checksitsowncopyagain = เทียบลายนิ้วมือ
 
-site.featurescustody.eachfilegoestoyourjournalwith = แต่ละไฟล์ส่งไปยัง journal ของคุณพร้อมลายนิ้วมือของไฟล์
+site.featurescustody.eachfilegoestoyourjournalwith = อุปกรณ์ส่งไฟล์ไปยัง journal ของคุณ
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = อุปกรณ์คำนวณลายนิ้วมือของแต่ละไฟล์ด้วย { $slot-1 } ก่อนเขียน journal ของคุณตรวจแต่ละไฟล์เทียบกับลายนิ้วมือ แล้วเขียนหากทำได้ พร้อมรายงานหนึ่งในสามสถานะต่อไฟล์ { $slot-2 }, { $slot-3 } (มีไฟล์เดียวกันอยู่แล้ว) หรือ { $slot-4 } มีเพียงสองสถานะแรกที่ให้อุปกรณ์นำสำเนาออกได้ และก่อนนำออก อุปกรณ์ตรวจว่าไฟล์ของตัวเองยังตรงกับลายนิ้วมือที่ส่งไป
+site.featurescustody.eachfileisfingerprintedwithsha256 = ในตัวอย่างนี้ อุปกรณ์และ journal ของคุณใช้ { $slot-1 } คำนวณลายนิ้วมือของแต่ละไฟล์แยกกัน จากนั้น journal ส่งลายนิ้วมือของตัวเอง ขนาดไฟล์ และคำตอบหนึ่งในสามแบบกลับมา { $slot-2 } หมายถึงบันทึกไฟล์ไว้แล้ว { $slot-3 } หมายถึงมีไฟล์นี้อยู่แล้ว { $slot-4 } หมายถึงได้รับไฟล์แล้วแต่ไม่ได้บันทึกไว้ อุปกรณ์จะนับว่าส่งถึงแล้วเฉพาะเมื่อขนาดไฟล์และลายนิ้วมือตรงกัน และ journal ให้หนึ่งในสองคำตอบแรกเท่านั้น หากส่งหลายไฟล์พร้อมกัน ไฟล์ทั้งชุดต้องผ่านการตรวจสอบนี้
 
 site.featurescustody.eachfiletheapptakesinwaits = ไฟล์แต่ละไฟล์ที่แอปรับจะรออยู่บนคอมพิวเตอร์จนกว่า journal ของคุณจะยืนยันว่าได้รับแล้ว
 
@@ -2172,11 +2172,11 @@ site.featurescustody.ifyouunpairormovetoanother = หากเลิกจับ
 
 site.featurescustody.inyourjournal = ใน journal ของคุณ
 
-site.featurescustody.itremovesonlywhatwaswrittenor = นำออกเฉพาะไฟล์ที่เขียนแล้วหรือเก็บไว้แล้ว ไฟล์อื่นยังอยู่และจะส่งอีกครั้งภายหลัง
+site.featurescustody.itremovesonlywhatwaswrittenor = อุปกรณ์จะเก็บสำเนาไว้ เว้นแต่ลายนิ้วมือจะตรงกันและ journal ของคุณยืนยันว่ามีไฟล์นั้นแล้ว
 
-site.featurescustody.itreportsoneveryfilewrittenalready = รายงานผลทุกไฟล์ว่าเขียนแล้ว เก็บไว้แล้ว หรือรับแล้วแต่ยังไม่ได้เขียน
+site.featurescustody.itreportsoneveryfilewrittenalready = ส่งลายนิ้วมือแต่ละไฟล์กลับไป พร้อมบอกว่าเขียนไฟล์แล้ว มีอยู่แล้ว หรือรับไว้โดยไม่ได้เขียน
 
-site.featurescustody.itsfingerprintthenwritesitifit = ลายนิ้วมือของไฟล์ แล้วเขียนหากทำได้
+site.featurescustody.itsfingerprintthenwritesitifit = และเขียนหากทำได้
 
 site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 
@@ -2208,21 +2208,21 @@ site.featurescustody.stepthroughit = ดูทีละขั้น
 
 site.featurescustody.thedevice = อุปกรณ์
 
-site.featurescustody.thedeviceandyourjournalcompareeach = อุปกรณ์และ journal ของคุณเทียบแต่ละไฟล์ด้วยลายนิ้วมือ journal รายงานผลทุกไฟล์ และอุปกรณ์ตรวจสำเนาของตัวเองอีกครั้งก่อนนำไฟล์ออก
+site.featurescustody.thedeviceandyourjournalcompareeach = อุปกรณ์ของคุณรู้ได้อย่างไรว่าไฟล์ที่ไปถึงเป็นไฟล์เดียวกัน? journal จะส่งลายนิ้วมือของไฟล์ที่ได้รับกลับมา แล้วอุปกรณ์ตรวจสอบว่าตรงกับลายนิ้วมือของไฟล์ที่ส่งไปหรือไม่
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }อุปกรณ์{ $slot-2 }ตรวจสำเนาของตัวเองอีกครั้ง
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }อุปกรณ์{ $slot-2 }เทียบลายนิ้วมือทั้งสองของแต่ละไฟล์
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }อุปกรณ์{ $slot-2 }คำนวณลายนิ้วมือของแต่ละไฟล์
 
 site.featurescustody.theexactaccount = รายละเอียดการทำงาน
 
-site.featurescustody.thefileseachwithitsfingerprint = ไฟล์แต่ละไฟล์พร้อมลายนิ้วมือ
+site.featurescustody.thefileseachwithitsfingerprint = ไฟล์ต่าง ๆ
 
 site.featurescustody.thesameoniphoneandipad = เหมือนกันบน { $slot-1 } และ { $slot-2 }
 
 site.featurescustody.thewatchshandofftothe = การส่งต่อจากนาฬิกาไปยังโทรศัพท์
 
-site.featurescustody.twolanesthedeviceandyourjournal = สองฝั่งคืออุปกรณ์และ journal ของคุณ อุปกรณ์คำนวณลายนิ้วมือของแต่ละไฟล์ แล้วส่งไฟล์พร้อมลายนิ้วมือไปยัง journal ซึ่งตรวจแต่ละไฟล์และเขียนหากทำได้ จากนั้นรายงานผลทุกไฟล์ว่าเขียนแล้ว เก็บไว้แล้ว หรือรับแล้วแต่ยังไม่ได้เขียน อุปกรณ์ตรวจสำเนาของตัวเองอีกครั้งก่อนนำออกเฉพาะไฟล์ที่ได้คำตอบว่าเขียนแล้วหรือเก็บไว้แล้ว ไฟล์อื่นยังอยู่และจะส่งอีกครั้งภายหลัง
+site.featurescustody.twolanesthedeviceandyourjournal = อุปกรณ์คำนวณลายนิ้วมือของแต่ละไฟล์แล้วส่งไฟล์ไปยัง journal ของคุณ จากนั้น journal คำนวณลายนิ้วมือของแต่ละไฟล์เอง พร้อมรายงานว่าเขียนไฟล์แล้ว มีอยู่แล้ว หรือรับไว้โดยไม่ได้เขียน อุปกรณ์เทียบลายนิ้วมือ และหากตรงกันจึงจะนำสำเนาของไฟล์ที่ journal เขียนหรือมีอยู่แล้วออกได้
 
 site.featurescustody.whatasolstoneapptakesinwaits = ข้อมูลที่แอป { $slot-1 } รับจะรออยู่บนอุปกรณ์นั้นจนกว่า journal ของคุณจะยืนยันว่าเก็บแต่ละไฟล์แล้ว
 
@@ -2234,7 +2234,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = เขียนแ�
 
 site.featurescustody.yourjournal = journal ของคุณ
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }journal ของคุณ{ $slot-2 }ตรวจแต่ละไฟล์เทียบกับลายนิ้วมือ แล้วเขียนหากทำได้
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }journal ของคุณ{ $slot-2 }คำนวณลายนิ้วมือของแต่ละไฟล์ที่ได้รับเอง และเขียนหากทำได้
 
 site.featuresdevices.abroadcastyoustart = การถ่ายทอดที่คุณเริ่มเอง
 
@@ -2918,7 +2918,7 @@ site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [ผู้ให้บร
 
 site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [การพัฒนาแอป]({ $slot-1 } การสร้างแอปที่มีส่วนติดต่อผ่านเว็บแบบกำหนดเอง
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [แบรนด์]({ $slot-1 } โลโก้ ชุดจัดวางตราและชื่อ ไอคอนแอป สี และถ้อยคำของ { $slot-2 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [แบรนด์]({ $slot-1 } โลโก้ ชุดจัดวางตราและชื่อ โลโก้สถานะ ไอคอนแอป สี ระบบแบรนด์ ถ้อยคำ และโทเค็นดีไซน์ของ { $slot-2 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [ระบบแบรนด์]({ $slot-1 } ส่วนอื่นของแบรนด์ { $slot-2 } ได้แก่ ตัวเลข ชุดสีตายตัว ความหนาเส้นหนึ่งค่า เครื่องบอกเวลาจากดวงอาทิตย์ ลายพื้น โลโก้ตามช่วงเวลา ตัวอักษรของแบรนด์ และสไตล์ข้อความที่กำหนดชื่อไว้
 
@@ -4802,3 +4802,897 @@ site.pagegallery.day = วัน
 site.pagegallery.month = เดือน
 
 site.brand.thesolstonelogostackedoversolstoneapp.v3 = โลโก้ { $slot-1 } วางซ้อนเหนือ { $slot-2 }{ $slot-3 }{ $slot-4 } ใช้แบบอักษร Comfortaa Bold เป็นชุดจัดวางตราและชื่อชุดแรกในระบบ สำหรับเสื้อผ้า สติกเกอร์ และงานพิมพ์ ใช้สีเต็มรูปแบบบนทุกพื้นผิว (สีส้มแบรนด์ใช้บนพื้นครีม { $slot-5 } พื้นสว่างได้) และใช้สีขาวบนเสื้อผ้าสีเข้ม เก็บลำแสงและ URL ให้อยู่ด้วยกัน ห้ามตัดขอบ
+
+site.brand.w1.altattention = โลโก้สถานะ { $slot-1 }: ต้องตรวจสอบ
+
+site.brand.w1.altconnecting = โลโก้สถานะ { $slot-1 }: กำลังเชื่อมต่อ
+
+site.brand.w1.alterror = โลโก้สถานะ { $slot-1 }: ข้อผิดพลาด
+
+site.brand.w1.alticondark = ไอคอนแอป { $slot-1 } สี่เหลี่ยมสีเข้ม
+
+site.brand.w1.alticonwatch = ไอคอนแอป { $slot-1 } สำหรับนาฬิกา
+
+site.brand.w1.altjournalicon = ไอคอนแอป journal ไทล์รอตั้งค่า
+
+site.brand.w1.altoffline = โลโก้สถานะ { $slot-1 }: ออฟไลน์
+
+site.brand.w1.altpaused = โลโก้สถานะ { $slot-1 }: พักอยู่
+
+site.brand.w1.animsvg = SVG แบบเคลื่อนไหว
+
+site.brand.w1.appiconheading = ไอคอนแอป { $slot-1 }
+
+site.brand.w1.appiconintro = ไอคอนแอป { $slot-1 } ทุกแบบใช้โลโก้แบนราบ (ลำแสง #FFCC33 และวงแหวน #E8913A) โดยไม่มีการไล่สีหรือเงาตกกระทบในตัว ใช้แบบสี่เหลี่ยมมุมโค้งแบบ squircle เป็นหลักสำหรับสไลด์และเอกสาร ใช้แบบสี่เหลี่ยมเต็มพื้นที่สำหรับ ios และ Google Play ที่ระบบปฏิบัติการครอบมุมเอง และใช้ต้นฉบับแบบสีเข้ม แบบนาฬิกา และแบบโปร่งใสให้ตรงกับพื้นผิว
+
+site.brand.w1.auroraexc = ข้อยกเว้นเพียงหนึ่งเดียวของชุดสีแบรนด์คือสีเขียว (#6CF0A8) และสีม่วง (#A27CFF) ของแสงเหนือใน dayground ซึ่งปรากฏเฉพาะช่วงมืดสนิทเท่านั้น
+
+site.brand.w1.ba1bad = อย่าเขียนว่า: "Solstone เฝ้าดูหน้าจอและติดตามกิจกรรมของคุณตลอดทั้งวัน"
+
+site.brand.w1.ba1good = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอป และทั้งหมดจะเข้า journal ของคุณ
+
+site.brand.w1.ba1why = ใช้ตัวพิมพ์เล็ก ระบุทั้งสองส่วน ไม่มีคำกริยาเชิงสอดส่อง และกล่าวถึง journal ในประโยคเดียวกัน
+
+site.brand.w1.ba2bad = อย่าเขียนว่า: "สมัครบัญชี Solstone ฟรีเพื่อซิงก์ฐานข้อมูลบนคลาวด์ของคุณ"
+
+site.brand.w1.ba2good = ติดตั้ง { $slot-1 } บนอุปกรณ์ของคุณ journal อยู่บนเครื่องเสมอ เป็นส่วนตัวเสมอ และเป็นของคุณคนเดียว
+
+site.brand.w1.ba2why = ไม่มีหน้าบังคับลงทะเบียน ใช้คำว่า journal ของคุณแทนฐานข้อมูลบนคลาวด์ และระบุการจัดเก็บบนเครื่องอย่างตรงไปตรงมา
+
+site.brand.w1.ba3bad = อย่าเขียนว่า: "นโยบายความเป็นส่วนตัวของเราสัญญาว่าจะไม่ขายข้อมูลของคุณ"
+
+site.brand.w1.ba3good = Article 8 ใน articles of incorporation ของ { $slot-1 } ห้ามขายข้อมูลของคุณ จะแก้ไขไม่ได้หากไม่มีลายเซ็นของผู้ก่อตั้งด้วยตนเอง และหลังจากผู้ก่อตั้งพ้นหน้าที่ ถ้อยคำจะแก้ได้เฉพาะให้คุ้มครองมากขึ้น ไม่มีทางลดลง
+
+site.brand.w1.ba3why = เป็นกฎที่มีผลผูกพันในเอกสารจัดตั้งบริษัท แทนที่จะเป็นเพียงคำสัญญาในนโยบายความเป็นส่วนตัว พร้อมระบุชัดว่าแก้ไขได้และไม่ได้อย่างไร
+
+site.brand.w1.beforeafter = ก่อน & หลัง
+
+site.brand.w1.brassrole = วัสดุ: ใช้กับชิ้นส่วนโลหะและงานแกะสลักเท่านั้น ไม่ใช้เป็นหมึกพิมพ์
+
+site.brand.w1.cardlogo = โลโก้
+
+site.brand.w1.cardlogoink = โลโก้ สีหมึก
+
+site.brand.w1.cardlogoinknote = สีหมึกสีเดียว (#1A1A1A) สำหรับงานพิมพ์สีเดียวและงานที่จำกัดจำนวนสี
+
+site.brand.w1.cardlogonote = สีเต็มรูปแบบ: ลำแสงสีทอง #FFCC33 และวงแหวนสีส้ม #E8913A สำหรับพื้นสว่าง
+
+site.brand.w1.cardlogowhite = โลโก้ สีขาว
+
+site.brand.w1.cardlogowhitenote = สีขาวสีเดียว สำหรับพื้นเข้ม
+
+site.brand.w1.cdd1do = สีหมึกเข้ม #1A1A1A บนพื้นเรียบ #E8913A
+
+site.brand.w1.cdd1dobody = ปุ่มหลักใช้สีส้ม sol แบบเรียบคู่กับสีหมึกเข้ม (7.08:1) ทั้งในโหมดสว่างและโหมดมืด
+
+site.brand.w1.cdd1dont = ข้อความสีขาวบนพื้น #E8913A หรือพื้นแบบไล่สี
+
+site.brand.w1.cdd1dontbody = ข้อความสีขาวบนสีส้ม sol ไม่ผ่านเกณฑ์ที่ 2.46:1 และปุ่มไม่ใช้การไล่สี
+
+site.brand.w1.cdd2do = #A15F17 สำหรับข้อความสีส้มบนพื้นสว่าง และ #F2A451 สำหรับพื้นเข้ม
+
+site.brand.w1.cdd2dobody = ลิงก์สีส้มขนาดปกติทุกจุดผ่านเกณฑ์ AA บนพื้นสีคู่กัน
+
+site.brand.w1.cdd2dont = #E8913A สำหรับข้อความบนพื้นสว่าง
+
+site.brand.w1.cdd2dontbody = สีส้ม sol มีอัตราส่วนคอนทราสต์ 2.40:1 บนครีมสำหรับพื้นหน้าเว็บ และ 2.23:1 บนครีมสำหรับไทล์
+
+site.brand.w1.chipaction = ต้องดำเนินการ
+
+site.brand.w1.chipactiondesc = สีส้มแบรนด์ (--orange-wash #FBEFDD คู่กับข้อความสีหมึก #1A1A1A ในโหมดสว่าง เพราะ #A15F17 ได้ค่า 4.44:1 บนพื้นนี้ ส่วนโหมดมืดใช้ #F2A451 บน #493524 ซึ่งผ่าน 5.6:1)
+
+site.brand.w1.chipcaution = ระวัง / รอดำเนินการ
+
+site.brand.w1.chipcautiondesc = สีทองอำพัน (--warn #C99A2E ข้อความสีหมึก #7C4A0C บน #FBF1D6 ในโหมดสว่าง และ #CEA245 บน #443622 ในโหมดมืด)
+
+site.brand.w1.chiperror = ข้อผิดพลาด / มีผลลบ
+
+site.brand.w1.chiperrordesc = สีแดงโทนอุ่น (--danger #9F2D2D บน #F8E9E6 ในโหมดสว่าง และ #D7998C บน #3F271F ในโหมดมืด)
+
+site.brand.w1.chiphealthy = ทำงานปกติ / เสร็จแล้ว
+
+site.brand.w1.chiphealthydesc = สีเขียว (--success #3F9D6A ข้อความสีหมึก #166534 บน #E7F1E9 ในโหมดสว่าง และ #7AB58B บน #333729 ในโหมดมืด)
+
+site.brand.w1.chipsheading = ชิปสถานะเชิงความหมาย
+
+site.brand.w1.chipsintro = ชิปสถานะใช้เฉพาะโทนอุ่น ไม่มีสีน้ำเงินโทนเย็นเลยในระบบ แต่ละกลุ่มมีโครงสร้างเดียวกัน คือสีฐานสำหรับไอคอนและเส้นขอบ สีหมึกที่ผ่านเกณฑ์การเข้าถึงสำหรับข้อความ (ผ่าน 4.5:1 บนพื้นสว่างทุกแบบและบนพื้นสีอ่อนของตัวเอง พร้อมสีหมึกที่ปรับสว่างขึ้นสำหรับพื้นเข้ม) และพื้นสีอ่อนสำหรับป้ายและแถบ
+
+site.brand.w1.chipwaiting = รอ / โทนกลาง
+
+site.brand.w1.chipwaitingdesc = ชิปโทนกลาง (--ink-soft บน --cream-bright พร้อมเส้นขอบ --hairline-2 บนไทม์ไลน์ที่สีสื่อความหมายอยู่แล้ว รายการที่รอจะวาดเป็นกรอบเส้นกลวง)
+
+site.brand.w1.clearobject = บนชิ้นงาน เส้นจะสิ้นสุดเลยปลายลำแสงประมาณ 3 มม. เป็นแนวเริ่มต้นให้ปรับตามของจริง โดยไม่ตัดลายเพื่อเว้นที่
+
+site.brand.w1.clearscreen = บนหน้าจอ เว้นระยะรอบปลายลำแสงหนึ่งรัศมีวงแหวน (ประมาณ 0.48 เท่าของรัศมีถึงปลายลำแสง) โดยให้มีเฉพาะพื้นหลังอยู่ในระยะนั้น โลโก้สถานะขนาดเล็กกว่า 32 px ในส่วนแสดงผลของแพลตฟอร์มใช้ระยะขั้นต่ำ 8% ของขนาดที่แสดง
+
+site.brand.w1.colorddheading = สี: ควรทำ · ไม่ควรทำ
+
+site.brand.w1.colorsintro = ชุดสีแบรนด์กำหนดตายตัวไว้ ได้แก่ สีโลโก้ 2 เฉด สีส้มโหมดสว่างที่ผ่านเกณฑ์การเข้าถึง 2 เฉด พื้นหลัง 4 เฉด สีโทน 2 เฉด และวัสดุ 1 ชนิด (สีสถานะ UI และโหมดมืดอยู่ด้านล่าง) เลือกตัวอย่างสีใดก็ได้เพื่อคัดลอกค่า hex
+
+site.brand.w1.colrole = บทบาท & คอนทราสต์โหมดมืด
+
+site.brand.w1.coltoken = โทเค็น
+
+site.brand.w1.copyanimsvg = คัดลอก SVG แบบเคลื่อนไหว
+
+site.brand.w1.copycallout = คัดลอกไฟล์เหล่านี้ไปใส่ในสิ่งที่คุณสร้าง อย่าลิงก์มาที่ไฟล์เหล่านี้โดยตรง เพราะการลิงก์จะส่งคำขอของเจ้าของมายังเซิร์ฟเวอร์ของเรา และแอปของคุณไม่จำเป็นต้องใช้เครือข่ายเพื่อใช้งานโทเค็นของเรา
+
+site.brand.w1.copyhex1a1a1a = คัดลอกรหัส hex #1A1A1A
+
+site.brand.w1.copyhexa15f17 = คัดลอกรหัส hex #A15F17
+
+site.brand.w1.copyhexe4d6bc = คัดลอกรหัส hex #E4D6BC
+
+site.brand.w1.copyhexefe4cf = คัดลอกรหัส hex #EFE4CF
+
+site.brand.w1.copyhexfbefdd = คัดลอกรหัส hex #FBEFDD
+
+site.brand.w1.copyhexffffff = คัดลอกรหัส hex #FFFFFF
+
+site.brand.w1.copytokenscss = คัดลอก tokens.css
+
+site.brand.w1.copytokensdark = คัดลอก tokens-dark.css
+
+site.brand.w1.ctabrowse = ดูโลโก้ & ไอคอน
+
+site.brand.w1.ctakit = ดาวน์โหลดชุดแบรนด์ (.zip)
+
+site.brand.w1.darkappearance = รูปลักษณ์แบบมืด
+
+site.brand.w1.darkheading = โทเค็นรูปลักษณ์แบบสว่าง & มืด
+
+site.brand.w1.darkintro = พื้นผิวเป็นไปตามการตั้งค่ารูปลักษณ์ของระบบเจ้าของ ไม่ขึ้นกับนาฬิกา ค่าสีมืดทุกค่าเกิดจากการผสมสีแบรนด์ด้วย OKLab โดยข้อความเปลี่ยนเป็นครีมสำหรับไทล์ #FCF3E4 พื้นผิวกล่องค่อย ๆ สว่างขึ้นตามระดับชั้น (#221C19 ถึง #2B231C ถึง #332820) และข้อความสีส้มบนพื้นเข้มปรับสว่างเป็น #F2A451 เพื่อให้ลิงก์และกรอบโฟกัสผ่าน 7:1
+
+site.brand.w1.dd1do = เปิดวงแหวนตรงกลางไว้
+
+site.brand.w1.dd1dobody = วงกลมเปิดตรงกลางคือเอกลักษณ์ของโลโก้ ไม่ต้องใส่ตัวอักษร ตัวย่อ หรือแผ่นรองด้านหลัง
+
+site.brand.w1.dd1dont = อย่าวางสิ่งใดไว้ในวงแหวน
+
+site.brand.w1.dd1dontbody = ห้ามใส่คำ สัญลักษณ์ หรือป้ายไว้ในวงกลมที่เปิดอยู่
+
+site.brand.w1.dd2do = ใช้สีแบรนด์ สีขาว หรือสีหมึก
+
+site.brand.w1.dd2dobody = ใช้ลำแสง #FFCC33 และวงแหวน #E8913A บนพื้นสว่าง และเปลี่ยนเป็นสีขาวบนพื้นเข้ม
+
+site.brand.w1.dd2dont = อย่าเปลี่ยนสีโลโก้
+
+site.brand.w1.dd2dontbody = ห้ามเปลี่ยนเฉดสี ย้อมสีลำแสง หรือนำสีส้มสำหรับข้อความมาใช้กับโลโก้
+
+site.brand.w1.dd3do = วางโลโก้ตั้งตรงและแบนราบ
+
+site.brand.w1.dd3dobody = ใช้ไฟล์เวกเตอร์ต้นฉบับโดยไม่ดัดแปลง ไม่มีเงา แสงฟุ้ง หรือการไล่สีบนโลโก้
+
+site.brand.w1.dd3dont = อย่ายืด หมุน หรือใส่เอฟเฟกต์
+
+site.brand.w1.dd3dontbody = การยืด เอียง หรือใส่เงาทำลายความสมมาตรของลำแสงสิบแฉก
+
+site.brand.w1.dd4do = วางโลโก้บนพื้นเรียบสะอาด
+
+site.brand.w1.dd4dobody = วางบนพื้นครีม ขาว หรือสีหมึกโดยตรง พร้อมเว้นระยะรอบปลายลำแสง
+
+site.brand.w1.dd4dont = อย่าขังโลโก้ไว้ในกรอบป้าย
+
+site.brand.w1.dd4dontbody = ห้ามล้อมโลโก้ไว้ในบล็อกสีส้มหรือกรอบแคบที่มีเส้นขอบ
+
+site.brand.w1.dd5do = เขียน { $slot-1 } เป็นตัวพิมพ์เล็ก
+
+site.brand.w1.dd5dobody = { $slot-1 }, { $slot-2 } และ { $slot-3 } ใช้ตัวพิมพ์เล็กทุกที่ แม้ขึ้นต้นประโยค
+
+site.brand.w1.dd5dont = อย่าใช้ตัวพิมพ์ใหญ่หรือขึ้นต้นคำด้วยตัวใหญ่
+
+site.brand.w1.dd5dontbody = ห้ามเขียน Solstone, SOLSTONE หรือ SolStone ในเนื้อหาหรือหัวเรื่อง
+
+site.brand.w1.dd6do = เรนเดอร์จาก SVG ที่ขนาดเป้าหมาย
+
+site.brand.w1.dd6dobody = ส่งออกจากไฟล์เวกเตอร์ต้นฉบับโดยตรงตามขนาดพิกเซลที่ต้องการ
+
+site.brand.w1.dd6dont = อย่าย่อขนาดไฟล์ PNG ใหญ่
+
+site.brand.w1.dd6dontbody = การย่อ PNG ขนาด 1024 px ลงเป็น 16 px ทำให้ลำแสงสิบแฉกเบลอติดกัน
+
+site.brand.w1.deepdives = คู่มือประกอบ
+
+site.brand.w1.dltokenscss = ดาวน์โหลด tokens.css
+
+site.brand.w1.dltokensdark = ดาวน์โหลด tokens-dark.css
+
+site.brand.w1.dontmodify = ห้ามดัดแปลงโลโก้: ไม่เปลี่ยนสี (ใช้ไฟล์สีเต็มรูปแบบ สีขาว หรือสีหมึกที่เตรียมไว้) ไม่ยืด ไม่หมุน และไม่ใส่เอฟเฟกต์
+
+site.brand.w1.downloadkit = { $slot-1 }ดาวน์โหลดชุด { $slot-2 } ทั้งหมด (.zip){ $slot-3 }: โลโก้ทุกแบบ แบบสถานะ ชุดจัดวางตราและชื่อ ไอคอนแอป ไอคอนแอป journal คิวอาร์โค้ด ชุดไฟล์ PNG ครบทุกขนาด (16 ถึง 1024 px) ไฟล์ PDF แบบเวกเตอร์ และ README.txt
+
+site.brand.w1.fourrules = กฎการใช้ถ้อยคำ 4 ข้อ
+
+site.brand.w1.goldrole = ลำแสงของโลโก้ ค่าสี 45° ใช้ตกแต่งเท่านั้น
+
+site.brand.w1.groundsheading = พื้นหลัง สีโทน & วัสดุ
+
+site.brand.w1.groundsintro = สีครีมทั้งสองเฉดแตกต่างกันและใช้แทนกันไม่ได้ ครีมสำหรับไทล์มีโทนอุ่นกว่าเพื่อให้ไอคอนหรือไทล์ QR ดูเป็นชิ้นวัตถุ ส่วนครีมสำหรับพื้นหน้าเว็บออกขาวนวลและไม่ใช้เป็นพื้นไอคอน สีหมึกเป็นพื้นหลังเต็มหน้า ไม่ใช่โหมดมืด
+
+site.brand.w1.herolede = โลโก้ ชุดจัดวางตราและชื่อ โลโก้สถานะ ไอคอนแอป สี ระบบแบรนด์ และถ้อยคำของ { $slot-1 } หยิบไปใช้ได้ตามต้องการ สำหรับสื่อ เขียนถึง { $slot-2 } หรือแสดงว่าโครงการของคุณใช้งานร่วมกับแพลตฟอร์มนี้ได้ ไม่ต้องมีบัญชี ไม่ต้องกรอกฟอร์ม และไม่ต้องส่งอีเมลขออนุญาต
+
+site.brand.w1.horizintro = โลโก้วางข้าง { $slot-1 } โดยไม่มีส่วนท้ายโดเมน และขยายโลโก้ให้สมดุลกับเวิร์ดมาร์ก ใช้สำหรับผนังผู้สนับสนุน ตารางพาร์ตเนอร์ และแถวโลโก้ใด ๆ ที่ชุดจัดวางตราและชื่อแบบซ้อนดูบางเกินไปเมื่อวางคู่กับชื่อแบรนด์อื่น
+
+site.brand.w1.horizlockup = ชุดจัดวางตราและชื่อแนวนอน
+
+site.brand.w1.horizlockupnote = สีเต็มรูปแบบ สำหรับพื้นสว่าง
+
+site.brand.w1.horizlockupwhite = ชุดจัดวางตราและชื่อแนวนอน สีขาว
+
+site.brand.w1.horizlockupwhitenote = สีขาวทั้งหมด สำหรับพื้นเข้ม
+
+site.brand.w1.icondark = สี่เหลี่ยมสีเข้ม
+
+site.brand.w1.icondarknote = สี่เหลี่ยมสี #221C19 เต็มพื้นที่ที่ขนาด 97% สำหรับโหมดมืดของระบบบน ios, macos และ android
+
+site.brand.w1.iconlight = สี่เหลี่ยมสีสว่าง
+
+site.brand.w1.iconlightnote = สี่เหลี่ยมครีมสำหรับไทล์ #FCF3E4 เต็มพื้นที่ที่ขนาด 97% สำหรับ ios, Google Play และ apple-touch-icon (ระบบปฏิบัติการครอบมุมให้เอง)
+
+site.brand.w1.iconsquircle = สี่เหลี่ยมมุมโค้งแบบ squircle
+
+site.brand.w1.iconsquirclenote = หน้าตาแบบไอคอนที่ติดตั้งแล้ว: สี่เหลี่ยมมุมโค้งแบบ squircle สีครีมสำหรับไทล์ #FCF3E4 ที่ขนาด 97% มุมโปร่งใส สำหรับสไลด์ เอกสาร และตัวอย่าง
+
+site.brand.w1.icontransparent = โปร่งใส
+
+site.brand.w1.icontransparentnote = วงแหวนเปิดตรงกลาง ขนาด 100% เต็มขอบบนพื้นโปร่งใส สำหรับ windows linux ส่วนขยายเบราว์เซอร์ favicon และ Garmin
+
+site.brand.w1.iconwatch = นาฬิกา
+
+site.brand.w1.iconwatchnote = สีดำ OLED #000000 เต็มพื้นที่ที่ขนาด 95% สำหรับหน้าจอรันเชอร์ทรงกลมบน watchos และ wear os
+
+site.brand.w1.idheading = อัตลักษณ์ & ข้อความสีส้ม
+
+site.brand.w1.inkrole = ข้อความหลักบนพื้นสว่าง และพื้นหลังกราฟิกโทนเข้มเต็มพื้นที่
+
+site.brand.w1.journaliconcard = ไอคอนแอป journal
+
+site.brand.w1.journaliconheading = ไอคอนแอป journal
+
+site.brand.w1.journaliconintro = แอป journal ไม่ใช้โลโก้ดวงอาทิตย์ ไอคอนของแอปคือเครื่องหมายของ journal ของเจ้าของ ประกอบด้วยชิป 2 ชิ้นเหนือคำตัวพิมพ์เล็ก 2 คำบนพื้นครีมสำหรับไทล์ #FCF3E4 ตอนติดตั้งและก่อนตั้งค่า แอป journal จะแสดงไทล์รอตั้งค่าแบบทั่วไป ("your" อยู่เหนือ "journal" พร้อมชิปเส้นประเปล่า 2 ชิป) เมื่อ journal ของคุณมีเครื่องหมายแล้ว แอป journal จะประกอบชิป 2 ชิ้นและคำ 2 คำของคุณเองบนเครื่อง เพื่อให้สังเกต journal ได้ทันที
+
+site.brand.w1.journaliconnote = ไทล์รอตั้งค่าแบบทั่วไปบนครีมสำหรับไทล์ #FCF3E4: ชิปเส้นประสี #B06A1A และ #A57F0E บนครีมสำหรับพื้นหน้าเว็บ #FEFCF8 ตัวอักษร Comfortaa Bold สี #3F3830
+
+site.brand.w1.jumptosection = ข้ามไปยังหัวข้อ
+
+site.brand.w1.labeldo = ควรทำ
+
+site.brand.w1.labeldont = ไม่ควรทำ
+
+site.brand.w1.labelinsteadof = แทนที่
+
+site.brand.w1.labelwhy = เหตุผล
+
+site.brand.w1.labelwrite = เขียนว่า
+
+site.brand.w1.lightappearance = รูปลักษณ์แบบสว่าง
+
+site.brand.w1.lineagent = { $slot-1 }คำโปรยสำหรับเอเจนต์{ $slot-2 }ความจำที่เอเจนต์ของคุณใช้ทำงานได้ อยู่บนอุปกรณ์ และเป็นของคุณเอง
+
+site.brand.w1.linehomehead = { $slot-1 }หัวเรื่องหน้าหลัก{ $slot-2 }journal ที่คุณต้องการมาตลอด เก็บไว้เพื่อคุณ
+
+site.brand.w1.linehomesub = { $slot-1 }บรรทัดรองหน้าหลัก{ $slot-2 }อยู่บนเครื่องเสมอ · โอเพนซอร์ส 100% · เป็นของคุณคนเดียว
+
+site.brand.w1.linepress = { $slot-1 }ข้อความมาตรฐานสำหรับสื่อ{ $slot-2 }{ $slot-3 } คือ public benefit corporation ในรัฐ Colorado ที่สร้างเครื่องมือโอเพนซอร์สซึ่งเคารพความเป็นส่วนตัว เพื่อการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง ช่วยให้แต่ละบุคคลรวบรวมและทำความเข้าใจข้อมูลส่วนตัวของตนได้โดยตรง ผลิตภัณฑ์หลักของบริษัทคือ { $slot-4 } แพลตฟอร์ม journal ส่วนตัวแบบโอเพนซอร์สที่ทำงานบนเครื่องเป็นหลัก แอป { $slot-4 } รับสิ่งที่คุณแชร์กับแอป และทั้งหมดจะเข้า journal ของคุณ ซึ่งเป็นความจำที่เอเจนต์ AI ที่คุณใช้ทำงานร่วมได้ เป็นส่วนตัวเสมอและเป็นของคุณคนเดียว ข้อผูกพันที่มีผลบังคับใน Article 8 ของ articles of incorporation ของ { $slot-3 } ล็อกคำมั่นด้านความเป็นส่วนตัวของบริษัทไว้ ผู้สืบทอดใด ๆ ต้องรับข้อผูกพันที่คุ้มครองไม่น้อยไปกว่าเดิม และข้อมูลของคุณจะไม่มีวันถูกขาย ข้อผูกพันเหล่านี้แก้ไขไม่ได้หากไม่มีลายเซ็นของผู้ก่อตั้งด้วยตนเอง และหลังจากผู้ก่อตั้งพ้นหน้าที่ ถ้อยคำจะแก้ได้เฉพาะให้คุ้มครองมากขึ้น ไม่มีทางลดลง ก่อตั้งโดย jeremie miller (ผู้สร้าง XMPP/Jabber) ในปี 2026
+
+site.brand.w1.lockups = ชุดจัดวางตราและชื่อ
+
+site.brand.w1.lockupsintro = ชุดจัดวางตราและชื่อ 2 แบบ ทั้งคู่ใช้ Comfortaa Bold ที่แปลงเป็นเส้นขอบแล้วจึงไม่ต้องใช้ไฟล์ฟอนต์ เก็บลำแสงและตัวอักษรไว้ด้วยกัน และอย่าตัดขอบ
+
+site.brand.w1.logofiles = ไฟล์โลโก้
+
+site.brand.w1.metadesc = โลโก้ ชุดจัดวางตราและชื่อ โลโก้สถานะ ไอคอนแอป สี ระบบแบรนด์ ถ้อยคำ และโทเค็นดีไซน์ของ { $slot-1 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต หน้านี้ไม่โหลดสิ่งใดจากเซิร์ฟเวอร์ของผู้อื่น
+
+site.brand.w1.neutralbody = สีหมึกโทนอุ่น (#5B5246 อ่อน · #6E6453 จาง) เหมาะกับพื้นครีมโทนอุ่น คู่กับเส้นคั่นบางโทนอุ่น (#ECE3D0 และ #E2D7BF) บนพื้นกระดาษสีขาวล้วน หมึกโทนอุ่นจะดูหม่น จึงควรใช้หมึกโทนกลาง (#555555 อ่อน · #767676 จาง) ส่วนหมึกหลัก #1A1A1A ใช้ได้กับทั้งสองพื้น
+
+site.brand.w1.neutralheading = สีหมึกโทนอุ่น เทียบกับโทนกลางสำหรับกระดาษ
+
+site.brand.w1.nobluerule = สถานะแจ้งข้อมูลและสถานะรอไม่เคยใช้สี และไม่มีสีฟ้าสำหรับข้อมูล สีส้มแบรนด์ใช้บอกเพียงสถานะเดียว คือมีสิ่งที่รอคุณดำเนินการ
+
+site.brand.w1.oncream = บนพื้นครีม
+
+site.brand.w1.onink = บนพื้นสีหมึก
+
+site.brand.w1.orangeink31 = หมึกสีส้ม (3:1)
+
+site.brand.w1.orangeink31role = เส้นกรอบโฟกัส UI ที่ไม่ใช่ข้อความ และข้อความขนาดใหญ่บนพื้นสว่าง ผ่าน 3:1 แต่ไม่ถึง 4.5:1
+
+site.brand.w1.orangerole = วงแหวนโลโก้และพื้นปุ่มหลักแบบเรียบ ค่าสี 30° ใช้ตกแต่งเท่านั้น ห้ามใช้เป็นสีข้อความ
+
+site.brand.w1.orangetextaa = ข้อความสีส้ม (AA)
+
+site.brand.w1.orangetextaarole = ข้อความสีส้มขนาดปกติและลิงก์บนพื้นสว่าง ผ่าน 4.5:1 บนพื้นขาว ครีมสำหรับพื้นหน้าเว็บ และครีมสำหรับไทล์
+
+site.brand.w1.orangewash = สีส้มอ่อน
+
+site.brand.w1.orangewashrole = สีอ่อนสำหรับแถบโทนอุ่นและป้ายแคปซูล จับคู่กับข้อความสีหมึก #1A1A1A บนพื้นสว่าง
+
+site.brand.w1.printheading = งานพิมพ์ & สีพิเศษ
+
+site.brand.w1.qrcreamnote = แบบมาตรฐาน: เข้ารหัส { $slot-1 } ผ่านการทดสอบสแกนแล้ว
+
+site.brand.w1.qrcreamtitle = QR สีครีม
+
+site.brand.w1.qrheading = คิวอาร์โค้ด
+
+site.brand.w1.qrintro = ผ่านการทดสอบสแกนด้วยตัวถอดรหัส 2 ตัว เข้ารหัส { $slot-1 } คงขนาดอย่างน้อย 2 ซม. (0.8 นิ้ว) ในงานพิมพ์ รักษาพื้นที่ว่างรอบโค้ด และอย่าเปลี่ยนสีหรือตัดขอบ ไทล์สีครีมเป็นแบบมาตรฐานสำหรับพื้นครีมและพื้นโทนกลาง ส่วนไทล์สีขาวใช้เฉพาะบนพื้นขาวล้วนเท่านั้น จุดจับตำแหน่งสี #B06A1A เป็นข้อยกเว้นเชิงการใช้งานเพียงจุดเดียวเพื่อให้ตัวสแกนเห็นคอนทราสต์ชัด
+
+site.brand.w1.qrwhitenote = แบบรอง: ใช้เฉพาะบนพื้นขาวล้วนเท่านั้น
+
+site.brand.w1.qrwhitetitle = QR สีขาว
+
+site.brand.w1.ramp16 = SVG สำหรับ favicon เท่านั้น
+
+site.brand.w1.ramp22 = ขนาดขั้นต่ำของโลโก้สถานะ
+
+site.brand.w1.ramp32 = ขนาดขั้นต่ำของโลโก้ปกติ
+
+site.brand.w1.ramp48 = UI & ป้าย
+
+site.brand.w1.ramp68 = งานบรรณาธิการ & ส่วนหัว
+
+site.brand.w1.readylines = ข้อความพร้อมคัดลอก
+
+site.brand.w1.resbrandmd = คู่มือแบรนด์นี้ในรูปไฟล์ Markdown ข้อความธรรมดาไฟล์เดียวสำหรับเอเจนต์เขียนโค้ด
+
+site.brand.w1.resdayground = ข้อกำหนด dayground ระบบวาดอ้างอิง (dayground.js) และตัวเลขทดสอบ (dayground.json)
+
+site.brand.w1.restokenscss = ชุดสีสว่าง แบบอักษร ระยะห่าง ความโค้งมุม และขนาดเป้ากด
+
+site.brand.w1.restokensdark = โทเค็นรูปลักษณ์แบบมืดที่เลือกเปิดใช้ได้ตาม prefers-color-scheme
+
+site.brand.w1.rule1body = หัวเรื่อง ป้ายกำกับ ปุ่ม และตัวอักษรตัวแรกของประโยคใช้ตัวพิมพ์เล็กทั้งหมด เฉพาะเอกสารทางกฎหมายที่เป็นทางการเท่านั้นที่ใช้ตัวพิมพ์ใหญ่ต้นประโยค { $slot-1 }, { $slot-2 } และ { $slot-3 } ใช้ตัวพิมพ์เล็กเสมอ ส่วนชื่อบุคคลที่สาม ชื่อสถานที่ และตัวย่อมาตรฐานคงรูปแบบตัวพิมพ์ตามต้นฉบับ
+
+site.brand.w1.rule1title = ใช้ตัวพิมพ์เล็กทุกที่
+
+site.brand.w1.rule2body = ผู้ที่ใช้งาน { $slot-1 } เป็นเจ้าของ journal และคีย์ของตนเอง เราจึงเรียกว่าเจ้าของ ในถ้อยคำผลิตภัณฑ์และสื่อ เราใช้คำว่าลูกค้าเฉพาะความสัมพันธ์แบบบริการที่ชำระเงินเท่านั้น (เอกสารทางกฎหมายที่เป็นทางการใช้คำนิยามที่กว้างกว่าจาก articles of incorporation ของ { $slot-2 }) และเราไม่เคยอ้างจำนวนเจ้าของที่เราออกแบบซอฟต์แวร์ไม่ให้นับ
+
+site.brand.w1.rule2title = เจ้าของ ไม่ใช่ผู้ใช้
+
+site.brand.w1.rule3body = { $slot-1 } คือแพลตฟอร์มและแอปที่คุณติดตั้งบนอุปกรณ์ ส่วน journal ของคุณคือความจำที่เก็บสิ่งที่คุณแชร์ ทุกข้อความที่ระบุว่าแอปนี้รับข้อมูลอะไรบ้างจะกล่าวถึง journal ของคุณควบคู่กันเสมอ
+
+site.brand.w1.rule3title = สองส่วน: แอป { $slot-1 } และ journal ของคุณ
+
+site.brand.w1.rule4body = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอป ส่วน journal ของคุณเก็บ เก็บรักษา และดูแลสิ่งนั้น เราอธิบายการดูแลข้อมูลและกลไกอย่างตรงไปตรงมา แทนการใช้คำอย่างการเฝ้าดู การติดตาม หรือโทรมาตรที่ซ่อนไว้
+
+site.brand.w1.rule4title = คำกริยาตรงไปตรงมา ไม่ใช้กรอบคิดเชิงสอดส่อง
+
+site.brand.w1.secappicons = ไอคอนแอป & QR
+
+site.brand.w1.secstatus = สถานะ
+
+site.brand.w1.secthelogo = โลโก้
+
+site.brand.w1.sectokens = โทเค็น & เอเจนต์
+
+site.brand.w1.sectokensheading = โทเค็นดีไซน์ & สำหรับเอเจนต์
+
+site.brand.w1.sectypography = แบบอักษร
+
+site.brand.w1.secvoice = น้ำเสียง & ถ้อยคำ
+
+site.brand.w1.seelogobuilt = ดูวิธีสร้างโลโก้ →
+
+site.brand.w1.sixstatus = โลโก้สถานะทั้ง 6 แบบ
+
+site.brand.w1.sizeclear = ขนาด & ระยะเว้นรอบ
+
+site.brand.w1.sizerampintro = เรขาคณิตเดียวใช้งานได้ทุกขนาด เรนเดอร์จาก SVG ตามขนาดพิกเซลเป้าหมายเสมอ ห้ามย่อไฟล์ PNG ขนาดใหญ่หรือขยายไฟล์ PNG ขนาดเล็ก
+
+site.brand.w1.specagents = สำหรับเอเจนต์
+
+site.brand.w1.specappearances = รูปลักษณ์
+
+site.brand.w1.specappearancesval = สว่าง · มืด (ตามระบบของคุณ)
+
+site.brand.w1.speccookies = คุกกี้
+
+site.brand.w1.spechosts = โฮสต์บุคคลที่สาม
+
+site.brand.w1.speclanguages = ภาษา
+
+site.brand.w1.speclanguagesval = หลายภาษา · ไม่ใช้คุกกี้
+
+site.brand.w1.specsurfaces = แพลตฟอร์ม
+
+site.brand.w1.specsurfacesval = web, mac, windows, linux, iphone, ipad, android และนาฬิกา
+
+site.brand.w1.stackedlockup = ชุดจัดวางตราและชื่อแบบซ้อน
+
+site.brand.w1.stackedlockupnote = โลโก้วางซ้อนเหนือ { $slot-1 } สำหรับเสื้อผ้า สติกเกอร์ และงานพิมพ์ สีเต็มรูปแบบใช้ได้ทั้งบนพื้นครีมโทนอุ่นและพื้นสีหมึก
+
+site.brand.w1.stackedlockupwhite = ชุดจัดวางตราและชื่อแบบซ้อน สีขาว
+
+site.brand.w1.stackedlockupwhitenote = สีขาวทั้งหมด สำหรับพื้นเข้มและเสื้อผ้าสีเข้ม
+
+site.brand.w1.staticsvg = SVG แบบนิ่ง
+
+site.brand.w1.stattention = ต้องตรวจสอบ
+
+site.brand.w1.stattentionnote = รับอยู่ แต่มีบางอย่างรอคุณ เครื่องหมายอัศเจรีย์ทรงเรียวแทนที่วงแหวนเปิด
+
+site.brand.w1.statusfloor = ออฟไลน์คือสถานะตั้งต้นที่ตรงไปตรงมา พื้นผิวใดจะไม่แสดงว่าทำงานปกติจนกว่าจะยืนยันเส้นทางได้แล้ว เมื่อเล็กกว่า 22 px รูปทรงของออฟไลน์และข้อผิดพลาดจะแยกไม่ออก ดังนั้น 22 px จึงเป็นขนาดขั้นต่ำของชุดโลโก้สถานะ
+
+site.brand.w1.statusintro = มีโลโก้สถานะ 6 แบบ ไม่มีแบบที่ 7 ทุกแบบตอบคำถามเดียว คือ journal ของคุณกำลังรับสิ่งที่คุณแชร์อยู่ตอนนี้หรือไม่?
+
+site.brand.w1.stconnecting = กำลังเชื่อมต่อ
+
+site.brand.w1.stconnectingnote = กำลังจะทราบผล ช่องว่างที่เคลื่อนที่วนครึ่งวงแหวนที่ 1.0 วินาทีต่อรอบ หากเปิดโหมดลดการเคลื่อนไหวให้แสดงภาพนิ่ง
+
+site.brand.w1.sterror = ข้อผิดพลาด
+
+site.brand.w1.sterrornote = ไม่ได้รับ เพราะมีบางอย่างขัดข้อง รูป X แบบเหลี่ยมแทนที่วงแหวน
+
+site.brand.w1.sthealthy = ทำงานปกติ
+
+site.brand.w1.sthealthynote = รับอยู่ journal ของคุณกำลังรับสิ่งที่คุณแชร์ นี่คือโลโก้ปกติเอง
+
+site.brand.w1.stoffline = ออฟไลน์
+
+site.brand.w1.stofflinenote = ไม่ได้รับ และไม่ใช่เพราะคุณเลือกไว้ สายฟ้าอยู่ระหว่างชิ้นส่วนวงแหวนขนาด 110° สองชิ้น
+
+site.brand.w1.stpaused = พักอยู่
+
+site.brand.w1.stpausednote = ไม่ได้รับ เพราะคุณพักการรับข้อมูลไว้หรือยังตั้งค่าครั้งแรกไม่เสร็จ มีขีดแนวนอนปลายมนหนึ่งขีด
+
+site.brand.w1.surfacecreamrole = พื้นหน้าเว็บและพื้นผิวเว็บ ไม่ใช้เป็นพื้นไอคอน
+
+site.brand.w1.sysintro = ทุกอย่างที่ใช้สร้างภาพ { $slot-1 } นอกเหนือจากโลโก้ ได้แก่ ตัวเลขไม่กี่ค่า ความหนาเส้นหนึ่งค่า ภาพวาดหนึ่งภาพ ลายพื้นหนึ่งแบบ และกฎเดียวสำหรับทุกชิ้นงาน ส่วนใหญ่มาจากเรขาคณิตของโลโก้ ส่วนภาพวาดมาจากท้องฟ้าเหนือ Denver
+
+site.brand.w1.tilecreamrole = พื้นไอคอนและไทล์ QR ค่าสี 37.5°
+
+site.brand.w1.tokcream = หน้าเว็บ / แผงยุบตัว (หมึก 15.3:1 โหมดมืด)
+
+site.brand.w1.tokcreambright = การ์ด ช่องป้อนข้อมูล แผงส่วน (หมึก 14.0:1 โหมดมืด)
+
+site.brand.w1.tokdanger = ข้อความข้อผิดพลาดและสีพื้นอ่อน (6.0:1 บนกระดาษสีเข้ม)
+
+site.brand.w1.tokensintro = กำลังสร้างไทล์ แอปเสริม หรือการเชื่อมต่อสำหรับเจ้าของจาก journal อยู่ไหม? ดึงสไตล์ชีตและข้อกำหนดแบบข้อความธรรมดาชุดจริงไปใช้ได้เลย
+
+site.brand.w1.tokhairline = เส้นแบ่งและเส้นขอบ
+
+site.brand.w1.tokink = ข้อความหลัก
+
+site.brand.w1.tokinkfaint = ข้อมูลกำกับและคำบรรยายบนพื้นโทนอุ่น (6.0:1+ โหมดมืด)
+
+site.brand.w1.tokinksoft = ข้อความรองบนพื้นโทนอุ่น (8.5:1+ โหมดมืด)
+
+site.brand.w1.tokonbrand = ข้อความบนพื้นเรียบ #E8913A หรือ #FFCC33 (คงเดิมทั้งสองโหมด 7.08:1 / 11.55:1)
+
+site.brand.w1.tokondanger = ป้ายกำกับบนพื้นแดงทึบ (7.27:1 สว่าง · 7.31:1 มืด)
+
+site.brand.w1.tokorange = ข้อความ ลิงก์ และกรอบโฟกัสสีส้ม (7.0:1 บนกระดาษสีเข้ม)
+
+site.brand.w1.tokorangewash = สีพื้นอ่อนสำหรับป้ายโทนอุ่น (หมึก 10.5:1 · #F2A451 5.6:1 มืด)
+
+site.brand.w1.tokpanel = คอนเทนเนอร์เหนือ dayground
+
+site.brand.w1.tokpaper = การ์ดยกนูน แถวที่จัดกลุ่ม (หมึก 13.0:1 โหมดมืด)
+
+site.brand.w1.toksuccess = สถานะทำงานปกติ / เสร็จแล้ว (6.0:1 บนกระดาษสีเข้ม)
+
+site.brand.w1.tokwarn = สถานะระวัง / รอดำเนินการ (6.1:1 บนกระดาษสีเข้ม)
+
+site.brand.w1.tone1 = สีโทน 1
+
+site.brand.w1.tone2 = สีโทน 2
+
+site.brand.w1.tonesrole = ต่อยอดจากครีมสำหรับไทล์ ใช้กับรอยกดจมและพื้นผิวในโทนเดียวกัน สีโทนนับเป็นพื้นหลัง
+
+site.brand.w1.tsaction = { $slot-1 }ปุ่มข้อความ{ $slot-2 } · Inter Bold 16 px · ข้อความสีส้ม · ขีดเส้นใต้ 1 px ห่าง 3 px
+
+site.brand.w1.tsbody = { $slot-1 }ข้อความเนื้อหา{ $slot-2 } · Inter 17 px บนเว็บ (16 px ในแอป) · สีหมึก
+
+site.brand.w1.tsdisplay = { $slot-1 }ข้อความแสดงผลขนาดใหญ่{ $slot-2 } · Comfortaa Bold · ตัวพิมพ์เล็ก
+
+site.brand.w1.tseyebrow = { $slot-1 }ป้ายเหนือหัวเรื่อง{ $slot-2 } · Inter Bold 13 px · ข้อความสีส้ม (#A15F17 สว่าง / #F2A451 มืด) · วางหลังเส้นส้มสั้น ๆ ไม่เพิ่มระยะห่างตัวอักษร ไม่ใช้ตัวพิมพ์ใหญ่
+
+site.brand.w1.typeintro = แบบอักษร 2 ชุด: Comfortaa สำหรับข้อความแสดงผลขนาดใหญ่ และ Inter สำหรับเนื้อหา ทั้งคู่เป็นโอเพนซอร์สและโฮสต์เองจาก { $slot-1 } ไม่เคยโหลดจาก CDN ฟอนต์ ทุกอย่างเป็นตัวพิมพ์เล็ก ขนาด น้ำหนัก และสีจึงทำหน้าที่สร้างลำดับชั้นผ่านสไตล์ที่มีชื่อ 7 แบบ
+
+site.brand.w1.voiceintro = คำอธิบายพร้อมคัดลอกและกฎ 4 ข้อสำหรับการเขียนถึง { $slot-1 }
+
+site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } บน { $slot-1 }#FFFFFF{ $slot-2 } · 2.46:1 · { $slot-3 }ไม่ผ่านสำหรับข้อความ{ $slot-4 } ใช้กับโลโก้และพื้นสำหรับหมึกเข้มเท่านั้น
+
+site.brand.w1.wcag2 = { $slot-1 }#E8913A{ $slot-2 } บน { $slot-1 }#FEFCF8{ $slot-2 } (ครีมสำหรับพื้นหน้าเว็บ) · 2.40:1 · { $slot-3 }ไม่ผ่านสำหรับข้อความ{ $slot-4 } ใช้ #A15F17 (4.92:1) หรือ #B06A1A สำหรับขนาดใหญ่/โฟกัส (4.16:1)
+
+site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } บน { $slot-1 }#FCF3E4{ $slot-2 } (ครีมสำหรับไทล์) · 2.23:1 · { $slot-3 }ไม่ผ่านสำหรับข้อความ{ $slot-4 } ใช้ #A15F17 (4.58:1) หรือ #B06A1A สำหรับขนาดใหญ่/โฟกัส (3.88:1)
+
+site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } บน { $slot-1 }#E8913A{ $slot-2 } (ปุ่มหลัก) · 7.08:1 · { $slot-3 }ผ่าน (AAA){ $slot-4 } ทั้งโหมดสว่างและมืด
+
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } บน { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (ข้อความสีส้มโหมดมืด) · 7.0:1 / 7.5:1 / 8.2:1 · { $slot-3 }ผ่าน (AA/AAA){ $slot-4 }
+
+site.brand.w1.wcagbody = โลโก้ { $slot-1 } ใช้สูตรเดียวบนทุกพื้นผิว คือวงแหวนสี #E8913A กับลำแสงสี #FFCC33 เนื่องจากโลโก้เป็นกราฟิกไม่ใช่ข้อความ จึงไม่อยู่ภายใต้กฎคอนทราสต์ข้อความ WCAG และสีส้ม sol ใช้ได้บนพื้นครีมและพื้นขาว ส่วนข้อความสีส้มต่างออกไป บนพื้นขาว ครีมสำหรับพื้นหน้าเว็บ และครีมสำหรับไทล์ ข้อความและลิงก์สีส้มขนาดปกติใช้ #A15F17 (ผ่าน 4.5:1 ทั้งสามพื้น ส่วนบนสีส้มอ่อนและสีโทนให้ใช้ #1A1A1A) ขณะที่เส้นกรอบโฟกัสและข้อความขนาดใหญ่ใช้ #B06A1A ได้ (ผ่าน 3:1) บนพื้นกราฟิกสีหมึก #1A1A1A ล้วน สี #E8913A ผ่าน 7.08:1 สำหรับโลโก้และการตกแต่ง แต่สีส้มข้อความสำหรับโหมดสว่างทั้งสองเฉดไม่ผ่าน 4.5:1 (#B06A1A ได้ 4.08:1 และ #A15F17 ได้ 3.45:1) ข้อความบนพื้นหมึกล้วนจึงใช้สีขาว #FFFFFF ในโหมดมืดของเว็บและแอป ข้อความและกรอบโฟกัสสีส้มใช้ #F2A451 (7.0:1 บน #332820 · 7.5:1 บน #2B231C · 8.2:1 บน #221C19) และปุ่มหลักยังคงใช้หมึกเข้ม #1A1A1A บนพื้นเรียบ #E8913A เสมอ (7.08:1)
+
+site.brand.w1.wcagheading = สีส้ม: โลโก้ เทียบกับข้อความ & คอนทราสต์ WCAG
+
+site.brand.w1.white = สีขาว
+
+site.brand.w1.whiterole = พื้นกระดาษและการ์ดยกนูน
+
+site.brand.w1.whybody = โลโก้ { $slot-1 } คือดวงอาทิตย์ มีลำแสงโค้งเข้า 10 แฉกรอบวงแหวนเปิด โดยไม่มีสิ่งใดวางข้างใน เวิร์ดมาร์กบริษัทสำหรับ { $slot-2 } ใช้ลำแสงและวงแหวนแบบเดียวกันแต่วาดกว้างขึ้นเพื่อใส่ "pbc" ข้างใน เราตั้งใจเปิดวงแหวนของ { $slot-3 } ไว้ เพราะไม่ต้องมีกรอบหรือแผ่นรองด้านหลัง
+
+site.brand.w2.cmpbtn1label = ปุ่มหลัก
+
+site.brand.w2.cmpbtn1spec = พื้นเรียบ #E8913A สีหมึก #1A1A1A (7.08:1 ทั้งสองโหมด) เมื่อชี้เมาส์ #DB8330
+
+site.brand.w2.cmpbtn2label = ปุ่มรอง
+
+site.brand.w2.cmpbtn2spec = พื้นโปร่งใส เส้นขอบ --hairline-2 หนา 1.5 px ข้อความ --ink
+
+site.brand.w2.cmpbtn2text = ดูเอกสาร
+
+site.brand.w2.cmpbtn3label = ปุ่มเตือนภัย
+
+site.brand.w2.cmpbtn3spec = พื้นทึบ --danger (#9F2D2D สว่าง / #D7998C มืด) ข้อความ --ink-on-danger (#FFFFFF สว่าง 7.27:1 / #1A1A1A มืด 7.31:1)
+
+site.brand.w2.cmpbtn3text = นำไทล์ออก
+
+site.brand.w2.cmpbtn4label = ปุ่มข้อความ
+
+site.brand.w2.cmpbtn4spec = ใช้ลิงก์ลูกศรขั้นถัดไปได้ไม่เกิน 1 ลิงก์ต่อแถบ อย่าใส่ลูกศรบนทุกการ์ด
+
+site.brand.w2.cmpbtn4text = อ่านคู่มือ →
+
+site.brand.w2.cmpbtnshead = ปุ่ม & ลิงก์
+
+site.brand.w2.cmpcopycss = คัดลอก CSS
+
+site.brand.w2.cmpcsshead = เคารพโหมดลดการเคลื่อนไหว
+
+site.brand.w2.cmperrbody = ตรวจสอบว่า journal ของคุณทำงานอยู่บนคอมพิวเตอร์เครื่องนี้ แล้วลองอีกครั้ง
+
+site.brand.w2.cmperrhead = กล่องข้อผิดพลาด
+
+site.brand.w2.cmperrnote = ใช้พื้น --danger-wash และข้อความ --danger (ผ่าน 4.5:1 ทั้งสองรูปลักษณ์) ระบุสิ่งที่ผิดพลาดและขั้นตอนถัดไปอย่างตรงไปตรงมา
+
+site.brand.w2.cmperrtitle = เชื่อมต่อกับ journal ของคุณไม่ได้
+
+site.brand.w2.cmpintro = องค์ประกอบพื้นฐานที่เรียบง่ายสำหรับไทล์ของเจ้าของ มุมมองเสริม และเครื่องมือเว็บ ตัวอย่างทุกชิ้นด้านล่างใช้ tokens.css และ tokens-dark.css ชุดเดียวกับที่คัดลอกจากหน้านี้
+
+site.brand.w2.cmplinkbody = ไม่ใช้สีเพียงอย่างเดียวเพื่อบอกลิงก์ ลิงก์ในเนื้อหาและบรรทัดท้ายหน้าจะขีดเส้นใต้ไว้ตลอด (1 px ระยะเยื้อง 0.18 em และหนา 2 px เมื่อชี้เมาส์) แถบนำทาง แถบสารบัญ รายการลิงก์ ปุ่มมีขอบ และแถวลูกศรยกเว้นได้ ส่วนปุ่มข้อความเดียวประจำแถบคงเส้นใต้ 1 px ไว้ตลอด
+
+site.brand.w2.cmplinktitle = กฎลิงก์ในเนื้อหา
+
+site.brand.w2.cmpmotionbody = การเคลื่อนไหวต้องมีเหตุผลรองรับ คือให้ผลตอบรับทันทีเมื่อเจ้าของกระทำบางอย่าง หรือสื่อสถานะจริง (เช่น โลโก้กำลังเชื่อมต่อหมุนวินาทีละ 1 รอบ หรือ dayground ขยับนาทีละ 1 ครั้ง) งดเอฟเฟกต์ค่อย ๆ ปรากฏเมื่อเลื่อนหน้า การ์ดลอยเมื่อชี้ และลูปตกแต่ง และเคารพ prefers-reduced-motion เสมอ
+
+site.brand.w2.cmpmotionhead = การเคลื่อนไหวที่สงบ
+
+site.brand.w2.cmpmotionlive = เคลื่อนไหวจริง (1.0 วินาที/รอบ)
+
+site.brand.w2.cmpmotionstatic = ลดการเคลื่อนไหว (ภาพนิ่ง)
+
+site.brand.w2.cmpmotiontoggle = ดูตัวอย่างลดการเคลื่อนไหว
+
+site.brand.w2.cmppanelhead = แผงทึบ & แถวที่จัดกลุ่ม
+
+site.brand.w2.cmppanelnote = ใช้แผงทึบหนึ่งแผงต่อแถบ ภายในแบ่งแถวด้วยเส้นคั่นบาง และไม่ซ้อนลึกกว่านั้น
+
+site.brand.w2.cmprow1k = ที่อยู่ของ journal
+
+site.brand.w2.cmprow1v = บนคอมพิวเตอร์เครื่องนี้
+
+site.brand.w2.cmprow2k = รูปลักษณ์
+
+site.brand.w2.cmprow2v = ตามระบบ
+
+site.brand.w2.cmprow3k = การอัปเดต
+
+site.brand.w2.cmprow3v = ตรวจสอบแล้วก่อนติดตั้ง
+
+site.brand.w2.cmpsettingshead = แผงการตั้งค่า
+
+site.brand.w2.dlpng = ดาวน์โหลด PNG
+
+site.brand.w2.dlpng2048 = ดาวน์โหลด PNG (2048 px)
+
+site.brand.w2.dlsvg = ดาวน์โหลด SVG
+
+site.brand.w2.doseconstruction = ลายโครง (ด้านนอก)
+
+site.brand.w2.dosefull = เต็มที่ (ด้านใน)
+
+site.brand.w2.dosehalf = ครึ่งเดียว (ด้านใน)
+
+site.brand.w2.dosesparse = บางเบา (ด้านใน)
+
+site.brand.w2.fielddosearia = ความหนาแน่นลายพื้น
+
+site.brand.w2.fieldguidance = เฉพาะลายโครง (เส้นขอบไม่ลงสี) เท่านั้นที่อยู่ด้านนอกของชิ้นงาน ส่วนลายบางเบา ครึ่งเดียว และเต็มที่ ใช้กับพื้นผิวด้านใน เช่น ซับใน ใบรองปก และสันกระดาษพ่นสี
+
+site.brand.w2.fndcolground = พื้นหลัง & สีเน้น
+
+site.brand.w2.fndcollogo = โลโก้ & แบบอักษร
+
+site.brand.w2.fndcolsurf = พื้นผิว
+
+site.brand.w2.fndcoltier = ระดับ
+
+site.brand.w2.fndintro = เหตุผลเบื้องหลังหน้าตาและความรู้สึกของ { $slot-1 } และวิธีที่แบรนด์ขยายสู่พื้นผิวต่าง ๆ โดยไม่ผิดเพี้ยน
+
+site.brand.w2.fndnamebody = { $slot-1 } ได้ชื่อมาจากหินดวงอาทิตย์ยุคกลาง (ภาษาไอซ์แลนด์: sólarsteinn) ซึ่งเป็นผลึกนำทางที่นักเดินเรือใช้หาตำแหน่งดวงอาทิตย์ในวันที่ฟ้าครึ้ม แนวคิดเหมือนกัน คือการมองหาสัญญาณที่ชัดเจนท่ามกลางเมฆหมอก
+
+site.brand.w2.fndnamehead = ที่มาของชื่อ
+
+site.brand.w2.fndp1body = ทุกพื้นผิวสะท้อนวิธีสร้าง { $slot-1 }: ไม่มีตัวติดตามจากบุคคลที่สาม ใช้ฟอนต์ที่โฮสต์เองหรือฟอนต์ระบบ มีไฟล์ที่ตรวจสอบได้ และใช้ถ้อยคำตรงไปตรงมา
+
+site.brand.w2.fndp1title = ความเชื่อใจจากโครงสร้าง
+
+site.brand.w2.fndp2body = แยกแผงกระดาษทึบออกจากกัน ใช้เส้นคั่นบาง สีพื้นแบรนด์แบบเรียบ และไม่ซ้อนการ์ดหลายชั้น การเคลื่อนไหวปรากฏเฉพาะเพื่อตอบรับการกระทำหรือสื่อสถานะจริงเท่านั้น
+
+site.brand.w2.fndp2title = ความเรียบง่ายในการจัดวาง
+
+site.brand.w2.fndp3body = dayground ตามดวงอาทิตย์ภายใต้รูปลักษณ์ระบบของเจ้าของ ไม่พลิกเปลี่ยนตามเวลา โหมดมืดผสมสีดินโทนอุ่นกับสีหมึกแทนการใช้สีเทาเย็น
+
+site.brand.w2.fndp3title = แสงกลางวันและโหมดมืดโทนอุ่น
+
+site.brand.w2.fndp4body = สร้างมาเพื่อเจ้าของ ไม่ใช่เพื่อดึงการมีส่วนร่วม ไม่มีตัวนับถอยหลัง ไม่มีป้ายโปรโมชัน ไม่มีสีฟ้าแจ้งข้อมูล และไม่มีกลลวงการออกแบบ
+
+site.brand.w2.fndp4title = สงบเมื่ออยู่นิ่ง
+
+site.brand.w2.fndprinhead = หลักการออกแบบ 4 ข้อ
+
+site.brand.w2.fndt1ground = ครีมโทนอุ่นหรือขาวกระดาษ พื้นส้มเรียบ และข้อความสีส้มที่ผ่านเกณฑ์การเข้าถึง
+
+site.brand.w2.fndt1logo = dayground หรือโลโก้ส่วนหัว ข้อความแสดงผลขนาดใหญ่ Comfortaa Bold เนื้อหา Inter
+
+site.brand.w2.fndt1name = ระดับ 1 · แบรนด์นำหน้า
+
+site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
+
+site.brand.w2.fndt2ground = ครีมโทนอุ่นหรือพื้นกลาง อนุญาตให้ใช้สีประจำ facet ภายในหน้าต่าง journal
+
+site.brand.w2.fndt2logo = ใช้น้ำเสียงเต็มที่ตอนตั้งค่าครั้งแรกและหน้าเริ่มต้น ใช้ชุดจัดวางตราและชื่อขนาดเล็กที่เรียบสงบในหน้าทำงาน
+
+site.brand.w2.fndt2name = ระดับ 2 · โครงหน้าผลิตภัณฑ์
+
+site.brand.w2.fndt2surf = แดชบอร์ด journal, { $slot-1 }
+
+site.brand.w2.fndt3ground = ชุดสีของตัวเอง โดยตั้งใจไม่นำดวงอาทิตย์ของ { $slot-1 } เข้ามา
+
+site.brand.w2.fndt3logo = โลโก้หรือเวิร์ดมาร์กและแบบอักษรของตัวเอง ใช้ร่วมกันแค่น้ำเสียงตัวพิมพ์เล็กและความเรียบง่าย
+
+site.brand.w2.fndt3name = ระดับ 3 · แบรนด์พี่น้อง
+
+site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndt4ground = กระดาษหรือครีมสำหรับพื้นหน้าเว็บ ใช้เฉพาะข้อความสีส้มที่ผ่านเกณฑ์การเข้าถึง ไม่แต่งสีเน้นเพิ่มเอง
+
+site.brand.w2.fndt4logo = ชุดจัดวางตราและชื่อขนาดเล็กหรือไม่มีเลย ใช้ฟอนต์ระบบสำหรับเนื้อหาได้
+
+site.brand.w2.fndt4name = ระดับ 4 · ยูทิลิตี & พอร์ทัล
+
+site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndtiershead = พื้นผิว 4 ระดับ
+
+site.brand.w2.fndtiersintro = ความสอดคล้องไม่จำเป็นต้องเหมือนกันทุกจุด พื้นผิวเว็บทุกหน้าใช้ถ้อยคำตัวพิมพ์เล็กและความเรียบง่ายร่วมกัน พื้นผิว { $slot-1 } ทุกหน้าใช้แกนโทเค็นและคอนทราสต์เดียวกัน และแต่ละหน้าจะอยู่ในหนึ่งในสี่ระดับนี้
+
+site.brand.w2.groundaria = พื้นหลัง
+
+site.brand.w2.laybpdesktop = เดสก์ท็อป
+
+site.brand.w2.laybpdesktopdesc = ทดสอบที่ 1280 x 800 ช่องเนื้อหากว้าง 1120 px คอลัมน์อ่านกว้าง 640 px
+
+site.brand.w2.laybphead = จุดเปลี่ยนเลย์เอาต์ & ขนาดเป้าขั้นต่ำ
+
+site.brand.w2.laybpmobile = มือถือ
+
+site.brand.w2.laybpmobiledesc = CSS แบบเน้นมือถือก่อน ทดสอบที่ 390 x 844
+
+site.brand.w2.laybptablet = แท็บเล็ต
+
+site.brand.w2.laybptabletdesc = ทดสอบที่ 768 x 1024
+
+site.brand.w2.layddhead = รูปทรง: ควรทำ · ไม่ควรทำ
+
+site.brand.w2.layiconbody = ไอคอนอินเทอร์เฟซคงความคมชัด เป็นลายเส้นน้ำหนักเดียวปลายมนเพื่อให้เข้ากับระบบเส้นคั่นบางที่สงบ สงวนดวงอาทิตย์ของ { $slot-1 } ไว้สำหรับโลโก้แบรนด์ ตัวบอกสถานะ และ dayground แทนการเติมแถวฟีเจอร์ด้วยไทล์ไอคอนตกแต่ง
+
+site.brand.w2.layiconhead = ชุดไอคอน
+
+site.brand.w2.layintro = สเกลระยะห่าง 8 ขั้น จุดเปลี่ยนเลย์เอาต์ 3 ระดับ ขนาดเป้าขั้นต่ำที่ชัดเจน และชุดความโค้งมุมขนาดเล็ก
+
+site.brand.w2.laypointer = ขนาดขั้นต่ำสำหรับตัวชี้เท่านั้น
+
+site.brand.w2.laypointerdesc = แถบเมนูเดสก์ท็อป ป๊อปอัปส่วนขยายเบราว์เซอร์ และแผงยูทิลิตีขนาดกะทัดรัด หากไม่แน่ใจให้ใช้ 44 px
+
+site.brand.w2.layrad1desc = แถบกระดาษทึบเหนือ dayground
+
+site.brand.w2.layrad1title = แผงส่วน
+
+site.brand.w2.layrad2title = การ์ด กลุ่ม & เมนู
+
+site.brand.w2.layrad3title = ปุ่ม & ช่องป้อนข้อมูล
+
+site.brand.w2.layrad4desc = รัศมี 0.225 x ด้าน ปรับมุมโค้งเนียน 0.6 ใช้เส้นโค้งร่วมกันหนึ่งชุดเพื่อให้ทุกไทล์เข้ากัน
+
+site.brand.w2.layrad4title = ไอคอนแอป & ไทล์ QR
+
+site.brand.w2.layrad4val = สี่เหลี่ยมมุมโค้งแบบ squircle ต่อเนื่อง
+
+site.brand.w2.layshapehead = รูปทรง & ความโค้งมุม
+
+site.brand.w2.laysp1 = ช่องว่างแนบชิดในบรรทัด
+
+site.brand.w2.laysp2 = ช่องว่างระหว่างตัวควบคุม & ไอคอน
+
+site.brand.w2.laysp3 = ระยะขอบในการ์ดกะทัดรัด
+
+site.brand.w2.laysp4 = ระยะช่องป้อนและจังหวะรายการเริ่มต้น
+
+site.brand.w2.laysp5 = ระยะขอบแผง (มือถือ) & ช่องว่างระหว่างกลุ่ม
+
+site.brand.w2.laysp6 = บล็อกย่อยภายในส่วน
+
+site.brand.w2.laysp7 = ระยะห่างระหว่างเนื้อหาหลัก
+
+site.brand.w2.laysp8 = พื้นที่หายใจของแถบ & ส่วนหัว
+
+site.brand.w2.layspacehead = สเกลระยะห่าง
+
+site.brand.w2.layspaceintro = สเกลระยะห่างการจัดวางมาในรูป CSS custom properties 8 ค่า ({ $slot-1 }--space-1{ $slot-2 } ถึง { $slot-1 }--space-8{ $slot-2 } ใน { $slot-1 }tokens.css{ $slot-2 }):
+
+site.brand.w2.laytouch = ขนาดเป้าสัมผัสขั้นต่ำ
+
+site.brand.w2.laytouchdesc = 46 px สำหรับปุ่มหลักและช่องป้อนข้อมูลบนมือถือ บังคับใช้กับทุกพื้นผิวที่นิ้วแตะถึง
+
+site.brand.w2.sdd1do = แยกแผงกระดาษทึบเหนือ dayground
+
+site.brand.w2.sdd1dobody = ให้ดวงอาทิตย์ปรากฏในช่องว่างระหว่างแผง ไม่ทะลุซ้อนหลังข้อความ
+
+site.brand.w2.sdd1dont = อย่าใช้กระจกฝ้าหรือซ้อนการ์ดหลายชั้น
+
+site.brand.w2.sdd1dontbody = หลีกเลี่ยงแผงเบลอ backdrop-filter และการ์ดที่ซ้อนอยู่ในการ์ดอีกที
+
+site.brand.w2.sdd2do = ใส่กรอบบาง ๆ ให้ชิ้นงานจริง
+
+site.brand.w2.sdd2dobody = แสดงหน้าจอจริงและผลลัพธ์จริงคู่กับคำบรรยายเรียบ ๆ
+
+site.brand.w2.sdd2dont = อย่าใส่จุดหน้าต่างปลอมหรือวงกลมตัวเลข
+
+site.brand.w2.sdd2dontbody = งดปุ่มไฟจราจรตกแต่ง การ์ดไล่สี และวงกลมขั้นตอนลงสี
+
+site.brand.w2.seccomponents = องค์ประกอบ & การเคลื่อนไหว
+
+site.brand.w2.secfoundations = รากฐาน
+
+site.brand.w2.seclayout = การจัดวาง ระยะห่าง & รูปทรง
+
+site.brand.w2.studioalt = ตัวอย่างพื้นหลัง { $slot-1 }
+
+site.brand.w2.studiodownloadok = ดาวน์โหลดแล้ว
+
+site.brand.w2.studiogink = สีหมึก (#1A1A1A)
+
+site.brand.w2.studiogsurface = ครีมสำหรับพื้นหน้าเว็บ (#FEFCF8)
+
+site.brand.w2.studiogtile = ครีมสำหรับไทล์ (#FCF3E4)
+
+site.brand.w2.studiohead = สร้างพื้นหลัง { $slot-1 }
+
+site.brand.w2.studiointro = จัดองค์ประกอบพื้นหลังพร้อมส่งออกสำหรับการ์ดโซเชียล สไลด์ หรือภาพสี่เหลี่ยมจัตุรัสได้โดยตรงในเบราว์เซอร์ ทุกอย่างวาดบนเครื่องโดยไม่มีคำขอเครือข่ายใด ๆ
+
+site.brand.w2.studiolblground = พื้นหลัง
+
+site.brand.w2.studiolbllockup = ชุดจัดวางตราและชื่อ
+
+site.brand.w2.studiolblmotif = ลวดลาย
+
+site.brand.w2.studiolblsize = ขนาด
+
+site.brand.w2.studiolhoriz = { $slot-1 } (แนวนอน)
+
+site.brand.w2.studiolnone = ไม่มี
+
+site.brand.w2.studiolstacked = { $slot-1 } (แบบซ้อน)
+
+site.brand.w2.studiomdayevening = dayground: ยามเย็น
+
+site.brand.w2.studiomdaymidday = dayground: กลางวัน
+
+site.brand.w2.studiomdaymorning = dayground: ยามเช้า
+
+site.brand.w2.studiomfconst = ลายพื้น: ลายโครง
+
+site.brand.w2.studiomffull = ลายพื้น: เต็มที่
+
+site.brand.w2.studiomfhalf = ลายพื้น: ครึ่งเดียว
+
+site.brand.w2.studiomfsparse = ลายพื้น: บางเบา
+
+site.brand.w2.studiomsolar = เครื่องบอกเวลาจากดวงอาทิตย์
+
+site.brand.w2.studionojs = เปิดใช้ javascript เพื่อจัดองค์ประกอบและส่งออกพื้นหลังกำหนดเองบนเครื่องในเบราว์เซอร์ของคุณ
+
+site.brand.w2.studionote = เรนเดอร์บนเครื่องในเบราว์เซอร์ของคุณ ไม่มีการส่งข้อมูลไปยังเซิร์ฟเวอร์ใด ๆ
+
+site.brand.w2.studiosizeslide = สไลด์ (1920 x 1080)
+
+site.brand.w2.studiosizesocial = การ์ดโซเชียล (1200 x 630)
+
+site.brand.w2.studiosizesquare = สี่เหลี่ยมจัตุรัส (1080 x 1080)
+
+site.brand.w2.tdd1do = ใช้ Comfortaa เฉพาะข้อความแสดงผลขนาดใหญ่และชุดจัดวางตราและชื่อ
+
+site.brand.w2.tdd1dobody = ให้ Inter ทำหน้าที่สำหรับหัวเรื่อง ย่อหน้า ปุ่ม และป้ายกำกับ
+
+site.brand.w2.tdd1dont = อย่าใช้ Comfortaa กับข้อความต่อเนื่องหรือปุ่ม
+
+site.brand.w2.tdd1dontbody = แบบอักษรเรขาคณิตมุมมนสำหรับหัวเรื่องจะอ่านยากลงเมื่อใช้ขนาดเนื้อหา
+
+site.brand.w2.tdd2do = ใช้ป้ายเหนือหัวเรื่องตัวพิมพ์เล็กพร้อมเส้นสีส้ม
+
+site.brand.w2.tdd2dobody = Inter Bold 13 px สีส้มที่ผ่านเกณฑ์การเข้าถึง วางหลังขีดขนาด 18 x 2 px โดยไม่เพิ่มระยะห่างตัวอักษร
+
+site.brand.w2.tdd2dont = อย่าใช้ป้ายเหนือหัวเรื่องตัวพิมพ์ใหญ่ทั้งหมดที่ถ่างระยะ หรือป้ายแบบแคปซูลตกแต่ง
+
+site.brand.w2.tdd2dontbody = เลิกใช้ป้ายตัวพิมพ์ใหญ่ที่ถ่างระยะและป้ายเหนือหัวเรื่องแบบแคปซูลตกแต่งแล้ว
+
+site.brand.w2.typeappbody = เนื้อหาในแอป
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 } · โครงหน้ากะทัดรัดทั่วทั้งแอปเนทีฟและแดชบอร์ดของ journal
+
+site.brand.w2.typeddhead = แบบอักษร: ควรทำ · ไม่ควรทำ
+
+site.brand.w2.typefloor = ขนาดขั้นต่ำตายตัว
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; ห้ามมีข้อความเล็กกว่า 12 px ในเว็บหรือในแอปใด ๆ
+
+site.brand.w2.typeintro = แบบอักษรแบรนด์ 2 ชุดบวกฟอนต์โมโนสเปซของระบบ Comfortaa และ Inter เป็นโอเพนซอร์สและโฮสต์เองจาก { $slot-1 } ไม่เคยโหลดจาก CDN ฟอนต์ ทุกอย่างเป็นตัวพิมพ์เล็ก ขนาด น้ำหนัก และสีจึงเป็นตัวกำหนดลำดับชั้น
+
+site.brand.w2.typemultibody = เว็บไซต์และแอปของ { $slot-1 } รองรับหลายชุดอักษรด้วยฟอนต์ละตินที่โฮสต์เอง ฟอนต์ระบบสำรองสำหรับแต่ละชุดอักษร และกฎจัดพิมพ์เฉพาะอักษร ภาษาพม่าเพิ่ม line-height ของหัวเรื่องเป็น 1.65 เพื่อไม่ให้เครื่องหมายซ้อนทับกัน ภาษาเกาหลีตั้งค่า word-break: keep-all ที่รากเพื่อให้ตัดบรรทัดตรงช่องว่างแทนการตัดกลางพยางค์ และรูปแบบตัวพิมพ์เล็กของแบรนด์เขียนไว้ตรง ๆ แทนการบังคับด้วย CSS text-transform เพื่อให้ชื่อเฉพาะและอักษรที่ไม่ใช่ละตินแสดงผลอย่างเป็นธรรมชาติ
+
+site.brand.w2.typemultihead = งานฝีมือหลายภาษา
+
+site.brand.w2.typenamedhead = สไตล์เว็บที่มีชื่อ 7 แบบ
+
+site.brand.w2.typepairact = อ่านวิธีทำงาน →
+
+site.brand.w2.typepairbody = ทุกอย่างเก็บอยู่ในโฟลเดอร์แยกตามวันที่บนคอมพิวเตอร์ของคุณ คุณสำรองข้อมูล ส่งออก หรือเชื่อมต่อกับเอเจนต์ AI ที่คุณใช้อยู่ได้
+
+site.brand.w2.typepaircap = ตัวอย่างการจัดวางสไตล์ที่มีชื่อร่วมกันในแผงกระดาษทึบหนึ่งแผง:
+
+site.brand.w2.typepaireye = journal ของคุณ
+
+site.brand.w2.typepairh = ค้นหาครอบคลุมทุกบุคคล โน้ต และข้อความถอดเสียง
+
+site.brand.w2.typepairhead = การจับคู่ในการใช้งานจริง
+
+site.brand.w2.typepairlede = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอป และทั้งหมดจะเข้า journal ของคุณ
+
+site.brand.w2.typepairmeta = mac, windows และ linux · โอเพนซอร์ส · ไม่ต้องมีบัญชี
+
+site.brand.w2.typescalehead = สเกลขนาด & ขั้นต่ำ
+
+site.brand.w2.typestack1face = Comfortaa Bold (700)
+
+site.brand.w2.typestack1role = ข้อความแสดงผลขนาดใหญ่
+
+site.brand.w2.typestack1use = จำเป็นในทุกจุดที่แบรนด์สื่อสาร ได้แก่ ชื่อหน้า พาดหัวหลัก และชุดจัดวางตราและชื่อแบบเส้นขอบ ห้ามใช้กับย่อหน้าหรือข้อความ UI
+
+site.brand.w2.typestack2face = Inter (400 / 600 / 700)
+
+site.brand.w2.typestack2role = เนื้อหา & UI
+
+site.brand.w2.typestack2use = แนะนำสำหรับหัวเรื่องส่วน เนื้อหาต่อเนื่อง และตัวควบคุม โดยลดระดับไปใช้ฟอนต์ sans ของระบบได้เรียบร้อยบนพื้นผิวยูทิลิตีที่ไม่ได้รวม Inter มาด้วย
+
+site.brand.w2.typestack3face = โมโนสเปซของระบบ
+
+site.brand.w2.typestack3role = โค้ด & ข้อมูล
+
+site.brand.w2.typestack3use = ค่า hex ชื่อไฟล์ คำสั่งเทอร์มินัล ค่าแฮช SHA-256 และ CSS custom properties
+
+site.brand.w2.typestackshead = ชุดฟอนต์ทั้ง 3 ชุด
+
+site.brand.w2.typewebbody = เนื้อหาบนเว็บ
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 } · line-height 1.6
+
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }สี{ $slot-2 } ดูจำนวนสีที่ใช้ได้ต่อชิ้นใน{ $slot-3 }สี{ $slot-4 } สำหรับงานพิมพ์ ให้แปลงจากค่า hex ตามที่ระบุใน{ $slot-5 }หน้าแบรนด์{ $slot-6 } หากผู้ผลิตต้องใช้สีพิเศษ ปรู๊ฟของเราจับคู่สีส้ม sol กับ PMS 144 C และสีทอง sol กับ PMS 123 C ตรวจปรู๊ฟเทียบกับค่า hex
+
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = วิธีนำ{ $slot-1 }ระบบแบรนด์{ $slot-2 }ไปใช้กับสิ่งของจริง ทั้งเสื้อ กระเป๋า สมุดโน้ต เคสโทรศัพท์ แก้วน้ำ ผ้าเช็ดหน้า และป้ายห้อย เอกสารนี้เป็นคู่มือใช้งานจริงและจะปรับปรุงต่อไปเรื่อย ๆ
+
+site.brandsystem.onanobjectthewordcomesfrom.v2 = บนชิ้นงาน ข้อความต้องมาจากชุดจัดวางตราและชื่อหนึ่งในสองแบบในรูปเส้นขอบ ไม่ใช่พิมพ์ด้วยฟอนต์ ใช้ตัวพิมพ์เล็กเสมอ และไม่ใส่คำโปรยหรือแบบอักษรชุดที่สอง ดูว่าควรใช้ชุดจัดวางแบบใดและดาวน์โหลดไฟล์ได้ที่{ $slot-1 }โลโก้{ $slot-2 }
+
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = dayground ตั้งใจตัดขอบและทำให้โลโก้จางลง และชิ้นงานที่นำ[ช่วงหนึ่งของ dayground]({ $slot-1 } มาใช้ก็ตัดขอบโลโก้เช่นกัน ส่วนที่อื่นให้คงโลโก้ไว้ตามเดิม
+
+site.llmstxt.brandmd = [แบรนด์ (ข้อความธรรมดา)]({ $slot-1 } คู่มือแบรนด์ { $slot-2 } ในรูปไฟล์ Markdown ข้อความธรรมดาไฟล์เดียวสำหรับเอเจนต์เขียนโค้ด ครอบคลุม URL ของไฟล์อัตลักษณ์ โลโก้สถานะ สี โทเค็นโหมดมืด เรขาคณิตของระบบ และน้ำเสียง

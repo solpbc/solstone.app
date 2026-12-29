@@ -617,7 +617,7 @@ site.custodybrowser.alreadyheld = já há uma cópia
 
 site.custodybrowser.answeredalreadyheld = respondido: já há uma cópia
 
-site.custodybrowser.answeredreceivednotwritten = respondido: recebido, não escrito
+site.custodybrowser.answeredreceivednotwritten = aguardando uma resposta
 
 site.custodybrowser.answeredwritten = respondido: escrito
 
@@ -625,13 +625,13 @@ site.custodybrowser.audio1405to1410 = áudio, 14:05 a 14:10
 
 site.custodybrowser.checking = verificando
 
-site.custodybrowser.eachfilegoestoyourjournalwith = cada arquivo vai para o seu diário com a impressão digital dele. um envio terminado não é uma resposta, então os três ficam no celular.
+site.custodybrowser.eachfilegoestoyourjournalwith = neste exemplo, o celular envia os três arquivos separadamente. ele mantém cada um enquanto aguarda um relatório do seu diário.
 
 site.custodybrowser.fiveminutesaretakeninandwait = cinco minutos são recebidos e esperam no celular pelo seu diário. nada foi para lugar nenhum ainda.
 
 site.custodybrowser.held = guardado
 
-site.custodybrowser.keptgoesagainlater = guardado, vai de novo depois
+site.custodybrowser.keptgoesagainlater = mantido no celular
 
 site.custodybrowser.noanswerkept = sem resposta, guardado
 
@@ -641,13 +641,13 @@ site.custodybrowser.onitswaystillhere = a caminho, ainda aqui
 
 site.custodybrowser.onthisphone = neste celular
 
-site.custodybrowser.receivednotwritten = recebido, não escrito
+site.custodybrowser.receivednotwritten = nenhuma resposta ainda
 
 site.custodybrowser.removedfromthephone = removido do celular
 
 site.custodybrowser.screen1405to1410 = tela, 14:05 a 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = o celular confere as próprias cópias de novo e depois remove as duas que o seu diário guarda. o arquivo de tela fica e vai de novo depois.
+site.custodybrowser.thephonechecksitsowncopiesagain = as impressões digitais correspondem para os arquivos de áudio e de localização, então o celular remove essas cópias. ele mantém o arquivo de tela porque ainda não há resposta.
 
 site.custodybrowser.whereyouwere1405to14 = onde você estava, 14:05 a 14:10
 
@@ -655,7 +655,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = sem resposta, nada 
 
 site.custodybrowser.written = escrito
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = o seu diário informa sobre cada arquivo. ele já tinha a localização, e o arquivo de tela chegou, mas não foi escrito.
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = o seu diário salvou o áudio e já tinha o arquivo de localização. o celular ainda aguarda uma resposta sobre o arquivo de tela.
 
 site.daygroundplayground.afternoon = tarde
 
@@ -1775,7 +1775,7 @@ site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [desenvolvimento de ap
 
 site.llmstxt.blog = [blog]({ $slot-1 } atualizações, passos a passo e notas sobre o { $slot-2 }, o diário, os apps e como funcionam
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [marca]({ $slot-1 } o logo do { $slot-2 }, as composições da marca, o ícone do app, as cores e as palavras. livre para usar, sem conta e sem e-mail de permissão.
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [marca]({ $slot-1 } o logo do { $slot-2 }, composições da marca, logos de status, ícones de app, cores, sistema da marca, voz e tokens de design. livre para usar, sem conta e sem e-mail de permissão.
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [sistema da marca]({ $slot-1 } o resto da marca do { $slot-2 }: os números, a paleta fechada, uma espessura de linha, o instrumento solar, o padrão do desenho, o logo numa hora do dia, a palavra e os estilos de texto nomeados.
 
@@ -2431,3 +2431,897 @@ site.pagegallery.day = dia
 site.pagegallery.month = mês
 
 site.brand.thesolstonelogostackedoversolstoneapp.v3 = o logo { $slot-1 } empilhado sobre { $slot-2 }{ $slot-3 }{ $slot-4 }, em Comfortaa Bold: a primeira composição da marca no sistema, para roupas, adesivos e impressão. use em cores em qualquer superfície (o laranja da marca se mantém em superfícies creme { $slot-5 } claras) e branco em peças escuras. mantenha os raios e a URL juntos. não recorte.
+
+site.brand.w1.altattention = logo de status { $slot-1 }: atenção
+
+site.brand.w1.altconnecting = logo de status { $slot-1 }: conectando
+
+site.brand.w1.alterror = logo de status { $slot-1 }: erro
+
+site.brand.w1.alticondark = ícone de app { $slot-1 }, quadrado escuro
+
+site.brand.w1.alticonwatch = ícone de app { $slot-1 }, relógio
+
+site.brand.w1.altjournalicon = ícone do app do diário, tile de espera
+
+site.brand.w1.altoffline = logo de status { $slot-1 }: offline
+
+site.brand.w1.altpaused = logo de status { $slot-1 }: em pausa
+
+site.brand.w1.animsvg = svg animado
+
+site.brand.w1.appiconheading = o ícone de app { $slot-1 }
+
+site.brand.w1.appiconintro = todo ícone de app { $slot-1 } usa o logo plano (raios #FFCC33 e anel #E8913A) sem gradientes internos nem sombras projetadas. use o squircle como principal em slides e documentos; use o quadrado com preenchimento total para ios e Google Play, onde o sistema aplica a própria máscara; use os originais escuro, de relógio e transparente nas superfícies correspondentes.
+
+site.brand.w1.auroraexc = a única exceção da paleta da marca são o verde (#6CF0A8) e o violeta (#A27CFF) da aurora boreal do fundo do dia, que aparecem apenas no escuro pleno.
+
+site.brand.w1.ba1bad = não escreva: "Solstone vigia a sua tela e monitora a sua atividade o dia todo."
+
+site.brand.w1.ba1good = o app { $slot-1 } recebe o que você compartilha com ele, e tudo vai para o seu diário.
+
+site.brand.w1.ba1why = em minúsculas, as duas partes nomeadas, sem verbos de vigilância, e o diário aparece na mesma frase.
+
+site.brand.w1.ba2bad = não escreva: "Crie uma conta grátis no Solstone para sincronizar seu banco de dados na nuvem."
+
+site.brand.w1.ba2good = instale o { $slot-1 } no seu dispositivo. o seu diário é sempre local, sempre privado, só seu.
+
+site.brand.w1.ba2why = sem barreira de cadastro, o seu diário em vez de um banco de dados na nuvem, e armazenamento local dito de forma simples.
+
+site.brand.w1.ba3bad = não escreva: "Nossa política de privacidade promete que nunca venderemos os seus dados."
+
+site.brand.w1.ba3good = o article 8 dos articles of incorporation (documento constitutivo da sociedade no Colorado) de { $slot-1 } proíbe vender os seus dados; ele não pode ser alterado sem a assinatura pessoal do fundador, e depois dele, o texto só pode ficar mais forte, nunca mais fraco.
+
+site.brand.w1.ba3why = uma regra vinculante da carta constitutiva em vez de uma promessa de política de privacidade, dizendo como ela pode e não pode mudar.
+
+site.brand.w1.beforeafter = antes e depois
+
+site.brand.w1.brassrole = material: apenas hardware e gravação em metal, nunca tinta
+
+site.brand.w1.cardlogo = logo
+
+site.brand.w1.cardlogoink = logo, tinta
+
+site.brand.w1.cardlogoinknote = tinta de cor única (#1A1A1A), para impressão monocromática e com cores limitadas.
+
+site.brand.w1.cardlogonote = em cores: raios dourados #FFCC33 e anel laranja #E8913A, para fundos claros.
+
+site.brand.w1.cardlogowhite = logo, branco
+
+site.brand.w1.cardlogowhitenote = branco de cor única, para fundos escuros.
+
+site.brand.w1.cdd1do = tinta escura #1A1A1A sobre #E8913A chapado
+
+site.brand.w1.cdd1dobody = os botões principais usam sol orange chapado com tinta escura (7,08:1) tanto no modo claro quanto no escuro.
+
+site.brand.w1.cdd1dont = texto branco sobre #E8913A, ou preenchimentos em gradiente
+
+site.brand.w1.cdd1dontbody = branco sobre sol orange falha com 2,46:1, e os botões nunca usam gradientes.
+
+site.brand.w1.cdd2do = #A15F17 para texto laranja no claro, #F2A451 no escuro
+
+site.brand.w1.cdd2dobody = todo link laranja de tamanho normal atinge AA no fundo correspondente.
+
+site.brand.w1.cdd2dont = #E8913A para texto em fundos claros
+
+site.brand.w1.cdd2dontbody = sol orange mede 2,40:1 sobre creme de superfície e 2,23:1 sobre creme do tile.
+
+site.brand.w1.chipaction = precisa da sua ação
+
+site.brand.w1.chipactiondesc = laranja da marca (--orange-wash #FBEFDD com texto em tinta #1A1A1A no modo claro, porque #A15F17 mede 4,44:1 sobre esse tom claro; #F2A451 sobre #493524 no modo escuro, superando 5,6:1)
+
+site.brand.w1.chipcaution = cautela / pendente
+
+site.brand.w1.chipcautiondesc = dourado-âmbar (--warn #C99A2E, tinta #7C4A0C sobre #FBF1D6 no claro; #CEA245 sobre #443622 no escuro)
+
+site.brand.w1.chiperror = erro / destrutivo
+
+site.brand.w1.chiperrordesc = vermelho quente (--danger #9F2D2D sobre #F8E9E6 no claro; #D7998C sobre #3F271F no escuro)
+
+site.brand.w1.chiphealthy = funcionando / concluído
+
+site.brand.w1.chiphealthydesc = verde (--success #3F9D6A, tinta #166534 sobre #E7F1E9 no claro; #7AB58B sobre #333729 no escuro)
+
+site.brand.w1.chipsheading = chips de status semânticos
+
+site.brand.w1.chipsintro = os chips de status são apenas em tons quentes, sem azul frio em nenhum lugar do sistema. cada família segue uma mesma estrutura: uma cor base para ícones e bordas, tinta acessível para texto (superando 4,5:1 em todo fundo claro e no próprio fundo suave, com tintas mais claras para superfícies escuras), e um fundo suave para badges e faixas.
+
+site.brand.w1.chipwaiting = aguardando / neutro
+
+site.brand.w1.chipwaitingdesc = chip neutro (--ink-soft sobre --cream-bright com borda --hairline-2; em linhas do tempo onde o matiz já carrega significado, um item aguardando é desenhado como contorno vazado)
+
+site.brand.w1.clearobject = num objeto, as linhas param cerca de 3 mm depois das pontas, um guia inicial para ajustar na peça de verdade. nada é recortado de um padrão para abrir espaço.
+
+site.brand.w1.clearscreen = numa tela, mantenha um raio de anel livre depois das pontas do logo (cerca de 0,48 vez o raio das pontas). só o fundo entra ali. logos de status abaixo de 32 px na interface da plataforma usam um piso de 8% do tamanho exibido.
+
+site.brand.w1.colorddheading = cor: faça · não faça
+
+site.brand.w1.colorsintro = a paleta da marca é fechada: dois matizes do logo, dois laranjas acessíveis para o modo claro, quatro fundos, dois tons e um material (cores de status de UI e modo escuro ficam abaixo). clique em qualquer amostra para copiar o código hexadecimal.
+
+site.brand.w1.colrole = função e contraste no escuro
+
+site.brand.w1.coltoken = token
+
+site.brand.w1.copyanimsvg = copiar svg animado
+
+site.brand.w1.copycallout = copie estes arquivos para o que você construir. não crie links para eles. um link enviaria as solicitações do titular para o nosso servidor, e o seu app nunca precisa de rede para usar os nossos tokens.
+
+site.brand.w1.copyhex1a1a1a = copiar hex #1A1A1A
+
+site.brand.w1.copyhexa15f17 = copiar hex #A15F17
+
+site.brand.w1.copyhexe4d6bc = copiar hex #E4D6BC
+
+site.brand.w1.copyhexefe4cf = copiar hex #EFE4CF
+
+site.brand.w1.copyhexfbefdd = copiar hex #FBEFDD
+
+site.brand.w1.copyhexffffff = copiar hex #FFFFFF
+
+site.brand.w1.copytokenscss = copiar tokens.css
+
+site.brand.w1.copytokensdark = copiar tokens-dark.css
+
+site.brand.w1.ctabrowse = explorar logos e ícones
+
+site.brand.w1.ctakit = baixar kit da marca (.zip)
+
+site.brand.w1.darkappearance = aparência escura
+
+site.brand.w1.darkheading = tokens de aparência clara e escura
+
+site.brand.w1.darkintro = as superfícies seguem a aparência do sistema do titular, nunca o relógio. cada valor escuro é uma mistura OKLab das cores da marca: o texto vira creme do tile #FCF3E4, os contêineres ficam mais claros conforme se elevam (#221C19 para #2B231C para #332820), e o texto laranja escuro sobe para #F2A451 para que links e foco superem 7:1.
+
+site.brand.w1.dd1do = mantenha o anel central aberto
+
+site.brand.w1.dd1dobody = o centro aberto é o logo; ele não precisa de letras, iniciais nem base atrás dele.
+
+site.brand.w1.dd1dont = não coloque nada dentro do anel
+
+site.brand.w1.dd1dontbody = nunca coloque palavras, símbolos nem badges dentro do círculo aberto.
+
+site.brand.w1.dd2do = use as cores da marca, branco ou tinta
+
+site.brand.w1.dd2dobody = mantenha raios #FFCC33 e anel #E8913A no claro; mude para branco no escuro.
+
+site.brand.w1.dd2dont = não mude a cor do logo
+
+site.brand.w1.dd2dontbody = nunca altere matizes, pinte os raios nem aplique cores de texto laranja ao logo.
+
+site.brand.w1.dd3do = mantenha o logo reto e plano
+
+site.brand.w1.dd3dobody = use o vetor sem modificações, sem sombras, brilhos nem gradientes no logo.
+
+site.brand.w1.dd3dont = não estique, gire nem adicione efeitos
+
+site.brand.w1.dd3dontbody = esticar, inclinar ou aplicar sombras quebra a simetria dos dez raios.
+
+site.brand.w1.dd4do = deixe o logo sobre um fundo limpo
+
+site.brand.w1.dd4dobody = coloque-o diretamente sobre creme, branco ou tinta com área de respiro ao redor das pontas.
+
+site.brand.w1.dd4dont = não coloque o logo dentro de um badge
+
+site.brand.w1.dd4dontbody = nunca prenda o logo dentro de um bloco laranja nem de uma caixa justa com borda.
+
+site.brand.w1.dd5do = escreva { $slot-1 } em minúsculas
+
+site.brand.w1.dd5dobody = { $slot-1 }, { $slot-2 } e { $slot-3 } ficam em minúsculas em todo lugar, mesmo no início da frase.
+
+site.brand.w1.dd5dont = não use maiúscula inicial nem iniciais maiúsculas em títulos
+
+site.brand.w1.dd5dontbody = nunca escreva Solstone, SOLSTONE ou SolStone em texto corrido nem em títulos.
+
+site.brand.w1.dd6do = renderize a partir do SVG no tamanho final
+
+site.brand.w1.dd6dobody = exporte diretamente do original vetorial nas dimensões exatas em pixels necessárias.
+
+site.brand.w1.dd6dont = não reduza um PNG grande
+
+site.brand.w1.dd6dontbody = reduzir um PNG de 1024 px para 16 px transforma os dez raios num borrão.
+
+site.brand.w1.deepdives = guias complementares
+
+site.brand.w1.dltokenscss = baixar tokens.css
+
+site.brand.w1.dltokensdark = baixar tokens-dark.css
+
+site.brand.w1.dontmodify = não modifique os logos: sem trocar cores (use os arquivos fornecidos em cores, branco ou tinta), sem esticar, sem girar e sem adicionar efeitos
+
+site.brand.w1.downloadkit = { $slot-1 }baixar tudo de { $slot-2 } (.zip){ $slot-3 }: cada logo, variante de status, composição da marca, ícone de app, ícone do app do diário, código QR, sequência completa de PNGs (16 a 1024 px), PDFs vetoriais e README.txt.
+
+site.brand.w1.fourrules = quatro regras de voz
+
+site.brand.w1.goldrole = raios do logo; matiz 45°; apenas decoração
+
+site.brand.w1.groundsheading = fundos, tons e material
+
+site.brand.w1.groundsintro = os dois cremes são distintos e não são intercambiáveis. o creme do tile é mais quente para que um ícone ou tile de QR seja lido como um objeto; o creme de superfície é quase branco para páginas web e nunca é fundo de ícone. tinta é um fundo cheio, não um modo escuro.
+
+site.brand.w1.herolede = o logo do { $slot-1 }, composições da marca, logos de status, ícones de app, cores, sistema e palavras. pegue o que precisar: para a imprensa, para escrever sobre o { $slot-2 }, ou para mostrar que o seu projeto funciona com ele. sem conta, sem formulário, sem e-mail de permissão.
+
+site.brand.w1.horizintro = o logo ao lado de { $slot-1 }, sem sufixo de domínio e com o logo ampliado para acompanhar o wordmark. use em murais de patrocinadores, grades de parceiros e qualquer linha de logos onde a composição empilhada pareça leve demais perto dos nomes de outras marcas.
+
+site.brand.w1.horizlockup = composição da marca horizontal
+
+site.brand.w1.horizlockupnote = em cores, para fundos claros.
+
+site.brand.w1.horizlockupwhite = composição da marca horizontal, branca
+
+site.brand.w1.horizlockupwhitenote = toda branca, para fundos escuros.
+
+site.brand.w1.icondark = quadrado escuro
+
+site.brand.w1.icondarknote = quadrado #221C19 de ponta a ponta em escala de 97%. para o modo escuro do sistema em ios, macos e android.
+
+site.brand.w1.iconlight = quadrado claro
+
+site.brand.w1.iconlightnote = quadrado creme do tile #FCF3E4 de ponta a ponta em escala de 97%. para ios, Google Play e apple-touch-icon (o sistema mascara os cantos).
+
+site.brand.w1.iconsquircle = squircle
+
+site.brand.w1.iconsquirclenote = o visual do ícone instalado: squircle creme do tile #FCF3E4 em escala de 97%, cantos transparentes. para slides, documentos e prévias.
+
+site.brand.w1.icontransparent = transparente
+
+site.brand.w1.icontransparentnote = centro aberto, 100% de ponta a ponta sobre fundo transparente. para windows, linux, extensões de navegador, favicons e Garmin.
+
+site.brand.w1.iconwatch = relógio
+
+site.brand.w1.iconwatchnote = preto OLED #000000 de ponta a ponta em escala de 95%. para iniciadores circulares no watchos e wear os.
+
+site.brand.w1.idheading = identidade e texto laranja
+
+site.brand.w1.inkrole = texto principal no claro e fundo gráfico escuro cheio
+
+site.brand.w1.journaliconcard = ícone do app do diário
+
+site.brand.w1.journaliconheading = o ícone do app do diário
+
+site.brand.w1.journaliconintro = o app do diário não usa o logo do sol. o ícone dele é a marca do diário do titular: duas fichas sobre duas palavras em minúsculas em creme do tile #FCF3E4. na instalação e antes da configuração inicial, o app do diário mostra o tile de espera genérico ("seu" sobre "diário", com duas fichas vazias tracejadas). depois que o seu diário tem a própria marca, o app do diário compõe localmente as suas duas fichas e duas palavras para você reconhecer o seu diário num relance.
+
+site.brand.w1.journaliconnote = tile de espera genérico em creme do tile #FCF3E4: fichas tracejadas em #B06A1A e #A57F0E sobre creme de superfície #FEFCF8, palavras em Comfortaa Bold em #3F3830.
+
+site.brand.w1.jumptosection = ir para a seção
+
+site.brand.w1.labeldo = faça
+
+site.brand.w1.labeldont = não faça
+
+site.brand.w1.labelinsteadof = em vez de
+
+site.brand.w1.labelwhy = por quê
+
+site.brand.w1.labelwrite = escreva
+
+site.brand.w1.lightappearance = aparência clara
+
+site.brand.w1.lineagent = { $slot-1 }slogan para agentes{ $slot-2 }uma memória com a qual os seus agentes podem trabalhar. no seu dispositivo, pertencente a você.
+
+site.brand.w1.linehomehead = { $slot-1 }título da página inicial{ $slot-2 }o diário que você sempre quis, guardado para você.
+
+site.brand.w1.linehomesub = { $slot-1 }subtítulo da página inicial{ $slot-2 }sempre local · 100% open source · só seu
+
+site.brand.w1.linepress = { $slot-1 }texto institucional para imprensa{ $slot-2 }{ $slot-3 } é uma public benefit corporation (forma societária de benefício público no Colorado) que constrói ferramentas open source, que respeitam a privacidade, para a autodeterminação digital: permitindo que as pessoas coletem diretamente os seus dados pessoais e aprendam com eles. o produto principal da empresa é o { $slot-4 }, uma plataforma de diário pessoal open source e local primeiro. o app { $slot-4 } recebe o que você compartilha com ele, e tudo vai para o seu diário, uma memória com a qual os agentes de IA que você usa podem trabalhar, sempre privada, só sua. compromissos vinculantes no article 8 dos articles of incorporation (documento constitutivo da sociedade no Colorado) de { $slot-3 } fixam os compromissos de privacidade da empresa: qualquer sucessor precisa assumir compromissos não menos protetores, e os seus dados nunca são vendidos. os compromissos não podem ser alterados sem a assinatura pessoal do fundador, e depois dele, o texto só pode ficar mais forte, nunca mais fraco. fundada por jeremie miller (criador do XMPP/Jabber) em 2026.
+
+site.brand.w1.lockups = composições da marca
+
+site.brand.w1.lockupsintro = duas composições da marca, ambas em Comfortaa Bold como caminhos em contorno para que nenhum arquivo de fonte seja necessário. mantenha os raios e as letras juntos, e não recorte.
+
+site.brand.w1.logofiles = arquivos do logo
+
+site.brand.w1.metadesc = o logo do { $slot-1 }, composições da marca, logos de status, ícones de app, cores, sistema, voz e tokens de design. livre para usar, sem conta e sem e-mail de permissão. esta página não carrega nada do servidor de ninguém.
+
+site.brand.w1.neutralbody = tintas quentes (#5B5246 suave, #6E6453 tênue) pertencem a fundos creme quentes, combinadas com fios quentes (#ECE3D0 e #E2D7BF). em fundos de papel branco puro, a tinta quente fica empoeirada, então use tintas neutras (#555555 suave, #767676 tênue). a tinta principal #1A1A1A funciona nos dois.
+
+site.brand.w1.neutralheading = tintas neutras: quentes vs. papel
+
+site.brand.w1.nobluerule = estados informativos e de espera nunca ganham cor, e não existe azul informativo. o laranja da marca marca só um estado: algo aguardando a sua ação.
+
+site.brand.w1.oncream = sobre creme
+
+site.brand.w1.onink = sobre tinta
+
+site.brand.w1.orangeink31 = tinta laranja (3:1)
+
+site.brand.w1.orangeink31role = anéis de foco, interface sem texto e texto grande no claro; supera 3:1, não 4,5:1
+
+site.brand.w1.orangerole = anel do logo e preenchimento chapado do botão principal; matiz 30°; apenas decoração, nunca texto
+
+site.brand.w1.orangetextaa = texto laranja (AA)
+
+site.brand.w1.orangetextaarole = texto e links laranja de tamanho normal no claro; supera 4,5:1 sobre branco, creme de superfície e creme do tile
+
+site.brand.w1.orangewash = fundo laranja suave
+
+site.brand.w1.orangewashrole = matiz suave para faixas quentes e pílulas; combine com texto em tinta #1A1A1A no claro
+
+site.brand.w1.printheading = impressão e cor especial
+
+site.brand.w1.qrcreamnote = canônico: codifica { $slot-1 }, verificado na leitura.
+
+site.brand.w1.qrcreamtitle = QR, creme
+
+site.brand.w1.qrheading = código QR
+
+site.brand.w1.qrintro = verificado na leitura com dois decodificadores, codifica { $slot-1 }. mantenha com pelo menos 2 cm (0,8 in) na impressão, preserve a zona de silêncio e não mude a cor nem recorte. o tile creme é o canônico para superfícies creme e neutras; o tile branco é apenas para superfícies branco puro. os marcadores de canto em #B06A1A são a única exceção funcional para contraste de leitura.
+
+site.brand.w1.qrwhitenote = secundário: apenas para superfícies branco puro.
+
+site.brand.w1.qrwhitetitle = QR, branco
+
+site.brand.w1.ramp16 = apenas SVG de favicon
+
+site.brand.w1.ramp22 = piso do logo de status
+
+site.brand.w1.ramp32 = logo simples mínimo
+
+site.brand.w1.ramp48 = UI e badges
+
+site.brand.w1.ramp68 = editorial e destaque
+
+site.brand.w1.readylines = frases prontas para copiar
+
+site.brand.w1.resbrandmd = este guia da marca como um único arquivo Markdown em texto simples para agentes de programação
+
+site.brand.w1.resdayground = especificação do fundo do dia, mecanismo de referência (dayground.js) e números de teste resolvidos (dayground.json)
+
+site.brand.w1.restokenscss = paleta clara, tipografia, espaçamento, raios e alvos de toque
+
+site.brand.w1.restokensdark = tokens opcionais de aparência escura que seguem prefers-color-scheme
+
+site.brand.w1.rule1body = títulos, rótulos, botões e inícios de frase ficam em minúsculas. apenas documentos legais formais usam maiúscula inicial. { $slot-1 }, { $slot-2 } e { $slot-3 } ficam em minúsculas; nomes de terceiros, lugares e siglas padrão mantêm a própria grafia.
+
+site.brand.w1.rule1title = minúsculas em todo lugar
+
+site.brand.w1.rule2body = as pessoas que usam o { $slot-1 } são donas do próprio diário e das próprias chaves, então nós as chamamos de titulares. em textos de produto e de imprensa, dizemos cliente apenas para uma relação de serviço pago (documentos legais formais usam o termo definido mais amplo dos articles of incorporation de { $slot-2 }), e nunca declaramos uma contagem de titulares que construímos o software para não rastrear.
+
+site.brand.w1.rule2title = titulares, não usuários
+
+site.brand.w1.rule3body = { $slot-1 } é a plataforma e o app que você instala num dispositivo. o seu diário é a memória que guarda o que você compartilha. qualquer menção ao que o app recebe nomeia o seu diário no mesmo fôlego.
+
+site.brand.w1.rule3title = duas partes: o app { $slot-1 } e o seu diário
+
+site.brand.w1.rule4body = o app { $slot-1 } recebe o que você compartilha com ele, e o seu diário guarda, mantém e preserva isso. descrevemos custódia e mecanismo com clareza, em vez de falar em vigiar, monitorar ou telemetria oculta.
+
+site.brand.w1.rule4title = verbos honestos, sem enquadramento de vigilância
+
+site.brand.w1.secappicons = ícones de app e QR
+
+site.brand.w1.secstatus = status
+
+site.brand.w1.secthelogo = o logo
+
+site.brand.w1.sectokens = tokens e agentes
+
+site.brand.w1.sectokensheading = tokens de design e para agentes
+
+site.brand.w1.sectypography = tipografia
+
+site.brand.w1.secvoice = voz e palavras
+
+site.brand.w1.seelogobuilt = veja como o logo é construído →
+
+site.brand.w1.sixstatus = os seis logos de status
+
+site.brand.w1.sizeclear = tamanho e área de respiro
+
+site.brand.w1.sizerampintro = uma única geometria funciona em todo tamanho. renderize sempre a partir do SVG no tamanho final em pixels; nunca reduza um PNG grande nem amplie um pequeno.
+
+site.brand.w1.specagents = para agentes
+
+site.brand.w1.specappearances = aparências
+
+site.brand.w1.specappearancesval = claro · escuro (segue o seu sistema)
+
+site.brand.w1.speccookies = cookies
+
+site.brand.w1.spechosts = hosts de terceiros
+
+site.brand.w1.speclanguages = idiomas
+
+site.brand.w1.speclanguagesval = multilíngue · sem cookies
+
+site.brand.w1.specsurfaces = superfícies
+
+site.brand.w1.specsurfacesval = web, mac, windows, linux, iphone, ipad, android, relógios
+
+site.brand.w1.stackedlockup = composição da marca empilhada
+
+site.brand.w1.stackedlockupnote = o logo empilhado sobre { $slot-1 }, para roupas, adesivos e impressão. em cores funciona tanto sobre creme quente quanto sobre tinta.
+
+site.brand.w1.stackedlockupwhite = composição da marca empilhada, branca
+
+site.brand.w1.stackedlockupwhitenote = toda branca, para fundos escuros e peças escuras.
+
+site.brand.w1.staticsvg = svg estático
+
+site.brand.w1.stattention = atenção
+
+site.brand.w1.stattentionnote = sim, mas algo precisa de você. um ponto de exclamação afilado substitui o anel aberto.
+
+site.brand.w1.statusfloor = offline é o piso honesto: uma superfície nunca mostra funcionando a menos que tenha confirmado o caminho. abaixo de 22 px, offline e erro deixam de se distinguir pela forma, então 22 px é o tamanho mínimo da família de status.
+
+site.brand.w1.statusintro = seis logos de status, e nenhum sétimo. cada um responde a uma única pergunta: o seu diário está recebendo o que você compartilha agora?
+
+site.brand.w1.stconnecting = conectando
+
+site.brand.w1.stconnectingnote = prestes a saber. uma abertura em movimento ocupa metade do anel a 1,0 s por volta; com movimento reduzido, mostre o quadro estático.
+
+site.brand.w1.sterror = erro
+
+site.brand.w1.sterrornote = não, porque algo está quebrado. um X facetado substitui o anel.
+
+site.brand.w1.sthealthy = funcionando
+
+site.brand.w1.sthealthynote = sim. o seu diário está recebendo o que você compartilha. este é o próprio logo simples.
+
+site.brand.w1.stoffline = offline
+
+site.brand.w1.stofflinenote = não, e não porque você escolheu isso. um raio fica entre dois fragmentos de anel de 110°.
+
+site.brand.w1.stpaused = em pausa
+
+site.brand.w1.stpausednote = não, porque você pausou a recepção ou não terminou a configuração inicial. uma barra horizontal de pontas arredondadas.
+
+site.brand.w1.surfacecreamrole = fundo de página e de superfície web; nunca fundo de ícone
+
+site.brand.w1.sysintro = tudo com que o { $slot-1 } é desenhado além do próprio logo: alguns números, uma espessura de linha, um desenho, um padrão do desenho e uma regra para cada objeto. a maior parte vem da própria geometria do logo; o desenho vem do céu sobre Denver.
+
+site.brand.w1.tilecreamrole = fundo de ícone e de tile de QR; matiz 37,5°
+
+site.brand.w1.tokcream = página / painel recuado (tinta 15,3:1 no escuro)
+
+site.brand.w1.tokcreambright = cartão, campo de entrada, painel de seção (tinta 14,0:1 no escuro)
+
+site.brand.w1.tokdanger = texto e fundo suave de erro (6,0:1 no papel escuro)
+
+site.brand.w1.tokensintro = criando um tile, um app complementar ou uma integração para um titular a partir do diário dele? pegue as folhas de estilo exatas e a especificação em texto simples.
+
+site.brand.w1.tokhairline = divisórias e bordas
+
+site.brand.w1.tokink = texto principal
+
+site.brand.w1.tokinkfaint = metadados e legendas em fundos quentes (6,0:1+ no escuro)
+
+site.brand.w1.tokinksoft = texto secundário em fundos quentes (8,5:1+ no escuro)
+
+site.brand.w1.tokonbrand = texto sobre preenchimentos chapados #E8913A ou #FFCC33 (fixo nos dois modos, 7,08:1 / 11,55:1)
+
+site.brand.w1.tokondanger = rótulo sobre superfície de perigo preenchida (7,27:1 no claro, 7,31:1 no escuro)
+
+site.brand.w1.tokorange = texto, links e foco laranja (7,0:1 no papel escuro)
+
+site.brand.w1.tokorangewash = fundo suave de badge quente (tinta 10,5:1, #F2A451 5,6:1 no escuro)
+
+site.brand.w1.tokpanel = contêiner sobre o fundo do dia
+
+site.brand.w1.tokpaper = cartão elevado, linha agrupada (tinta 13,0:1 no escuro)
+
+site.brand.w1.toksuccess = status funcionando / concluído (6,0:1 no papel escuro)
+
+site.brand.w1.tokwarn = status cautela / pendente (6,1:1 no papel escuro)
+
+site.brand.w1.tone1 = tom 1
+
+site.brand.w1.tone2 = tom 2
+
+site.brand.w1.tonesrole = derivado do creme do tile para baixo-relevo e texturas tonais; um tom conta como fundo
+
+site.brand.w1.tsaction = { $slot-1 }ação de texto{ $slot-2 } · Inter Bold, 16 px, texto laranja, sublinhado de 1 px a 3 px abaixo
+
+site.brand.w1.tsbody = { $slot-1 }corpo do texto{ $slot-2 } · Inter, 17 px na web (16 px nos apps), tinta
+
+site.brand.w1.tsdisplay = { $slot-1 }destaque{ $slot-2 } · Comfortaa Bold, minúsculas
+
+site.brand.w1.tseyebrow = { $slot-1 }eyebrow{ $slot-2 } · Inter Bold, 13 px, texto laranja (#A15F17 no claro / #F2A451 no escuro), depois de um traço laranja curto. sem espaçamento entre letras, sem maiúsculas.
+
+site.brand.w1.typeintro = duas fontes tipográficas: Comfortaa para destaque e Inter para texto. as duas são open source e auto-hospedadas em { $slot-1 }, nunca em uma CDN de fontes. tudo fica em minúsculas, então tamanho, peso e cor carregam a hierarquia por meio de sete estilos nomeados.
+
+site.brand.w1.voiceintro = descrições prontas para copiar e as quatro regras para escrever sobre o { $slot-1 }.
+
+site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-1 }#FFFFFF{ $slot-2 } · 2,46:1 · { $slot-3 }falha como texto{ $slot-4 }; apenas logo e preenchimentos com tinta escura
+
+site.brand.w1.wcag2 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-1 }#FEFCF8{ $slot-2 } (creme de superfície) · 2,40:1 · { $slot-3 }falha como texto{ $slot-4 }; use #A15F17 (4,92:1) ou #B06A1A para texto grande/foco (4,16:1)
+
+site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-1 }#FCF3E4{ $slot-2 } (creme do tile) · 2,23:1 · { $slot-3 }falha como texto{ $slot-4 }; use #A15F17 (4,58:1) ou #B06A1A para texto grande/foco (3,88:1)
+
+site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sobre { $slot-1 }#E8913A{ $slot-2 } (botão principal) · 7,08:1 · { $slot-3 }passa (AAA){ $slot-4 } tanto no claro quanto no escuro
+
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto laranja no modo escuro) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }passa (AA/AAA){ $slot-4 }
+
+site.brand.w1.wcagbody = o logo do { $slot-1 } tem uma única receita em toda superfície: anel #E8913A com raios #FFCC33. como o logo é um gráfico e não texto, as regras de contraste de texto WCAG não se aplicam a ele, e o sol orange funciona sobre creme e branco. texto laranja é diferente. sobre branco, creme de superfície e creme do tile, texto e links laranja de tamanho normal usam #A15F17 (supera 4,5:1 nos três; use #1A1A1A sobre fundo laranja suave e tons), enquanto anéis de foco e texto grande podem usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fundo gráfico, #E8913A supera 7,08:1 para o logo e decoração, enquanto os dois laranjas de texto claro falham 4,5:1 (#B06A1A com 4,08:1, #A15F17 com 3,45:1), então texto sobre tinta pura usa branco #FFFFFF. no modo escuro da web e dos apps, texto e foco laranja usam #F2A451 (7,0:1 sobre #332820, 7,5:1 sobre #2B231C, 8,2:1 sobre #221C19), e botões principais sempre mantêm tinta escura #1A1A1A sobre #E8913A chapado (7,08:1).
+
+site.brand.w1.wcagheading = laranja: logo vs. texto e contraste WCAG
+
+site.brand.w1.white = branco
+
+site.brand.w1.whiterole = fundos de papel e cartões elevados
+
+site.brand.w1.whybody = o logo do { $slot-1 } é o próprio sol: dez raios curvados para dentro ao redor de um anel aberto, sem nada dentro dele. o wordmark da empresa { $slot-2 } usa os mesmos raios e anel, desenhados mais largos para abrigar "pbc" dentro. o anel do { $slot-3 } fica aberto de propósito: não precisa de caixa nem base atrás dele.
+
+site.brand.w2.cmpbtn1label = botão principal
+
+site.brand.w2.cmpbtn1spec = preenchimento chapado #E8913A, tinta #1A1A1A (7,08:1 nos dois modos), hover #DB8330
+
+site.brand.w2.cmpbtn2label = botão secundário
+
+site.brand.w2.cmpbtn2spec = preenchimento transparente, borda --hairline-2 de 1,5 px, texto --ink
+
+site.brand.w2.cmpbtn2text = explorar documentação
+
+site.brand.w2.cmpbtn3label = botão de perigo
+
+site.brand.w2.cmpbtn3spec = --danger preenchido (#9F2D2D no claro / #D7998C no escuro) com --ink-on-danger (#FFFFFF no claro 7,27:1 / #1A1A1A no escuro 7,31:1)
+
+site.brand.w2.cmpbtn3text = remover tile
+
+site.brand.w2.cmpbtn4label = ação de texto
+
+site.brand.w2.cmpbtn4spec = no máximo um link de próximo passo com seta por faixa; nunca coloque setas em todo cartão
+
+site.brand.w2.cmpbtn4text = ler o guia →
+
+site.brand.w2.cmpbtnshead = botões e links
+
+site.brand.w2.cmpcopycss = copiar CSS
+
+site.brand.w2.cmpcsshead = respeitando movimento reduzido
+
+site.brand.w2.cmperrbody = verifique se o seu diário está em execução neste computador e tente novamente.
+
+site.brand.w2.cmperrhead = caixa de erro
+
+site.brand.w2.cmperrnote = usa preenchimento --danger-wash e texto --danger (superando 4,5:1 nas duas aparências). diga com clareza o que falhou e qual é a próxima ação.
+
+site.brand.w2.cmperrtitle = não foi possível conectar ao seu diário
+
+site.brand.w2.cmpintro = blocos simples para tiles do titular, páginas complementares e ferramentas web. cada exemplo abaixo usa os mesmos tokens.css e tokens-dark.css copiados desta página.
+
+site.brand.w2.cmplinkbody = a cor nunca marca um link sozinha. links em texto corrido e no rodapé ficam sublinhados em repouso (1 px, deslocamento de 0,18 em, 2 px no hover). barras de navegação, trilhas de sumário, listas de links, botões com borda e linhas com chevron ficam isentos; a única ação de texto de uma faixa mantém o próprio sublinhado de 1 px em repouso.
+
+site.brand.w2.cmplinktitle = regra para links no texto
+
+site.brand.w2.cmpmotionbody = o movimento conquista o próprio lugar: retorno imediato a uma ação do titular ou movimento que representa um estado ao vivo (como o logo de conectando girando uma vez por segundo, ou o fundo do dia avançando uma vez por minuto). dispense fade-ups na rolagem, cartões que sobem no hover e repetições decorativas, e respeite sempre prefers-reduced-motion.
+
+site.brand.w2.cmpmotionhead = movimento discreto
+
+site.brand.w2.cmpmotionlive = movimento ao vivo (1,0 s/volta)
+
+site.brand.w2.cmpmotionstatic = movimento reduzido (quadro estático)
+
+site.brand.w2.cmpmotiontoggle = ver prévia com movimento reduzido
+
+site.brand.w2.cmppanelhead = painel opaco e linhas agrupadas
+
+site.brand.w2.cmppanelnote = um painel opaco por faixa, com linhas divididas por fios dentro dele e nada aninhado mais fundo.
+
+site.brand.w2.cmprow1k = endereço do diário
+
+site.brand.w2.cmprow1v = local neste computador
+
+site.brand.w2.cmprow2k = aparência
+
+site.brand.w2.cmprow2v = segue o sistema
+
+site.brand.w2.cmprow3k = atualizações
+
+site.brand.w2.cmprow3v = verificadas antes de instalar
+
+site.brand.w2.cmpsettingshead = painel de configurações
+
+site.brand.w2.dlpng = baixar PNG
+
+site.brand.w2.dlpng2048 = baixar PNG (2048 px)
+
+site.brand.w2.dlsvg = baixar SVG
+
+site.brand.w2.doseconstruction = traço (parte externa)
+
+site.brand.w2.dosefull = preenchido (parte interna)
+
+site.brand.w2.dosehalf = metade (parte interna)
+
+site.brand.w2.dosesparse = esparso (parte interna)
+
+site.brand.w2.fielddosearia = intensidade do padrão do desenho
+
+site.brand.w2.fieldguidance = apenas a versão em traço (contornos, sem preenchimento) pertence à parte externa de um objeto. as versões esparsa, metade e preenchida são para superfícies internas como forros, guardas e bordas pintadas.
+
+site.brand.w2.fndcolground = fundo e destaque
+
+site.brand.w2.fndcollogo = logo e tipografia
+
+site.brand.w2.fndcolsurf = superfícies
+
+site.brand.w2.fndcoltier = nível
+
+site.brand.w2.fndintro = por que o { $slot-1 } tem a aparência e a sensação que tem, e como a marca se estende por diferentes superfícies sem perder a coerência.
+
+site.brand.w2.fndnamebody = o { $slot-1 } leva o nome da pedra solar medieval (em islandês: sólarsteinn), o cristal de navegação usado por navegadores para localizar o sol em dias nublados. a ideia é a mesma: encontrar um sinal claro em meio às nuvens.
+
+site.brand.w2.fndnamehead = o nome
+
+site.brand.w2.fndp1body = toda superfície reflete como o { $slot-1 } é construído: zero rastreadores de terceiros, fontes auto-hospedadas ou do sistema, arquivos verificáveis e declarações diretas.
+
+site.brand.w2.fndp1title = confiança estrutural
+
+site.brand.w2.fndp2body = painéis opacos de papel separados, divisórias em fio, preenchimentos chapados da marca e sem pilhas de cartões aninhados. o movimento aparece só para responder a uma ação ou mostrar um estado real.
+
+site.brand.w2.fndp2title = contenção no layout
+
+site.brand.w2.fndp3body = o fundo do dia acompanha o sol na aparência do sistema do titular, nunca virando pelo relógio. o modo escuro mistura terra quente e tinta em vez de cinza frio.
+
+site.brand.w2.fndp3title = luz do dia e escuro quente
+
+site.brand.w2.fndp4body = feito para titulares e não para engajamento: sem contagens regressivas, sem badges promocionais, sem azul informativo e sem padrões enganosos.
+
+site.brand.w2.fndp4title = calma em repouso
+
+site.brand.w2.fndprinhead = quatro princípios de design
+
+site.brand.w2.fndt1ground = creme quente ou branco papel; preenchimentos laranja chapados e texto laranja acessível
+
+site.brand.w2.fndt1logo = fundo do dia ou logo de destaque; Comfortaa Bold para destaque, Inter para corpo do texto
+
+site.brand.w2.fndt1name = nível 1 · foco na marca
+
+site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
+
+site.brand.w2.fndt2ground = creme quente ou fundo neutro; cor por faceta permitida dentro das páginas do diário
+
+site.brand.w2.fndt2logo = voz completa na configuração inicial e nas telas de entrada; composição da marca pequena e discreta nas telas de trabalho
+
+site.brand.w2.fndt2name = nível 2 · interface do produto
+
+site.brand.w2.fndt2surf = painel do diário, { $slot-1 }
+
+site.brand.w2.fndt3ground = paleta própria; o sol do { $slot-1 } fica de fora por desenho
+
+site.brand.w2.fndt3logo = logo ou wordmark próprios, e tipografia própria; compartilha a voz em minúsculas e a contenção
+
+site.brand.w2.fndt3name = nível 3 · marcas irmãs
+
+site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndt4ground = papel ou creme de superfície; apenas texto laranja acessível, sem cores de destaque inventadas
+
+site.brand.w2.fndt4logo = composição da marca pequena ou nenhuma; pilha tipográfica de corpo do sistema aceitável
+
+site.brand.w2.fndt4name = nível 4 · utilitários e portais
+
+site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndtiershead = quatro níveis de superfície
+
+site.brand.w2.fndtiersintro = alinhamento não é uniformidade. toda superfície web compartilha texto em minúsculas e contenção, toda superfície { $slot-1 } compartilha uma base de tokens e contraste, e cada uma se encaixa em um de quatro níveis.
+
+site.brand.w2.groundaria = fundo
+
+site.brand.w2.laybpdesktop = computador
+
+site.brand.w2.laybpdesktopdesc = testado em 1280 x 800; faixa de conteúdo de 1120 px, coluna de leitura de 640 px
+
+site.brand.w2.laybphead = pontos de quebra e pisos de alvo
+
+site.brand.w2.laybpmobile = celular
+
+site.brand.w2.laybpmobiledesc = CSS pensado primeiro para celular; testado em 390 x 844
+
+site.brand.w2.laybptablet = tablet
+
+site.brand.w2.laybptabletdesc = testado em 768 x 1024
+
+site.brand.w2.layddhead = forma: faça · não faça
+
+site.brand.w2.layiconbody = os ícones de interface permanecem nítidos, traços de peso único com pontas arredondadas que combinam com o sistema discreto de fios. reserve o sol do { $slot-1 } para o logo da marca, o indicador de status e o fundo do dia, em vez de encher linhas de recursos com blocos de ícones decorativos.
+
+site.brand.w2.layiconhead = iconografia
+
+site.brand.w2.layintro = uma escala de espaçamento de oito etapas, três pontos de quebra de layout, pisos de alvo claros e um conjunto pequeno de raios.
+
+site.brand.w2.laypointer = piso só com ponteiro
+
+site.brand.w2.laypointerdesc = barras de menu no computador, janelas pop-up de extensões de navegador e painéis utilitários compactos; na dúvida, use 44 px
+
+site.brand.w2.layrad1desc = faixas opacas de papel sobre o fundo do dia
+
+site.brand.w2.layrad1title = painéis de seção
+
+site.brand.w2.layrad2title = cartões, grupos e menus
+
+site.brand.w2.layrad3title = botões e campos de entrada
+
+site.brand.w2.layrad4desc = raio 0,225 x lado, suavização de canto 0,6; uma curva compartilhada para que todo tile combine
+
+site.brand.w2.layrad4title = ícones de app e tiles de QR
+
+site.brand.w2.layrad4val = squircle contínuo
+
+site.brand.w2.layshapehead = forma e raios
+
+site.brand.w2.laysp1 = espaço curto na linha
+
+site.brand.w2.laysp2 = espaço entre controle e ícone
+
+site.brand.w2.laysp3 = preenchimento compacto de cartão
+
+site.brand.w2.laysp4 = ritmo padrão de campo e lista
+
+site.brand.w2.laysp5 = preenchimento de painel (celular) e espaço entre grupos
+
+site.brand.w2.laysp6 = sub-blocos de seção
+
+site.brand.w2.laysp7 = espaçamento principal de conteúdo
+
+site.brand.w2.laysp8 = área de respiro de faixa e destaque
+
+site.brand.w2.layspacehead = escala de espaçamento
+
+site.brand.w2.layspaceintro = a escala de espaçamento de layout vem em oito propriedades personalizadas de CSS ({ $slot-1 }--space-1{ $slot-2 } até { $slot-1 }--space-8{ $slot-2 } em { $slot-1 }tokens.css{ $slot-2 }):
+
+site.brand.w2.laytouch = piso de alvo de toque
+
+site.brand.w2.laytouchdesc = 46 px em botões e campos principais no celular; vale para qualquer superfície que um dedo alcance
+
+site.brand.w2.sdd1do = painéis opacos de papel separados sobre o fundo do dia
+
+site.brand.w2.sdd1dobody = deixe o sol aparecer nos vãos entre os painéis, nunca vazando atrás do texto.
+
+site.brand.w2.sdd1dont = não use vidro fosco nem pilhas de cartões aninhados
+
+site.brand.w2.sdd1dontbody = evite painéis com desfoque backdrop-filter e cartões empilhados dentro de cartões.
+
+site.brand.w2.sdd2do = enquadre artefatos reais com um fio discreto
+
+site.brand.w2.sdd2dobody = mostre telas reais e saídas reais ao lado de legendas simples.
+
+site.brand.w2.sdd2dont = não adicione bolinhas falsas de janela nem círculos numerados
+
+site.brand.w2.sdd2dontbody = dispense semáforos decorativos, cartões com gradiente e discos de etapa coloridos.
+
+site.brand.w2.seccomponents = componentes e movimento
+
+site.brand.w2.secfoundations = fundamentos
+
+site.brand.w2.seclayout = layout, espaçamento e forma
+
+site.brand.w2.studioalt = prévia de plano de fundo do { $slot-1 }
+
+site.brand.w2.studiodownloadok = baixado
+
+site.brand.w2.studiogink = tinta (#1A1A1A)
+
+site.brand.w2.studiogsurface = creme de superfície (#FEFCF8)
+
+site.brand.w2.studiogtile = creme do tile (#FCF3E4)
+
+site.brand.w2.studiohead = criar um plano de fundo do { $slot-1 }
+
+site.brand.w2.studiointro = monte um plano de fundo pronto para exportar para cartões de redes sociais, slides ou quadrados direto no seu navegador. tudo é desenhado localmente com zero solicitações de rede.
+
+site.brand.w2.studiolblground = fundo
+
+site.brand.w2.studiolbllockup = composição da marca
+
+site.brand.w2.studiolblmotif = motivo
+
+site.brand.w2.studiolblsize = tamanho
+
+site.brand.w2.studiolhoriz = { $slot-1 } (horizontal)
+
+site.brand.w2.studiolnone = nenhuma
+
+site.brand.w2.studiolstacked = { $slot-1 } (empilhada)
+
+site.brand.w2.studiomdayevening = fundo do dia: entardecer
+
+site.brand.w2.studiomdaymidday = fundo do dia: meio-dia
+
+site.brand.w2.studiomdaymorning = fundo do dia: manhã
+
+site.brand.w2.studiomfconst = o padrão do desenho: traço
+
+site.brand.w2.studiomffull = o padrão do desenho: preenchido
+
+site.brand.w2.studiomfhalf = o padrão do desenho: metade
+
+site.brand.w2.studiomfsparse = o padrão do desenho: esparso
+
+site.brand.w2.studiomsolar = instrumento solar
+
+site.brand.w2.studionojs = ative o javascript para montar e exportar planos de fundo personalizados localmente no seu navegador.
+
+site.brand.w2.studionote = renderizado localmente no seu navegador. nada é enviado para nenhum servidor.
+
+site.brand.w2.studiosizeslide = slide (1920 x 1080)
+
+site.brand.w2.studiosizesocial = cartão social (1200 x 630)
+
+site.brand.w2.studiosizesquare = quadrado (1080 x 1080)
+
+site.brand.w2.tdd1do = mantenha Comfortaa para títulos de destaque e composições da marca
+
+site.brand.w2.tdd1dobody = deixe a Inter levar títulos de seção, parágrafos, botões e rótulos.
+
+site.brand.w2.tdd1dont = não use Comfortaa em texto corrido nem em botões
+
+site.brand.w2.tdd1dontbody = fontes geométricas arredondadas de destaque perdem legibilidade em tamanhos de corpo de texto.
+
+site.brand.w2.tdd2do = use o eyebrow em minúsculas com traço laranja
+
+site.brand.w2.tdd2dobody = Inter Bold 13 px em laranja acessível depois de uma barra de 18 x 2 px, com espaçamento entre letras zero.
+
+site.brand.w2.tdd2dont = não use eyebrows em caixa alta com espaçamento nem em pílula decorativa
+
+site.brand.w2.tdd2dontbody = rótulos em caixa alta com espaçamento e eyebrows em pílula decorativa foram descontinuados.
+
+site.brand.w2.typeappbody = corpo do app
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }, interface compacta nos apps nativos e no painel do diário
+
+site.brand.w2.typeddhead = tipografia: faça · não faça
+
+site.brand.w2.typefloor = piso rígido
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; nada menor que 12 px em nenhum lugar da web ou num app
+
+site.brand.w2.typeintro = duas fontes tipográficas da marca mais monoespaçada do sistema. Comfortaa e Inter são open source e auto-hospedadas em { $slot-1 }, nunca carregadas de uma CDN de fontes. tudo fica em minúsculas, então tamanho, peso e cor carregam a hierarquia.
+
+site.brand.w2.typemultibody = o site e os apps do { $slot-1 } são publicados em vários sistemas de escrita com fontes latinas auto-hospedadas, fallbacks de escrita do sistema e regras tipográficas específicas para cada sistema. o birmanês sobe a altura de linha dos títulos para 1,65 para que diacríticos empilhados nunca colidam; o coreano define word-break: keep-all na raiz para que as linhas quebrem nos espaços em vez de dividir sílabas; e as minúsculas da casa são escritas diretamente em vez de forçadas com text-transform no CSS, para que nomes próprios e escritas não latinas sejam renderizados naturalmente.
+
+site.brand.w2.typemultihead = cuidado multilíngue
+
+site.brand.w2.typenamedhead = sete estilos web nomeados
+
+site.brand.w2.typepairact = leia como funciona →
+
+site.brand.w2.typepairbody = tudo fica em pastas organizadas por data num computador que é seu. você pode fazer backup, exportar ou conectar os agentes de IA que você já usa.
+
+site.brand.w2.typepaircap = como os estilos nomeados convivem dentro de um único painel opaco de papel:
+
+site.brand.w2.typepaireye = seu diário
+
+site.brand.w2.typepairh = busque em cada pessoa, nota e transcrição
+
+site.brand.w2.typepairhead = combinação na prática
+
+site.brand.w2.typepairlede = o app { $slot-1 } recebe o que você compartilha com ele, e tudo vai para o seu diário.
+
+site.brand.w2.typepairmeta = mac, windows e linux · open source · sem conta obrigatória
+
+site.brand.w2.typescalehead = escala e piso
+
+site.brand.w2.typestack1face = Comfortaa Bold (700)
+
+site.brand.w2.typestack1role = destaque
+
+site.brand.w2.typestack1use = obrigatória onde a marca fala: títulos de página, manchetes de destaque e composições da marca em contorno. nunca usada para parágrafos nem texto de interface.
+
+site.brand.w2.typestack2face = Inter (400 / 600 / 700)
+
+site.brand.w2.typestack2role = corpo e UI
+
+site.brand.w2.typestack2use = preferida para títulos de seção, texto corrido e controles; recorre de forma limpa à pilha sans do sistema em superfícies utilitárias que não trazem a Inter.
+
+site.brand.w2.typestack3face = monoespaçada do sistema
+
+site.brand.w2.typestack3role = código e dados
+
+site.brand.w2.typestack3use = valores hexadecimais, nomes de arquivo, comandos de terminal, digests SHA-256 e propriedades personalizadas de CSS.
+
+site.brand.w2.typestackshead = as três pilhas de fonte
+
+site.brand.w2.typewebbody = corpo web
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, altura de linha 1,6
+
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }cores.{ $slot-2 } quantas um objeto pode usar está em { $slot-3 }cores{ $slot-4 }. para impressão, converta a partir do hex, como diz { $slot-5 }a página da marca{ $slot-6 }. quando um fornecedor precisa de cores especiais, nas nossas provas o sol orange correspondeu ao PMS 144 C e o sol gold ao PMS 123 C. confira numa prova, comparando com o hex.
+
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = como { $slot-1 }o sistema da marca{ $slot-2 } vai para coisas físicas: camisetas, bolsas, cadernos, a capa de celular, a caneca, panos e etiquetas. é uma referência de trabalho, e vai continuar mudando.
+
+site.brandsystem.onanobjectthewordcomesfrom.v2 = num objeto, a palavra vem de uma das duas composições da marca, em contorno, nunca digitada numa fonte. ela fica sempre em minúsculas, nunca com um slogan nem uma segunda fonte tipográfica. qual composição vai onde, e os arquivos, estão em { $slot-1 }o logo{ $slot-2 }.
+
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = o fundo do dia recorta e esmaece o logo de propósito, e um objeto que carrega [um momento do fundo do dia]({ $slot-1 } também recorta o logo. em qualquer outro lugar, deixe o logo como está.
+
+site.llmstxt.brandmd = [marca (texto simples)]({ $slot-1 } o guia da marca do { $slot-2 } como um único arquivo Markdown em texto simples para agentes de programação: URLs de recursos gráficos, logos de status, cores, tokens escuros, geometria do sistema e voz.

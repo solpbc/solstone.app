@@ -1054,7 +1054,7 @@ site.brandsystem.thesolarinstrumentcreamlinesonink = सौर उपकरण: 
 
 site.brandsystem.thesolarinstrumentinklinesoncream = सौर उपकरण: क्रीम पर गहरे रंग की रेखाएँ, आसमान के केंद्र में लोगो
 
-site.brandsystem.thesolarinstrumentisachartof = सौर उपकरण उस रास्ते का चार्ट है जिस पर सूरज साल भर Denver के ऊपर वास्तव में जाता है। लोगो आकाश के शिरोबिंदु पर है।
+site.brandsystem.thesolarinstrumentisachartof = सौर उपकरण उस रास्ते का चार्ट है जिस पर सूरज साल भर Denver के ऊपर वास्तव में जाता है। लोगो शिरोबिंदु, यानी आकाश के सबसे ऊँचे बिंदु पर है।
 
 site.brandsystem.thesolstoneapptakesinwhatyou = आप { $slot-1 } ऐप के साथ जो साझा करते हैं, ऐप उसे लेता है और वह सब आपके जर्नल में जाता है।
 
@@ -1144,7 +1144,7 @@ site.custodybrowser.alreadyheld = पहले से रखा है
 
 site.custodybrowser.answeredalreadyheld = जवाब मिला: पहले से रखा है
 
-site.custodybrowser.answeredreceivednotwritten = जवाब मिला: मिल गया, लिखा नहीं
+site.custodybrowser.answeredreceivednotwritten = जवाब की प्रतीक्षा है
 
 site.custodybrowser.answeredwritten = जवाब मिला: लिख दिया गया
 
@@ -1152,13 +1152,13 @@ site.custodybrowser.audio1405to1410 = ऑडियो, 14:05 से 14:10
 
 site.custodybrowser.checking = जाँच जारी है
 
-site.custodybrowser.eachfilegoestoyourjournalwith = हर फ़ाइल अपने फ़िंगरप्रिंट के साथ आपके जर्नल में जाती है। अपलोड पूरा होना जवाब नहीं है, इसलिए तीनों फ़ाइलें फ़ोन पर रहती हैं।
+site.custodybrowser.eachfilegoestoyourjournalwith = इस उदाहरण में फ़ोन तीनों फ़ाइलों को अलग-अलग भेजता है। आपके जर्नल से रिपोर्ट मिलने की प्रतीक्षा के दौरान वह हर फ़ाइल को अपने पास रखता है।
 
 site.custodybrowser.fiveminutesaretakeninandwait = पाँच मिनट की सामग्री ली गई है। आपके जर्नल तक जाने के लिए वह फ़ोन पर है। अब तक कहीं कुछ नहीं भेजा गया।
 
 site.custodybrowser.held = रखा गया
 
-site.custodybrowser.keptgoesagainlater = रखा है, बाद में फिर भेजा जाएगा
+site.custodybrowser.keptgoesagainlater = फ़ोन पर रखा है
 
 site.custodybrowser.noanswerkept = जवाब नहीं मिला, रखा है
 
@@ -1168,13 +1168,13 @@ site.custodybrowser.onitswaystillhere = रास्ते में है, अ
 
 site.custodybrowser.onthisphone = इस फ़ोन पर
 
-site.custodybrowser.receivednotwritten = मिल गया, लिखा नहीं
+site.custodybrowser.receivednotwritten = अभी कोई जवाब नहीं
 
 site.custodybrowser.removedfromthephone = फ़ोन से हटा दिया गया
 
 site.custodybrowser.screen1405to1410 = स्क्रीन, 14:05 से 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = फ़ोन अपनी प्रतियाँ फिर जाँचता है, फिर वे दो हटाता है जो आपके जर्नल में हैं। स्क्रीन की फ़ाइल फ़ोन पर रहती है और बाद में फिर भेजी जाती है।
+site.custodybrowser.thephonechecksitsowncopiesagain = ऑडियो और स्थान की फ़ाइलों के फ़िंगरप्रिंट मेल खाते हैं, इसलिए फ़ोन उनकी प्रतियाँ हटा देता है। स्क्रीन की फ़ाइल वह अपने पास रखता है, क्योंकि उसके बारे में अभी कोई जवाब नहीं आया है।
 
 site.custodybrowser.whereyouwere1405to14 = आपकी जगह, 14:05 से 14:10
 
@@ -1182,7 +1182,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = जवाब न �
 
 site.custodybrowser.written = लिख दिया गया
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = आपका जर्नल हर फ़ाइल की स्थिति बताता है। जगह का डेटा पहले से था। स्क्रीन की फ़ाइल मिली, पर लिखी नहीं गई।
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = आपके जर्नल ने ऑडियो सहेज लिया और स्थान की फ़ाइल उसके पास पहले से थी। फ़ोन अभी भी स्क्रीन की फ़ाइल के बारे में जवाब की प्रतीक्षा कर रहा है।
 
 site.daygroundplayground.afternoon = दोपहर बाद
 
@@ -2168,23 +2168,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } से �
 
 site.featurescustody.anillustrationoffiveminutesona = फ़ोन पर पाँच मिनट का उदाहरण। यह ऐप की स्क्रीन नहीं है।
 
-site.featurescustody.anythingelsestaysandgoesagainlater = बाकी सब वहीं रहता है और बाद में फिर भेजा जाता है
+site.featurescustody.anythingelsestaysandgoesagainlater = मेल न होने पर प्रति वहीं रहती है
 
 site.featurescustody.aquickcheckthatafilelooks = फ़ाइल बदली नहीं लगती, इसकी एक छोटी जाँच से तय होता है कि क्या भेजना है। इसे कभी इस बात का प्रमाण नहीं मानते कि जर्नल के पास फ़ाइल है। कनेक्शन बन जाए, अपलोड पूरा हो जाए या जवाब कभी न आए, हर स्थिति में प्रति वहीं रहती है।
 
-site.featurescustody.areportoneveryfile = हर फ़ाइल की स्थिति की रिपोर्ट
+site.featurescustody.areportoneveryfile = हर फ़ाइल के फ़िंगरप्रिंट वाली रिपोर्ट
 
 site.featurescustody.available = उपलब्ध
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = कुछ भी भेजने से पहले { $slot-2 } के लिए { $slot-1 } ऐप देखता है कि जोड़ी अब भी उसी जर्नल से बनी है, और एक बार भेजना शुरू हो जाने पर उसे कभी रद्द नहीं किया जाता।
 
-site.featurescustody.checkseachfileagainst = हर फ़ाइल का मिलान करता है
+site.featurescustody.checkseachfileagainst = मिली हर फ़ाइल का फ़िंगरप्रिंट बनाता है
 
-site.featurescustody.checksitsowncopyagain = अपनी प्रति फिर जाँचता है
+site.featurescustody.checksitsowncopyagain = फ़िंगरप्रिंट मिलाता है
 
-site.featurescustody.eachfilegoestoyourjournalwith = हर फ़ाइल अपने फ़िंगरप्रिंट के साथ आपके जर्नल में जाती है।
+site.featurescustody.eachfilegoestoyourjournalwith = डिवाइस फ़ाइलें आपके जर्नल में भेजता है।
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = डिवाइस पर हर फ़ाइल का फ़िंगरप्रिंट { $slot-1 } से बनता है। आपका जर्नल, जब जाँच कर सके, लिखने से पहले हर फ़ाइल का उसके फ़िंगरप्रिंट से मिलान करता है और तीन में से एक स्थिति बताता है: { $slot-2 }, { $slot-3 } (यही फ़ाइल उसके पास पहले से थी) या { $slot-4 }। सिर्फ़ पहली दो स्थितियों में डिवाइस अपनी प्रति हटा सकता है। हटाने से पहले वह फिर जाँचता है कि उसकी फ़ाइल अब भी भेजे गए फ़िंगरप्रिंट से मेल खाती है।
+site.featurescustody.eachfileisfingerprintedwithsha256 = इस उदाहरण में डिवाइस और आपका जर्नल हर फ़ाइल का अलग-अलग फ़िंगरप्रिंट बनाने के लिए { $slot-1 } का इस्तेमाल करते हैं। आपका जर्नल अपना फ़िंगरप्रिंट, फ़ाइल का आकार और तीन में से एक जवाब वापस भेजता है। { $slot-2 } का मतलब है कि उसने फ़ाइल सहेज ली। { $slot-3 } का मतलब है कि यह उसके पास पहले से थी। { $slot-4 } का मतलब है कि उसे फ़ाइल मिल गई, पर उसने सहेजी नहीं। डिवाइस किसी फ़ाइल को तभी पहुँचा हुआ मानता है जब आकार और फ़िंगरप्रिंट मेल खाएँ और आपके जर्नल ने पहले दो में से कोई जवाब दिया हो। अगर कई फ़ाइलें एक साथ जाती हैं, तो पूरे समूह को यह जाँच पास करनी होगी।
 
 site.featurescustody.eachfiletheapptakesinwaits = ऐप जो भी फ़ाइल लेता है, वह आपके जर्नल की पुष्टि तक कंप्यूटर पर रहती है।
 
@@ -2214,11 +2214,11 @@ site.featurescustody.ifyouunpairormovetoanother = अगर आप जोड़�
 
 site.featurescustody.inyourjournal = आपके जर्नल में
 
-site.featurescustody.itremovesonlywhatwaswrittenor = सिर्फ़ वही हटाता है जो लिखा गया या पहले से रखा था। बाकी सब वहीं रहता है और बाद में फिर भेजा जाता है।
+site.featurescustody.itremovesonlywhatwaswrittenor = डिवाइस अपनी प्रति तब तक रखता है जब तक फ़िंगरप्रिंट मेल न खाएँ और आपका जर्नल पुष्टि न करे कि फ़ाइल उसके पास है।
 
-site.featurescustody.itreportsoneveryfilewrittenalready = यह हर फ़ाइल की स्थिति बताता है: लिख दिया गया, पहले से रखा है, या मिल गया पर लिखा नहीं।
+site.featurescustody.itreportsoneveryfilewrittenalready = यह हर फ़ाइल का फ़िंगरप्रिंट वापस भेजता है और बताता है कि उसने फ़ाइल लिखी, पहले से उसके पास थी, या मिली पर लिखी नहीं गई।
 
-site.featurescustody.itsfingerprintthenwritesitifit = उसके फ़िंगरप्रिंट से, फिर अगर लिख सकता है तो लिखता है
+site.featurescustody.itsfingerprintthenwritesitifit = और लिख सकता है तो लिखता है
 
 site.featurescustody.macwindowslinux = Mac, { $slot-1 }, { $slot-2 }
 
@@ -2250,21 +2250,21 @@ site.featurescustody.stepthroughit = एक-एक चरण देखें
 
 site.featurescustody.thedevice = डिवाइस
 
-site.featurescustody.thedeviceandyourjournalcompareeach = डिवाइस और आपका जर्नल हर फ़ाइल का फ़िंगरप्रिंट मिलाते हैं। आपका जर्नल हर फ़ाइल की स्थिति बताता है और डिवाइस कुछ भी हटाने से पहले अपनी प्रति फिर जाँचता है।
+site.featurescustody.thedeviceandyourjournalcompareeach = आपके डिवाइस को कैसे पता चलता है कि वही फ़ाइल पहुँची है? आपका जर्नल मिली हुई फ़ाइल का फ़िंगरप्रिंट वापस भेजता है। आपका डिवाइस जाँचता है कि वह भेजी गई फ़ाइल के फ़िंगरप्रिंट से मेल खाता है या नहीं।
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }डिवाइस{ $slot-2 } अपनी प्रति फिर जाँचता है।
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }डिवाइस{ $slot-2 } हर फ़ाइल के दोनों फ़िंगरप्रिंट मिलाता है।
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }डिवाइस{ $slot-2 } हर फ़ाइल का फ़िंगरप्रिंट बनाता है।
 
 site.featurescustody.theexactaccount = ठीक-ठीक ब्यौरा
 
-site.featurescustody.thefileseachwithitsfingerprint = फ़ाइलें, हर एक अपने फ़िंगरप्रिंट के साथ
+site.featurescustody.thefileseachwithitsfingerprint = फ़ाइलें
 
 site.featurescustody.thesameoniphoneandipad = { $slot-1 } और { $slot-2 } पर एक जैसा
 
 site.featurescustody.thewatchshandofftothe = घड़ी से फ़ोन तक भेजना
 
-site.featurescustody.twolanesthedeviceandyourjournal = दो तरफ़ हैं, डिवाइस और आपका जर्नल। डिवाइस हर फ़ाइल का फ़िंगरप्रिंट बनाता है। हर फ़ाइल उसी फ़िंगरप्रिंट के साथ आपके जर्नल में जाती है। आपका जर्नल हर फ़ाइल जाँचता है और अगर लिख सकता है तो लिखता है। फिर हर फ़ाइल की स्थिति बताता है: लिख दिया गया, पहले से रखा है, या मिल गया पर लिखा नहीं। डिवाइस अपनी प्रति फिर जाँचता है और सिर्फ़ वे फ़ाइलें हटाता है जिनके लिए "लिख दिया गया" या "पहले से रखा है" का जवाब मिला। बाकी फ़ाइलें वहीं रहती हैं और बाद में फिर भेजी जाती हैं।
+site.featurescustody.twolanesthedeviceandyourjournal = डिवाइस हर फ़ाइल का फ़िंगरप्रिंट बनाता है और फ़ाइलें आपके जर्नल में भेजता है। आपका जर्नल हर फ़ाइल का अपना फ़िंगरप्रिंट बनाता है और बताता है कि उसने फ़ाइल लिखी, पहले से उसके पास थी, या मिली पर लिखी नहीं गई। डिवाइस दोनों फ़िंगरप्रिंट मिलाता है। अगर वे मेल खाते हैं, तो डिवाइस उस फ़ाइल की अपनी प्रति हटा सकता है जिसे आपके जर्नल ने लिखा था या जो उसके पास पहले से थी।
 
 site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } ऐप जो भी लेता है, वह उसी डिवाइस पर रहता है, जब तक आपका जर्नल पुष्टि न कर दे कि हर फ़ाइल उसके पास है।
 
@@ -2276,7 +2276,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = लिख दिय�
 
 site.featurescustody.yourjournal = आपका जर्नल
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }आपका जर्नल{ $slot-2 } हर फ़ाइल का फ़िंगरप्रिंट से मिलान करता है, फिर अगर लिख सकता है तो लिखता है।
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }आपका जर्नल{ $slot-2 } मिली हर फ़ाइल का अपना फ़िंगरप्रिंट बनाता है और लिख सकता है तो फ़ाइल लिखता है।
 
 site.featuresdevices.abroadcastyoustart = आपका शुरू किया ब्रॉडकास्ट
 
@@ -3119,7 +3119,7 @@ site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [AI प्रदाता
 
 site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [ऐप डेवलपमेंट]({ $slot-1 } अपने वेब UI ऐप बनाना
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [ब्रांड]({ $slot-1 } { $slot-2 } का लोगो, लोगो और नाम के तय संयोजन, ऐप आइकन, रंग और शब्द। मुफ़्त इस्तेमाल करें। खाते या अनुमति के लिए ईमेल की ज़रूरत नहीं।
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [ब्रांड]({ $slot-1 } { $slot-2 } का लोगो, लोगो और नाम के तय संयोजन, स्थिति वाले लोगो, ऐप आइकन, रंग, ब्रांड प्रणाली, भाषा शैली और डिज़ाइन टोकन। मुफ़्त इस्तेमाल करें। खाते या अनुमति के लिए ईमेल की ज़रूरत नहीं।
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [ब्रांड प्रणाली]({ $slot-1 } { $slot-2 } के ब्रांड का बाकी हिस्सा। संख्याएँ, तय रंग, रेखा की एक मोटाई, सौर उपकरण, पैटर्न, दिन के समय का लोगो, नाम और टेक्स्ट की तय शैलियाँ।
 
@@ -4802,3 +4802,897 @@ site.pagegallery.day = दिन
 site.pagegallery.month = महीना
 
 site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 } लोगो { $slot-2 }{ $slot-3 }{ $slot-4 } के ऊपर रखा गया, Comfortaa Bold में सेट: यह प्रणाली में लोगो और नाम का पहला तय संयोजन है, कपड़ों, स्टिकर और प्रिंट के लिए। हर सतह पर पूरे रंगों में इस्तेमाल करें (ब्रांड का नारंगी रंग क्रीम { $slot-5 } हल्की सतहों पर बना रहता है) और गहरे रंग के कपड़ों पर सफ़ेद रंग में। किरणें और URL साथ रखें। काटें नहीं।
+
+site.brand.w1.altattention = { $slot-1 } स्थिति लोगो: ध्यान देने की ज़रूरत
+
+site.brand.w1.altconnecting = { $slot-1 } स्थिति लोगो: कनेक्शन बन रहा है
+
+site.brand.w1.alterror = { $slot-1 } स्थिति लोगो: त्रुटि
+
+site.brand.w1.alticondark = { $slot-1 } ऐप आइकन, गहरा चौकोर
+
+site.brand.w1.alticonwatch = { $slot-1 } ऐप आइकन, घड़ी
+
+site.brand.w1.altjournalicon = जर्नल ऐप आइकन, प्रतीक्षा टाइल
+
+site.brand.w1.altoffline = { $slot-1 } स्थिति लोगो: ऑफ़लाइन
+
+site.brand.w1.altpaused = { $slot-1 } स्थिति लोगो: रुका है
+
+site.brand.w1.animsvg = एनिमेटेड SVG
+
+site.brand.w1.appiconheading = { $slot-1 } ऐप आइकन
+
+site.brand.w1.appiconintro = हर { $slot-1 } ऐप आइकन में बिना अंदरूनी ग्रेडिएंट या शैडो के फ़्लैट लोगो (#FFCC33 किरणें और #E8913A रिंग) होता है। स्लाइड और दस्तावेज़ों के लिए स्क्वर्कल पहले रखें; ios और Google Play के लिए किनारों तक भरा चौकोर इस्तेमाल करें, जहाँ OS खुद अपना मास्क लगाता है; और गहरे, घड़ी वाले और पारदर्शी मास्टर को उनकी मेल खाती सतहों पर इस्तेमाल करें।
+
+site.brand.w1.auroraexc = ब्रांड पैलेट का इकलौता अपवाद दिन के समय के अनुसार पृष्ठभूमि की उत्तरी रोशनी का हरा (#6CF0A8) और बैंगनी (#A27CFF) है, जो सिर्फ़ सबसे अँधेरे समय में ही दिखता है।
+
+site.brand.w1.ba1bad = ऐसा न लिखें: "Solstone दिन भर आपकी स्क्रीन पर नज़र रखता है और आपकी गतिविधि की निगरानी करता है।"
+
+site.brand.w1.ba1good = आप { $slot-1 } ऐप के साथ जो साझा करते हैं, ऐप उसे लेता है और वह सब आपके जर्नल में जाता है।
+
+site.brand.w1.ba1why = छोटे Latin अक्षरों में, दोनों हिस्सों के नाम के साथ, बिना निगरानी वाले शब्दों के, और जर्नल उसी वाक्य में आता है।
+
+site.brand.w1.ba2bad = ऐसा न लिखें: "अपने क्लाउड डेटाबेस को सिंक करने के लिए मुफ़्त Solstone खाते में साइन अप करें।"
+
+site.brand.w1.ba2good = अपने डिवाइस पर { $slot-1 } इंस्टॉल करें। आपका जर्नल हमेशा स्थानीय है, हमेशा निजी है, सिर्फ़ आपका।
+
+site.brand.w1.ba2why = साइन-अप की दीवार नहीं, क्लाउड डेटाबेस के बजाय आपका जर्नल, और स्थानीय स्टोरेज को सीधे तौर पर बताया गया है।
+
+site.brand.w1.ba3bad = ऐसा न लिखें: "हमारी निजता नीति वादा करती है कि हम आपका डेटा कभी नहीं बेचेंगे।"
+
+site.brand.w1.ba3good = { $slot-1 } के articles of incorporation का article 8 आपका डेटा बेचने पर रोक लगाता है। इसे संस्थापक के व्यक्तिगत हस्ताक्षर के बिना नहीं बदला जा सकता, और उनके बाद इसकी भाषा और मज़बूत ही हो सकती है, कभी कमज़ोर नहीं।
+
+site.brand.w1.ba3why = निजता नीति के वादे के बजाय चार्टर का एक बाध्यकारी नियम, जिसमें बताया गया है कि इसे कैसे बदला जा सकता है और कैसे नहीं।
+
+site.brand.w1.beforeafter = पहले और बाद में
+
+site.brand.w1.brassrole = सामग्री: सिर्फ़ धातु के पुर्ज़ों और उत्कीर्णन के लिए, स्याही के तौर पर कभी नहीं
+
+site.brand.w1.cardlogo = लोगो
+
+site.brand.w1.cardlogoink = लोगो, स्याही
+
+site.brand.w1.cardlogoinknote = एकल रंग की स्याही (#1A1A1A), एकरंगी और सीमित रंग वाले प्रिंट के लिए।
+
+site.brand.w1.cardlogonote = पूरा रंग: हल्की पृष्ठभूमि के लिए सुनहरी #FFCC33 किरणें और नारंगी #E8913A रिंग।
+
+site.brand.w1.cardlogowhite = लोगो, सफ़ेद
+
+site.brand.w1.cardlogowhitenote = एकल रंग सफ़ेद, गहरी पृष्ठभूमि के लिए।
+
+site.brand.w1.cdd1do = फ़्लैट #E8913A पर गहरी स्याही #1A1A1A
+
+site.brand.w1.cdd1dobody = मुख्य बटन हल्के और गहरे दोनों रूपों में गहरी स्याही (7.08:1) के साथ फ़्लैट sol का नारंगी रंग इस्तेमाल करते हैं।
+
+site.brand.w1.cdd1dont = #E8913A पर सफ़ेद टेक्स्ट, या ग्रेडिएंट भराव
+
+site.brand.w1.cdd1dontbody = sol के नारंगी रंग पर सफ़ेद टेक्स्ट 2.46:1 पर मानक पूरा नहीं करता, और बटन में ग्रेडिएंट कभी इस्तेमाल नहीं होते।
+
+site.brand.w1.cdd2do = हल्के नारंगी टेक्स्ट के लिए #A15F17, गहरे के लिए #F2A451
+
+site.brand.w1.cdd2dobody = सामान्य आकार का हर नारंगी लिंक अपनी मेल खाती पृष्ठभूमि पर AA मानक पूरा करता है।
+
+site.brand.w1.cdd2dont = हल्की पृष्ठभूमि पर टेक्स्ट के लिए #E8913A
+
+site.brand.w1.cdd2dontbody = पेज के क्रीम रंग पर sol के नारंगी रंग का अनुपात 2.40:1 और टाइल के क्रीम रंग पर 2.23:1 है।
+
+site.brand.w1.chipaction = आपकी कार्रवाई ज़रूरी
+
+site.brand.w1.chipactiondesc = ब्रांड नारंगी (हल्के मोड में स्याही #1A1A1A टेक्स्ट के साथ --orange-wash #FBEFDD, क्योंकि इस हल्की परत पर #A15F17 का अनुपात 4.44:1 है; गहरे मोड में #493524 पर #F2A451, जो 5.6:1 से ज़्यादा है)
+
+site.brand.w1.chipcaution = सावधानी / बाकी
+
+site.brand.w1.chipcautiondesc = सुनहरा-ऐम्बर (--warn #C99A2E, हल्के मोड में #FBF1D6 पर स्याही #7C4A0C; गहरे मोड में #443622 पर #CEA245)
+
+site.brand.w1.chiperror = त्रुटि / मिटाने वाली कार्रवाई
+
+site.brand.w1.chiperrordesc = हल्का गर्म लाल (हल्के मोड में #F8E9E6 पर --danger #9F2D2D; गहरे मोड में #3F271F पर #D7998C)
+
+site.brand.w1.chiphealthy = ठीक / पूरा हुआ
+
+site.brand.w1.chiphealthydesc = हरा (हल्के मोड में #E7F1E9 पर --success #3F9D6A, स्याही #166534; गहरे मोड में #333729 पर #7AB58B)
+
+site.brand.w1.chipsheading = अर्थ बताने वाले स्थिति चिप
+
+site.brand.w1.chipsintro = स्थिति चिप सिर्फ़ गर्म रंगों में होते हैं; इस प्रणाली में कहीं भी ठंडा नीला रंग नहीं है। हर परिवार एक ही संरचना अपनाता है: आइकन और किनारों के लिए मुख्य रंग, टेक्स्ट के लिए सुलभ स्याही (जो हर हल्की पृष्ठभूमि और अपनी हल्की परत पर 4.5:1 मानक पूरा करती है, और गहरी सतहों के लिए हल्की की गई स्याही होती है), और बैज व पट्टियों के लिए हल्की रंगीन परत।
+
+site.brand.w1.chipwaiting = प्रतीक्षा / सामान्य
+
+site.brand.w1.chipwaitingdesc = सामान्य चिप (--hairline-2 बॉर्डर के साथ --cream-bright पर --ink-soft; जिन समय-रेखाओं पर रंग पहले से अर्थ बताता है, वहाँ प्रतीक्षा वाला आइटम खोखली आउटलाइन के रूप में बनाया जाता है)
+
+site.brand.w1.clearobject = किसी चीज़ पर रेखाएँ सिरों से करीब 3 mm आगे रुकती हैं। यह शुरुआती मार्गदर्शिका है, जिसे असली चीज़ पर देखकर समायोजित करें। जगह बनाने के लिए किसी पैटर्न से कुछ काटा नहीं जाता।
+
+site.brand.w1.clearscreen = स्क्रीन पर लोगो के सिरों के आगे रिंग की एक त्रिज्या जितनी जगह खाली रखें (सिरों की त्रिज्या का करीब 0.48 गुना)। इसके अंदर सिर्फ़ पृष्ठभूमि होती है। प्लेटफ़ॉर्म के मुख्य इंटरफ़ेस में 32 px से छोटे स्थिति लोगो के लिए दिखाए गए आकार के 8% की न्यूनतम खाली जगह रखें।
+
+site.brand.w1.colorddheading = रंग: करें · न करें
+
+site.brand.w1.colorsintro = ब्रांड पैलेट तय है: लोगो के दो रंग, लाइट मोड के लिए सुलभ दो नारंगी रंग, चार पृष्ठभूमियाँ, दो छटाएँ और एक सामग्री (UI स्थिति रंग और डार्क मोड नीचे हैं)। किसी भी रंग के नमूने पर क्लिक करके उसका hex कॉपी करें।
+
+site.brand.w1.colrole = भूमिका और डार्क कंट्रास्ट
+
+site.brand.w1.coltoken = टोकन
+
+site.brand.w1.copyanimsvg = एनिमेटेड SVG कॉपी करें
+
+site.brand.w1.copycallout = इन फ़ाइलों को अपनी बनाई हुई चीज़ में कॉपी करें। उनसे लिंक न लगाएँ। लिंक लगाने से जर्नल के मालिक के अनुरोध हमारे सर्वर पर जाएँगे, और हमारे टोकन इस्तेमाल करने के लिए आपके ऐप को कभी नेटवर्क की ज़रूरत नहीं होती।
+
+site.brand.w1.copyhex1a1a1a = hex #1A1A1A कॉपी करें
+
+site.brand.w1.copyhexa15f17 = hex #A15F17 कॉपी करें
+
+site.brand.w1.copyhexe4d6bc = hex #E4D6BC कॉपी करें
+
+site.brand.w1.copyhexefe4cf = hex #EFE4CF कॉपी करें
+
+site.brand.w1.copyhexfbefdd = hex #FBEFDD कॉपी करें
+
+site.brand.w1.copyhexffffff = hex #FFFFFF कॉपी करें
+
+site.brand.w1.copytokenscss = tokens.css कॉपी करें
+
+site.brand.w1.copytokensdark = tokens-dark.css कॉपी करें
+
+site.brand.w1.ctabrowse = लोगो और आइकन देखें
+
+site.brand.w1.ctakit = ब्रांड किट डाउनलोड करें (.zip)
+
+site.brand.w1.darkappearance = गहरा रूप
+
+site.brand.w1.darkheading = हल्के और गहरे रूप के टोकन
+
+site.brand.w1.darkintro = सतहें जर्नल के मालिक के सिस्टम के रूप के अनुसार बदलती हैं, घड़ी के हिसाब से कभी नहीं। हर गहरा मान ब्रांड के रंगों का OKLab मिश्रण है: टेक्स्ट टाइल के क्रीम रंग #FCF3E4 में बदल जाता है, ऊपर उठते ही कंटेनर हल्के होते जाते हैं (#221C19 से #2B231C से #332820), और गहरे मोड का नारंगी टेक्स्ट #F2A451 तक हल्का होता है ताकि लिंक और फ़ोकस 7:1 मानक पूरा करें।
+
+site.brand.w1.dd1do = बीच की रिंग खुली रखें
+
+site.brand.w1.dd1dobody = खुला केंद्र ही लोगो है; उसमें किसी अक्षर, शुरुआती अक्षरों या पीछे किसी प्लेट की ज़रूरत नहीं।
+
+site.brand.w1.dd1dont = रिंग के अंदर कुछ न रखें
+
+site.brand.w1.dd1dontbody = खुले गोले के अंदर कभी शब्द, चिह्न या बैज न लगाएँ।
+
+site.brand.w1.dd2do = ब्रांड के रंग, सफ़ेद या स्याही का रंग इस्तेमाल करें
+
+site.brand.w1.dd2dobody = हल्की पृष्ठभूमि पर #FFCC33 किरणें और #E8913A रिंग रखें; गहरी पृष्ठभूमि पर सफ़ेद रंग चुनें।
+
+site.brand.w1.dd2dont = लोगो का रंग न बदलें
+
+site.brand.w1.dd2dontbody = रंगत कभी न बदलें, किरणों पर अलग छटा न डालें और लोगो पर नारंगी टेक्स्ट के रंग न लगाएँ।
+
+site.brand.w1.dd3do = लोगो सीधा और फ़्लैट रखें
+
+site.brand.w1.dd3dobody = लोगो पर बिना किसी शैडो, चमक या ग्रेडिएंट के मूल वेक्टर इस्तेमाल करें।
+
+site.brand.w1.dd3dont = खींचें, घुमाएँ या अतिरिक्त प्रभाव न जोड़ें
+
+site.brand.w1.dd3dontbody = खींचने, झुकाने या शैडो डालने से दस किरणों की सममिति टूट जाती है।
+
+site.brand.w1.dd4do = लोगो को साफ़ पृष्ठभूमि पर रखें
+
+site.brand.w1.dd4dobody = सिरों के चारों ओर खाली जगह रखते हुए इसे सीधे क्रीम, सफ़ेद या स्याही जैसे गहरे रंग पर रखें।
+
+site.brand.w1.dd4dont = लोगो को बैज में बंद न करें
+
+site.brand.w1.dd4dontbody = लोगो को कभी किसी नारंगी चौकोर ब्लॉक या तंग बॉर्डर वाले डिब्बे में बंद न करें।
+
+site.brand.w1.dd5do = { $slot-1 } को छोटे Latin अक्षरों में लिखें
+
+site.brand.w1.dd5dobody = { $slot-1 }, { $slot-2 } और { $slot-3 } हर जगह छोटे अक्षरों में रहते हैं, वाक्य की शुरुआत में भी।
+
+site.brand.w1.dd5dont = बड़े अक्षर या टाइटल केस न लगाएँ
+
+site.brand.w1.dd5dontbody = टेक्स्ट या शीर्षकों में कभी Solstone, SOLSTONE या SolStone न लिखें।
+
+site.brand.w1.dd6do = ज़रूरी आकार में SVG से रेंडर करें
+
+site.brand.w1.dd6dobody = ज़रूरत के ठीक उतने पिक्सेल आकार में सीधे वेक्टर मास्टर से एक्सपोर्ट करें।
+
+site.brand.w1.dd6dont = बड़े PNG को छोटा न करें
+
+site.brand.w1.dd6dontbody = 1024 px के PNG को घटाकर 16 px करने से दस किरणें धुँधली हो जाती हैं।
+
+site.brand.w1.deepdives = साथी गाइड
+
+site.brand.w1.dltokenscss = tokens.css डाउनलोड करें
+
+site.brand.w1.dltokensdark = tokens-dark.css डाउनलोड करें
+
+site.brand.w1.dontmodify = लोगो में बदलाव न करें: रंग न बदलें (दी गई पूरे रंग, सफ़ेद या स्याही वाली फ़ाइलें इस्तेमाल करें), न खींचें, न घुमाएँ और न ही कोई प्रभाव जोड़ें
+
+site.brand.w1.downloadkit = { $slot-1 }सभी { $slot-2 } फ़ाइलें डाउनलोड करें (.zip){ $slot-3 }: हर लोगो, स्थिति के रूप, लोगो और नाम के संयोजन, ऐप आइकन, जर्नल ऐप आइकन, QR कोड, पूरी PNG सीढ़ी (16 से 1024 px), वेक्टर PDF और README.txt।
+
+site.brand.w1.fourrules = भाषा के चार नियम
+
+site.brand.w1.goldrole = लोगो की किरणें; रंग कोण 45°; सिर्फ़ सजावट के लिए
+
+site.brand.w1.groundsheading = पृष्ठभूमियाँ, छटाएँ और सामग्री
+
+site.brand.w1.groundsintro = दोनों क्रीम रंग अलग हैं और एक-दूसरे की जगह इस्तेमाल नहीं किए जा सकते। टाइल का क्रीम रंग ज़्यादा गर्म है ताकि आइकन या QR टाइल एक अलग वस्तु जैसा दिखे; पेज का क्रीम रंग वेब पेजों के लिए हल्का सफ़ेदपन लिए हुए है और कभी आइकन की पृष्ठभूमि नहीं बनता। स्याही जैसा गहरा रंग पूरी पृष्ठभूमि है, डार्क मोड नहीं।
+
+site.brand.w1.herolede = { $slot-1 } लोगो, लोगो और नाम के तय संयोजन, स्थिति वाले लोगो, ऐप आइकन, रंग, प्रणाली और शब्द। जो चाहिए ले लें: प्रेस के लिए, { $slot-2 } के बारे में लिखने के लिए, या यह दिखाने के लिए कि आपका प्रोजेक्ट इसके साथ काम करता है। न खाता, न फ़ॉर्म, न अनुमति वाला ईमेल।
+
+site.brand.w1.horizintro = { $slot-1 } के बगल में लोगो, बिना डोमेन के और वर्डमार्क से मेल खाने के लिए बड़ा किया गया। इसे प्रायोजक पट्टियों, पार्टनर ग्रिड और ऐसी किसी भी लोगो पंक्ति में इस्तेमाल करें जहाँ ऊपर-नीचे वाला संयोजन दूसरे ब्रांडों के नामों के सामने हल्का लगे।
+
+site.brand.w1.horizlockup = लोगो और नाम का आड़ा संयोजन
+
+site.brand.w1.horizlockupnote = पूरा रंग, हल्की पृष्ठभूमि के लिए।
+
+site.brand.w1.horizlockupwhite = लोगो और नाम का आड़ा संयोजन, सफ़ेद
+
+site.brand.w1.horizlockupwhitenote = पूरा सफ़ेद, गहरी पृष्ठभूमि के लिए।
+
+site.brand.w1.icondark = गहरा चौकोर
+
+site.brand.w1.icondarknote = 97% आकार पर किनारों तक भरा #221C19 चौकोर। ios, macos और android पर OS डार्क मोड के लिए।
+
+site.brand.w1.iconlight = हल्का चौकोर
+
+site.brand.w1.iconlightnote = 97% आकार पर किनारों तक भरा टाइल का क्रीम रंग #FCF3E4 चौकोर। ios, Google Play और apple-touch-icon के लिए (OS कोनों पर मास्क लगाता है)।
+
+site.brand.w1.iconsquircle = स्क्वर्कल
+
+site.brand.w1.iconsquirclenote = इंस्टॉल किए गए आइकन जैसा रूप: पारदर्शी कोनों के साथ 97% आकार पर टाइल का क्रीम रंग #FCF3E4 स्क्वर्कल। स्लाइड, दस्तावेज़ और प्रीव्यू के लिए।
+
+site.brand.w1.icontransparent = पारदर्शी
+
+site.brand.w1.icontransparentnote = खुला केंद्र, पारदर्शी पृष्ठभूमि पर 100% किनारे तक। windows, linux, ब्राउज़र एक्सटेंशन, फ़ेविकॉन और Garmin के लिए।
+
+site.brand.w1.iconwatch = घड़ी
+
+site.brand.w1.iconwatchnote = 95% आकार पर किनारों तक भरा OLED काला #000000। watchos और wear os के गोल लॉन्चरों के लिए।
+
+site.brand.w1.idheading = पहचान और नारंगी टेक्स्ट
+
+site.brand.w1.inkrole = हल्की पृष्ठभूमि पर मुख्य टेक्स्ट, और पूरी गहरी ग्राफ़िक पृष्ठभूमि
+
+site.brand.w1.journaliconcard = जर्नल ऐप आइकन
+
+site.brand.w1.journaliconheading = जर्नल ऐप आइकन
+
+site.brand.w1.journaliconintro = जर्नल ऐप पर सूर्य वाला लोगो नहीं लगता। उसका आइकन उसके मालिक के जर्नल का निशान होता है: टाइल के क्रीम रंग #FCF3E4 पर छोटे Latin अक्षरों में लिखे दो शब्दों के ऊपर दो चिप। इंस्टॉल होने पर और सेटअप से पहले जर्नल ऐप सामान्य प्रतीक्षा टाइल दिखाता है (दो डैश वाली खाली चिप के नीचे "your" और "journal")। जब आपके जर्नल को अपना निशान मिल जाता है, तो जर्नल ऐप आपके डिवाइस पर ही आपकी दो चिप और दो शब्द जोड़कर आइकन बनाता है ताकि आप एक नज़र में अपना जर्नल पहचान सकें।
+
+site.brand.w1.journaliconnote = टाइल के क्रीम रंग #FCF3E4 पर सामान्य प्रतीक्षा टाइल: पेज के क्रीम रंग #FEFCF8 पर डैश वाली #B06A1A और #A57F0E चिप, और #3F3830 में Comfortaa Bold शब्द।
+
+site.brand.w1.jumptosection = किसी खंड पर जाएँ
+
+site.brand.w1.labeldo = करें
+
+site.brand.w1.labeldont = न करें
+
+site.brand.w1.labelinsteadof = इसके बजाय
+
+site.brand.w1.labelwhy = क्यों
+
+site.brand.w1.labelwrite = यह लिखें
+
+site.brand.w1.lightappearance = हल्का रूप
+
+site.brand.w1.lineagent = { $slot-1 }एजेंट टैगलाइन{ $slot-2 }एक ऐसी स्मृति जिससे आपके एजेंट काम कर सकते हैं। आपके डिवाइस पर, आपका अपना।
+
+site.brand.w1.linehomehead = { $slot-1 }होम शीर्षक{ $slot-2 }जैसा जर्नल हमेशा से आपके मन में था, आपके लिए संभालकर रखा गया।
+
+site.brand.w1.linehomesub = { $slot-1 }होम उप-पंक्ति{ $slot-2 }हमेशा स्थानीय · 100% ओपन सोर्स · सिर्फ़ आपका
+
+site.brand.w1.linepress = { $slot-1 }प्रेस परिचय{ $slot-2 }{ $slot-3 } Colorado की एक public benefit corporation है, जो अपने डिजिटल जीवन पर अपने अधिकार के लिए ओपन सोर्स और निजता का सम्मान करने वाले टूल बनाती है: इससे लोग अपना व्यक्तिगत डेटा सीधे इकट्ठा कर सकते हैं और उससे समझ पा सकते हैं। कंपनी का प्रमुख उत्पाद { $slot-4 } है, जो एक ओपन सोर्स, मुख्य रूप से डिवाइस पर काम करने वाला व्यक्तिगत जर्नल प्लेटफ़ॉर्म है। आप { $slot-4 } ऐप के साथ जो साझा करते हैं, ऐप उसे लेता है और वह सब आपके जर्नल में जाता है। यह एक ऐसी स्मृति है जिससे वे AI एजेंट काम कर सकते हैं जिनका आप इस्तेमाल करते हैं, और यह हमेशा निजी है, सिर्फ़ आपकी। { $slot-3 } के articles of incorporation के article 8 के बाध्यकारी वचन उसकी निजता प्रतिबद्धताओं को सुरक्षित रखते हैं: किसी भी उत्तराधिकारी संस्था को ऐसे बाध्यकारी वचन लेने होंगे जो इनसे कम सुरक्षा न दें, और आपका डेटा कभी नहीं बेचा जाता। इन बाध्यकारी वचनों को संस्थापक के व्यक्तिगत हस्ताक्षर के बिना नहीं बदला जा सकता, और उनके बाद इनकी भाषा और मज़बूत ही हो सकती है, कभी कमज़ोर नहीं। इसकी स्थापना 2026 में jeremie miller (XMPP/Jabber के निर्माता) ने की।
+
+site.brand.w1.lockups = लोगो और नाम के संयोजन
+
+site.brand.w1.lockupsintro = दो तय संयोजन हैं, दोनों Comfortaa Bold में आउटलाइन पाथ के रूप में बनाए गए हैं ताकि किसी फ़ॉन्ट फ़ाइल की ज़रूरत न पड़े। किरणों और अक्षरों को साथ रखें और उन्हें न काटें।
+
+site.brand.w1.logofiles = लोगो फ़ाइलें
+
+site.brand.w1.metadesc = { $slot-1 } का लोगो, लोगो और नाम के तय संयोजन, स्थिति वाले लोगो, ऐप आइकन, रंग, प्रणाली, भाषा शैली और डिज़ाइन टोकन। मुफ़्त इस्तेमाल करें, न खाते की ज़रूरत न अनुमति वाले ईमेल की। यह पेज किसी और के सर्वर से कुछ भी लोड नहीं करता।
+
+site.brand.w1.neutralbody = गर्म स्याही (#5B5246 हल्की, #6E6453 और हल्की) गर्म क्रीम पृष्ठभूमियों के लिए है, और इसके साथ गर्म बारीक रेखाएँ (#ECE3D0 और #E2D7BF) लगती हैं। शुद्ध सफ़ेद पेपर पृष्ठभूमि पर गर्म स्याही धूल भरी दिखती है, इसलिए वहाँ सामान्य स्याही (#555555 हल्की, #767676 और हल्की) इस्तेमाल करें। मुख्य स्याही #1A1A1A दोनों पर काम करती है।
+
+site.brand.w1.neutralheading = गर्म बनाम पेपर सामान्य स्याही
+
+site.brand.w1.nobluerule = जानकारी और प्रतीक्षा वाली स्थितियों के लिए कभी अलग रंग नहीं दिया जाता, और जानकारी वाला कोई नीला रंग नहीं है। ब्रांड का नारंगी रंग सिर्फ़ एक स्थिति दिखाता है: जब कोई चीज़ आपकी कार्रवाई की प्रतीक्षा में हो।
+
+site.brand.w1.oncream = क्रीम पर
+
+site.brand.w1.onink = गहरे रंग पर
+
+site.brand.w1.orangeink31 = नारंगी स्याही (3:1)
+
+site.brand.w1.orangeink31role = हल्की पृष्ठभूमि पर फ़ोकस रिंग, बिना टेक्स्ट वाला UI और बड़ा टेक्स्ट; 3:1 मानक पूरा करता है, 4.5:1 नहीं
+
+site.brand.w1.orangerole = लोगो की रिंग और फ़्लैट मुख्य बटन भराव; रंग कोण 30°; सिर्फ़ सजावट के लिए, टेक्स्ट के लिए कभी नहीं
+
+site.brand.w1.orangetextaa = नारंगी टेक्स्ट (AA)
+
+site.brand.w1.orangetextaarole = हल्की पृष्ठभूमि पर सामान्य आकार का नारंगी टेक्स्ट और लिंक; सफ़ेद, पेज के क्रीम रंग और टाइल के क्रीम रंग पर 4.5:1 मानक पूरा करता है
+
+site.brand.w1.orangewash = हल्का नारंगी रंग
+
+site.brand.w1.orangewashrole = गर्म पट्टियों और पिल टैग के लिए हल्की परत; हल्की पृष्ठभूमि पर गहरी स्याही #1A1A1A टेक्स्ट के साथ इस्तेमाल करें
+
+site.brand.w1.printheading = प्रिंट और स्पॉट रंग
+
+site.brand.w1.qrcreamnote = मानक: { $slot-1 } को एन्कोड करता है, स्कैन से जाँचा गया।
+
+site.brand.w1.qrcreamtitle = QR, क्रीम
+
+site.brand.w1.qrheading = QR कोड
+
+site.brand.w1.qrintro = दो डिकोडर से स्कैन करके जाँचा गया, { $slot-1 } को एन्कोड करता है। प्रिंट में इसे कम से कम 2 cm (0.8 in) रखें, चारों ओर की खाली जगह बनाए रखें, और इसका रंग न बदलें या इसे न काटें। क्रीम और सामान्य सतहों के लिए क्रीम टाइल मानक है; सफ़ेद टाइल सिर्फ़ शुद्ध सफ़ेद सतहों के लिए है। स्कैनर के कंट्रास्ट के लिए इसकी #B06A1A खोजने वाली आँखें इकलौता व्यावहारिक अपवाद हैं।
+
+site.brand.w1.qrwhitenote = दूसरा विकल्प: सिर्फ़ शुद्ध सफ़ेद सतहों के लिए।
+
+site.brand.w1.qrwhitetitle = QR, सफ़ेद
+
+site.brand.w1.ramp16 = सिर्फ़ फ़ेविकॉन SVG
+
+site.brand.w1.ramp22 = स्थिति लोगो न्यूनतम
+
+site.brand.w1.ramp32 = न्यूनतम सादा लोगो
+
+site.brand.w1.ramp48 = UI और बैज
+
+site.brand.w1.ramp68 = संपादकीय और मुख्य
+
+site.brand.w1.readylines = कॉपी करने के लिए तैयार पंक्तियाँ
+
+site.brand.w1.resbrandmd = कोडिंग एजेंटों के लिए एक सादे टेक्स्ट वाली Markdown फ़ाइल के रूप में यह ब्रांड गाइड
+
+site.brand.w1.resdayground = दिन के समय के अनुसार पृष्ठभूमि का विनिर्देश, संदर्भ इंजन (dayground.js) और जाँच के आँकड़े (dayground.json)
+
+site.brand.w1.restokenscss = लाइट पैलेट, टाइपोग्राफ़ी, अंतर, गोलाई और टच लक्ष्य
+
+site.brand.w1.restokensdark = prefers-color-scheme का पालन करने वाले वैकल्पिक डार्क रूप के टोकन
+
+site.brand.w1.rule1body = शीर्षक, लेबल, बटन और वाक्य की शुरुआत छोटे Latin अक्षरों में रहती है। सिर्फ़ औपचारिक कानूनी दस्तावेज़ों में वाक्य का पहला अक्षर बड़ा होता है। { $slot-1 }, { $slot-2 } और { $slot-3 } हर जगह छोटे अक्षरों में रहते हैं; तीसरे पक्ष के नाम, स्थान और मानक संक्षिप्त रूप अपनी सामान्य लिखावट में रहते हैं।
+
+site.brand.w1.rule1title = हर जगह छोटे अक्षर
+
+site.brand.w1.rule2body = जो लोग { $slot-1 } चलाते हैं, उनका अपने जर्नल और कुंजियों पर मालिकाना हक होता है, इसलिए हम उन्हें "जर्नल के मालिक" कहते हैं। उत्पाद और प्रेस के टेक्स्ट में हम "ग्राहक" शब्द सिर्फ़ सशुल्क सेवा संबंध के लिए इस्तेमाल करते हैं (औपचारिक कानूनी दस्तावेज़ों में { $slot-2 } के articles of incorporation में परिभाषित व्यापक शब्द का इस्तेमाल होता है), और हम कभी ऐसा कोई मालिक-आँकड़ा नहीं बताते जिसे गिनने से बचने के लिए हमने सॉफ़्टवेयर बनाया है।
+
+site.brand.w1.rule2title = जर्नल के मालिक, उपयोगकर्ता नहीं
+
+site.brand.w1.rule3body = { $slot-1 } वह प्लेटफ़ॉर्म और ऐप है जिसे आप किसी डिवाइस पर इंस्टॉल करते हैं। आपका जर्नल वह स्मृति है जो आपकी साझा की गई सामग्री रखता है। ऐप क्या लेता है, इसके किसी भी ज़िक्र में उसी वाक्य में आपके जर्नल का नाम आना चाहिए।
+
+site.brand.w1.rule3title = दो हिस्से: { $slot-1 } ऐप और आपका जर्नल
+
+site.brand.w1.rule4body = आप { $slot-1 } ऐप के साथ जो साझा करते हैं, ऐप उसे लेता है और आपका जर्नल उसे रखता, सहेजकर रखता और संभालकर रखता है। हम डेटा की सुरक्षा और प्रक्रिया को सीधे शब्दों में बताते हैं, न कि निगरानी, जाँच-पड़ताल या छिपी ट्रैकिंग के रूप में।
+
+site.brand.w1.rule4title = ईमानदार शब्द, निगरानी वाली भाषा नहीं
+
+site.brand.w1.secappicons = ऐप आइकन और QR
+
+site.brand.w1.secstatus = स्थिति
+
+site.brand.w1.secthelogo = लोगो
+
+site.brand.w1.sectokens = टोकन और एजेंट
+
+site.brand.w1.sectokensheading = डिज़ाइन टोकन और एजेंटों के लिए
+
+site.brand.w1.sectypography = टाइपोग्राफ़ी
+
+site.brand.w1.secvoice = भाषा शैली और शब्द
+
+site.brand.w1.seelogobuilt = देखें कि लोगो कैसे बनता है →
+
+site.brand.w1.sixstatus = छह स्थिति लोगो
+
+site.brand.w1.sizeclear = आकार और चारों ओर खाली जगह
+
+site.brand.w1.sizerampintro = एक ही ज्यामिति हर आकार में काम करती है। हमेशा लक्ष्य पिक्सेल आकार पर SVG से रेंडर करें; कभी बड़े PNG को छोटा न करें या छोटे PNG को बड़ा न करें।
+
+site.brand.w1.specagents = एजेंटों के लिए
+
+site.brand.w1.specappearances = रूप
+
+site.brand.w1.specappearancesval = हल्का · गहरा (आपके सिस्टम के अनुसार)
+
+site.brand.w1.speccookies = कुकीज़
+
+site.brand.w1.spechosts = तीसरे पक्ष के होस्ट
+
+site.brand.w1.speclanguages = भाषाएँ
+
+site.brand.w1.speclanguagesval = बहुभाषी · बिना कुकी के
+
+site.brand.w1.specsurfaces = सतहें
+
+site.brand.w1.specsurfacesval = वेब, mac, windows, linux, iphone, ipad, android, घड़ियाँ
+
+site.brand.w1.stackedlockup = लोगो और नाम का ऊपर-नीचे संयोजन
+
+site.brand.w1.stackedlockupnote = { $slot-1 } के ऊपर रखा गया लोगो, कपड़ों, स्टिकर और प्रिंट के लिए। पूरा रंग गर्म क्रीम और स्याही जैसे गहरे रंग, दोनों पर टिकता है।
+
+site.brand.w1.stackedlockupwhite = लोगो और नाम का ऊपर-नीचे संयोजन, सफ़ेद
+
+site.brand.w1.stackedlockupwhitenote = पूरा सफ़ेद, गहरी पृष्ठभूमि और गहरे कपड़ों के लिए।
+
+site.brand.w1.staticsvg = स्थिर SVG
+
+site.brand.w1.stattention = ध्यान देने की ज़रूरत
+
+site.brand.w1.stattentionnote = हाँ, पर किसी चीज़ पर आपका ध्यान चाहिए। खुली रिंग की जगह एक पतला होता विस्मयादिबोधक चिह्न आता है।
+
+site.brand.w1.statusfloor = ऑफ़लाइन ही ईमानदार न्यूनतम स्थिति है: रास्ता पक्का होने तक कोई भी सतह "ठीक है" नहीं दिखाती। 22 px से नीचे ऑफ़लाइन और त्रुटि के आकार अलग नहीं दिखते, इसलिए स्थिति परिवार का न्यूनतम आकार 22 px है।
+
+site.brand.w1.statusintro = छह स्थिति लोगो, सातवाँ कोई नहीं। हर एक एक ही सवाल का जवाब देता है: क्या आपका जर्नल अभी वह ले रहा है जो आप साझा कर रहे हैं?
+
+site.brand.w1.stconnecting = कनेक्शन बन रहा है
+
+site.brand.w1.stconnectingnote = जल्द ही पता चलने वाला है। एक चलता हुआ खाली हिस्सा आधी रिंग को 1.0 s प्रति चक्कर में घुमाता है; कम गति वाले मोड में स्थिर फ़्रेम दिखाएँ।
+
+site.brand.w1.sterror = त्रुटि
+
+site.brand.w1.sterrornote = नहीं, क्योंकि कुछ खराब है। रिंग की जगह एक पहलू वाला X आता है।
+
+site.brand.w1.sthealthy = ठीक है
+
+site.brand.w1.sthealthynote = हाँ। आप जो साझा करते हैं, आपका जर्नल उसे ले रहा है। यह सादा लोगो ही है।
+
+site.brand.w1.stoffline = ऑफ़लाइन
+
+site.brand.w1.stofflinenote = नहीं, और यह आपने चुना नहीं है। रिंग के दो 110° हिस्सों के बीच बिजली जैसा चिह्न रहता है।
+
+site.brand.w1.stpaused = रुका है
+
+site.brand.w1.stpausednote = नहीं, क्योंकि आपने डेटा लेना रोका है या सेटअप पूरा नहीं हुआ है। गोल सिरों वाली एक आड़ी पट्टी।
+
+site.brand.w1.surfacecreamrole = पेज और वेब सतह की पृष्ठभूमि; आइकन की पृष्ठभूमि कभी नहीं
+
+site.brand.w1.sysintro = लोगो के अलावा { $slot-1 } की हर डिज़ाइन इनसे बनती है: कुछ संख्याएँ, रेखा की एक मोटाई, एक चित्र, एक पैटर्न और हर चीज़ के लिए एक नियम। ज़्यादातर हिस्सा लोगो की अपनी ज्यामिति से आता है; चित्र Denver के ऊपर के आकाश से आता है।
+
+site.brand.w1.tilecreamrole = आइकन और QR टाइल की पृष्ठभूमि; रंग कोण 37.5°
+
+site.brand.w1.tokcream = पेज / दबा हुआ पैनल (डार्क स्याही 15.3:1)
+
+site.brand.w1.tokcreambright = कार्ड, इनपुट, खंड पैनल (डार्क स्याही 14.0:1)
+
+site.brand.w1.tokdanger = त्रुटि टेक्स्ट और हल्की परत (डार्क पेपर पर 6.0:1)
+
+site.brand.w1.tokensintro = क्या आप किसी जर्नल के मालिक के लिए उसके जर्नल से जुड़ा कोई टाइल, साथी ऐप या इंटीग्रेशन बना रहे हैं? सटीक स्टाइलशीट और सादे टेक्स्ट वाला विनिर्देश ले लें।
+
+site.brand.w1.tokhairline = विभाजक और बॉर्डर
+
+site.brand.w1.tokink = मुख्य टेक्स्ट
+
+site.brand.w1.tokinkfaint = गर्म पृष्ठभूमियों पर मेटा जानकारी और कैप्शन (डार्क 6.0:1+)
+
+site.brand.w1.tokinksoft = गर्म पृष्ठभूमियों पर दूसरा टेक्स्ट (डार्क 8.5:1+)
+
+site.brand.w1.tokonbrand = फ़्लैट #E8913A या #FFCC33 भराव पर टेक्स्ट (दोनों मोड में तय, 7.08:1 / 11.55:1)
+
+site.brand.w1.tokondanger = भरी हुई danger सतह पर लेबल (लाइट 7.27:1, डार्क 7.31:1)
+
+site.brand.w1.tokorange = नारंगी टेक्स्ट, लिंक और फ़ोकस (डार्क पेपर पर 7.0:1)
+
+site.brand.w1.tokorangewash = गर्म बैज परत (स्याही 10.5:1, डार्क #F2A451 5.6:1)
+
+site.brand.w1.tokpanel = दिन के समय के अनुसार पृष्ठभूमि के ऊपर कंटेनर
+
+site.brand.w1.tokpaper = उठा हुआ कार्ड, समूह वाली पंक्ति (डार्क स्याही 13.0:1)
+
+site.brand.w1.toksuccess = ठीक / पूरा हुआ स्थिति (डार्क पेपर पर 6.0:1)
+
+site.brand.w1.tokwarn = सावधानी / बाकी स्थिति (डार्क पेपर पर 6.1:1)
+
+site.brand.w1.tone1 = छटा 1
+
+site.brand.w1.tone2 = छटा 2
+
+site.brand.w1.tonesrole = उभरी या दबी हुई छपाई और हल्की बनावट के लिए टाइल के क्रीम रंग से बनाई गई; छटा पृष्ठभूमि में गिनी जाती है
+
+site.brand.w1.tsaction = { $slot-1 }टेक्स्ट कार्रवाई{ $slot-2 } · Inter Bold, 16 px, नारंगी टेक्स्ट, 3 px नीचे 1 px रेखांकन
+
+site.brand.w1.tsbody = { $slot-1 }मुख्य टेक्स्ट{ $slot-2 } · Inter, वेब पर 17 px (ऐप में 16 px), गहरा रंग
+
+site.brand.w1.tsdisplay = { $slot-1 }डिस्प्ले शैली{ $slot-2 } · Comfortaa Bold, छोटे Latin अक्षर
+
+site.brand.w1.tseyebrow = { $slot-1 }ऊपरी छोटा लेबल{ $slot-2 } · Inter Bold, 13 px, नारंगी टेक्स्ट (लाइट #A15F17 / डार्क #F2A451), छोटी नारंगी रेखा के बाद। अक्षरों के बीच अतिरिक्त जगह नहीं, बड़े अक्षर नहीं।
+
+site.brand.w1.typeintro = दो टाइपफ़ेस: डिस्प्ले शैली के लिए Comfortaa और टेक्स्ट के लिए Inter। दोनों ओपन सोर्स हैं और किसी फ़ॉन्ट CDN के बजाय { $slot-1 } से खुद होस्ट किए जाते हैं। सब कुछ छोटे Latin अक्षरों में है, इसलिए सात तय शैलियों में आकार, मोटाई और रंग से क्रम तय होता है।
+
+site.brand.w1.voiceintro = { $slot-1 } के बारे में लिखने के लिए कॉपी-तैयार विवरण और चार नियम।
+
+site.brand.w1.wcag1 = { $slot-1 }#FFFFFF{ $slot-2 } पर { $slot-1 }#E8913A{ $slot-2 } · 2.46:1 · { $slot-3 }टेक्स्ट के रूप में मानक पूरा नहीं करता{ $slot-4 }; सिर्फ़ लोगो और गहरी स्याही वाले भराव के लिए
+
+site.brand.w1.wcag2 = { $slot-1 }#FEFCF8{ $slot-2 } (पेज का क्रीम रंग) पर { $slot-1 }#E8913A{ $slot-2 } · 2.40:1 · { $slot-3 }टेक्स्ट के रूप में मानक पूरा नहीं करता{ $slot-4 }; #A15F17 (4.92:1) या बड़े टेक्स्ट/फ़ोकस के लिए #B06A1A (4.16:1) इस्तेमाल करें
+
+site.brand.w1.wcag3 = { $slot-1 }#FCF3E4{ $slot-2 } (टाइल का क्रीम रंग) पर { $slot-1 }#E8913A{ $slot-2 } · 2.23:1 · { $slot-3 }टेक्स्ट के रूप में मानक पूरा नहीं करता{ $slot-4 }; #A15F17 (4.58:1) या बड़े टेक्स्ट/फ़ोकस के लिए #B06A1A (3.88:1) इस्तेमाल करें
+
+site.brand.w1.wcag4 = { $slot-1 }#E8913A{ $slot-2 } पर { $slot-1 }#1A1A1A{ $slot-2 } (मुख्य बटन) · 7.08:1 · हल्के और गहरे दोनों मोड में { $slot-3 }पास (AAA){ $slot-4 }
+
+site.brand.w1.wcag5 = { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } पर { $slot-1 }#F2A451{ $slot-2 } (डार्क मोड नारंगी टेक्स्ट) · 7.0:1 / 7.5:1 / 8.2:1 · { $slot-3 }पास (AA/AAA){ $slot-4 }
+
+site.brand.w1.wcagbody = { $slot-1 } लोगो हर सतह पर एक ही तरह बनता है: #E8913A रिंग और #FFCC33 किरणें। क्योंकि लोगो टेक्स्ट नहीं बल्कि ग्राफ़िक है, इसलिए WCAG टेक्स्ट-कंट्रास्ट नियम उस पर लागू नहीं होते, और sol का नारंगी रंग क्रीम व सफ़ेद पर ठीक रहता है। नारंगी टेक्स्ट अलग बात है। सफ़ेद, पेज के क्रीम रंग और टाइल के क्रीम रंग पर सामान्य आकार का नारंगी टेक्स्ट और लिंक #A15F17 इस्तेमाल करते हैं (तीनों पर 4.5:1 मानक पूरा करता है; हल्के नारंगी रंग और छटाओं पर #1A1A1A इस्तेमाल करें), जबकि फ़ोकस रिंग और बड़ा टेक्स्ट #B06A1A इस्तेमाल कर सकते हैं (3:1 पूरा करता है)। ग्राफ़िक पृष्ठभूमि के रूप में शुद्ध स्याही #1A1A1A पर #E8913A लोगो और सजावट के लिए 7.08:1 मानक पूरा करता है, जबकि दोनों हल्के नारंगी टेक्स्ट रंग 4.5:1 से कम रहते हैं (#B06A1A 4.08:1, #A15F17 3.45:1), इसलिए शुद्ध स्याही पर टेक्स्ट सफ़ेद #FFFFFF होता है। वेब और ऐप के डार्क मोड में नारंगी टेक्स्ट और फ़ोकस #F2A451 इस्तेमाल करते हैं (#332820 पर 7.0:1, #2B231C पर 7.5:1, #221C19 पर 8.2:1), और मुख्य बटन हमेशा फ़्लैट #E8913A पर गहरी स्याही #1A1A1A (7.08:1) रखते हैं।
+
+site.brand.w1.wcagheading = नारंगी: लोगो बनाम टेक्स्ट और WCAG कंट्रास्ट
+
+site.brand.w1.white = सफ़ेद
+
+site.brand.w1.whiterole = पेपर पृष्ठभूमियाँ और उठे हुए कार्ड
+
+site.brand.w1.whybody = { $slot-1 } लोगो खुद सूरज है: एक खुली रिंग के चारों ओर अंदर की ओर मुड़ी हुई दस किरणें, जिसके अंदर कुछ नहीं रखा जाता। { $slot-2 } के कंपनी वर्डमार्क में वही किरणें और रिंग हैं, जिन्हें अंदर "pbc" रखने के लिए थोड़ा चौड़ा बनाया गया है। { $slot-3 } की रिंग जानबूझकर खुली रखी जाती है: उसके पीछे किसी डिब्बे या प्लेट की ज़रूरत नहीं।
+
+site.brand.w2.cmpbtn1label = मुख्य बटन
+
+site.brand.w2.cmpbtn1spec = फ़्लैट #E8913A भराव, #1A1A1A स्याही (दोनों मोड में 7.08:1), हॉवर #DB8330
+
+site.brand.w2.cmpbtn2label = दूसरा बटन
+
+site.brand.w2.cmpbtn2spec = पारदर्शी भराव, 1.5 px --hairline-2 बॉर्डर, --ink टेक्स्ट
+
+site.brand.w2.cmpbtn2text = दस्तावेज़ देखें
+
+site.brand.w2.cmpbtn3label = खतरे वाला बटन
+
+site.brand.w2.cmpbtn3spec = भरा हुआ --danger (लाइट #9F2D2D / डार्क #D7998C), --ink-on-danger के साथ (लाइट #FFFFFF 7.27:1 / डार्क #1A1A1A 7.31:1)
+
+site.brand.w2.cmpbtn3text = टाइल हटाएँ
+
+site.brand.w2.cmpbtn4label = टेक्स्ट कार्रवाई
+
+site.brand.w2.cmpbtn4spec = हर पट्टी में ज़्यादा से ज़्यादा एक अगले कदम वाला तीर लिंक; हर कार्ड पर तीर कभी न लगाएँ
+
+site.brand.w2.cmpbtn4text = गाइड पढ़ें →
+
+site.brand.w2.cmpbtnshead = बटन और लिंक
+
+site.brand.w2.cmpcopycss = CSS कॉपी करें
+
+site.brand.w2.cmpcsshead = कम गति सेटिंग का सम्मान
+
+site.brand.w2.cmperrbody = जाँचें कि आपका जर्नल इस कंप्यूटर पर चल रहा है, फिर कोशिश करें।
+
+site.brand.w2.cmperrhead = त्रुटि बॉक्स
+
+site.brand.w2.cmperrnote = --danger-wash भराव और --danger टेक्स्ट इस्तेमाल करता है (दोनों रूपों में 4.5:1 मानक पूरा करता है)। क्या विफल हुआ और अगला कदम क्या है, इसे सीधे शब्दों में बताएँ।
+
+site.brand.w2.cmperrtitle = आपके जर्नल से कनेक्शन नहीं बन सका
+
+site.brand.w2.cmpintro = मालिक की टाइल, साथी व्यू और वेब टूल के लिए हल्के बिल्डिंग ब्लॉक। नीचे दिया गया हर नमूना इसी पेज से कॉपी की गई tokens.css और tokens-dark.css इस्तेमाल करता है।
+
+site.brand.w2.cmplinkbody = कोई लिंक सिर्फ़ रंग से नहीं पहचाना जाता। मुख्य टेक्स्ट और फ़ुटर पंक्तियों के लिंक सामान्य स्थिति में भी रेखांकित रहते हैं (1 px, 0.18 em ऑफ़सेट, हॉवर पर 2 px)। नेविगेशन बार, TOC रेल, लिंक सूचियाँ, बॉर्डर वाले बटन और तीर वाली पंक्तियाँ इससे अलग हैं; किसी पट्टी की अकेली टेक्स्ट कार्रवाई सामान्य स्थिति में अपना 1 px रेखांकन रखती है।
+
+site.brand.w2.cmplinktitle = इनलाइन लिंक नियम
+
+site.brand.w2.cmpmotionbody = हर गति का एक मकसद होता है: जर्नल के मालिक की कार्रवाई पर तुरंत प्रतिक्रिया, या ऐसी हलचल जो लाइव स्थिति दिखाती हो (जैसे कनेक्शन बन रहा है वाला लोगो हर सेकंड एक बार घूमता है, या दिन के समय के अनुसार पृष्ठभूमि हर मिनट एक कदम आगे बढ़ती है)। स्क्रॉल पर धीरे-धीरे प्रकट होने वाले प्रभाव, हॉवर पर उछलने वाले कार्ड और सजावटी लूप छोड़ दें, और हमेशा prefers-reduced-motion का सम्मान करें।
+
+site.brand.w2.cmpmotionhead = शांत गति
+
+site.brand.w2.cmpmotionlive = लाइव गति (1.0 s/rev)
+
+site.brand.w2.cmpmotionstatic = कम गति (स्थिर फ़्रेम)
+
+site.brand.w2.cmpmotiontoggle = कम गति का प्रीव्यू देखें
+
+site.brand.w2.cmppanelhead = अपारदर्शी पैनल और समूह वाली पंक्तियाँ
+
+site.brand.w2.cmppanelnote = हर पट्टी में एक अपारदर्शी पैनल, उसके अंदर बारीक रेखाओं से बँटी पंक्तियाँ और उससे ज़्यादा गहराई नहीं।
+
+site.brand.w2.cmprow1k = जर्नल का पता
+
+site.brand.w2.cmprow1v = इस कंप्यूटर पर स्थानीय
+
+site.brand.w2.cmprow2k = रूप
+
+site.brand.w2.cmprow2v = सिस्टम के अनुसार
+
+site.brand.w2.cmprow3k = अपडेट
+
+site.brand.w2.cmprow3v = इंस्टॉल करने से पहले जाँचा गया
+
+site.brand.w2.cmpsettingshead = सेटिंग्स पैनल
+
+site.brand.w2.dlpng = PNG डाउनलोड करें
+
+site.brand.w2.dlpng2048 = PNG डाउनलोड करें (2048 px)
+
+site.brand.w2.dlsvg = SVG डाउनलोड करें
+
+site.brand.w2.doseconstruction = सिर्फ़ रेखाएँ (बाहर)
+
+site.brand.w2.dosefull = पूरा रंग (अंदर)
+
+site.brand.w2.dosehalf = आधा रंग (अंदर)
+
+site.brand.w2.dosesparse = हल्का रंग (अंदर)
+
+site.brand.w2.fielddosearia = पैटर्न का घनत्व
+
+site.brand.w2.fieldguidance = किसी चीज़ के बाहर सिर्फ़ रेखाओं वाला रूप (बाहरी रेखाएँ, बिना रंग भरे) ही आता है। हल्का रंग, आधा रंग और पूरा रंग अंदर की सतहों के लिए हैं, जैसे अस्तर, कवर से लगे पन्ने और रंग छिड़के हुए किनारे।
+
+site.brand.w2.fndcolground = पृष्ठभूमि और रंग
+
+site.brand.w2.fndcollogo = लोगो और टाइपफ़ेस
+
+site.brand.w2.fndcolsurf = सतहें
+
+site.brand.w2.fndcoltier = स्तर
+
+site.brand.w2.fndintro = { $slot-1 } जैसा दिखता और महसूस होता है, वैसा क्यों है, और बिना भटके ब्रांड अलग-अलग सतहों तक कैसे फैलता है।
+
+site.brand.w2.fndnamebody = { $slot-1 } का नाम मध्ययुगीन सनस्टोन (आइसलैंडिक: sólarsteinn) से लिया गया है। यह वह दिशा दिखाने वाला क्रिस्टल था जिसका इस्तेमाल नाविक बादल छाए दिनों में सूरज की जगह खोजने के लिए करते थे। विचार वही है: बादलों के बीच से साफ़ संकेत ढूँढना।
+
+site.brand.w2.fndnamehead = नाम
+
+site.brand.w2.fndp1body = हर सतह दिखाती है कि { $slot-1 } कैसे बना है: शून्य तीसरे पक्ष के ट्रैकर, अपने सिस्टम पर होस्ट किए गए या सिस्टम फ़ॉन्ट, जाँचने योग्य फ़ाइलें और सीधे बयान।
+
+site.brand.w2.fndp1title = संरचनात्मक भरोसा
+
+site.brand.w2.fndp2body = अलग अपारदर्शी पेपर पैनल, बारीक विभाजक रेखाएँ, फ़्लैट ब्रांड भराव और एक के अंदर एक कार्डों का ढेर नहीं। गति सिर्फ़ किसी कार्रवाई का जवाब देने या असली स्थिति दिखाने के लिए आती है।
+
+site.brand.w2.fndp2title = लेआउट में संयम
+
+site.brand.w2.fndp3body = दिन के समय के अनुसार पृष्ठभूमि जर्नल के मालिक के सिस्टम के रूप में सूरज का अनुसरण करती है, घड़ी से कभी नहीं पलटती। डार्क मोड में ठंडे ग्रे के बजाय गर्म मिट्टी और स्याही जैसे गहरे रंग का मिश्रण होता है।
+
+site.brand.w2.fndp3title = दिन की रोशनी और गर्म डार्क मोड
+
+site.brand.w2.fndp4body = यह एंगेजमेंट के बजाय जर्नल के मालिकों के लिए बना है: न उल्टी गिनती, न प्रचार वाले बैज, न जानकारी वाला नीला रंग और न ही भ्रामक पैटर्न।
+
+site.brand.w2.fndp4title = शांत और स्थिर
+
+site.brand.w2.fndprinhead = डिज़ाइन के चार सिद्धांत
+
+site.brand.w2.fndt1ground = गर्म क्रीम या पेपर सफ़ेद; फ़्लैट नारंगी भराव और सुलभ नारंगी टेक्स्ट
+
+site.brand.w2.fndt1logo = दिन के समय के अनुसार पृष्ठभूमि या मुख्य लोगो; डिस्प्ले के लिए Comfortaa Bold, मुख्य टेक्स्ट के लिए Inter
+
+site.brand.w2.fndt1name = स्तर 1 · ब्रांड-प्रधान
+
+site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
+
+site.brand.w2.fndt2ground = गर्म क्रीम या सामान्य पृष्ठभूमि; जर्नल व्यू के अंदर हर पहलू का अलग रंग अनुमत
+
+site.brand.w2.fndt2logo = शुरुआती सेटअप और प्रवेश व्यू में पूरी शैली; कामकाजी व्यू में छोटा शांत संयोजन
+
+site.brand.w2.fndt2name = स्तर 2 · उत्पाद इंटरफ़ेस
+
+site.brand.w2.fndt2surf = जर्नल डैशबोर्ड, { $slot-1 }
+
+site.brand.w2.fndt3ground = अपना पैलेट; तय डिज़ाइन के तहत { $slot-1 } का सूरज बाहर रहता है
+
+site.brand.w2.fndt3logo = अपना लोगो या वर्डमार्क, और अपने टाइपफ़ेस; छोटे अक्षरों की भाषा शैली और संयम साझा करते हैं
+
+site.brand.w2.fndt3name = स्तर 3 · सहयोगी ब्रांड
+
+site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndt4ground = पेपर या पेज का क्रीम रंग; सिर्फ़ सुलभ नारंगी टेक्स्ट, कोई अलग से बनाया रंग नहीं
+
+site.brand.w2.fndt4logo = छोटा संयोजन या कुछ नहीं; मुख्य टेक्स्ट के लिए सिस्टम फ़ॉन्ट स्वीकार्य
+
+site.brand.w2.fndt4name = स्तर 4 · उपयोगिता और पोर्टल
+
+site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndtiershead = सतह के चार स्तर
+
+site.brand.w2.fndtiersintro = एकरूपता का मतलब एक जैसा दिखना नहीं है। हर वेब सतह छोटे अक्षरों वाली भाषा और संयम साझा करती है, हर { $slot-1 } सतह एक ही टोकन और कंट्रास्ट आधार साझा करती है, और हर सतह चार में से किसी एक स्तर में आती है।
+
+site.brand.w2.groundaria = पृष्ठभूमि
+
+site.brand.w2.laybpdesktop = डेस्कटॉप
+
+site.brand.w2.laybpdesktopdesc = 1280 x 800 पर जाँचा गया; सामग्री चौड़ाई 1120 px, पढ़ने वाला कॉलम 640 px
+
+site.brand.w2.laybphead = ब्रेकपॉइंट और न्यूनतम लक्ष्य आकार
+
+site.brand.w2.laybpmobile = मोबाइल
+
+site.brand.w2.laybpmobiledesc = मोबाइल-प्रधान CSS; 390 x 844 पर जाँचा गया
+
+site.brand.w2.laybptablet = टैबलेट
+
+site.brand.w2.laybptabletdesc = 768 x 1024 पर जाँचा गया
+
+site.brand.w2.layddhead = आकार: करें · न करें
+
+site.brand.w2.layiconbody = इंटरफ़ेस आइकन साफ़, एक समान मोटाई वाली रेखाओं और गोल सिरों वाले होते हैं, जो शांत बारीक रेखा प्रणाली से मेल खाते हैं। फ़ीचर पंक्तियों को सजावटी आइकन टाइलों से भरने के बजाय { $slot-1 } के सूरज को ब्रांड लोगो, स्थिति संकेतक और दिन के समय के अनुसार पृष्ठभूमि के लिए रखें।
+
+site.brand.w2.layiconhead = आइकन शैली
+
+site.brand.w2.layintro = आठ चरणों का अंतर पैमाना, तीन लेआउट ब्रेकपॉइंट, स्पष्ट न्यूनतम लक्ष्य आकार और गोलाई का एक छोटा सेट।
+
+site.brand.w2.laypointer = सिर्फ़ पॉइंटर के लिए न्यूनतम आकार
+
+site.brand.w2.laypointerdesc = डेस्कटॉप मेनू बार, ब्राउज़र एक्सटेंशन पॉप-अप और छोटे उपयोगिता पैनल; संदेह हो तो 44 px रखें
+
+site.brand.w2.layrad1desc = दिन के समय के अनुसार पृष्ठभूमि के ऊपर अपारदर्शी पेपर पट्टियाँ
+
+site.brand.w2.layrad1title = खंड पैनल
+
+site.brand.w2.layrad2title = कार्ड, समूह और मेनू
+
+site.brand.w2.layrad3title = बटन और इनपुट
+
+site.brand.w2.layrad4desc = त्रिज्या 0.225 x भुजा, कोनों की कोमलता 0.6; एक ही साझा वक्र ताकि हर टाइल मेल खाए
+
+site.brand.w2.layrad4title = ऐप आइकन और QR टाइल
+
+site.brand.w2.layrad4val = निरंतर स्क्वर्कल
+
+site.brand.w2.layshapehead = आकार और गोलाई
+
+site.brand.w2.laysp1 = करीबी इनलाइन अंतर
+
+site.brand.w2.laysp2 = कंट्रोल और आइकन के बीच अंतर
+
+site.brand.w2.laysp3 = कॉम्पैक्ट कार्ड पैडिंग
+
+site.brand.w2.laysp4 = डिफ़ॉल्ट फ़ील्ड और सूची लय
+
+site.brand.w2.laysp5 = पैनल पैडिंग (मोबाइल) और समूह अंतर
+
+site.brand.w2.laysp6 = खंड के उप-हिस्से
+
+site.brand.w2.laysp7 = मुख्य सामग्री के बीच अंतर
+
+site.brand.w2.laysp8 = पट्टी और मुख्य हिस्से की खाली जगह
+
+site.brand.w2.layspacehead = अंतर पैमाना
+
+site.brand.w2.layspaceintro = लेआउट का अंतर पैमाना आठ CSS कस्टम प्रॉपर्टी के रूप में आता है ({ $slot-1 }tokens.css{ $slot-2 } में { $slot-1 }--space-1{ $slot-2 } से { $slot-1 }--space-8{ $slot-2 } तक):
+
+site.brand.w2.laytouch = टच लक्ष्य का न्यूनतम आकार
+
+site.brand.w2.laytouchdesc = मुख्य मोबाइल बटनों और इनपुट पर 46 px; यह हर उस सतह पर लागू होता है जहाँ उँगली पहुँचती है
+
+site.brand.w2.sdd1do = दिन के समय के अनुसार पृष्ठभूमि पर अलग अपारदर्शी पेपर पैनल
+
+site.brand.w2.sdd1dobody = पैनलों के बीच की खाली जगह में सूरज दिखने दें; टेक्स्ट के पीछे कभी न फैलने दें।
+
+site.brand.w2.sdd1dont = फ़्रॉस्टेड ग्लास या एक के अंदर एक कार्डों का ढेर न इस्तेमाल करें
+
+site.brand.w2.sdd1dontbody = backdrop-filter ब्लर पैनल और कार्ड के अंदर कार्ड रखने से बचें।
+
+site.brand.w2.sdd2do = असली चीज़ों को शांत बारीक रेखा से घेरें
+
+site.brand.w2.sdd2dobody = सादे कैप्शन के बगल में असली स्क्रीन और असली आउटपुट दिखाएँ।
+
+site.brand.w2.sdd2dont = नकली विंडो बिंदु या नंबर वाले गोले न जोड़ें
+
+site.brand.w2.sdd2dontbody = सजावटी ट्रैफ़िक लाइट बिंदुओं, ग्रेडिएंट कार्डों और रंगीन चरण चक्रों को छोड़ दें।
+
+site.brand.w2.seccomponents = घटक और गति
+
+site.brand.w2.secfoundations = बुनियादी सिद्धांत
+
+site.brand.w2.seclayout = लेआउट, अंतर और आकार
+
+site.brand.w2.studioalt = { $slot-1 } बैकड्रॉप का प्रीव्यू
+
+site.brand.w2.studiodownloadok = डाउनलोड हो गया
+
+site.brand.w2.studiogink = स्याही (#1A1A1A)
+
+site.brand.w2.studiogsurface = पेज का क्रीम रंग (#FEFCF8)
+
+site.brand.w2.studiogtile = टाइल का क्रीम रंग (#FCF3E4)
+
+site.brand.w2.studiohead = { $slot-1 } बैकड्रॉप बनाएँ
+
+site.brand.w2.studiointro = सीधे अपने ब्राउज़र में सोशल कार्ड, स्लाइड या चौकोर चित्र के लिए एक्सपोर्ट करने लायक बैकड्रॉप बनाएँ। सब कुछ बिना किसी नेटवर्क अनुरोध के स्थानीय स्तर पर बनता है।
+
+site.brand.w2.studiolblground = पृष्ठभूमि
+
+site.brand.w2.studiolbllockup = लोगो और नाम का संयोजन
+
+site.brand.w2.studiolblmotif = नमूना
+
+site.brand.w2.studiolblsize = आकार
+
+site.brand.w2.studiolhoriz = { $slot-1 } (आड़ा)
+
+site.brand.w2.studiolnone = कोई नहीं
+
+site.brand.w2.studiolstacked = { $slot-1 } (ऊपर-नीचे)
+
+site.brand.w2.studiomdayevening = दिन के समय के अनुसार पृष्ठभूमि: शाम
+
+site.brand.w2.studiomdaymidday = दिन के समय के अनुसार पृष्ठभूमि: दोपहर
+
+site.brand.w2.studiomdaymorning = दिन के समय के अनुसार पृष्ठभूमि: सुबह
+
+site.brand.w2.studiomfconst = पैटर्न: सिर्फ़ रेखाएँ
+
+site.brand.w2.studiomffull = पैटर्न: पूरा रंग
+
+site.brand.w2.studiomfhalf = पैटर्न: आधा रंग
+
+site.brand.w2.studiomfsparse = पैटर्न: हल्का रंग
+
+site.brand.w2.studiomsolar = सौर उपकरण
+
+site.brand.w2.studionojs = अपने ब्राउज़र में स्थानीय स्तर पर कस्टम बैकड्रॉप बनाने और एक्सपोर्ट करने के लिए javascript चालू करें।
+
+site.brand.w2.studionote = आपके ब्राउज़र में स्थानीय स्तर पर बनाया गया। किसी भी सर्वर पर कुछ नहीं भेजा जाता।
+
+site.brand.w2.studiosizeslide = स्लाइड (1920 x 1080)
+
+site.brand.w2.studiosizesocial = सोशल कार्ड (1200 x 630)
+
+site.brand.w2.studiosizesquare = चौकोर (1080 x 1080)
+
+site.brand.w2.tdd1do = Comfortaa को डिस्प्ले शीर्षकों और लोगो-नाम संयोजनों के लिए रखें
+
+site.brand.w2.tdd1dobody = शीर्षक, अनुच्छेद, बटन और लेबल के लिए Inter इस्तेमाल करें।
+
+site.brand.w2.tdd1dont = मुख्य टेक्स्ट या बटनों में Comfortaa न लगाएँ
+
+site.brand.w2.tdd1dontbody = मुख्य टेक्स्ट के छोटे आकार में गोल ज्यामितीय डिस्प्ले फ़ॉन्ट कम पठनीय हो जाते हैं।
+
+site.brand.w2.tdd2do = नारंगी रेखा वाला छोटे अक्षरों का ऊपरी लेबल इस्तेमाल करें
+
+site.brand.w2.tdd2dobody = 18 x 2 px की पट्टी के बाद सुलभ नारंगी रंग में Inter Bold 13 px, अक्षरों के बीच शून्य अतिरिक्त जगह।
+
+site.brand.w2.tdd2dont = सभी बड़े अक्षरों वाले फैले हुए या सजावटी पिल जैसे ऊपरी लेबल न लगाएँ
+
+site.brand.w2.tdd2dontbody = बड़े अक्षरों वाले फैले हुए लेबल और सजावटी पिल जैसे ऊपरी लेबल अब इस्तेमाल नहीं होते।
+
+site.brand.w2.typeappbody = ऐप का मुख्य टेक्स्ट
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }, नेटिव ऐप और जर्नल डैशबोर्ड में कॉम्पैक्ट इंटरफ़ेस
+
+site.brand.w2.typeddhead = टाइपफ़ेस: करें · न करें
+
+site.brand.w2.typefloor = न्यूनतम सीमा
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; वेब या ऐप में कहीं भी 12 px से छोटा नहीं
+
+site.brand.w2.typeintro = दो ब्रांड टाइपफ़ेस और सिस्टम मोनोस्पेस। Comfortaa और Inter ओपन सोर्स हैं और किसी फ़ॉन्ट CDN के बजाय { $slot-1 } से खुद होस्ट किए जाते हैं। सब कुछ छोटे Latin अक्षरों में है, इसलिए आकार, मोटाई और रंग से क्रम तय होता है।
+
+site.brand.w2.typemultibody = { $slot-1 } की साइट और ऐप कई लिपियों में चलते हैं, जिनमें अपने सिस्टम पर होस्ट किए गए Latin फ़ॉन्ट, सिस्टम के लिपि फ़ॉलबैक और लिपि के अनुसार खास टाइपोग्राफ़ी नियम हैं। बर्मी लिपि में शीर्षक की पंक्ति-ऊँचाई 1.65 रखी जाती है ताकि ऊपर-नीचे के चिह्न आपस में न टकराएँ; कोरियाई में रूट स्तर पर word-break: keep-all रखा जाता है ताकि पंक्तियाँ अक्षरों को तोड़ने के बजाय खाली जगहों पर टूटें; और छोटे Latin अक्षरों का नियम CSS text-transform से ज़बरदस्ती लगाने के बजाय सीधे लिखा जाता है ताकि व्यक्तिवाचक नाम और गैर-Latin लिपियाँ स्वाभाविक रूप से दिखें।
+
+site.brand.w2.typemultihead = बहुभाषी शिल्प
+
+site.brand.w2.typenamedhead = सात तय वेब शैलियाँ
+
+site.brand.w2.typepairact = पढ़ें कि यह कैसे काम करता है →
+
+site.brand.w2.typepairbody = सब कुछ आपके अपने कंप्यूटर पर तारीख वाले फ़ोल्डरों में रहता है। आप इसका बैकअप ले सकते हैं, इसे एक्सपोर्ट कर सकते हैं, या जिन AI एजेंटों का पहले से इस्तेमाल करते हैं उन्हें जोड़ सकते हैं।
+
+site.brand.w2.typepaircap = एक अपारदर्शी पेपर पैनल के अंदर तय शैलियाँ एक साथ कैसी दिखती हैं:
+
+site.brand.w2.typepaireye = आपका जर्नल
+
+site.brand.w2.typepairh = हर व्यक्ति, नोट और बातचीत के टेक्स्ट में खोजें
+
+site.brand.w2.typepairhead = व्यवहार में संयोजन
+
+site.brand.w2.typepairlede = आप { $slot-1 } ऐप के साथ जो साझा करते हैं, ऐप उसे लेता है और वह सब आपके जर्नल में जाता है।
+
+site.brand.w2.typepairmeta = mac, windows और linux · ओपन सोर्स · खाते की ज़रूरत नहीं
+
+site.brand.w2.typescalehead = पैमाना और न्यूनतम सीमा
+
+site.brand.w2.typestack1face = Comfortaa Bold (700)
+
+site.brand.w2.typestack1role = डिस्प्ले शैली
+
+site.brand.w2.typestack1use = जहाँ भी ब्रांड बोलता है वहाँ ज़रूरी: पेज के शीर्षक, मुख्य हेडिंग और आउटलाइन वाले लोगो-नाम संयोजन। अनुच्छेदों या मुख्य UI के लिए कभी इस्तेमाल नहीं होता।
+
+site.brand.w2.typestack2face = Inter (400 / 600 / 700)
+
+site.brand.w2.typestack2role = मुख्य टेक्स्ट और UI
+
+site.brand.w2.typestack2use = खंड के शीर्षकों, सामान्य टेक्स्ट और कंट्रोलों के लिए पसंदीदा; जिन उपयोगिता सतहों पर Inter शामिल नहीं होता, वहाँ आसानी से सिस्टम के सैंस-सेरिफ़ फ़ॉन्ट पर आ जाता है।
+
+site.brand.w2.typestack3face = सिस्टम मोनोस्पेस
+
+site.brand.w2.typestack3role = कोड और डेटा
+
+site.brand.w2.typestack3use = hex मान, फ़ाइल नाम, टर्मिनल कमांड, SHA-256 डाइजेस्ट और CSS कस्टम प्रॉपर्टी।
+
+site.brand.w2.typestackshead = तीनों फ़ॉन्ट स्टैक
+
+site.brand.w2.typewebbody = वेब का मुख्य टेक्स्ट
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, line-height 1.6
+
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }रंग।{ $slot-2 } किसी चीज़ पर कितने रंग लग सकते हैं, यह { $slot-3 }रंग{ $slot-4 } में है। प्रिंट के लिए hex से बदलें, जैसा { $slot-5 }ब्रांड पेज{ $slot-6 } पर बताया है। जहाँ प्रिंटर को अलग स्याही चाहिए, हमारे प्रूफ़ में sol का नारंगी PMS 144 C और sol का सुनहरा PMS 123 C से मेल खाता है। प्रूफ़ पर hex से मिलाकर देखें।
+
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = { $slot-1 }ब्रांड प्रणाली{ $slot-2 } को असली चीज़ों पर कैसे लगाएँ: शर्ट, बैग, नोटबुक, फ़ोन केस, मग, कपड़े और टैग। यह काम के लिए बना संदर्भ है और बदलता रहेगा।
+
+site.brandsystem.onanobjectthewordcomesfrom.v2 = किसी चीज़ पर नाम दो लोगो-नाम संयोजनों में से किसी एक की आउटलाइन से आता है। उसे फ़ॉन्ट में टाइप न करें। वह हमेशा छोटे Latin अक्षरों में रहता है। उसके साथ टैगलाइन या दूसरा टाइपफ़ेस नहीं लगता। कौन-सा संयोजन कहाँ जाता है और उसकी फ़ाइलें, दोनों { $slot-1 }लोगो{ $slot-2 } में हैं।
+
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = दिन के समय के अनुसार पृष्ठभूमि जानबूझकर लोगो काटती और मद्धम करती है। [दिन के समय के अनुसार पृष्ठभूमि का एक पल]({ $slot-1 } दिखाने वाली चीज़ भी लोगो को काटती है। कहीं और लोगो जैसा है वैसा ही रखें।
+
+site.llmstxt.brandmd = [ब्रांड (सादा टेक्स्ट)]({ $slot-1 } कोडिंग एजेंटों के लिए एक सादे टेक्स्ट वाली Markdown फ़ाइल के रूप में { $slot-2 } ब्रांड गाइड: फ़ाइल URL, स्थिति वाले लोगो, रंग, डार्क टोकन, प्रणाली की ज्यामिति और भाषा शैली।

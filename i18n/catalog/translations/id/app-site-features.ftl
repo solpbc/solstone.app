@@ -1150,23 +1150,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = pengirim di { $slot-1
 
 site.featurescustody.anillustrationoffiveminutesona = ilustrasi lima menit di ponsel, bukan layar dari aplikasi
 
-site.featurescustody.anythingelsestaysandgoesagainlater = selebihnya tetap tinggal, dan dikirim lagi nanti
+site.featurescustody.anythingelsestaysandgoesagainlater = tanpa kecocokan, salinan tetap disimpan
 
 site.featurescustody.aquickcheckthatafilelooks = pemeriksaan cepat bahwa sebuah file tampak tidak berubah digunakan untuk memutuskan apa yang dikirim, dan tidak pernah dianggap sebagai bukti bahwa jurnal menyimpannya. koneksi yang berhasil, unggahan yang selesai, dan jawaban yang tidak pernah tiba semuanya membiarkan salinan tetap di tempatnya.
 
-site.featurescustody.areportoneveryfile = laporan untuk setiap file
+site.featurescustody.areportoneveryfile = laporan berisi sidik jari setiap file
 
 site.featurescustody.available = tersedia
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = sebelum apa pun dikirim, aplikasi { $slot-1 } untuk { $slot-2 } memeriksa apakah masih dipasangkan dengan jurnal yang sama, dan pengiriman yang sudah dimulai tidak pernah dibatalkan.
 
-site.featurescustody.checkseachfileagainst = mencocokkan setiap file dengan
+site.featurescustody.checkseachfileagainst = membuat sidik jari untuk setiap file yang diterima
 
-site.featurescustody.checksitsowncopyagain = memeriksa salinannya sendiri lagi
+site.featurescustody.checksitsowncopyagain = membandingkan kedua sidik jari
 
-site.featurescustody.eachfilegoestoyourjournalwith = setiap file dikirim ke jurnal Anda beserta sidik jarinya.
+site.featurescustody.eachfilegoestoyourjournalwith = perangkat mengirim file ke jurnal Anda.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = setiap file diberi sidik jari dengan { $slot-1 } di perangkat. jurnal Anda mencocokkan setiap file dengan sidik jarinya sebelum menulisnya jika dapat, dan melaporkan setiap file dengan salah satu dari tiga status: { $slot-2 }, { $slot-3 } (sudah ada salinan file persis sama ini), atau { $slot-4 }. hanya dua status pertama yang mengizinkan perangkat menghapus salinannya, dan sebelum melakukannya, perangkat memeriksa bahwa filenya sendiri masih cocok dengan sidik jari yang dikirimnya.
+site.featurescustody.eachfileisfingerprintedwithsha256 = dalam contoh ini, perangkat dan jurnal Anda menggunakan { $slot-1 } untuk membuat sidik jari terpisah bagi setiap file. jurnal Anda mengirim balik sidik jari buatannya, ukuran file, dan salah satu dari tiga jawaban. { $slot-2 } berarti jurnal telah menyimpan file tersebut. { $slot-3 } berarti jurnal sudah memilikinya. { $slot-4 } berarti jurnal menerima file tersebut tetapi tidak menyimpannya. perangkat menganggap file sudah terkirim hanya jika ukuran dan sidik jarinya cocok serta jurnal Anda memberikan salah satu dari dua jawaban pertama. jika beberapa file dikirim bersama, seluruh kelompok harus lolos pemeriksaan ini.
 
 site.featurescustody.eachfiletheapptakesinwaits = setiap file yang diterima aplikasi menunggu di komputer sampai jurnal Anda mengonfirmasinya.
 
@@ -1196,11 +1196,11 @@ site.featurescustody.ifyouunpairormovetoanother = jika Anda melepaskan pemasanga
 
 site.featurescustody.inyourjournal = di jurnal Anda
 
-site.featurescustody.itremovesonlywhatwaswrittenor = perangkat hanya menghapus yang ditulis atau yang sudah ada salinannya. selebihnya tetap tinggal, dan dikirim lagi nanti.
+site.featurescustody.itremovesonlywhatwaswrittenor = perangkat tetap menyimpan salinannya kecuali kedua sidik jari cocok dan jurnal Anda mengonfirmasi bahwa jurnal memiliki file tersebut.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = jurnal melaporkan setiap file: ditulis, sudah ada salinannya, atau diterima, tidak ditulis.
+site.featurescustody.itreportsoneveryfilewrittenalready = jurnal mengirim balik setiap sidik jari dan menyatakan apakah file tersebut ditulis, sudah ada salinannya, atau diterima tanpa ditulis.
 
-site.featurescustody.itsfingerprintthenwritesitifit = sidik jarinya, lalu menulisnya jika dapat
+site.featurescustody.itsfingerprintthenwritesitifit = dan menulisnya jika dapat
 
 site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 
@@ -1232,21 +1232,21 @@ site.featurescustody.stepthroughit = telusuri langkah demi langkah
 
 site.featurescustody.thedevice = perangkat
 
-site.featurescustody.thedeviceandyourjournalcompareeach = perangkat dan jurnal Anda membandingkan setiap file melalui sidik jarinya. jurnal Anda melaporkan setiap file, dan perangkat memeriksa salinannya sendiri lagi sebelum menghapus apa pun.
+site.featurescustody.thedeviceandyourjournalcompareeach = bagaimana perangkat Anda mengetahui bahwa file yang sama telah tiba? jurnal Anda mengirim balik sidik jari file yang diterima. perangkat Anda memeriksa apakah sidik jari tersebut cocok dengan sidik jari file yang dikirim.
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }perangkat{ $slot-2 } memeriksa salinannya sendiri lagi.
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }perangkat{ $slot-2 } membandingkan kedua sidik jari untuk setiap file.
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }perangkat{ $slot-2 } memberi sidik jari pada setiap file.
 
 site.featurescustody.theexactaccount = penjelasan rincinya
 
-site.featurescustody.thefileseachwithitsfingerprint = file-file, masing-masing dengan sidik jarinya
+site.featurescustody.thefileseachwithitsfingerprint = file
 
 site.featurescustody.thesameoniphoneandipad = sama di { $slot-1 } dan { $slot-2 }
 
 site.featurescustody.thewatchshandofftothe = transfer dari jam tangan ke ponsel
 
-site.featurescustody.twolanesthedeviceandyourjournal = dua jalur, perangkat dan jurnal Anda. perangkat memberi sidik jari pada setiap file, setiap file dikirim ke jurnal Anda beserta sidik jarinya, jurnal Anda memeriksa setiap file dan menulisnya jika dapat, lalu melaporkan setiap file: ditulis, sudah ada salinannya, atau diterima dan tidak ditulis. perangkat memeriksa salinannya sendiri lagi, lalu hanya menghapus file yang dijawab dengan status ditulis atau sudah ada salinannya. file lain tetap tinggal dan dikirim lagi nanti.
+site.featurescustody.twolanesthedeviceandyourjournal = perangkat membuat sidik jari untuk setiap file dan mengirim file tersebut ke jurnal Anda. jurnal Anda membuat sidik jari buatannya sendiri untuk setiap file dan melaporkan apakah file tersebut ditulis, sudah ada salinannya, atau diterima tanpa ditulis. perangkat membandingkan kedua sidik jari. jika cocok, perangkat dapat menghapus salinannya atas file yang telah ditulis atau sudah dimiliki jurnal Anda.
 
 site.featurescustody.whatasolstoneapptakesinwaits = apa yang diterima aplikasi { $slot-1 } menunggu di perangkat itu sampai jurnal Anda mengonfirmasi telah menyimpan setiap file.
 
@@ -1258,7 +1258,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = ditulis · sudah ada
 
 site.featurescustody.yourjournal = jurnal Anda
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }jurnal Anda{ $slot-2 } mencocokkan setiap file dengan sidik jarinya, lalu menulisnya jika dapat.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }jurnal Anda{ $slot-2 } membuat sidik jari buatannya sendiri untuk setiap file yang diterima dan menulis file tersebut jika dapat.
 
 site.index.adaysactivitieswiththeafternoonofthe = aktivitas satu hari di jurnal demo, dengan ringkasan tentang mengukir tiga perahu kulit kayu, koreksi William, dan tautan tempat untuk Clopton Bridge
 

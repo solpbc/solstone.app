@@ -1054,7 +1054,7 @@ site.brandsystem.thesolarinstrumentcreamlinesonink = సోలార్ ఇన�
 
 site.brandsystem.thesolarinstrumentinklinesoncream = సోలార్ ఇన్‌స్ట్రుమెంట్: క్రీమ్‌పై ఇంక్ లైన్‌లు, ఆకాశం మధ్యలో లోగో
 
-site.brandsystem.thesolarinstrumentisachartof = సోలార్ ఇన్‌స్ట్రుమెంట్ అనేది ఏడాది పొడవునా denver పైన సూర్యుడు సాగే వాస్తవ మార్గాన్ని చూపే చార్ట్. ఆకాశంలో అన్నిటికన్నా పై బిందువైన జెనిత్ వద్ద లోగో ఉంటుంది.
+site.brandsystem.thesolarinstrumentisachartof = సోలార్ ఇన్‌స్ట్రుమెంట్ అనేది ఏడాది పొడవునా Denver పైన సూర్యుడు సాగే వాస్తవ మార్గాన్ని చూపే చార్ట్. ఆకాశంలో అన్నిటికన్నా పై బిందువైన జెనిత్ వద్ద లోగో ఉంటుంది.
 
 site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } యాప్ మీరు దానితో పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది.
 
@@ -1144,7 +1144,7 @@ site.custodybrowser.alreadyheld = ఇప్పటికే నిలిచి �
 
 site.custodybrowser.answeredalreadyheld = సమాధానం: ఇప్పటికే నిలిచి ఉంది
 
-site.custodybrowser.answeredreceivednotwritten = సమాధానం: అందింది, రాయబడలేదు
+site.custodybrowser.answeredreceivednotwritten = సమాధానం కోసం వేచి ఉంది
 
 site.custodybrowser.answeredwritten = సమాధానం: రాయబడింది
 
@@ -1152,13 +1152,13 @@ site.custodybrowser.audio1405to1410 = ఆడియో, 14:05 నుండి 14:
 
 site.custodybrowser.checking = తనిఖీ చేస్తోంది
 
-site.custodybrowser.eachfilegoestoyourjournalwith = ప్రతి ఫైల్ దాని ఫింగర్‌ప్రింట్‌తో పాటు మీ జర్నల్‌కు వెళ్తుంది. అప్‌లోడ్ పూర్తయినంత మాత్రాన జర్నల్ నుంచి సమాధానం వచ్చినట్టు కాదు. అందుకే మూడు ఫైళ్లూ ఫోన్‌లోనే ఉంటాయి.
+site.custodybrowser.eachfilegoestoyourjournalwith = ఈ ఉదాహరణలో, ఫోన్ మూడు ఫైల్‌లను విడివిడిగా పంపుతుంది. మీ జర్నల్ నుండి నివేదిక కోసం వేచి ఉన్నంత వరకు ప్రతి ఫైల్‌ను తన దగ్గరే ఉంచుకుంటుంది.
 
 site.custodybrowser.fiveminutesaretakeninandwait = ఐదు నిమిషాల సమాచారం ఫోన్‌కు అందింది. అది మీ జర్నల్‌కు వెళ్లే వరకు ఫోన్‌లోనే ఉంటుంది. ఇంకా ఏదీ పంపలేదు.
 
 site.custodybrowser.held = నిలిచి ఉంది
 
-site.custodybrowser.keptgoesagainlater = ఉంచింది, తర్వాత మళ్లీ పంపుతుంది
+site.custodybrowser.keptgoesagainlater = ఫోన్‌లోనే ఉంది
 
 site.custodybrowser.noanswerkept = సమాధానం లేదు, ఉంచబడింది
 
@@ -1168,13 +1168,13 @@ site.custodybrowser.onitswaystillhere = దారిలో ఉంది, ఇం�
 
 site.custodybrowser.onthisphone = ఈ ఫోన్‌లో
 
-site.custodybrowser.receivednotwritten = అందింది, రాయబడలేదు
+site.custodybrowser.receivednotwritten = ఇంకా సమాధానం లేదు
 
 site.custodybrowser.removedfromthephone = ఫోన్ నుండి తీసివేయబడింది
 
 site.custodybrowser.screen1405to1410 = స్క్రీన్, 14:05 నుండి 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = ఫోన్ తన కాపీలను మళ్లీ తనిఖీ చేస్తుంది. మీ జర్నల్‌లో ఇప్పటికే ఉన్న రెండు ఫైళ్లను తీసివేస్తుంది. స్క్రీన్ ఫైల్ మాత్రం ఫోన్‌లోనే ఉంటుంది; దాన్ని తర్వాత మళ్లీ పంపుతుంది.
+site.custodybrowser.thephonechecksitsowncopiesagain = ఆడియో, లొకేషన్ ఫైల్‌ల ఫింగర్‌ప్రింట్‌లు సరిపోలాయి, కాబట్టి ఫోన్ ఆ కాపీలను తీసివేస్తుంది. ఇంకా సమాధానం రానందున స్క్రీన్ ఫైల్‌ను తన దగ్గరే ఉంచుకుంటుంది.
 
 site.custodybrowser.whereyouwere1405to14 = మీరు ఉన్న చోటు, 14:05 నుండి 14:10
 
@@ -1182,7 +1182,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = సమాధాన�
 
 site.custodybrowser.written = రాయబడింది
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = మీ జర్నల్ ప్రతి ఫైల్ స్థితినీ తెలియజేస్తుంది. స్థానం అప్పటికే జర్నల్‌లో ఉంది. స్క్రీన్ ఫైల్ అందింది కానీ దాన్ని రాయలేదు.
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = మీ జర్నల్ ఆడియోను సేవ్ చేసింది, లొకేషన్ ఫైల్ అప్పటికే దాని దగ్గర ఉంది. స్క్రీన్ ఫైల్ గురించి ఫోన్ ఇంకా సమాధానం కోసం వేచి ఉంది.
 
 site.daygroundplayground.afternoon = మధ్యాహ్నం
 
@@ -2168,23 +2168,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 }లోన�
 
 site.featurescustody.anillustrationoffiveminutesona = ఫోన్‌పై ఐదు నిమిషాల ఉదాహరణ చిత్రం, యాప్ నుండి స్క్రీన్ కాదు
 
-site.featurescustody.anythingelsestaysandgoesagainlater = మిగతాదంతా అక్కడే ఉంటుంది. తర్వాత మళ్లీ పంపబడుతుంది
+site.featurescustody.anythingelsestaysandgoesagainlater = సరిపోలకపోతే, కాపీ అలాగే ఉంటుంది
 
 site.featurescustody.aquickcheckthatafilelooks = ఏది పంపాలో నిర్ణయించడానికి ఫైల్‌లో మార్పు కనిపిస్తోందో లేదో తేల్చే త్వరిత తనిఖీని ఉపయోగిస్తుంది. దాన్ని జర్నల్ ఆ ఫైల్‌ను ఉంచుకుందన్న రుజువుగా ఎప్పుడూ తీసుకోదు. కనెక్షన్ కుదిరినా, అప్‌లోడ్ పూర్తయినా, సమాధానం రాకపోయినా కాపీ ఉన్నచోటే ఉంటుంది.
 
-site.featurescustody.areportoneveryfile = ప్రతి ఫైల్‌పై ఒక నివేదిక
+site.featurescustody.areportoneveryfile = ప్రతి ఫైల్ ఫింగర్‌ప్రింట్‌తో నివేదిక
 
 site.featurescustody.available = అందుబాటులో ఉంది
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = ఏదైనా వెళ్లే ముందు, { $slot-2 } కోసం { $slot-1 } యాప్ అది ఇంకా అదే జర్నల్‌తో పెయిర్ అయి ఉందో తనిఖీ చేస్తుంది, మరియు మొదలైన పంపకం ఎప్పుడూ రద్దు కాదు.
 
-site.featurescustody.checkseachfileagainst = ప్రతి ఫైల్‌ను దీనితో తనిఖీ చేస్తుంది
+site.featurescustody.checkseachfileagainst = అందుకున్న ప్రతి ఫైల్ ఫింగర్‌ప్రింట్‌ను లెక్కిస్తుంది
 
-site.featurescustody.checksitsowncopyagain = తన కాపీని మళ్ళీ తనిఖీ చేస్తుంది
+site.featurescustody.checksitsowncopyagain = ఫింగర్‌ప్రింట్‌లను పోలుస్తుంది
 
-site.featurescustody.eachfilegoestoyourjournalwith = ప్రతి ఫైల్ తన ఫింగర్‌ప్రింట్‌తో మీ జర్నల్‌కు వెళ్తుంది.
+site.featurescustody.eachfilegoestoyourjournalwith = పరికరం ఫైల్‌లను మీ జర్నల్‌కు పంపుతుంది.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = పరికరం ప్రతి ఫైల్‌కు { $slot-1 } తో ఫింగర్‌ప్రింట్‌ను లెక్కిస్తుంది. మీ జర్నల్ ప్రతి ఫైల్‌ను దాని ఫింగర్‌ప్రింట్‌తో పోల్చి తనిఖీ చేసి, వీలైతే రాసుకుంటుంది. ప్రతి ఫైల్‌కు మూడు స్థితుల్లో ఒకదాన్ని తెలియజేస్తుంది: { $slot-2 }, { $slot-3 } (సరిగ్గా ఇదే ఫైల్ దాని దగ్గర ముందే ఉంది) లేదా { $slot-4 }. మొదటి రెండు స్థితుల్లోనే పరికరం తన కాపీని తీసివేయగలదు. తీసివేసే ముందు, తాను పంపిన ఫింగర్‌ప్రింట్‌తో తన ఫైల్ ఇంకా సరిపోతుందో తనిఖీ చేస్తుంది.
+site.featurescustody.eachfileisfingerprintedwithsha256 = ఈ ఉదాహరణలో, పరికరం, మీ జర్నల్ రెండూ { $slot-1 } ఉపయోగించి ప్రతి ఫైల్‌కు వేర్వేరుగా ఫింగర్‌ప్రింట్‌లను లెక్కిస్తాయి. మీ జర్నల్ తన ఫింగర్‌ప్రింట్, ఫైల్ పరిమాణం, మూడు సమాధానాల్లో ఒకదాన్ని తిరిగి పంపుతుంది. { $slot-2 } అంటే ఫైల్‌ను సేవ్ చేసింది. { $slot-3 } అంటే ఫైల్ ముందే దాని దగ్గర ఉంది. { $slot-4 } అంటే ఫైల్ అందింది కానీ సేవ్ చేయలేదు. పరిమాణం, ఫింగర్‌ప్రింట్ సరిపోలి, మీ జర్నల్ మొదటి రెండు సమాధానాల్లో ఒకటి ఇస్తేనే పరికరం ఆ ఫైల్ చేరినట్లు లెక్కిస్తుంది. కొన్ని ఫైల్‌లు కలిపి వెళితే, మొత్తం గుంపు ఈ తనిఖీలో నెగ్గాలి.
 
 site.featurescustody.eachfiletheapptakesinwaits = యాప్ స్వీకరించిన ప్రతి ఫైల్, మీ జర్నల్ దాన్ని నిర్ధారించే వరకు కంప్యూటర్‌లోనే ఉంటుంది.
 
@@ -2214,11 +2214,11 @@ site.featurescustody.ifyouunpairormovetoanother = మీరు పెయిర�
 
 site.featurescustody.inyourjournal = మీ జర్నల్‌లో
 
-site.featurescustody.itremovesonlywhatwaswrittenor = జర్నల్ రాసుకున్నవి లేదా దాని దగ్గర ముందే ఉన్నవి మాత్రమే పరికరం తీసివేస్తుంది. మిగతావి అక్కడే ఉంటాయి. తర్వాత మళ్లీ పంపబడతాయి.
+site.featurescustody.itremovesonlywhatwaswrittenor = ఫింగర్‌ప్రింట్‌లు సరిపోలి, ఫైల్ తన దగ్గర ఉందని మీ జర్నల్ నిర్ధారించే వరకు పరికరం తన కాపీని తన దగ్గరే ఉంచుకుంటుంది.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = ప్రతి ఫైల్‌పై అది నివేదిస్తుంది: రాయబడింది, ఇప్పటికే ఉంచబడింది, లేదా అందింది, రాయబడలేదు.
+site.featurescustody.itreportsoneveryfilewrittenalready = ప్రతి ఫింగర్‌ప్రింట్‌ను తిరిగి పంపి, ఫైల్‌ను రాసిందా, ముందే దాని దగ్గర ఉందా, లేదా రాయకుండానే అందిందా అని చెబుతుంది.
 
-site.featurescustody.itsfingerprintthenwritesitifit = దాని ఫింగర్‌ప్రింట్, తర్వాత వీలైతే రాస్తుంది
+site.featurescustody.itsfingerprintthenwritesitifit = వీలైతే దాన్ని రాస్తుంది
 
 site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 
@@ -2250,21 +2250,21 @@ site.featurescustody.stepthroughit = దశలవారీగా చూడండ
 
 site.featurescustody.thedevice = పరికరం
 
-site.featurescustody.thedeviceandyourjournalcompareeach = పరికరం మరియు మీ జర్నల్ ప్రతి ఫైల్‌ను దాని ఫింగర్‌ప్రింట్ ద్వారా పోలుస్తాయి. మీ జర్నల్ ప్రతి ఫైల్‌పై నివేదిస్తుంది, మరియు ఏదైనా తీసివేయడానికి ముందు పరికరం తన కాపీని మళ్ళీ తనిఖీ చేస్తుంది.
+site.featurescustody.thedeviceandyourjournalcompareeach = అదే ఫైల్ చేరిందని మీ పరికరానికి ఎలా తెలుస్తుంది? మీ జర్నల్ అందుకున్న ఫైల్ ఫింగర్‌ప్రింట్‌ను తిరిగి పంపుతుంది. తాను పంపిన ఫైల్ ఫింగర్‌ప్రింట్‌తో అది సరిపోతుందో మీ పరికరం తనిఖీ చేస్తుంది.
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }పరికరం{ $slot-2 } తన కాపీని మళ్ళీ తనిఖీ చేస్తుంది.
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }పరికరం{ $slot-2 } ప్రతి ఫైల్‌కు ఆ రెండు ఫింగర్‌ప్రింట్‌లను పోలుస్తుంది.
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }పరికరం{ $slot-2 } ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్‌ను లెక్కిస్తుంది.
 
 site.featurescustody.theexactaccount = పూర్తి వివరాలు
 
-site.featurescustody.thefileseachwithitsfingerprint = ఫైల్‌లు, ఒక్కొక్కటి తన ఫింగర్‌ప్రింట్‌తో
+site.featurescustody.thefileseachwithitsfingerprint = ఫైల్‌లు
 
 site.featurescustody.thesameoniphoneandipad = { $slot-1 }, { $slot-2 } రెండింటిలోనూ ఇదే పద్ధతి
 
 site.featurescustody.thewatchshandofftothe = వాచ్ నుండి ఫోన్‌కు చేరవేత
 
-site.featurescustody.twolanesthedeviceandyourjournal = రెండు వరుసలు: పరికరం, మీ జర్నల్. పరికరం ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్‌ను లెక్కిస్తుంది. ఫైల్‌ను దాని ఫింగర్‌ప్రింట్‌తో కలిపి మీ జర్నల్‌కు పంపిస్తుంది. మీ జర్నల్ ఒక్కో ఫైల్‌ను తనిఖీ చేసి, వీలైతే రాసుకుంటుంది. తర్వాత ప్రతి ఫైల్‌ స్థితినీ తెలియజేస్తుంది: రాయబడింది, ముందే ఉంది, లేదా అందింది కానీ రాయలేదు. పరికరం తన కాపీని మళ్లీ తనిఖీ చేసి, రాయబడిందని లేదా ముందే ఉందని సమాధానం వచ్చిన ఫైల్‌లను మాత్రమే తీసివేస్తుంది. మిగతావి పరికరంలోనే ఉంటాయి. వాటిని తర్వాత మళ్లీ పంపిస్తుంది.
+site.featurescustody.twolanesthedeviceandyourjournal = పరికరం ప్రతి ఫైల్‌కు ఫింగర్‌ప్రింట్‌ను లెక్కించి, ఫైల్‌లను మీ జర్నల్‌కు పంపుతుంది. మీ జర్నల్ ప్రతి ఫైల్‌కు తన సొంత ఫింగర్‌ప్రింట్‌ను తయారు చేసి, ఫైల్‌ను రాసిందా, ముందే దాని దగ్గర ఉందా, లేదా రాయకుండానే అందిందా అని నివేదిస్తుంది. పరికరం ఫింగర్‌ప్రింట్‌లను పోలుస్తుంది. అవి సరిపోలితే, మీ జర్నల్ రాసిన లేదా ముందే దగ్గర ఉంచుకున్న ఫైల్ కాపీని పరికరం తీసివేయగలదు.
 
 site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } యాప్ స్వీకరించిన ప్రతి ఫైల్ ఆ పరికరంలోనే ఉంటుంది. మీ జర్నల్ తన దగ్గర ఆ ఫైల్ ఉందని నిర్ధారించే వరకూ అది అక్కడే ఉంటుంది.
 
@@ -2276,7 +2276,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = రాయబడి�
 
 site.featurescustody.yourjournal = మీ జర్నల్
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }మీ జర్నల్{ $slot-2 } ప్రతి ఫైల్‌ను దాని ఫింగర్‌ప్రింట్‌తో పోల్చి తనిఖీ చేసి, తర్వాత వీలైతే రాస్తుంది.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }మీ జర్నల్{ $slot-2 } అందుకున్న ప్రతి ఫైల్‌కు తన సొంత ఫింగర్‌ప్రింట్‌ను లెక్కించి, వీలైతే ఫైల్‌ను రాస్తుంది.
 
 site.featuresdevices.abroadcastyoustart = మీరు మొదలుపెట్టే ప్రసారం
 
@@ -3119,7 +3119,7 @@ site.llmstxt.aiprovidershttpsgithubcomsolpbcsolstone = [AI ప్రొవైడ
 
 site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [యాప్ డెవలప్‌మెంట్]({ $slot-1 } కస్టమ్ వెబ్ UI యాప్‌లు నిర్మించడం
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [బ్రాండ్]({ $slot-1 } { $slot-2 } లోగో, లాకప్‌లు, యాప్ ఐకాన్, రంగులు మరియు మాటలు. ఉచితంగా వాడవచ్చు, ఖాతా లేదా అనుమతి ఈమెయిల్ అవసరం లేదు.
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [బ్రాండ్]({ $slot-1 } { $slot-2 } లోగో, లాకప్‌లు, స్థితి లోగోలు, యాప్ ఐకాన్‌లు, రంగులు, బ్రాండ్ సిస్టమ్, స్వరం, డిజైన్ టోకెన్‌లు. ఉచితంగా వాడవచ్చు, ఖాతా లేదా అనుమతి ఈమెయిల్ అవసరం లేదు.
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [బ్రాండ్ సిస్టమ్]({ $slot-1 } { $slot-2 } బ్రాండ్‌లో మిగతాది: సంఖ్యలు, మూసిన పాలెట్, ఒకే గీత మందం, సోలార్ ఇన్‌స్ట్రుమెంట్, ఫీల్డ్, రోజులోని ఒక సమయంలో లోగో, మాట, మరియు పేరున్న టెక్స్ట్ స్టైల్‌లు.
 
@@ -4803,3 +4803,897 @@ site.pagegallery.day = రోజు
 site.pagegallery.month = నెల
 
 site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-2 }{ $slot-3 }{ $slot-4 } పైన { $slot-1 } లోగో, Comfortaa Bold లో: దుస్తులు, స్టిక్కర్లు, ప్రింట్ కోసం సిస్టమ్‌లోని మొదటి లాకప్. ప్రతి ఉపరితలంపై పూర్తి రంగులో (క్రీమ్ { $slot-5 } లేత రంగులపై బ్రాండ్ నారింజ అలాగే ఉంటుంది), ముదురు దుస్తులపై తెలుపు రంగులో వాడండి. కిరణాలు, URL కలిసి ఉండాలి. కత్తిరించవద్దు.
+
+site.brand.w1.altattention = { $slot-1 } స్థితి లోగో: శ్రద్ధ అవసరం
+
+site.brand.w1.altconnecting = { $slot-1 } స్థితి లోగో: కనెక్ట్ అవుతోంది
+
+site.brand.w1.alterror = { $slot-1 } స్థితి లోగో: లోపం
+
+site.brand.w1.alticondark = { $slot-1 } యాప్ ఐకాన్, ముదురు చదరం
+
+site.brand.w1.alticonwatch = { $slot-1 } యాప్ ఐకాన్, వాచ్
+
+site.brand.w1.altjournalicon = జర్నల్ యాప్ ఐకాన్, వేచి ఉండే టైల్
+
+site.brand.w1.altoffline = { $slot-1 } స్థితి లోగో: ఆఫ్‌లైన్
+
+site.brand.w1.altpaused = { $slot-1 } స్థితి లోగో: పాజ్ అయి ఉంది
+
+site.brand.w1.animsvg = యానిమేటెడ్ svg
+
+site.brand.w1.appiconheading = { $slot-1 } యాప్ ఐకాన్
+
+site.brand.w1.appiconintro = ప్రతి { $slot-1 } యాప్ ఐకాన్ లోపలి గ్రేడియంట్‌లు లేదా డ్రాప్ షాడోలు లేకుండా ఫ్లాట్ లోగో (#FFCC33 కిరణాలు, #E8913A వలయం) వాడుతుంది. స్లయిడ్‌లు, డాక్యుమెంట్‌ల కోసం ముందుగా squircle వాడండి; OS సొంతంగా మాస్క్ వేసే ios, Google Play కోసం ఫుల్-బ్లీడ్ చదరం వాడండి; ముదురు, వాచ్, పారదర్శక మాస్టర్‌లను వాటికి సరిపోయే సర్ఫేస్‌లపై వాడండి.
+
+site.brand.w1.auroraexc = బ్రాండ్ ప్యాలెట్‌కు ఉన్న ఏకైక మినహాయింపు dayground లోని ఉత్తర ధ్రువ కాంతుల ఆకుపచ్చ (#6CF0A8), ఊదా (#A27CFF) రంగులు; ఇవి పూర్తి ముదురు నేపథ్యంలో మాత్రమే కనిపిస్తాయి.
+
+site.brand.w1.ba1bad = ఇలా రాయకండి: "Solstone రోజంతా మీ స్క్రీన్‌ను గమనిస్తూ మీ కార్యకలాపాన్ని పర్యవేక్షిస్తుంది."
+
+site.brand.w1.ba1good = { $slot-1 } యాప్ మీరు దానితో పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది.
+
+site.brand.w1.ba1why = చిన్న అక్షరాలు, రెండు భాగాలూ పేర్కొన్నారు, నిఘా క్రియలు లేవు, అదే వాక్యంలో జర్నల్ కూడా వస్తుంది.
+
+site.brand.w1.ba2bad = ఇలా రాయకండి: "మీ క్లౌడ్ డేటాబేస్‌ను సింక్ చేయడానికి ఉచిత Solstone ఖాతా కోసం సైన్ అప్ చేయండి."
+
+site.brand.w1.ba2good = { $slot-1 } యాప్‌ను మీ పరికరంలో ఇన్‌స్టాల్ చేయండి. మీ జర్నల్ ఎప్పుడూ లోకల్, ఎప్పుడూ ప్రైవేట్, మీదే.
+
+site.brand.w1.ba2why = సైన్-అప్ అడ్డంకి లేదు, క్లౌడ్ డేటాబేస్‌కు బదులు మీ జర్నల్, లోకల్ నిల్వను సూటిగా చెప్పారు.
+
+site.brand.w1.ba3bad = ఇలా రాయకండి: "మీ డేటాను మేము ఎప్పటికీ అమ్మబోమని మా గోప్యతా విధానం హామీ ఇస్తుంది."
+
+site.brand.w1.ba3good = { $slot-1 } సంస్థ articles of incorporation (colorado కంపెనీ స్థాపన పత్రాలు)లోని article 8 మీ డేటాను అమ్మడాన్ని నిషేధిస్తుంది; వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా దాన్ని సవరించడం సాధ్యం కాదు, ఆయన తర్వాత ఆ నిబంధనల భాష మరింత బలంగా మాత్రమే మారగలదు, ఎప్పటికీ బలహీనపడదు.
+
+site.brand.w1.ba3why = గోప్యతా విధానం హామీకి బదులు చట్టపరంగా కట్టుబడేలా చేసే చార్టర్ నియమం, అది ఎలా మారగలదో, ఎలా మారలేదో స్పష్టంగా చెబుతోంది.
+
+site.brand.w1.beforeafter = ముందు, తర్వాత
+
+site.brand.w1.brassrole = మెటీరియల్: హార్డ్‌వేర్, చెక్కడం కోసం మాత్రమే, ఎప్పుడూ ఇంక్ కాదు
+
+site.brand.w1.cardlogo = లోగో
+
+site.brand.w1.cardlogoink = లోగో, ఇంక్
+
+site.brand.w1.cardlogoinknote = ఒకే రంగు ఇంక్ (#1A1A1A), మోనోక్రోమ్, తక్కువ రంగుల ప్రింట్ కోసం.
+
+site.brand.w1.cardlogonote = పూర్తి రంగు: బంగారు #FFCC33 కిరణాలు, నారింజ #E8913A వలయం, లేత నేపథ్యాల కోసం.
+
+site.brand.w1.cardlogowhite = లోగో, తెలుపు
+
+site.brand.w1.cardlogowhitenote = ఒకే రంగు తెలుపు, ముదురు నేపథ్యాల కోసం.
+
+site.brand.w1.cdd1do = ఫ్లాట్ #E8913A పై ముదురు ఇంక్ #1A1A1A
+
+site.brand.w1.cdd1dobody = ప్రధాన బటన్‌లు లేత, ముదురు రెండింటిలోనూ ముదురు ఇంక్ (7.08:1)తో ఫ్లాట్ sol నారింజను వాడతాయి.
+
+site.brand.w1.cdd1dont = #E8913A పై తెలుపు వచనం, లేదా గ్రేడియంట్ ఫిల్స్
+
+site.brand.w1.cdd1dontbody = sol నారింజపై తెలుపు 2.46:1 వద్ద విఫలమవుతుంది, బటన్‌లలో ఎప్పుడూ గ్రేడియంట్‌లు వాడరు.
+
+site.brand.w1.cdd2do = లేత నారింజ వచనానికి #A15F17, ముదురుకు #F2A451
+
+site.brand.w1.cdd2dobody = ప్రతి సాధారణ పరిమాణం గల నారింజ లింక్ తన సరిపోయే నేపథ్యంపై AA ప్రమాణాన్ని చేరుకుంటుంది.
+
+site.brand.w1.cdd2dont = లేత నేపథ్యాలపై వచనం కోసం #E8913A
+
+site.brand.w1.cdd2dontbody = సర్ఫేస్ క్రీమ్‌పై sol నారింజ 2.40:1 గానూ, tile క్రీమ్‌పై 2.23:1 గానూ ఉంటుంది.
+
+site.brand.w1.chipaction = మీ చర్య అవసరం
+
+site.brand.w1.chipactiondesc = బ్రాండ్ నారింజ (లేతలో --orange-wash #FBEFDD పై ఇంక్ #1A1A1A వచనం, ఎందుకంటే వాష్‌పై #A15F17 4.44:1 గా ఉంటుంది; ముదురులో #493524 పై #F2A451, 5.6:1 దాటుతుంది)
+
+site.brand.w1.chipcaution = హెచ్చరిక / వేచి ఉంది
+
+site.brand.w1.chipcautiondesc = బంగారు-అంబర్ (--warn #C99A2E, లేతలో #FBF1D6 పై ఇంక్ #7C4A0C; ముదురులో #443622 పై #CEA245)
+
+site.brand.w1.chiperror = లోపం / తొలగించే చర్య
+
+site.brand.w1.chiperrordesc = వెచ్చని ఎరుపు (లేతలో #F8E9E6 పై --danger #9F2D2D; ముదురులో #3F271F పై #D7998C)
+
+site.brand.w1.chiphealthy = సరిగా ఉంది / పూర్తి
+
+site.brand.w1.chiphealthydesc = ఆకుపచ్చ (లేతలో #E7F1E9 పై --success #3F9D6A, ఇంక్ #166534; ముదురులో #333729 పై #7AB58B)
+
+site.brand.w1.chipsheading = అర్థాన్ని తెలిపే స్థితి చిప్‌లు
+
+site.brand.w1.chipsintro = స్థితి చిప్‌లు వెచ్చని రంగుల్లోనే ఉంటాయి, ఈ సిస్టమ్‌లో ఎక్కడా చల్లని నీలం ఉండదు. ప్రతి కుటుంబం ఒకే నిర్మాణాన్ని అనుసరిస్తుంది: ఐకాన్‌లు, అంచుల కోసం బేస్ రంగు, వచనం కోసం సులభంగా కనిపించే ఇంక్ (ప్రతి లేత నేపథ్యంపై, దాని సొంత వాష్‌పై 4.5:1 దాటుతుంది, ముదురు సర్ఫేస్‌ల కోసం లేత ఇంక్‌లు), బ్యాడ్జ్‌లు, బ్యాండ్‌ల కోసం మృదువైన వాష్.
+
+site.brand.w1.chipwaiting = వేచి ఉంది / తటస్థం
+
+site.brand.w1.chipwaitingdesc = తటస్థ చిప్ (--hairline-2 అంచుతో --cream-bright పై --ink-soft; రంగుకు ఇప్పటికే అర్థం ఉన్న టైమ్‌లైన్‌లలో వేచి ఉండే అంశాన్ని ఖాళీ ఔట్‌లైన్‌గా గీస్తారు)
+
+site.brand.w1.clearobject = ఒక వస్తువుపై, గీతలు కిరణాల కొనల నుండి సుమారు 3 mm దూరంలో ఆగుతాయి; అసలు వస్తువుపై సరిచేసుకునే ప్రారంభ గైడ్ ఇది. చోటు కోసం ఏ నమూనాలోనూ భాగాన్ని కత్తిరించరు.
+
+site.brand.w1.clearscreen = స్క్రీన్‌పై, లోగో కొనల దాటి ఒక వలయం వ్యాసార్థం అంత ఖాళీ ఉంచండి (కొన వ్యాసార్థానికి సుమారు 0.48 రెట్లు). ఆ లోపల కేవలం నేపథ్యం మాత్రమే ఉండాలి. ప్లాట్‌ఫాం క్రోమ్‌లో 32 px కన్నా చిన్న స్థితి లోగోలకు చూపించే పరిమాణంలో 8% కనిష్ఠ ఖాళీని ఉంచాలి.
+
+site.brand.w1.colorddheading = రంగులు · చేయండి · చేయకండి
+
+site.brand.w1.colorsintro = బ్రాండ్ ప్యాలెట్ పరిమితమైనది: రెండు లోగో రంగు ఛాయలు, రెండు సులభంగా కనిపించే లేత-మోడ్ నారింజలు, నాలుగు నేపథ్యాలు, రెండు టోన్‌లు, ఒక మెటీరియల్ (UI స్థితి రంగులు, ముదురు మోడ్ కింద ఉన్నాయి). ఏదైనా స్వాచ్ హెక్స్ కాపీ చేయడానికి దాన్ని క్లిక్ చేయండి.
+
+site.brand.w1.colrole = పాత్ర, ముదురు కాంట్రాస్ట్
+
+site.brand.w1.coltoken = టోకెన్
+
+site.brand.w1.copyanimsvg = యానిమేటెడ్ svg కాపీ చేయండి
+
+site.brand.w1.copycallout = ఈ ఫైల్‌లను మీరు నిర్మించేదాంట్లోకి కాపీ చేయండి. బయటి నుండి లింక్ చేయకండి. లింక్ చేస్తే వాడే వారి అభ్యర్థనలు మా సర్వర్‌కు వెళ్తాయి, మా టోకెన్‌లను వాడటానికి మీ యాప్‌కు నెట్‌వర్క్ ఎప్పుడూ అవసరం లేదు.
+
+site.brand.w1.copyhex1a1a1a = హెక్స్ #1A1A1A కాపీ చేయండి
+
+site.brand.w1.copyhexa15f17 = హెక్స్ #A15F17 కాపీ చేయండి
+
+site.brand.w1.copyhexe4d6bc = హెక్స్ #E4D6BC కాపీ చేయండి
+
+site.brand.w1.copyhexefe4cf = హెక్స్ #EFE4CF కాపీ చేయండి
+
+site.brand.w1.copyhexfbefdd = హెక్స్ #FBEFDD కాపీ చేయండి
+
+site.brand.w1.copyhexffffff = హెక్స్ #FFFFFF కాపీ చేయండి
+
+site.brand.w1.copytokenscss = tokens.css కాపీ చేయండి
+
+site.brand.w1.copytokensdark = tokens-dark.css కాపీ చేయండి
+
+site.brand.w1.ctabrowse = లోగోలు, ఐకాన్‌లు చూడండి
+
+site.brand.w1.ctakit = బ్రాండ్ కిట్ (.zip) డౌన్‌లోడ్ చేయండి
+
+site.brand.w1.darkappearance = ముదురు రూపం
+
+site.brand.w1.darkheading = లేత, ముదురు రూపం టోకెన్‌లు
+
+site.brand.w1.darkintro = సర్ఫేస్‌లు ఎప్పుడూ గడియారాన్ని కాదు, పరికర సిస్టమ్ రూపాన్ని అనుసరిస్తాయి. ప్రతి ముదురు విలువ బ్రాండ్ రంగుల OKLab మిశ్రమం: వచనం tile క్రీమ్ #FCF3E4 గా మారుతుంది, కంటైనర్‌లు పైకి లేచిన కొద్దీ లేతగా అవుతాయి (#221C19 నుండి #2B231C కి, తర్వాత #332820 కి), లింక్‌లు, ఫోకస్ 7:1 దాటేలా ముదురు నారింజ వచనం #F2A451 కు లేస్తుంది.
+
+site.brand.w1.dd1do = మధ్య వలయాన్ని తెరిచి ఉంచండి
+
+site.brand.w1.dd1dobody = తెరిచిన మధ్యభాగమే లోగో; దాని లోపల లేదా వెనుక అక్షరాలు, మొదటి అక్షరాలు, ప్లేట్ అవసరం లేదు.
+
+site.brand.w1.dd1dont = వలయం లోపల ఏమీ పెట్టకండి
+
+site.brand.w1.dd1dontbody = తెరిచిన వృత్తం లోపల పదాలు, చిహ్నాలు లేదా బ్యాడ్జ్‌లు ఎప్పుడూ పెట్టకండి.
+
+site.brand.w1.dd2do = బ్రాండ్ రంగులు, తెలుపు లేదా ఇంక్ వాడండి
+
+site.brand.w1.dd2dobody = లేత నేపథ్యంపై #FFCC33 కిరణాలు, #E8913A వలయం ఉంచండి; ముదురుపై తెలుపుకు మార్చండి.
+
+site.brand.w1.dd2dont = లోగో రంగును మార్చకండి
+
+site.brand.w1.dd2dontbody = రంగు ఛాయలను ఎప్పుడూ మార్చకండి, కిరణాలకు రంగు కలపకండి, లోగోపై నారింజ వచన రంగులు వాడకండి.
+
+site.brand.w1.dd3do = లోగోను నిటారుగా, ఫ్లాట్‌గా ఉంచండి
+
+site.brand.w1.dd3dobody = లోగోపై నీడలు, గ్లోలు లేదా గ్రేడియంట్‌లు లేకుండా మార్చని వెక్టర్‌ను వాడండి.
+
+site.brand.w1.dd3dont = సాగదీయకండి, తిప్పకండి, ఎఫెక్ట్‌లు జోడించకండి
+
+site.brand.w1.dd3dontbody = సాగదీయడం, వంచడం లేదా నీడలు వేయడం పది-కిరణాల సౌష్ఠవాన్ని దెబ్బతీస్తుంది.
+
+site.brand.w1.dd4do = లోగోను శుభ్రమైన నేపథ్యంపై ఉంచండి
+
+site.brand.w1.dd4dobody = కొనల చుట్టూ ఖాళీ చోటుతో క్రీమ్, తెలుపు లేదా ఇంక్‌పై నేరుగా ఉంచండి.
+
+site.brand.w1.dd4dont = లోగోను బ్యాడ్జ్‌పై పెట్టెలో బంధించకండి
+
+site.brand.w1.dd4dontbody = లోగోను నారింజ బ్లాక్ లోపల లేదా బిగుతుగా ఉన్న అంచు పెట్టెలో ఎప్పుడూ ఇరికించకండి.
+
+site.brand.w1.dd5do = { $slot-1 } చిన్న అక్షరాల్లో రాయండి
+
+site.brand.w1.dd5dobody = వాక్య ప్రారంభంలోనైనా { $slot-1 }, { $slot-2 }, { $slot-3 } ఎక్కడైనా చిన్న అక్షరాల్లోనే ఉంటాయి.
+
+site.brand.w1.dd5dont = పెద్ద అక్షరాలు లేదా టైటిల్-కేస్ వాడకండి
+
+site.brand.w1.dd5dontbody = వచనంలో లేదా శీర్షికలలో ఎప్పుడూ Solstone, SOLSTONE లేదా SolStone అని రాయకండి.
+
+site.brand.w1.dd6do = కావాల్సిన పరిమాణంలో SVG నుండి రెండర్ చేయండి
+
+site.brand.w1.dd6dobody = అవసరమైన ఖచ్చితమైన పిక్సెల్ కొలతల్లో వెక్టర్ మాస్టర్ నుండి నేరుగా ఎగుమతి చేయండి.
+
+site.brand.w1.dd6dont = పెద్ద PNG ని చిన్నది చేయకండి
+
+site.brand.w1.dd6dontbody = 1024 px PNG ని 16 px కి తగ్గిస్తే పది కిరణాలు మసకగా మారిపోతాయి.
+
+site.brand.w1.deepdives = సహాయక గైడ్‌లు
+
+site.brand.w1.dltokenscss = tokens.css డౌన్‌లోడ్ చేయండి
+
+site.brand.w1.dltokensdark = tokens-dark.css డౌన్‌లోడ్ చేయండి
+
+site.brand.w1.dontmodify = లోగోలను మార్చకండి: రంగులు మార్చడం (అందించిన పూర్తి రంగు, తెలుపు లేదా ఇంక్ ఫైల్‌లను వాడండి), సాగదీయడం, తిప్పడం లేదా ఎఫెక్ట్‌లు జోడించడం చేయకండి
+
+site.brand.w1.downloadkit = { $slot-1 }{ $slot-2 } అన్నీ డౌన్‌లోడ్ చేయండి (.zip){ $slot-3 }: ప్రతి లోగో, స్థితి వేరియంట్, లాకప్, యాప్ ఐకాన్, జర్నల్ యాప్ ఐకాన్, QR కోడ్, పూర్తి PNG శ్రేణి (16 నుండి 1024 px), వెక్టర్ PDFలు, README.txt.
+
+site.brand.w1.fourrules = నాలుగు స్వర నియమాలు
+
+site.brand.w1.goldrole = లోగో కిరణాలు; హ్యూ 45°; అలంకరణ కోసం మాత్రమే
+
+site.brand.w1.groundsheading = నేపథ్యాలు, టోన్‌లు, మెటీరియల్
+
+site.brand.w1.groundsintro = రెండు క్రీమ్ రంగులు వేర్వేరు, ఒకదానికి బదులు మరొకటి వాడలేం. ఐకాన్ లేదా QR టైల్ ఒక వస్తువులా కనిపించేలా tile క్రీమ్ వెచ్చగా ఉంటుంది; సర్ఫేస్ క్రీమ్ వెబ్ పేజీల కోసం దాదాపు తెలుపులా ఉంటుంది, అది ఎప్పుడూ ఐకాన్ నేపథ్యం కాదు. ఇంక్ ఒక పూర్తి నేపథ్యం, ముదురు మోడ్ కాదు.
+
+site.brand.w1.herolede = { $slot-1 } లోగో, లాకప్‌లు, స్థితి లోగోలు, యాప్ ఐకాన్‌లు, రంగులు, సిస్టమ్, మాటలు. కావాల్సింది తీసుకోండి: ప్రెస్ కోసం, { $slot-2 } గురించి రాయడానికి, లేదా మీ ప్రాజెక్ట్ దీనితో పనిచేస్తుందని చూపించడానికి. ఖాతా లేదు, ఫారం లేదు, అనుమతి ఈమెయిల్ లేదు.
+
+site.brand.w1.horizintro = డొమైన్ సఫిక్స్ లేకుండా, వర్డ్‌మార్క్‌కు సరిపోయేలా లోగోను పెద్దగా చేసి { $slot-1 } పక్కన ఉంచుతారు. స్పాన్సర్ వాల్‌లు, భాగస్వాముల గ్రిడ్‌లు, ఇతర బ్రాండ్ పేర్ల పక్కన నిలువుగా అమర్చిన లాకప్ తేలికగా కనిపించే ఏ లోగో వరుసకైనా దీన్ని వాడండి.
+
+site.brand.w1.horizlockup = అడ్డంగా అమర్చిన లాకప్
+
+site.brand.w1.horizlockupnote = పూర్తి రంగు, లేత నేపథ్యాల కోసం.
+
+site.brand.w1.horizlockupwhite = అడ్డంగా అమర్చిన లాకప్, తెలుపు
+
+site.brand.w1.horizlockupwhitenote = అంతా తెలుపు, ముదురు నేపథ్యాల కోసం.
+
+site.brand.w1.icondark = ముదురు చదరం
+
+site.brand.w1.icondarknote = 97% స్కేల్ వద్ద ఫుల్-బ్లీడ్ #221C19 చదరం. ios, macos, android లోని OS ముదురు మోడ్ కోసం.
+
+site.brand.w1.iconlight = లేత చదరం
+
+site.brand.w1.iconlightnote = 97% స్కేల్ వద్ద ఫుల్-బ్లీడ్ tile క్రీమ్ #FCF3E4 చదరం. ios, Google Play, apple-touch-icon కోసం (మూలలను OS మాస్క్ చేస్తుంది).
+
+site.brand.w1.iconsquircle = squircle
+
+site.brand.w1.iconsquirclenote = ఇన్‌స్టాల్ చేసిన ఐకాన్ రూపం: 97% స్కేల్ వద్ద tile క్రీమ్ #FCF3E4 squircle, పారదర్శక మూలలు. స్లయిడ్‌లు, డాక్యుమెంట్‌లు, ప్రివ్యూల కోసం.
+
+site.brand.w1.icontransparent = పారదర్శకం
+
+site.brand.w1.icontransparentnote = తెరిచిన మధ్యభాగం, పారదర్శక నేపథ్యంపై 100% అంచు నుండి అంచు వరకు. windows, linux, బ్రౌజర్ ఎక్స్‌టెన్షన్‌లు, ఫేవికాన్‌లు, Garmin కోసం.
+
+site.brand.w1.iconwatch = వాచ్
+
+site.brand.w1.iconwatchnote = 95% స్కేల్ వద్ద ఫుల్-బ్లీడ్ OLED నలుపు #000000. watchos, wear os లోని గుండ్రని లాంచర్‌ల కోసం.
+
+site.brand.w1.idheading = గుర్తింపు, నారింజ వచనం
+
+site.brand.w1.inkrole = లేతపై ప్రధాన వచనం, పూర్తి ముదురు గ్రాఫిక్ నేపథ్యం
+
+site.brand.w1.journaliconcard = జర్నల్ యాప్ ఐకాన్
+
+site.brand.w1.journaliconheading = జర్నల్ యాప్ ఐకాన్
+
+site.brand.w1.journaliconintro = జర్నల్ యాప్ సూర్య లోగోను ధరించదు. దీని ఐకాన్ మీ జర్నల్ మార్క్: tile క్రీమ్ #FCF3E4 పై రెండు చిన్న అక్షరాల పదాల పైన రెండు చిప్‌లు. ఇన్‌స్టాల్ చేసినప్పుడు, సెటప్‌కు ముందు, జర్నల్ యాప్ సాధారణ వేచి ఉండే టైల్‌ను చూపుతుంది ("journal" పైన "your", రెండు డ్యాష్ చేసిన ఖాళీ చిప్‌లతో). మీ జర్నల్‌కు తన మార్క్ వచ్చిన తర్వాత, ఒక్క చూపులో మీ జర్నల్‌ను గుర్తించేలా జర్నల్ యాప్ మీ సొంత రెండు చిప్‌లు, రెండు పదాలను లోకల్‌గా కలిపి చూపిస్తుంది.
+
+site.brand.w1.journaliconnote = tile క్రీమ్ #FCF3E4 పై సాధారణ వేచి ఉండే టైల్: సర్ఫేస్ క్రీమ్ #FEFCF8 పై డ్యాష్ చేసిన #B06A1A, #A57F0E చిప్‌లు, #3F3830 రంగులో Comfortaa Bold పదాలు.
+
+site.brand.w1.jumptosection = విభాగానికి వెళ్ళండి
+
+site.brand.w1.labeldo = చేయండి
+
+site.brand.w1.labeldont = చేయకండి
+
+site.brand.w1.labelinsteadof = దీనికి బదులు
+
+site.brand.w1.labelwhy = ఎందుకు
+
+site.brand.w1.labelwrite = రాయండి
+
+site.brand.w1.lightappearance = లేత రూపం
+
+site.brand.w1.lineagent = { $slot-1 }ఏజెంట్ ట్యాగ్‌లైన్{ $slot-2 }మీ ఏజెంట్‌లు వాడుకోగల జ్ఞాపకం. మీ పరికరంలో, మీ సొంతం.
+
+site.brand.w1.linehomehead = { $slot-1 }హోమ్ శీర్షిక{ $slot-2 }మీరు ఎప్పుడూ కోరుకున్న జర్నల్, మీ కోసమే ఉంచినది.
+
+site.brand.w1.linehomesub = { $slot-1 }హోమ్ ఉపశీర్షిక{ $slot-2 }ఎప్పుడూ లోకల్ · 100% ఓపెన్ సోర్స్ · మీదే
+
+site.brand.w1.linepress = { $slot-1 }ప్రెస్ బాయిలర్‌ప్లేట్{ $slot-2 }{ $slot-3 } ఒక Colorado public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం); డిజిటల్ స్వీయ-నిర్ణయం కోసం, అంటే వ్యక్తులు తమ వ్యక్తిగత డేటాను నేరుగా సేకరించి దాని నుండి అవగాహన పొందేలా చేసే ఓపెన్ సోర్స్, గోప్యతను గౌరవించే టూల్స్‌ను నిర్మిస్తోంది. సంస్థ ప్రధాన ఉత్పత్తి { $slot-4 }, ఇది ఓపెన్ సోర్స్, లోకల్ ఫస్ట్ వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-4 } యాప్ మీరు దానితో పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది; అది మీరు వాడే AI ఏజెంట్‌లు పనిచేయగల జ్ఞాపకం, ఎప్పుడూ ప్రైవేట్, మీదే. { $slot-3 } articles of incorporation (Colorado కంపెనీ స్థాపన పత్రాలు)లోని article 8 లో ఉన్న చట్టపరంగా కట్టుబడేలా చేసే ఒడంబడికలు దాని గోప్యతా నిబద్ధతలను లాక్ చేస్తాయి: కంపెనీని తర్వాత చేపట్టే సంస్థ (సక్సెసర్) ఏదైనా అంతకు తగ్గని రక్షణ కల్పించే ఒడంబడికలను తప్పక చేపట్టాలి, మీ డేటాను ఎప్పటికీ అమ్మరు. వ్యవస్థాపకుడి వ్యక్తిగత సంతకం లేకుండా ఆ ఒడంబడికలను సవరించడం సాధ్యం కాదు, ఆయన తర్వాత ఆ నిబంధనల భాష మరింత బలంగా మాత్రమే మారగలదు, ఎప్పటికీ బలహీనపడదు. దీన్ని 2026లో jeremie miller (XMPP/Jabber రూపకర్త) స్థాపించారు.
+
+site.brand.w1.lockups = లాకప్‌లు
+
+site.brand.w1.lockupsintro = రెండు లాకప్‌లు, రెండూ ఫాంట్ ఫైల్ అవసరం లేకుండా ఔట్‌లైన్ పాత్‌లుగా Comfortaa Bold లో సెట్ చేశారు. కిరణాలు, అక్షరాలు కలిపి ఉంచండి, క్రాప్ చేయకండి.
+
+site.brand.w1.logofiles = లోగో ఫైల్‌లు
+
+site.brand.w1.metadesc = { $slot-1 } లోగో, లాకప్‌లు, స్థితి లోగోలు, యాప్ ఐకాన్‌లు, రంగులు, సిస్టమ్, స్వరం, డిజైన్ టోకెన్‌లు. ఉచితంగా వాడవచ్చు, ఖాతా లేదా అనుమతి ఈమెయిల్ అవసరం లేదు. ఈ పేజీ మరెవరి సర్వర్ నుండి ఏమీ లోడ్ చేయదు.
+
+site.brand.w1.neutralbody = వెచ్చని ఇంక్‌లు (#5B5246 మృదువు, #6E6453 తేలిక) వెచ్చని క్రీమ్ నేపథ్యాలకు చెందుతాయి, వాటితో వెచ్చని సన్నని గీతలు (#ECE3D0, #E2D7BF) జతచేస్తారు. స్వచ్ఛమైన తెలుపు పేపర్ నేపథ్యాలపై వెచ్చని ఇంక్ మసకగా కనిపిస్తుంది, కాబట్టి తటస్థ ఇంక్‌లు (#555555 మృదువు, #767676 తేలిక) వాడండి. ప్రధాన ఇంక్ #1A1A1A రెండింటిపైనా పనిచేస్తుంది.
+
+site.brand.w1.neutralheading = వెచ్చని, పేపర్ తటస్థ ఇంక్‌లు
+
+site.brand.w1.nobluerule = సమాచార, వేచి ఉండే స్థితులకు ఎప్పుడూ రంగు ఇవ్వరు, సమాచార నీలం రంగు లేదు. బ్రాండ్ నారింజ ఒకే ఒక స్థితిని సూచిస్తుంది: మీ చర్య కోసం వేచి ఉన్నది.
+
+site.brand.w1.oncream = క్రీమ్‌పై
+
+site.brand.w1.onink = ఇంక్‌పై
+
+site.brand.w1.orangeink31 = నారింజ ఇంక్ (3:1)
+
+site.brand.w1.orangeink31role = లేతపై ఫోకస్ వలయాలు, వచనేతర UI, పెద్ద వచనం; 3:1 దాటుతుంది, 4.5:1 కాదు
+
+site.brand.w1.orangerole = లోగో వలయం, ఫ్లాట్ ప్రధాన బటన్ ఫిల్; హ్యూ 30°; అలంకరణ కోసం మాత్రమే, ఎప్పుడూ వచనం కాదు
+
+site.brand.w1.orangetextaa = నారింజ వచనం (AA)
+
+site.brand.w1.orangetextaarole = లేతపై సాధారణ పరిమాణం గల నారింజ వచనం, లింక్‌లు; తెలుపు, సర్ఫేస్ క్రీమ్, tile క్రీమ్‌పై 4.5:1 దాటుతుంది
+
+site.brand.w1.orangewash = నారింజ వాష్
+
+site.brand.w1.orangewashrole = వెచ్చని బ్యాండ్‌లు, పిల్స్ కోసం మృదువైన టింట్; లేతపై ఇంక్ #1A1A1A వచనంతో జతచేయండి
+
+site.brand.w1.printheading = ప్రింట్, స్పాట్ కలర్
+
+site.brand.w1.qrcreamnote = ప్రామాణికం: { $slot-1 } ను ఎన్‌కోడ్ చేస్తుంది, స్కాన్-ధృవీకరణ జరిగింది.
+
+site.brand.w1.qrcreamtitle = QR, క్రీమ్
+
+site.brand.w1.qrheading = QR కోడ్
+
+site.brand.w1.qrintro = రెండు డీకోడర్‌లతో స్కాన్-ధృవీకరణ జరిగింది, { $slot-1 } ను ఎన్‌కోడ్ చేస్తుంది. ప్రింట్‌లో కనీసం 2 cm (0.8 in) ఉంచండి, చుట్టుపక్కల ఖాళీ అంచును కాపాడండి, రంగు మార్చకండి లేదా క్రాప్ చేయకండి. క్రీమ్, తటస్థ సర్ఫేస్‌లకు క్రీమ్ టైల్ ప్రామాణికం; తెలుపు టైల్ స్వచ్ఛమైన తెలుపు సర్ఫేస్‌లకు మాత్రమే. స్కానర్ కాంట్రాస్ట్ కోసం దాని #B06A1A ఫైండర్ కళ్ళు ఒకే ఒక కార్యాచరణ మినహాయింపు.
+
+site.brand.w1.qrwhitenote = ద్వితీయం: స్వచ్ఛమైన తెలుపు సర్ఫేస్‌లకు మాత్రమే.
+
+site.brand.w1.qrwhitetitle = QR, తెలుపు
+
+site.brand.w1.ramp16 = ఫేవికాన్ SVG మాత్రమే
+
+site.brand.w1.ramp22 = స్థితి లోగో కనిష్ఠం
+
+site.brand.w1.ramp32 = కనిష్ఠ సాధారణ లోగో
+
+site.brand.w1.ramp48 = UI, బ్యాడ్జ్‌లు
+
+site.brand.w1.ramp68 = ఎడిటోరియల్, హీరో
+
+site.brand.w1.readylines = కాపీ చేసుకోవడానికి సిద్ధంగా ఉన్న లైన్‌లు
+
+site.brand.w1.resbrandmd = కోడింగ్ ఏజెంట్‌ల కోసం ఒకే సాదా-వచన మార్క్‌డౌన్ ఫైల్‌గా ఈ బ్రాండ్ గైడ్
+
+site.brand.w1.resdayground = dayground స్పెసిఫికేషన్, రిఫరెన్స్ ఇంజిన్ (dayground.js), పరీక్షించిన సంఖ్యలు (dayground.json)
+
+site.brand.w1.restokenscss = లేత ప్యాలెట్, టైపోగ్రఫీ, అంతరాలు, వ్యాసార్థాలు, టచ్ టార్గెట్‌లు
+
+site.brand.w1.restokensdark = prefers-color-scheme ను అనుసరించే opt-in ముదురు రూపం టోకెన్‌లు
+
+site.brand.w1.rule1body = శీర్షికలు, లేబుల్‌లు, బటన్‌లు, వాక్య ప్రారంభాలు చిన్న అక్షరాల్లోనే ఉంటాయి. అధికారిక చట్టపరమైన డాక్యుమెంట్‌లకు మాత్రమే వాక్య కేస్ వాడతారు. { $slot-1 }, { $slot-2 }, { $slot-3 } చిన్న అక్షరాల్లోనే ఉంటాయి; మూడో పక్షం పేర్లు, ప్రదేశాలు, ప్రామాణిక సంక్షిప్త పదాలు వాటి సొంత కేస్‌ను ఉంచుకుంటాయి.
+
+site.brand.w1.rule1title = ఎక్కడైనా చిన్న అక్షరాలు
+
+site.brand.w1.rule2body = { $slot-1 } రన్ చేసేవారు తమ జర్నల్, కీలకు సొంతదారులు కాబట్టి, వారిని "owner"లు అంటాం. ప్రొడక్ట్, ప్రెస్ వచనంలో చెల్లింపు సేవా సంబంధానికి మాత్రమే "customer" అని వాడతాం (అధికారిక చట్టపరమైన డాక్యుమెంట్‌లు { $slot-2 } articles of incorporation (కంపెనీ స్థాపన పత్రాలు) లోని విస్తృత నిర్వచిత పదాన్ని వాడతాయి), ట్రాక్ చేయకుండా ఉండేలా నిర్మించిన సాఫ్ట్‌వేర్‌లో లేని "owner" సంఖ్యను ఎప్పుడూ చెప్పం.
+
+site.brand.w1.rule2title = "owner"లు, "user"లు కాదు
+
+site.brand.w1.rule3body = { $slot-1 } అనేది ఒక ప్లాట్‌ఫాం, మీరు పరికరంలో ఇన్‌స్టాల్ చేసే యాప్. మీరు పంచుకునేదాన్ని ఉంచే జ్ఞాపకం మీ జర్నల్. యాప్ ఏం స్వీకరిస్తుందో చెప్పే ప్రతి వాక్యంలోనూ మీ జర్నల్ పేరు ఒకేసారి రావాలి.
+
+site.brand.w1.rule3title = రెండు భాగాలు: { $slot-1 } యాప్, మీ జర్నల్
+
+site.brand.w1.rule4body = { $slot-1 } యాప్ మీరు దానితో పంచుకున్నదాన్ని స్వీకరిస్తుంది; మీ జర్నల్ దాన్ని ఉంచుతుంది, భద్రపరుస్తుంది, కాపాడుతుంది. చూడటం, పర్యవేక్షించడం లేదా దాచిన టెలిమెట్రీగా కాకుండా, డేటా నియంత్రణను, అది పనిచేసే విధానాన్ని సూటిగా వివరిస్తాం.
+
+site.brand.w1.rule4title = నిజాయితీ క్రియలు, నిఘా భాష కాదు
+
+site.brand.w1.secappicons = యాప్ ఐకాన్‌లు, QR
+
+site.brand.w1.secstatus = స్థితి
+
+site.brand.w1.secthelogo = లోగో
+
+site.brand.w1.sectokens = టోకెన్‌లు, ఏజెంట్‌లు
+
+site.brand.w1.sectokensheading = డిజైన్ టోకెన్‌లు, ఏజెంట్‌ల కోసం
+
+site.brand.w1.sectypography = టైపోగ్రఫీ
+
+site.brand.w1.secvoice = స్వరం, మాటలు
+
+site.brand.w1.seelogobuilt = లోగో ఎలా రూపొందించారో చూడండి →
+
+site.brand.w1.sixstatus = ఆరు స్థితి లోగోలు
+
+site.brand.w1.sizeclear = పరిమాణం, ఖాళీ చోటు
+
+site.brand.w1.sizerampintro = ఒకే జ్యామితి ప్రతి పరిమాణంలోనూ పనిచేస్తుంది. ఎప్పుడూ కావాల్సిన పిక్సెల్ పరిమాణంలో SVG నుండి రెండర్ చేయండి; పెద్ద PNG ని చిన్నది చేయకండి, చిన్నదాన్ని పెద్దది చేయకండి.
+
+site.brand.w1.specagents = ఏజెంట్‌ల కోసం
+
+site.brand.w1.specappearances = రూపాలు
+
+site.brand.w1.specappearancesval = లేత · ముదురు (మీ సిస్టమ్‌ను అనుసరిస్తుంది)
+
+site.brand.w1.speccookies = కుకీలు
+
+site.brand.w1.spechosts = మూడో పక్షం హోస్ట్‌లు
+
+site.brand.w1.speclanguages = భాషలు
+
+site.brand.w1.speclanguagesval = బహుభాషా · కుకీ-రహితం
+
+site.brand.w1.specsurfaces = సర్ఫేస్‌లు
+
+site.brand.w1.specsurfacesval = వెబ్, mac, windows, linux, iphone, ipad, android, వాచ్‌లు
+
+site.brand.w1.stackedlockup = నిలువుగా అమర్చిన లాకప్
+
+site.brand.w1.stackedlockupnote = దుస్తులు, స్టిక్కర్‌లు, ప్రింట్ కోసం { $slot-1 } పైన ఉంచిన లోగో. వెచ్చని క్రీమ్, ఇంక్ రెండింటిపైనా పూర్తి రంగు నిలుస్తుంది.
+
+site.brand.w1.stackedlockupwhite = నిలువుగా అమర్చిన లాకప్, తెలుపు
+
+site.brand.w1.stackedlockupwhitenote = అంతా తెలుపు, ముదురు నేపథ్యాలు, ముదురు దుస్తుల కోసం.
+
+site.brand.w1.staticsvg = స్థిర svg
+
+site.brand.w1.stattention = శ్రద్ధ అవసరం
+
+site.brand.w1.stattentionnote = అవును, కానీ ఏదో మీ కోసం వేచి ఉంది. తెరిచిన వలయానికి బదులు సన్నబడే ఆశ్చర్యార్థకం ఉంటుంది.
+
+site.brand.w1.statusfloor = ఆఫ్‌లైన్ అనేది నిజాయితీ కనిష్ఠ స్థితి: మార్గాన్ని నిర్ధారించకుండా ఏ సర్ఫేస్ ఎప్పుడూ సరిగా ఉందని చూపదు. 22 px కన్నా తక్కువలో ఆఫ్‌లైన్, లోపం ఆకారంతో వేరుపడవు, కాబట్టి స్థితి కుటుంబానికి 22 px కనిష్ఠ పరిమాణం.
+
+site.brand.w1.statusintro = ఆరు స్థితి లోగోలు, ఏడోది లేదు. ప్రతిదీ ఒకే ప్రశ్నకు సమాధానం చెబుతుంది: మీరు పంచుకునేదాన్ని మీ జర్నల్ ఇప్పుడు స్వీకరిస్తోందా?
+
+site.brand.w1.stconnecting = కనెక్ట్ అవుతోంది
+
+site.brand.w1.stconnectingnote = తెలియబోతోంది. కదిలే ఖాళీ సెకనుకు 1.0 చుట్టు వేగంతో వలయంలో సగాన్ని పట్టుకుంటుంది; తగ్గించిన కదలికలో స్థిర ఫ్రేమ్ చూపండి.
+
+site.brand.w1.sterror = లోపం
+
+site.brand.w1.sterrornote = కాదు, ఎందుకంటే ఏదో పాడైంది. వలయానికి బదులు పలకలు ఉన్న X ఉంటుంది.
+
+site.brand.w1.sthealthy = సరిగా ఉంది
+
+site.brand.w1.sthealthynote = అవును. మీరు పంచుకునేదాన్ని మీ జర్నల్ స్వీకరిస్తోంది. ఇదే సాధారణ లోగో.
+
+site.brand.w1.stoffline = ఆఫ్‌లైన్
+
+site.brand.w1.stofflinenote = కాదు, అది మీరు ఎంచుకున్నది కూడా కాదు. రెండు 110° వలయ ముక్కల మధ్య ఒక బోల్ట్ ఉంటుంది.
+
+site.brand.w1.stpaused = పాజ్ అయి ఉంది
+
+site.brand.w1.stpausednote = కాదు, మీరు స్వీకరణను పాజ్ చేశారు లేదా సెటప్ పూర్తి చేయలేదు. గుండ్రని అంచులు గల ఒక అడ్డ గీత.
+
+site.brand.w1.surfacecreamrole = పేజీ, వెబ్-సర్ఫేస్ నేపథ్యం; ఎప్పుడూ ఐకాన్ నేపథ్యం కాదు
+
+site.brand.w1.sysintro = లోగో కాకుండా { $slot-1 } ను గీసేదంతా: కొన్ని సంఖ్యలు, ఒక గీత మందం, ఒక చిత్రం, ఒక ఫీల్డ్, ప్రతి వస్తువుకూ ఒక నియమం. ఇందులో చాలావరకు లోగో జ్యామితి నుండే వస్తాయి; చిత్రం Denver పై ఆకాశం నుండి వస్తుంది.
+
+site.brand.w1.tilecreamrole = ఐకాన్, QR-టైల్ నేపథ్యం; హ్యూ 37.5°
+
+site.brand.w1.tokcream = పేజీ / లోపలి ప్యానెల్ (ముదురులో ఇంక్ 15.3:1)
+
+site.brand.w1.tokcreambright = కార్డు, ఇన్‌పుట్, విభాగ ప్యానెల్ (ముదురులో ఇంక్ 14.0:1)
+
+site.brand.w1.tokdanger = లోపం వచనం, వాష్ (ముదురు పేపర్‌పై 6.0:1)
+
+site.brand.w1.tokensintro = ఒకరి జర్నల్ కోసం టైల్, సహాయక యాప్ లేదా ఇంటిగ్రేషన్ నిర్మిస్తున్నారా? ఖచ్చితమైన స్టైల్‌షీట్‌లు, సాదా-వచన స్పెసిఫికేషన్‌ను తీసుకోండి.
+
+site.brand.w1.tokhairline = విభజన గీతలు, అంచులు
+
+site.brand.w1.tokink = ప్రధాన వచనం
+
+site.brand.w1.tokinkfaint = వెచ్చని నేపథ్యాలపై మెటా, క్యాప్షన్‌లు (ముదురులో 6.0:1+)
+
+site.brand.w1.tokinksoft = వెచ్చని నేపథ్యాలపై ద్వితీయ వచనం (ముదురులో 8.5:1+)
+
+site.brand.w1.tokonbrand = ఫ్లాట్ #E8913A లేదా #FFCC33 ఫిల్స్‌పై వచనం (రెండు మోడ్‌లలోనూ స్థిరం, 7.08:1 / 11.55:1)
+
+site.brand.w1.tokondanger = నింపిన లోపం సర్ఫేస్‌పై లేబుల్ (లేతలో 7.27:1, ముదురులో 7.31:1)
+
+site.brand.w1.tokorange = నారింజ వచనం, లింక్‌లు, ఫోకస్ (ముదురు పేపర్‌పై 7.0:1)
+
+site.brand.w1.tokorangewash = వెచ్చని బ్యాడ్జ్ వాష్ (ఇంక్ 10.5:1, ముదురులో #F2A451 5.6:1)
+
+site.brand.w1.tokpanel = dayground పైన కంటైనర్
+
+site.brand.w1.tokpaper = ఎత్తైన కార్డు, గుంపు వరుస (ముదురులో ఇంక్ 13.0:1)
+
+site.brand.w1.toksuccess = సరిగా ఉంది / పూర్తి స్థితి (ముదురు పేపర్‌పై 6.0:1)
+
+site.brand.w1.tokwarn = హెచ్చరిక / వేచి ఉంది స్థితి (ముదురు పేపర్‌పై 6.1:1)
+
+site.brand.w1.tone1 = టోన్ 1
+
+site.brand.w1.tone2 = టోన్ 2
+
+site.brand.w1.tonesrole = డిబాస్, టోనల్ టెక్స్‌చర్‌ల కోసం tile క్రీమ్ నుండి తీసినవి; టోన్ కూడా నేపథ్యంగానే లెక్క
+
+site.brand.w1.tsaction = { $slot-1 }వచన చర్య{ $slot-2 } · Inter Bold, 16 px, నారింజ వచనం, 3 px కింద 1 px అండర్‌లైన్
+
+site.brand.w1.tsbody = { $slot-1 }body{ $slot-2 } · Inter, వెబ్‌లో 17 px (యాప్‌లలో 16 px), ఇంక్
+
+site.brand.w1.tsdisplay = { $slot-1 }display{ $slot-2 } · Comfortaa Bold, చిన్న అక్షరాలు
+
+site.brand.w1.tseyebrow = { $slot-1 }చిన్న పై శీర్షిక{ $slot-2 } · Inter Bold, 13 px, నారింజ వచనం (లేతలో #A15F17 / ముదురులో #F2A451), చిన్న నారింజ గీత తర్వాత. అక్షరాల మధ్య అదనపు అంతరం లేదు, పెద్ద అక్షరాలు లేవు.
+
+site.brand.w1.typeintro = రెండు టైప్‌ఫేస్‌లు: display కోసం Comfortaa, వచనం కోసం Inter. రెండూ ఓపెన్ సోర్స్, ఫాంట్ CDN నుండి కాకుండా { $slot-1 } నుండి స్వయంగా హోస్ట్ చేసినవి. అంతా చిన్న అక్షరాల్లోనే ఉంటుంది, కాబట్టి ఏడు పేరున్న శైలుల ద్వారా పరిమాణం, బరువు, రంగు క్రమాన్ని చూపిస్తాయి.
+
+site.brand.w1.voiceintro = { $slot-1 } గురించి రాయడానికి కాపీ-సిద్ధంగా ఉన్న వివరణలు, నాలుగు నియమాలు.
+
+site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } రంగు { $slot-1 }#FFFFFF{ $slot-2 } పై · 2.46:1 · { $slot-3 }వచనంగా విఫలం{ $slot-4 }; లోగో, ముదురు-ఇంక్ ఫిల్స్ కోసం మాత్రమే
+
+site.brand.w1.wcag2 = { $slot-1 }#E8913A{ $slot-2 } రంగు { $slot-1 }#FEFCF8{ $slot-2 } (సర్ఫేస్ క్రీమ్) పై · 2.40:1 · { $slot-3 }వచనంగా విఫలం{ $slot-4 }; #A15F17 (4.92:1) లేదా పెద్ద/ఫోకస్ కోసం #B06A1A (4.16:1) వాడండి
+
+site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } రంగు { $slot-1 }#FCF3E4{ $slot-2 } (tile క్రీమ్) పై · 2.23:1 · { $slot-3 }వచనంగా విఫలం{ $slot-4 }; #A15F17 (4.58:1) లేదా పెద్ద/ఫోకస్ కోసం #B06A1A (3.88:1) వాడండి
+
+site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } రంగు { $slot-1 }#E8913A{ $slot-2 } (ప్రధాన బటన్) పై · 7.08:1 · { $slot-3 }ఉత్తీర్ణం (AAA){ $slot-4 } లేత, ముదురు రెండింటిలోనూ
+
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } రంగు { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (ముదురు మోడ్ నారింజ వచనం) పై · 7.0:1 / 7.5:1 / 8.2:1 · { $slot-3 }ఉత్తీర్ణం (AA/AAA){ $slot-4 }
+
+site.brand.w1.wcagbody = ప్రతి సర్ఫేస్‌పైనా { $slot-1 } లోగోది ఒకే సూత్రం: #FFCC33 కిరణాలతో #E8913A వలయం. లోగో వచనం కాకుండా ఒక గ్రాఫిక్ కాబట్టి, WCAG వచన-కాంట్రాస్ట్ నియమాలు దానికి వర్తించవు; క్రీమ్, తెలుపుపై sol నారింజ నిలుస్తుంది. నారింజ వచనం వేరు. తెలుపు, సర్ఫేస్ క్రీమ్, tile క్రీమ్‌పై సాధారణ పరిమాణం గల నారింజ వచనం, లింక్‌లు #A15F17 వాడతాయి (మూడింటిపైనా 4.5:1 దాటుతుంది; నారింజ వాష్, టోన్‌లపై #1A1A1A వాడండి), ఫోకస్ వలయాలు, పెద్ద వచనం #B06A1A వాడవచ్చు (3:1 దాటుతుంది). గ్రాఫిక్ నేపథ్యంగా స్వచ్ఛమైన ఇంక్ #1A1A1A పై, లోగో, అలంకరణ కోసం #E8913A 7.08:1 దాటుతుంది; రెండు లేత వచన నారింజలు 4.5:1 లో విఫలమవుతాయి (#B06A1A 4.08:1, #A15F17 3.45:1), కాబట్టి స్వచ్ఛమైన ఇంక్‌పై వచనం తెలుపు #FFFFFF వాడుతుంది. వెబ్, యాప్ ముదురు మోడ్‌లో నారింజ వచనం, ఫోకస్ #F2A451 వాడతాయి (#332820 పై 7.0:1, #2B231C పై 7.5:1, #221C19 పై 8.2:1), ప్రధాన బటన్‌లు ఎప్పుడూ ఫ్లాట్ #E8913A పై ముదురు ఇంక్ #1A1A1A (7.08:1) ఉంచుతాయి.
+
+site.brand.w1.wcagheading = నారింజ: లోగో, వచనం, WCAG కాంట్రాస్ట్
+
+site.brand.w1.white = తెలుపు
+
+site.brand.w1.whiterole = పేపర్ నేపథ్యాలు, ఎత్తైన కార్డులు
+
+site.brand.w1.whybody = { $slot-1 } లోగో సూర్యుడే: మధ్యలో ఏమీ పెట్టకుండా తెరిచిన వలయం చుట్టూ లోపలికి వంగిన పది కిరణాలు. { $slot-2 } సంస్థ వర్డ్‌మార్క్ అదే కిరణాలను, వలయాన్ని వాడుతుంది; లోపల "pbc" పట్టేలా వలయం వెడల్పుగా ఉంటుంది. { $slot-3 } వలయం ఉద్దేశపూర్వకంగానే తెరిచి ఉంటుంది: దాని వెనుక పెట్టె లేదా ప్లేట్ అవసరం లేదు.
+
+site.brand.w2.cmpbtn1label = ప్రధాన బటన్
+
+site.brand.w2.cmpbtn1spec = ఫ్లాట్ #E8913A ఫిల్, #1A1A1A ఇంక్ (రెండు మోడ్‌లలోనూ 7.08:1), హోవర్ #DB8330
+
+site.brand.w2.cmpbtn2label = ద్వితీయ బటన్
+
+site.brand.w2.cmpbtn2spec = పారదర్శక ఫిల్, 1.5 px --hairline-2 అంచు, --ink వచనం
+
+site.brand.w2.cmpbtn2text = డాక్స్ చూడండి
+
+site.brand.w2.cmpbtn3label = ప్రమాద బటన్
+
+site.brand.w2.cmpbtn3spec = నింపిన --danger (లేత #9F2D2D / ముదురు #D7998C) పై --ink-on-danger (లేత #FFFFFF 7.27:1 / ముదురు #1A1A1A 7.31:1)
+
+site.brand.w2.cmpbtn3text = టైల్ తీసివేయండి
+
+site.brand.w2.cmpbtn4label = వచన చర్య
+
+site.brand.w2.cmpbtn4spec = ఒక్కో బ్యాండ్‌కు గరిష్ఠంగా ఒక తదుపరి-దశ బాణం లింక్; ప్రతి కార్డుపై బాణాలు పెట్టకండి
+
+site.brand.w2.cmpbtn4text = గైడ్ చదవండి →
+
+site.brand.w2.cmpbtnshead = బటన్‌లు, లింక్‌లు
+
+site.brand.w2.cmpcopycss = CSS కాపీ చేయండి
+
+site.brand.w2.cmpcsshead = తగ్గించిన కదలికను గౌరవించడం
+
+site.brand.w2.cmperrbody = మీ జర్నల్ ఈ కంప్యూటర్‌లో నడుస్తోందో లేదో సరిచూసి, మళ్ళీ ప్రయత్నించండి.
+
+site.brand.w2.cmperrhead = లోపం పెట్టె
+
+site.brand.w2.cmperrnote = --danger-wash ఫిల్, --danger వచనం వాడుతుంది (రెండు రూపాల్లోనూ 4.5:1 దాటుతుంది). ఏం విఫలమైందో, తర్వాత చేయాల్సింది సూటిగా చెప్పండి.
+
+site.brand.w2.cmperrtitle = మీ జర్నల్‌తో కనెక్ట్ కాలేదు
+
+site.brand.w2.cmpintro = టైల్‌లు, సహాయక వీక్షణలు, వెబ్ టూల్స్ కోసం తేలికపాటి బిల్డింగ్ బ్లాక్‌లు. కింది ప్రతి నమూనా ఈ పేజీ నుండి కాపీ చేసిన tokens.css, tokens-dark.css నే వాడుతుంది.
+
+site.brand.w2.cmplinkbody = లింక్‌ను కేవలం రంగుతో మాత్రమే సూచించరు. వచనంలో, ఫుటర్ లైన్‌లలో లింక్‌లు విశ్రాంతి స్థితిలోనూ అండర్‌లైన్‌తోనే ఉంటాయి (1 px, 0.18 em ఆఫ్‌సెట్, హోవర్‌పై 2 px). నేవిగేషన్ బార్‌లు, TOC రైల్‌లు, లింక్ జాబితాలు, అంచు ఉన్న బటన్‌లు, షెవ్రాన్ వరుసలకు మినహాయింపు; బ్యాండ్‌లోని ఒకే ఒక వచన చర్య విశ్రాంతి స్థితిలో తన 1 px అండర్‌లైన్‌ను ఉంచుకుంటుంది.
+
+site.brand.w2.cmplinktitle = ఇన్‌లైన్ లింక్ నియమం
+
+site.brand.w2.cmpmotionbody = కదలికకు అర్థం ఉండాలి: మీ చర్యకు వెంటనే స్పందన, లేదా ప్రస్తుత స్థితిని చూపే కదలిక (సెకనుకు ఒకసారి తిరిగే కనెక్ట్ అవుతున్న లోగో, లేదా నిమిషానికి ఒకసారి మారే dayground లాంటివి). స్క్రోల్ ఫేడ్-అప్‌లు, హోవర్-లిఫ్ట్ కార్డులు, అలంకరణ లూప్‌లను దాటవేయండి, ఎప్పుడూ prefers-reduced-motion ను గౌరవించండి.
+
+site.brand.w2.cmpmotionhead = నిశ్శబ్ద కదలిక
+
+site.brand.w2.cmpmotionlive = లైవ్ కదలిక (1.0 s/rev)
+
+site.brand.w2.cmpmotionstatic = తగ్గించిన కదలిక (స్థిర ఫ్రేమ్)
+
+site.brand.w2.cmpmotiontoggle = తగ్గించిన కదలిక ప్రివ్యూ చూడండి
+
+site.brand.w2.cmppanelhead = అపారదర్శక ప్యానెల్, గుంపు వరుసలు
+
+site.brand.w2.cmppanelnote = ఒక్కో బ్యాండ్‌కు ఒక అపారదర్శక ప్యానెల్, లోపల సన్నని గీతలతో విడదీసిన వరుసలు, దాని లోపల మళ్ళీ పెట్టెలు లేకుండా.
+
+site.brand.w2.cmprow1k = జర్నల్ చిరునామా
+
+site.brand.w2.cmprow1v = ఈ కంప్యూటర్‌లో లోకల్‌గా
+
+site.brand.w2.cmprow2k = రూపం
+
+site.brand.w2.cmprow2v = సిస్టమ్‌ను అనుసరిస్తుంది
+
+site.brand.w2.cmprow3k = అప్‌డేట్‌లు
+
+site.brand.w2.cmprow3v = ఇన్‌స్టాల్ చేసే ముందు ధృవీకరణ జరుగుతుంది
+
+site.brand.w2.cmpsettingshead = సెట్టింగ్‌ల ప్యానెల్
+
+site.brand.w2.dlpng = PNG డౌన్‌లోడ్ చేయండి
+
+site.brand.w2.dlpng2048 = PNG డౌన్‌లోడ్ చేయండి (2048 px)
+
+site.brand.w2.dlsvg = SVG డౌన్‌లోడ్ చేయండి
+
+site.brand.w2.doseconstruction = నిర్మాణం (బయట)
+
+site.brand.w2.dosefull = పూర్తి (లోపల)
+
+site.brand.w2.dosehalf = సగం (లోపల)
+
+site.brand.w2.dosesparse = తక్కువ (లోపల)
+
+site.brand.w2.fielddosearia = ఫీల్డ్ మోతాదు
+
+site.brand.w2.fieldguidance = నిర్మాణ మోతాదు (ఫిల్ లేని ఔట్‌లైన్‌లు) మాత్రమే వస్తువు బయట ఉండాలి. తక్కువ, సగం, పూర్తి మోతాదులు లైనింగ్‌లు, ఎండ్‌పేపర్‌లు, స్ప్రే చేసిన అంచులు లాంటి లోపలి సర్ఫేస్‌ల కోసం.
+
+site.brand.w2.fndcolground = నేపథ్యం, యాక్సెంట్
+
+site.brand.w2.fndcollogo = లోగో, టైప్
+
+site.brand.w2.fndcolsurf = సర్ఫేస్‌లు
+
+site.brand.w2.fndcoltier = స్థాయి
+
+site.brand.w2.fndintro = { $slot-1 } ఎందుకు ఇలా కనిపిస్తుంది, ఎలా అనిపిస్తుంది, దారి తప్పకుండా వేర్వేరు సర్ఫేస్‌లకు బ్రాండ్ ఎలా విస్తరిస్తుంది.
+
+site.brand.w2.fndnamebody = మేఘావృతమైన రోజుల్లో సూర్యుడిని గుర్తించడానికి నావికులు వాడే నావిగేషన్ స్ఫటికం అయిన మధ్యయుగపు సన్‌స్టోన్ (Icelandic: sólarsteinn) నుండి { $slot-1 } తన పేరును తీసుకుంది. ఆలోచన అదే: మేఘాల మధ్య స్పష్టమైన సంకేతాన్ని కనుగొనడం.
+
+site.brand.w2.fndnamehead = పేరు
+
+site.brand.w2.fndp1body = ప్రతి సర్ఫేస్ { $slot-1 } ను ఎలా నిర్మించారో ప్రతిబింబిస్తుంది: మూడో పక్షం ట్రాకర్‌లు లేవు, స్వయంగా హోస్ట్ చేసిన లేదా సిస్టమ్ ఫాంట్‌లు, ధృవీకరించగల ఫైల్‌లు, సూటి ప్రకటనలు.
+
+site.brand.w2.fndp1title = నిర్మాణాత్మక విశ్వాసం
+
+site.brand.w2.fndp2body = వేర్వేరు అపారదర్శక పేపర్ ప్యానెల్‌లు, సన్నని విభజన గీతలు, ఫ్లాట్ బ్రాండ్ ఫిల్స్, లోపల లోపల కార్డుల కుప్పలు లేకపోవడం. ఒక చర్యకు సమాధానం ఇవ్వడానికి లేదా అసలు స్థితిని చూపించడానికి మాత్రమే కదలిక కనిపిస్తుంది.
+
+site.brand.w2.fndp2title = లేఅవుట్‌లో సంయమనం
+
+site.brand.w2.fndp3body = dayground ఎప్పుడూ గడియారం ప్రకారం కాకుండా, సిస్టమ్ రూపంలోని సూర్యుడిని అనుసరిస్తుంది. ముదురు మోడ్ చల్లని బూడిదకు బదులు వెచ్చని మట్టి రంగు, ఇంక్‌లను కలుపుతుంది.
+
+site.brand.w2.fndp3title = పగటి వెలుగు, వెచ్చని ముదురు
+
+site.brand.w2.fndp4body = ఎంగేజ్‌మెంట్ కోసం కాదు, సొంతంగా జర్నల్ ఉంచుకునే వారి కోసమే నిర్మించారు: కౌంట్‌డౌన్‌లు లేవు, ప్రచార బ్యాడ్జ్‌లు లేవు, సమాచార నీలం లేదు, డార్క్ ప్యాటర్న్‌లు లేవు.
+
+site.brand.w2.fndp4title = విశ్రాంతిలో ప్రశాంతత
+
+site.brand.w2.fndprinhead = నాలుగు డిజైన్ సూత్రాలు
+
+site.brand.w2.fndt1ground = వెచ్చని క్రీమ్ లేదా పేపర్ తెలుపు; ఫ్లాట్ నారింజ ఫిల్స్, సులభంగా కనిపించే నారింజ వచనం
+
+site.brand.w2.fndt1logo = dayground లేదా హీరో లోగో; Comfortaa Bold display, Inter body
+
+site.brand.w2.fndt1name = స్థాయి 1 · బ్రాండ్ ప్రధానం
+
+site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
+
+site.brand.w2.fndt2ground = వెచ్చని క్రీమ్ లేదా తటస్థ నేపథ్యం; జర్నల్ వ్యూలలో ఒక్కో ఫాసెట్‌కు సొంత రంగు అనుమతి
+
+site.brand.w2.fndt2logo = ఆన్‌బోర్డింగ్, ప్రవేశ వ్యూలలో పూర్తి స్వరం; పని వ్యూలలో చిన్న నిశ్శబ్ద లాకప్
+
+site.brand.w2.fndt2name = స్థాయి 2 · ప్రొడక్ట్ క్రోమ్
+
+site.brand.w2.fndt2surf = జర్నల్ డాష్‌బోర్డ్, { $slot-1 }
+
+site.brand.w2.fndt3ground = సొంత ప్యాలెట్; { $slot-1 } సూర్యుడు ఉద్దేశపూర్వకంగానే బయట ఉంటాడు
+
+site.brand.w2.fndt3logo = సొంత లోగో లేదా వర్డ్‌మార్క్, సొంత టైప్; చిన్న అక్షరాల స్వరం, సంయమనం పంచుకుంటుంది
+
+site.brand.w2.fndt3name = స్థాయి 3 · సహోదర బ్రాండ్‌లు
+
+site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndt4ground = పేపర్ లేదా సర్ఫేస్ క్రీమ్; సులభంగా కనిపించే నారింజ వచనం మాత్రమే, కొత్త యాక్సెంట్ రంగులు లేవు
+
+site.brand.w2.fndt4logo = చిన్న లాకప్ లేదా ఏదీ లేదు; సిస్టమ్ body స్టాక్ సరిపోతుంది
+
+site.brand.w2.fndt4name = స్థాయి 4 · యుటిలిటీ, పోర్టల్‌లు
+
+site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndtiershead = నాలుగు సర్ఫేస్ స్థాయిలు
+
+site.brand.w2.fndtiersintro = సమన్వయం అంటే అంతా ఒకేలా ఉండటం కాదు. ప్రతి వెబ్ సర్ఫేస్ చిన్న అక్షరాల వచనాన్ని, సంయమనాన్ని పంచుకుంటుంది; ప్రతి { $slot-1 } సర్ఫేస్ ఒకే టోకెన్, కాంట్రాస్ట్ ఆధారాన్ని పంచుకుంటుంది; ప్రతిదీ నాలుగు స్థాయిల్లో ఒకదానికి సరిపోతుంది.
+
+site.brand.w2.groundaria = నేపథ్యం
+
+site.brand.w2.laybpdesktop = డెస్క్‌టాప్
+
+site.brand.w2.laybpdesktopdesc = 1280 x 800 వద్ద పరీక్షించారు; కంటెంట్ ట్రాక్ 1120 px, చదివే నిలువు వరుస 640 px
+
+site.brand.w2.laybphead = బ్రేక్‌పాయింట్‌లు, టార్గెట్ కనిష్ఠాలు
+
+site.brand.w2.laybpmobile = మొబైల్
+
+site.brand.w2.laybpmobiledesc = మొబైల్-ఫస్ట్ CSS; 390 x 844 వద్ద పరీక్షించారు
+
+site.brand.w2.laybptablet = టాబ్లెట్
+
+site.brand.w2.laybptabletdesc = 768 x 1024 వద్ద పరీక్షించారు
+
+site.brand.w2.layddhead = ఆకారం · చేయండి · చేయకండి
+
+site.brand.w2.layiconbody = ఇంటర్‌ఫేస్ ఐకాన్‌లు నిశ్శబ్ద సన్నని గీతల సిస్టమ్‌కు సరిపోయే గుండ్రని అంచులతో, స్పష్టమైన, ఒకే మందం ఉన్న లైన్ గ్లిఫ్‌లుగా ఉంటాయి. ఫీచర్ వరుసలను అలంకరణ ఐకాన్ టైల్‌లతో నింపడానికి బదులు, { $slot-1 } సూర్యుడిని బ్రాండ్ లోగో, స్థితి సూచిక, dayground కోసం మాత్రమే ఉంచండి.
+
+site.brand.w2.layiconhead = ఐకానోగ్రఫీ
+
+site.brand.w2.layintro = ఎనిమిది-దశల అంతర స్కేల్, మూడు లేఅవుట్ బ్రేక్‌పాయింట్‌లు, స్పష్టమైన టార్గెట్ కనిష్ఠాలు, చిన్న వ్యాసార్థ సమితి.
+
+site.brand.w2.laypointer = పాయింటర్ మాత్రమే కనిష్ఠం
+
+site.brand.w2.laypointerdesc = డెస్క్‌టాప్ మెనూ బార్‌లు, బ్రౌజర్-ఎక్స్‌టెన్షన్ పాప్-అప్‌లు, కాంపాక్ట్ యుటిలిటీ పేన్‌లు; సందేహం ఉంటే 44 px వాడండి
+
+site.brand.w2.layrad1desc = dayground పైన అపారదర్శక పేపర్ బ్యాండ్‌లు
+
+site.brand.w2.layrad1title = విభాగ ప్యానెల్‌లు
+
+site.brand.w2.layrad2title = కార్డులు, గుంపులు, మెనూలు
+
+site.brand.w2.layrad3title = బటన్‌లు, ఇన్‌పుట్‌లు
+
+site.brand.w2.layrad4desc = వ్యాసార్థం 0.225 x భుజం, మూల మృదుత్వం 0.6; ప్రతి టైల్ సరిపోయేలా ఒకే ఉమ్మడి వక్రత
+
+site.brand.w2.layrad4title = యాప్ ఐకాన్‌లు, QR టైల్‌లు
+
+site.brand.w2.layrad4val = నిరంతర squircle
+
+site.brand.w2.layshapehead = ఆకారం, వ్యాసార్థాలు
+
+site.brand.w2.laysp1 = బిగుతు ఇన్‌లైన్ ఖాళీ
+
+site.brand.w2.laysp2 = నియంత్రణ, ఐకాన్ ఖాళీ
+
+site.brand.w2.laysp3 = కాంపాక్ట్ కార్డు ప్యాడింగ్
+
+site.brand.w2.laysp4 = డిఫాల్ట్ ఫీల్డ్, జాబితా లయ
+
+site.brand.w2.laysp5 = ప్యానెల్ ప్యాడింగ్ (మొబైల్), గుంపు ఖాళీ
+
+site.brand.w2.laysp6 = విభాగ ఉప-బ్లాక్‌లు
+
+site.brand.w2.laysp7 = ప్రధాన కంటెంట్ అంతరం
+
+site.brand.w2.laysp8 = బ్యాండ్, హీరో ఖాళీ స్థలం
+
+site.brand.w2.layspacehead = అంతర స్కేల్
+
+site.brand.w2.layspaceintro = లేఅవుట్ అంతర స్కేల్ ఎనిమిది CSS కస్టమ్ ప్రాపర్టీలుగా వస్తుంది ({ $slot-1 }tokens.css{ $slot-2 } లో { $slot-1 }--space-1{ $slot-2 } నుండి { $slot-1 }--space-8{ $slot-2 } వరకు):
+
+site.brand.w2.laytouch = టచ్ టార్గెట్ కనిష్ఠం
+
+site.brand.w2.laytouchdesc = ప్రధాన మొబైల్ బటన్‌లు, ఇన్‌పుట్‌లపై 46 px; వేలు తాకగల ఏ సర్ఫేస్‌కైనా వర్తిస్తుంది
+
+site.brand.w2.sdd1do = dayground పైన వేర్వేరు అపారదర్శక పేపర్ ప్యానెల్‌లు
+
+site.brand.w2.sdd1dobody = ప్యానెల్‌ల మధ్య ఖాళీలలో సూర్యుడు కనిపించనివ్వండి, వచనం వెనుక ఎప్పుడూ కలవనివ్వకండి.
+
+site.brand.w2.sdd1dont = ఫ్రాస్టెడ్ గ్లాస్ లేదా ఒకదానిలో ఒకటి కార్డుల కుప్పలు వాడకండి
+
+site.brand.w2.sdd1dontbody = backdrop-filter బ్లర్ ప్యానెల్‌లు, కార్డుల లోపల కార్డులు పెట్టడం నివారించండి.
+
+site.brand.w2.sdd2do = నిజమైన ఆర్టిఫ్యాక్ట్‌లను నిశ్శబ్ద సన్నని గీతతో ఫ్రేమ్ చేయండి
+
+site.brand.w2.sdd2dobody = సాదా క్యాప్షన్‌ల పక్కన నిజమైన స్క్రీన్‌లు, నిజమైన అవుట్‌పుట్‌లను చూపండి.
+
+site.brand.w2.sdd2dont = నకిలీ విండో చుక్కలు లేదా సంఖ్యల వృత్తాలు చేర్చకండి
+
+site.brand.w2.sdd2dontbody = అలంకరణ ట్రాఫిక్ లైట్‌లు, గ్రేడియంట్ కార్డులు, రంగు దశ వృత్తాలను దాటవేయండి.
+
+site.brand.w2.seccomponents = కాంపోనెంట్‌లు, కదలిక
+
+site.brand.w2.secfoundations = పునాదులు
+
+site.brand.w2.seclayout = లేఅవుట్, అంతరం, ఆకారం
+
+site.brand.w2.studioalt = { $slot-1 } నేపథ్యం ప్రివ్యూ
+
+site.brand.w2.studiodownloadok = డౌన్‌లోడ్ అయింది
+
+site.brand.w2.studiogink = ఇంక్ (#1A1A1A)
+
+site.brand.w2.studiogsurface = సర్ఫేస్ క్రీమ్ (#FEFCF8)
+
+site.brand.w2.studiogtile = tile క్రీమ్ (#FCF3E4)
+
+site.brand.w2.studiohead = { $slot-1 } నేపథ్యం తయారు చేయండి
+
+site.brand.w2.studiointro = సోషల్ కార్డులు, స్లయిడ్‌లు లేదా చదరాల కోసం ఎగుమతికి సిద్ధంగా ఉన్న నేపథ్యాన్ని మీ బ్రౌజర్‌లోనే రూపొందించండి. నెట్‌వర్క్ అభ్యర్థనలు ఏవీ లేకుండా అంతా లోకల్‌గా గీస్తుంది.
+
+site.brand.w2.studiolblground = నేపథ్యం
+
+site.brand.w2.studiolbllockup = లాకప్
+
+site.brand.w2.studiolblmotif = మోటిఫ్
+
+site.brand.w2.studiolblsize = పరిమాణం
+
+site.brand.w2.studiolhoriz = { $slot-1 } (అడ్డం)
+
+site.brand.w2.studiolnone = ఏదీ లేదు
+
+site.brand.w2.studiolstacked = { $slot-1 } (నిలువు)
+
+site.brand.w2.studiomdayevening = dayground: సాయంత్రం
+
+site.brand.w2.studiomdaymidday = dayground: మధ్యాహ్నం
+
+site.brand.w2.studiomdaymorning = dayground: ఉదయం
+
+site.brand.w2.studiomfconst = ఫీల్డ్: నిర్మాణం
+
+site.brand.w2.studiomffull = ఫీల్డ్: పూర్తి
+
+site.brand.w2.studiomfhalf = ఫీల్డ్: సగం
+
+site.brand.w2.studiomfsparse = ఫీల్డ్: తక్కువ
+
+site.brand.w2.studiomsolar = సోలార్ ఇన్‌స్ట్రుమెంట్
+
+site.brand.w2.studionojs = మీ బ్రౌజర్‌లోనే లోకల్‌గా కస్టమ్ నేపథ్యాలు రూపొందించి ఎగుమతి చేయడానికి javascript ఆన్ చేయండి.
+
+site.brand.w2.studionote = మీ బ్రౌజర్‌లోనే లోకల్‌గా రెండర్ అవుతుంది. ఏ సర్వర్‌కూ ఏమీ పంపరు.
+
+site.brand.w2.studiosizeslide = స్లయిడ్ (1920 x 1080)
+
+site.brand.w2.studiosizesocial = సోషల్ కార్డు (1200 x 630)
+
+site.brand.w2.studiosizesquare = చదరం (1080 x 1080)
+
+site.brand.w2.tdd1do = display శీర్షికలు, లాకప్‌ల కోసం Comfortaa ఉంచండి
+
+site.brand.w2.tdd1dobody = శీర్షికలు, పేరాలు, బటన్‌లు, లేబుల్‌లను Inter నిర్వహించనివ్వండి.
+
+site.brand.w2.tdd1dont = సాధారణ వచనం లేదా బటన్‌లను Comfortaa లో సెట్ చేయకండి
+
+site.brand.w2.tdd1dontbody = గుండ్రని జ్యామితీయ display ఫాంట్‌లు body పరిమాణాల్లో చదవటానికి కష్టంగా ఉంటాయి.
+
+site.brand.w2.tdd2do = నారింజ-గీత చిన్న అక్షరాల చిన్న పై శీర్షికను వాడండి
+
+site.brand.w2.tdd2dobody = 18 x 2 px గీత తర్వాత సులభంగా కనిపించే నారింజలో Inter Bold 13 px, అక్షరాల మధ్య అదనపు అంతరం సున్నా.
+
+site.brand.w2.tdd2dont = అన్నీ పెద్ద అక్షరాల చిన్న పై శీర్షికలు లేదా అలంకరణ పిల్ శీర్షికలు వాడకండి
+
+site.brand.w2.tdd2dontbody = పెద్ద అక్షరాల ట్రాక్ చేసిన లేబుల్‌లు, అలంకరణ పిల్ చిన్న పై శీర్షికలను ఇక వాడరు.
+
+site.brand.w2.typeappbody = యాప్ body
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }, స్థానిక యాప్‌లు, జర్నల్ డాష్‌బోర్డ్ అంతటా కాంపాక్ట్ క్రోమ్
+
+site.brand.w2.typeddhead = టైప్ · చేయండి · చేయకండి
+
+site.brand.w2.typefloor = ఖచ్చిత కనిష్ఠం
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; వెబ్‌లో లేదా యాప్‌లో ఎక్కడా 12 px కన్నా చిన్నది ఉండదు
+
+site.brand.w2.typeintro = రెండు బ్రాండ్ టైప్‌ఫేస్‌లు, దానికి తోడు సిస్టమ్ మోనోస్పేస్. Comfortaa, Inter రెండూ ఓపెన్ సోర్స్, ఫాంట్ CDN నుండి కాకుండా { $slot-1 } నుండి స్వయంగా హోస్ట్ చేసినవి. అంతా చిన్న అక్షరాల్లోనే ఉంటుంది, కాబట్టి పరిమాణం, బరువు, రంగు క్రమాన్ని చూపిస్తాయి.
+
+site.brand.w2.typemultibody = { $slot-1 } సైట్, యాప్‌లు స్వయంగా హోస్ట్ చేసిన Latin ఫాంట్‌లు, సిస్టమ్ లిపి ఫాల్‌బ్యాక్‌లు, లిపి-నిర్దిష్ట టైపోగ్రఫీ నియమాలతో అనేక లిపుల్లో వస్తాయి. బర్మీస్‌లో ఒకదానిపై ఒకటి ఉండే గుర్తులు ఢీకొనకుండా శీర్షిక line-height 1.65 కు పెంచుతారు; కొరియన్‌లో అక్షరాలు విడిపోకుండా ఖాళీల వద్దే పంక్తులు విరిగేలా రూట్‌లో word-break: keep-all పెడతారు; ప్రత్యేక నామవాచకాలు, Latin కాని లిపులు సహజంగా కనిపించేలా CSS text-transform తో బలవంతం చేయకుండా చిన్న అక్షరాలను నేరుగానే రాస్తారు.
+
+site.brand.w2.typemultihead = బహుభాషా నైపుణ్యం
+
+site.brand.w2.typenamedhead = ఏడు పేరున్న వెబ్ శైలులు
+
+site.brand.w2.typepairact = ఇది ఎలా పనిచేస్తుందో చదవండి →
+
+site.brand.w2.typepairbody = అంతా మీ సొంత కంప్యూటర్‌లోని తేదీ వారీ ఫోల్డర్‌లలోనే ఉంటుంది. మీరు దాన్ని బ్యాకప్ చేయవచ్చు, ఎగుమతి చేయవచ్చు, లేదా మీరు ఇప్పటికే వాడే AI ఏజెంట్‌లను కనెక్ట్ చేయవచ్చు.
+
+site.brand.w2.typepaircap = ఒకే అపారదర్శక పేపర్ ప్యానెల్ లోపల పేరున్న శైలులు ఎలా కలిసి ఉంటాయో చూడండి:
+
+site.brand.w2.typepaireye = మీ జర్నల్
+
+site.brand.w2.typepairh = ప్రతి వ్యక్తి, నోట్, ట్రాన్స్క్రిప్ట్ అంతటా వెతకండి
+
+site.brand.w2.typepairhead = ఆచరణలో జత చేయడం
+
+site.brand.w2.typepairlede = { $slot-1 } యాప్ మీరు దానితో పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది.
+
+site.brand.w2.typepairmeta = mac, windows, linux · ఓపెన్ సోర్స్ · ఖాతా అవసరం లేదు
+
+site.brand.w2.typescalehead = స్కేల్, కనిష్ఠం
+
+site.brand.w2.typestack1face = Comfortaa Bold (700)
+
+site.brand.w2.typestack1role = display
+
+site.brand.w2.typestack1use = బ్రాండ్ మాట్లాడే ప్రతి చోటా తప్పనిసరి: పేజీ శీర్షికలు, హీరో శీర్షికలు, ఔట్‌లైన్ చేసిన లాకప్‌లు. పేరాలకు లేదా body UI కి ఎప్పుడూ వాడరు.
+
+site.brand.w2.typestack2face = Inter (400 / 600 / 700)
+
+site.brand.w2.typestack2role = body, UI
+
+site.brand.w2.typestack2use = విభాగ శీర్షికలు, సాధారణ వచనం, నియంత్రణలకు ప్రాధాన్యం; Inter లేని యుటిలిటీ సర్ఫేస్‌లలో సిస్టమ్ sans స్టాక్‌కు చక్కగా మారుతుంది.
+
+site.brand.w2.typestack3face = సిస్టమ్ మోనోస్పేస్
+
+site.brand.w2.typestack3role = కోడ్, డేటా
+
+site.brand.w2.typestack3use = హెక్స్ విలువలు, ఫైల్ పేర్లు, టర్మినల్ కమాండ్‌లు, SHA-256 డైజెస్ట్‌లు, CSS కస్టమ్ ప్రాపర్టీలు.
+
+site.brand.w2.typestackshead = మూడు ఫాంట్ స్టాక్‌లు
+
+site.brand.w2.typewebbody = వెబ్ body
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, line-height 1.6
+
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }రంగులు.{ $slot-2 } ఒక వస్తువు ఎన్ని రంగులు వాడవచ్చనేది { $slot-3 }రంగులు{ $slot-4 } కింద ఉంది. ప్రింట్ కోసం, { $slot-5 }బ్రాండ్ పేజీ{ $slot-6 } చెప్పినట్టు హెక్స్ నుండి కన్వర్ట్ చేయండి. వెండర్‌కు స్పాట్ కలర్‌లు అవసరమైన చోట, మా ప్రూఫ్‌లు sol నారింజను PMS 144 C తోనూ, sol బంగారాన్ని PMS 123 C తోనూ సరిపోల్చాయి. ప్రూఫ్‌లో వాటిని హెక్స్‌తో సరిచూడండి.
+
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = { $slot-1 }బ్రాండ్ సిస్టమ్{ $slot-2 } భౌతిక వస్తువులపైకి ఎలా వెళ్తుంది: చొక్కాలు, బ్యాగ్‌లు, నోట్‌బుక్‌లు, ఫోన్ కేస్, మగ్, గుడ్డలు, ట్యాగ్‌లు. ఇది పనిలో ఉన్న రిఫరెన్స్, ఇది మారుతూ ఉంటుంది.
+
+site.brandsystem.onanobjectthewordcomesfrom.v2 = ఒక వస్తువుపై పదం ఎప్పుడూ ఫాంట్‌లో టైప్ చేయకుండా, రెండు లాకప్‌లలో ఒకదాని నుండి ఔట్‌లైన్‌గా వస్తుంది. అది ఎప్పుడూ చిన్న అక్షరాల్లోనే ఉంటుంది, ఎప్పుడూ ట్యాగ్‌లైన్ లేదా రెండో టైప్‌ఫేస్ లేకుండా. ఏ లాకప్ ఎక్కడ వెళ్తుంది, ఫైల్‌లు ఎక్కడ ఉన్నాయనేది { $slot-1 }లోగో{ $slot-2 } కింద ఉన్నాయి.
+
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = dayground ఉద్దేశపూర్వకంగానే లోగోను క్రాప్ చేసి మసకబారుస్తుంది; [dayground లోని ఒక క్షణాన్ని]({ $slot-1 } మోసే వస్తువు కూడా లోగోను క్రాప్ చేస్తుంది. మరెక్కడైనా లోగోను ఉన్నది ఉన్నట్టే ఉంచండి.
+
+site.llmstxt.brandmd = [బ్రాండ్ (సాదా వచనం)]({ $slot-1 } కోడింగ్ ఏజెంట్‌ల కోసం ఒకే సాదా-వచన మార్క్‌డౌన్ ఫైల్‌గా { $slot-2 } బ్రాండ్ గైడ్: అసెట్ URLలు, స్థితి లోగోలు, రంగులు, ముదురు టోకెన్‌లు, సిస్టమ్ జ్యామితి, స్వరం.
