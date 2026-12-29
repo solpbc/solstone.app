@@ -18,7 +18,7 @@ const FRAMES = {
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
 const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
 const wrap = (m) => ((m % 1440) + 1440) % 1440;
-const timeFormat = new Intl.DateTimeFormat(document.documentElement.lang || undefined, { hour: 'numeric', minute: '2-digit', ...(document.documentElement.lang === 'mr' && { numberingSystem: 'latn' }) });
+const timeFormat = new Intl.DateTimeFormat(document.documentElement.lang || undefined, { hour: 'numeric', minute: '2-digit', numberingSystem: 'latn' });
 const clockText = (m) => { const x = Math.round(wrap(m)) % 1440; return timeFormat.format(new Date(2000, 0, 1, Math.floor(x / 60), x % 60)); };
 const clockOf = (m) => {
   const x = wrap(m);

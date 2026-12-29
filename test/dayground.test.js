@@ -105,3 +105,53 @@ test("the page loads nothing from another origin, and /brand, llms.txt and the s
   assert.match(play, /from '\/brand\/dayground\/dayground\.js'/);
   for (const call of ["fetch(", "XMLHttpRequest", "geolocation", "localStorage", "document.cookie"]) assert.ok(!play.includes(call), call);
 });
+
+test("the dayground playground formats clock times with 0-9 digits in Burmese and Marathi", async () => {
+  mod ??= await import("../public/brand/dayground/dayground.js");
+  const src = read("public/static/dayground-playground.js").replace(/^import\s*\{[\s\S]*?\}\s*from\s*'[^']+';\s*/m, "");
+  const runReadout = (lang) => {
+    const nowLine = {
+      dataset: {
+        night: "night",
+        dawn: "dawn",
+        dusk: "dusk",
+        midday: "midday",
+        morning: "morning",
+        afternoon: "afternoon",
+        readoutNight: "now=${clockText(m)} dawn=${clockText(dawn)}",
+        readoutDay: "now=${clockText(m)} ${pct}%",
+      },
+      textContent: "",
+    };
+    const nowBox = { hidden: true };
+    const doc = {
+      visibilityState: "visible",
+      documentElement: { lang, classList: { add() {} } },
+      getElementById: (id) => (id === "dg-now-line" ? nowLine : id === "dg-now" ? nowBox : null),
+      addEventListener() {},
+    };
+    const win = {
+      innerWidth: 1280,
+      innerHeight: 800,
+      matchMedia: () => ({ matches: false, addEventListener() {} }),
+    };
+    const fn = new Function(
+      "VALUES", "MARK_SVG", "NightSky", "calculateFrame", "calculateSunTime", "calculateArcGeometry",
+      "solarPairFor", "zonePoint", "systemZoneId", "sunTimes", "parseZoneTable", "ZONE_TABLE",
+      "window", "document", "setTimeout", "clearTimeout",
+      src,
+    );
+    fn(
+      mod.VALUES, mod.MARK_SVG, mod.NightSky, mod.calculateFrame, mod.calculateSunTime, mod.calculateArcGeometry,
+      mod.solarPairFor, mod.zonePoint, mod.systemZoneId, mod.sunTimes, mod.parseZoneTable, mod.ZONE_TABLE,
+      win, doc, () => 0, () => {},
+    );
+    return nowLine.textContent;
+  };
+
+  for (const lang of ["my", "mr"]) {
+    const text = runReadout(lang);
+    assert.match(text, /now=\d{1,2}:\d{2}/, `${lang}: ${text}`);
+    assert.doesNotMatch(text, /[\u1040-\u1049\u0966-\u096F]/, `${lang}: ${text}`);
+  }
+});
