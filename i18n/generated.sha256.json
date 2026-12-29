@@ -4706,7 +4706,7 @@
   "catalog/translations/ja/app-notices.ftl": "46412cb9a3ff06c32e8268894203bcc14a76c2a8687305b64ea702af0c3cfaf3",
   "catalog/translations/ja/app-renewal.ftl": "271e557b5765e94f2f73198e2eb2fbe7b165d5480c822aa27056c82d1c6c53ed",
   "catalog/translations/ja/app-site-features.ftl": "a0c4d62bf1bd6b9e86fa089c5ee90449524536d0fa4ace95e39603baec26cfce",
-  "catalog/translations/ja/app-site-gallery.ftl": "4d879fc174b6946fd517f14b73ed57eebc3f53681e53b1c825e68d290c80e958",
+  "catalog/translations/ja/app-site-gallery.ftl": "8b5f6ca8210a1291bfb153e74dc29ffb33f0112353cb5d8b418bddaed0d3a48b",
   "catalog/translations/ja/app-terms.ftl": "174cac76ee7efde92f020711d50db6d4136615bc33ad11c4fdf2a6ba1b188955",
   "catalog/translations/ja/app-withdrawal.ftl": "14900066056e6d9b5798f3f2f33d54d21b97bbde1375270116a980c34867bab7",
   "catalog/translations/ko/app-account.ftl": "50e19a2aa7a9994327a8dc9b9cc1151355724ee605046c2674933418574b3e4d",
@@ -4813,6 +4813,6 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "f7cee1335cbc51fe67aa0b091a35a839f28038375f0bb37022c0ac4730278b0b",
-  "generated/esm/website/catalogs.mjs": "d5b57df641aa15a81e3f529e209dd4ea69c00a1cce292f0c214388b031ebf303",
+  "generated/esm/website/catalogs.mjs": "00412685ca9be2aebefb0da95abd1f8579779d8cf8d9e8e599ff06de1274a585",
   "generated/terms-locales.mjs": "c1b1aea0933d076328f50534a25d861baa3d8c7e96c74e5d9cfb4906677e3209"
 }

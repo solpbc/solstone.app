@@ -1516,7 +1516,7 @@ site.custodybrowser.audio1405to1410 = 音声、14:05～14:10
 
 site.custodybrowser.checking = 確認中
 
-site.custodybrowser.eachfilegoestoyourjournalwith = この例では、スマートフォンが3つのファイルを1つずつ別々に送ります。ジャーナルからの報告を待つ間、どのファイルもスマートフォンに残します。
+site.custodybrowser.eachfilegoestoyourjournalwith = この例では、スマートフォンは3つのファイルを別々に送ります。ジャーナルからの報告を待つ間、どのファイルもスマートフォンに残します。
 
 site.custodybrowser.fiveminutesaretakeninandwait = 5分間のデータを受け取り、ジャーナルに届けるまでスマートフォンで待機しています。まだどこにも送られていません。
 
