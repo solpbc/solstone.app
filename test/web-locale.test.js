@@ -109,6 +109,10 @@ test("negotiateWebsiteLocale covers Accept-Language weights, script maximization
     assert.equal(negotiateWebsiteLocale(header), "ko", header);
   }
   assert.equal(negotiateWebsiteLocale("ko-Latn"), "en-US");
+  for (const header of ["mr", "mr-IN", "mr-Deva-IN", "vi-VN,mr;q=0.8"]) {
+    assert.equal(negotiateWebsiteLocale(header), "mr", header);
+  }
+  assert.equal(negotiateWebsiteLocale("mr-Latn"), "en-US");
   assert.equal(negotiateWebsiteLocale("vi-VN"), "en-US");
 
   // RFC 9110 q-value edge cases

@@ -4,13 +4,14 @@
 
 ### added
 
-- solstone.app and the services portal are now in Japanese and Korean, and solstone.app/features names them among solstone's languages. legal text other than the services terms stays in English, including the wording on the checkout, cancel and withdraw steps.
+- solstone.app and the services portal are now in Marathi. the services terms and the withdraw and cancel steps are in Marathi too. checkout, renewal emails and the privacy policy stay in English.
+- solstone.app and the services portal are now in Japanese and Korean, and solstone.app/features names them among solstone's languages.
 - solstone.app/features now names Indonesian among solstone's languages.
-- solstone.app and the services portal are now in Indonesian. legal text other than the services terms stays in English, including the wording on the checkout, cancel and withdraw steps.
+- solstone.app and the services portal are now in Indonesian.
 - solstone.app/gallery adds "the theatre, a walk," an interactive 3D playhouse built by Claude from William Shakespeare's 2025 demo journal. you walk it from backstage to the upper galleries, and a lens shows what's from his journal, from public history, or imagined.
 - solstone.app/gallery adds two interactive pieces built by Claude from William Shakespeare's 2025 demo journal: "my 2025, stitched," a round cloth with a small picture for each day, and "good things from your 2025," a jar of folded notes you take out and open. the gallery shows the raw prompts for both, as run.
 - you can buy confidential processing, encrypted backup or a solstone.me address from your journal without signing in first. to see your subscription or cancel, sign in at services.solstone.app with the email you paid with.
-- solstone.app and the services portal are now in Brazilian Portuguese, and solstone.app/features names it among solstone's languages. legal text other than the services terms stays in English, including the wording on the checkout, cancel and withdraw steps.
+- solstone.app and the services portal are now in Brazilian Portuguese, and solstone.app/features names it among solstone's languages.
 - solstone.app/features lists two more things that come into your journal, your Claude Code and Codex sessions and your Lunch Money transactions, and says email works with personal Outlook.com, Hotmail, Live and MSN accounts.
 - solstone.app/integrate explains how to let an agent read transaction summaries or look up amounts.
 - solstone.app/features adds Bluesky and Atmosphere posts, in-place Google Takeout photo imports, and solstone in your language, and updates the Photos library, folder, import, agent access, and private network entries to cover what the newest releases added.

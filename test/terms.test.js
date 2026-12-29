@@ -165,7 +165,7 @@ test('one missing translation withholds its step and leaves the other complete s
       return contractLocales({ messages }, [locale], w ? [locale] : []);
     };
     for (const locale of PACKAGED_LOCALES.filter((item) => item !== 'en-US')) {
-      const stripeSupported = ['hi', 'te', 'my'].includes(locale) ? [] : [locale];
+      const stripeSupported = ['hi', 'te', 'my', 'mr'].includes(locale) ? [] : [locale];
       assert.deepEqual(run(locale), { cancel: [locale], checkout: stripeSupported, renewal: stripeSupported });
     }
     const es = ['es-419'];
