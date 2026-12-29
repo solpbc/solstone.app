@@ -729,7 +729,7 @@
     if (mode === "normal") b1CleanHash = hex;
     if (!b1CleanHash) b1CleanHash = await sha256Hex(D.segmentPayload);
 
-    $("b1-byte-len").textContent = byteLen.toLocaleString() + " B";
+    $("b1-byte-len").textContent = byteLen.toLocaleString("en-US") + " B";
     $("b1-raw-bytes").textContent = payload;
     $("b1-sha").textContent = hex;
 
@@ -743,7 +743,7 @@
       st.className = "status-banner ok";
       st.innerHTML = '<span class="ev-label calc">calculated here:</span> SHA-256 of this excerpt matches the digest returned by the desk. <strong>example desk response:</strong> <code>written</code>, so the phone clears its pending queue copy.';
     } else if (mode === "cut") {
-      delta.textContent = "unchanged excerpt (" + byteLen.toLocaleString() + " B waiting in local phone queue)";
+      delta.textContent = "unchanged excerpt (" + byteLen.toLocaleString("en-US") + " B waiting in local phone queue)";
       rcpt.innerHTML = '<code>none</code> (Wi-Fi dropped before desk committed or returned a receipt)';
       q.textContent = "retained locally on phone; automatic retry queued on reconnect";
       dsk.textContent = "no partial file published on desk (incomplete stream discarded)";
