@@ -1,6 +1,6 @@
 import { createExecutionContext, env as workerEnv, waitOnExecutionContext } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { elideDates, joinSentences, t, withRequestLocale } from '../../i18n/account.mjs';
+import { elideDates, formatPlanPrice, joinSentences, t, withRequestLocale } from '../../i18n/account.mjs';
 import worker from '../src/index.js';
 import { renderCancellationEmail } from '../src/cancel-contract.js';
 import { renderCoolingOffNotice, renderLegalNotice, renderRulesReminder, renderWithdrawalAck } from '../src/renewal-notices.js';
@@ -47,6 +47,12 @@ describe('the marks the code writes around messages', () => {
     }
     expect(inLocale('hi', () => joinSentences('एक।', 'दो।'))).toBe('एक। दो।');
     expect(cancellation('en-US').text).toContain('received. January 23, 2027, 15:41 UTC.');
+  });
+
+  it('write cents after a comma where the language does', () => {
+    for (const [locale, price] of [['vi', 'US$4,99'], ['id', 'US$4,99'], ['de', 'US$4.99'], ['en-US', '$4.99']]) {
+      expect(inLocale(locale, () => formatPlanPrice({ unitAmount: 499 }))).toBe(price);
+    }
   });
 
   it('join a name to its address as each language does', () => {

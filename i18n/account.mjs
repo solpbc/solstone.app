@@ -175,11 +175,11 @@ export function usdSign() {
 }
 
 // "$20" or "$2.49" (translated: "US$20"): Stripe's unit amount in cents. The decimal
-// separator is the one that language's catalog prices use: a comma in pt-BR and id, a point elsewhere.
+// separator is the one that language's catalog prices use: a comma in pt-BR, id and vi, a point elsewhere.
 export function formatPlanPrice(plan) {
   const cents = plan.unitAmount;
   const amount = cents % 100 === 0 ? String(cents / 100) : (cents / 100).toFixed(2);
-  return `${usdSign()}${['pt-BR', 'id'].includes(accountLocale()) ? amount.replace('.', ',') : amount}`;
+  return `${usdSign()}${['pt-BR', 'id', 'vi'].includes(accountLocale()) ? amount.replace('.', ',') : amount}`;
 }
 
 // Whether the reader's language has the whole services Terms. If not, they are shown in English.
