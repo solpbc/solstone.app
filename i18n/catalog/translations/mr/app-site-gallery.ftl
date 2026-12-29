@@ -742,6 +742,382 @@ site.brand.w1.whiterole = कागदी पार्श्वभूमी आ�
 
 site.brand.w1.whybody = { $slot-1 } लोगो हा सूर्यच आहे: एका मोकळ्या रिंगभोवती आतल्या बाजूला वळलेले दहा किरण, आत काहीही ठेवलेले नाही. { $slot-2 } चा कंपनी वर्डमार्क हेच किरण आणि रिंग वापरतो, आत "pbc" मावण्यासाठी रिंग रुंद काढलेली आहे. { $slot-3 } ची रिंग मुद्दाम मोकळी ठेवली आहे: तिला मागे कोणत्याही चौकटीची किंवा प्लेटची गरज नाही.
 
+site.brand.w2.cmpbtn1label = मुख्य बटण
+
+site.brand.w2.cmpbtn1spec = सपाट #E8913A रंग, #1A1A1A इंक (दोन्ही मोडमध्ये 7.08:1), hover #DB8330
+
+site.brand.w2.cmpbtn2label = दुय्यम बटण
+
+site.brand.w2.cmpbtn2spec = पारदर्शक रंग, 1.5 px --hairline-2 कड, --ink मजकूर
+
+site.brand.w2.cmpbtn2text = दस्तऐवज पहा
+
+site.brand.w2.cmpbtn3label = धोकादायक क्रियेचे बटण
+
+site.brand.w2.cmpbtn3spec = भरलेला --danger (हलक्या मोडमध्ये #9F2D2D / गडद मोडमध्ये #D7998C) आणि --ink-on-danger (हलक्या मोडमध्ये #FFFFFF 7.27:1 / गडद मोडमध्ये #1A1A1A 7.31:1)
+
+site.brand.w2.cmpbtn3text = टाइल काढून टाका
+
+site.brand.w2.cmpbtn4label = मजकूर कृती
+
+site.brand.w2.cmpbtn4spec = प्रत्येक पट्ट्यात पुढील पायरीसाठी जास्तीत जास्त एक बाणाची लिंक; प्रत्येक कार्डावर बाण कधीही ठेवू नका
+
+site.brand.w2.cmpbtn4text = मार्गदर्शक वाचा →
+
+site.brand.w2.cmpbtnshead = बटणे आणि लिंक
+
+site.brand.w2.cmpcopycss = CSS कॉपी करा
+
+site.brand.w2.cmpcsshead = कमी ॲनिमेशन मोडचा आदर करणे
+
+site.brand.w2.cmperrbody = तुमचे जर्नल या कॉम्प्युटरवर सुरू आहे का ते तपासा आणि पुन्हा प्रयत्न करा.
+
+site.brand.w2.cmperrhead = त्रुटीचा बॉक्स
+
+site.brand.w2.cmperrnote = --danger-wash रंग आणि --danger मजकूर वापरतो (दोन्ही मोडमध्ये 4.5:1 पूर्ण करतो). काय अयशस्वी झाले आणि पुढे काय करायचे ते साध्या शब्दांत सांगा.
+
+site.brand.w2.cmperrtitle = तुमच्या जर्नलशी संपर्क होत नाही
+
+site.brand.w2.cmpintro = मालकांच्या टाइल, सोबती व्ह्यू आणि वेब साधनांसाठी सुटसुटीत भाग. खालील प्रत्येक नमुना याच पेजवरून कॉपी केलेल्या tokens.css आणि tokens-dark.css वापरतो.
+
+site.brand.w2.cmplinkbody = फक्त रंग कधीही लिंक दाखवत नाही. मजकुरातील आणि फूटरमधील लिंक नेहमी अधोरेखित राहतात (1 px, 0.18 em अंतर, hover वर 2 px). नेव्हिगेशन बार, विषयसूची पट्ट्या, लिंक सूची, कडा असलेली बटणे आणि शेवरॉन ओळी यांना हा नियम लागू नाही; प्रत्येक पट्ट्याची एकमेव मजकूर कृती नेहमी 1 px अधोरेखा ठेवते.
+
+site.brand.w2.cmplinktitle = मजकुरातील लिंकचा नियम
+
+site.brand.w2.cmpmotionbody = ॲनिमेशन फक्त गरजेपुरते असते: मालकांच्या कृतीवर तात्काळ प्रतिसाद, किंवा थेट स्थिती दाखवणारी हालचाल (जसे की कनेक्ट होत असलेला लोगो दर सेकंदाला एकदा फिरतो, किंवा dayground दर मिनिटाला एक टप्पा पुढे जातो). स्क्रोल करताना हळू येणारा मजकूर, hover वर उंचावणारी कार्ड आणि सजावटीची फिरती ॲनिमेशन टाळा आणि नेहमी prefers-reduced-motion चा आदर करा.
+
+site.brand.w2.cmpmotionhead = शांत हालचाल
+
+site.brand.w2.cmpmotionlive = थेट हालचाल (1.0 से/फेरी)
+
+site.brand.w2.cmpmotionstatic = कमी ॲनिमेशन मोड (स्थिर चित्र)
+
+site.brand.w2.cmpmotiontoggle = कमी ॲनिमेशन मोड पहा
+
+site.brand.w2.cmppanelhead = अपारदर्शक पॅनेल आणि गटातील ओळी
+
+site.brand.w2.cmppanelnote = प्रत्येक पट्ट्यासाठी एक अपारदर्शक पॅनेल, त्यामध्ये बारीक रेषेने वेगळ्या केलेल्या ओळी आणि त्याखाली आणखी थर नाहीत.
+
+site.brand.w2.cmprow1k = जर्नलचा पत्ता
+
+site.brand.w2.cmprow1v = या कॉम्प्युटरवर लोकल
+
+site.brand.w2.cmprow2k = मोड
+
+site.brand.w2.cmprow2v = सिस्टमनुसार
+
+site.brand.w2.cmprow3k = अपडेट
+
+site.brand.w2.cmprow3v = इंस्टॉलपूर्वी पडताळलेले
+
+site.brand.w2.cmpsettingshead = सेटिंग्ज पॅनेल
+
+site.brand.w2.dlpng = PNG डाउनलोड करा
+
+site.brand.w2.dlpng2048 = PNG डाउनलोड करा (2048 px)
+
+site.brand.w2.dlsvg = SVG डाउनलोड करा
+
+site.brand.w2.doseconstruction = बाह्यरेषा (बाहेर)
+
+site.brand.w2.dosefull = पूर्ण रंग (आत)
+
+site.brand.w2.dosehalf = अर्धा रंग (आत)
+
+site.brand.w2.dosesparse = विरल रंग (आत)
+
+site.brand.w2.fielddosearia = नक्षीची पातळी
+
+site.brand.w2.fieldguidance = वस्तूच्या बाहेर फक्त बाह्यरेषा पातळी (बाह्यरेषा, आत रंग नाही) असावी. विरल, अर्ध्या आणि पूर्ण रंगाच्या पातळ्या अस्तर, पुस्तकाची आतील कोरी पाने आणि रंगवलेल्या कडा यांसारख्या आतील पृष्ठभागांसाठी असतात.
+
+site.brand.w2.fndcolground = पार्श्वभूमी आणि उठाव रंग
+
+site.brand.w2.fndcollogo = लोगो आणि फॉन्ट
+
+site.brand.w2.fndcolsurf = पृष्ठभाग
+
+site.brand.w2.fndcoltier = स्तर
+
+site.brand.w2.fndintro = { $slot-1 } जसे दिसते आणि जाणवते त्यामागचे कारण काय आहे आणि वेगवेगळ्या पृष्ठभागांवर ब्रँड मूळ रूपापासून न ढळता कसा विस्तारतो.
+
+site.brand.w2.fndnamebody = { $slot-1 } ला त्याचे नाव मध्ययुगीन sunstone (आइसलँडिक: sólarsteinn) वरून मिळाले आहे, जो ढगाळ दिवसांत सूर्य कुठे आहे हे शोधण्यासाठी खलाशी दिशादर्शक स्फटिक म्हणून वापरत असत. कल्पना तीच आहे: ढगांआडूनही स्पष्ट संकेत शोधणे.
+
+site.brand.w2.fndnamehead = हे नाव
+
+site.brand.w2.fndp1body = प्रत्येक पृष्ठभाग { $slot-1 } कसे बांधले आहे ते दाखवतो: शून्य तृतीय-पक्ष ट्रॅकर, स्वतः होस्ट केलेले किंवा सिस्टमचे फॉन्ट, पडताळता येण्याजोग्या फाइल आणि साधी विधाने.
+
+site.brand.w2.fndp1title = रचनेतून मिळणारा विश्वास
+
+site.brand.w2.fndp2body = वेगवेगळी अपारदर्शक कागदी पॅनेल, बारीक विभाजक रेषा, सपाट ब्रँड रंग आणि एकात एक कार्डचे थर नाहीत. हालचाल फक्त एखाद्या कृतीला उत्तर देण्यासाठी किंवा खरी स्थिती दाखवण्यासाठीच होते.
+
+site.brand.w2.fndp2title = मांडणीतील संयम
+
+site.brand.w2.fndp3body = dayground मालकांच्या सिस्टम मोडमध्ये सूर्याचे अनुसरण करतो, घड्याळानुसार कधीही बदलत नाही. गडद मोडमध्ये थंड राखाडी रंगाऐवजी उबदार मातीच्या छटा आणि इंक यांचे मिश्रण वापरले जाते.
+
+site.brand.w2.fndp3title = दिवसाचा प्रकाश आणि उबदार गडद मोड
+
+site.brand.w2.fndp4body = सतत गुंतवून ठेवण्यासाठी नव्हे, तर मालकांसाठी बनवलेले: काउंटडाउन नाहीत, जाहिरातीचे बॅज नाहीत, माहितीसाठी निळा रंग नाही आणि फसव्या युक्त्या नाहीत.
+
+site.brand.w2.fndp4title = वापरात नसताना शांत
+
+site.brand.w2.fndprinhead = डिझाइनची चार तत्त्वे
+
+site.brand.w2.fndt1ground = उबदार क्रीम किंवा कागदी पांढरा; सपाट नारिंगी रंग आणि वाचण्यायोग्य नारिंगी मजकूर
+
+site.brand.w2.fndt1logo = dayground किंवा मुख्य लोगो; डिस्प्लेसाठी Comfortaa Bold, मजकुरासाठी Inter
+
+site.brand.w2.fndt1name = स्तर 1 · ब्रँड-प्रधान
+
+site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
+
+site.brand.w2.fndt2ground = उबदार क्रीम किंवा तटस्थ पार्श्वभूमी; जर्नल व्ह्यूमध्ये प्रत्येक पैलूसाठी वेगळा रंग चालतो
+
+site.brand.w2.fndt2logo = सेटअप आणि सुरुवातीच्या व्ह्यूमध्ये पूर्ण लेखनशैली; कामकाजाच्या व्ह्यूमध्ये लहान शांत लोगोची जुळणी
+
+site.brand.w2.fndt2name = स्तर 2 · उत्पादनाची चौकट
+
+site.brand.w2.fndt2surf = जर्नल डॅशबोर्ड, { $slot-1 }
+
+site.brand.w2.fndt3ground = स्वतःची रंगसंगती; { $slot-1 } चा सूर्य मुद्दाम बाहेर ठेवला आहे
+
+site.brand.w2.fndt3logo = स्वतःचा लोगो किंवा वर्डमार्क आणि स्वतःचे फॉन्ट; लहान अक्षरांची लेखनशैली आणि संयम सामायिक
+
+site.brand.w2.fndt3name = स्तर 3 · सोबती ब्रँड
+
+site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndt4ground = कागदी किंवा surface cream; फक्त वाचण्यायोग्य नारिंगी मजकूर, नव्याने जोडलेले उठाव रंग नाहीत
+
+site.brand.w2.fndt4logo = लहान लोगोची जुळणी किंवा नाही; सिस्टमचा मुख्य फॉन्ट चालतो
+
+site.brand.w2.fndt4name = स्तर 4 · उपयुक्त साधने आणि पोर्टल
+
+site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndtiershead = चार पृष्ठभाग स्तर
+
+site.brand.w2.fndtiersintro = एकसंधता म्हणजे एकसारखेपणा नाही. प्रत्येक वेब पृष्ठभाग लहान अक्षरांची भाषा आणि संयम राखतो, प्रत्येक { $slot-1 } पृष्ठभाग एकच टोकन आणि कॉन्ट्रास्ट रचना वापरतो आणि प्रत्येक पृष्ठभाग चारपैकी एका स्तरात बसतो.
+
+site.brand.w2.groundaria = पार्श्वभूमी
+
+site.brand.w2.laybpdesktop = डेस्कटॉप
+
+site.brand.w2.laybpdesktopdesc = 1280 x 800 वर तपासलेले; मजकूर पट्टा 1120 px, वाचन स्तंभ 640 px
+
+site.brand.w2.laybphead = ब्रेकपॉइंट आणि किमान स्पर्श आकार
+
+site.brand.w2.laybpmobile = मोबाइल
+
+site.brand.w2.laybpmobiledesc = मोबाइल-प्रथम CSS; 390 x 844 वर तपासलेले
+
+site.brand.w2.laybptablet = टॅबलेट
+
+site.brand.w2.laybptabletdesc = 768 x 1024 वर तपासलेले
+
+site.brand.w2.layddhead = आकार: करावे आणि करू नये
+
+site.brand.w2.layiconbody = इंटरफेस आयकन शांत बारीक रेषांच्या रचनेशी जुळणारे सुस्पष्ट, एकाच जाडीच्या आणि गोल टोकांच्या रेषांमधील चिन्हे असतात. वैशिष्ट्यांच्या ओळी सजावटीच्या आयकन टाइलने भरण्याऐवजी { $slot-1 } चा सूर्य फक्त ब्रँड लोगो, स्थितीदर्शक आणि dayground साठी राखून ठेवा.
+
+site.brand.w2.layiconhead = आयकन रचना
+
+site.brand.w2.layintro = आठ टप्प्यांची अंतर श्रेणी, मांडणीचे तीन ब्रेकपॉइंट, स्पष्ट किमान स्पर्श आकार आणि मोजक्या कोपऱ्यांच्या गोलाईचा संच.
+
+site.brand.w2.laypointer = फक्त पॉइंटरसाठी किमान आकार
+
+site.brand.w2.laypointerdesc = डेस्कटॉप मेनू बार, ब्राउझर एक्सटेंशन पॉपअप आणि आटोपशीर उपयुक्त उपखंड; शंका असल्यास 44 px वापरा
+
+site.brand.w2.layrad1desc = dayground वरील अपारदर्शक कागदी पट्टे
+
+site.brand.w2.layrad1title = विभाग पॅनेल
+
+site.brand.w2.layrad2title = कार्ड, गट आणि मेनू
+
+site.brand.w2.layrad3title = बटणे आणि इनपुट
+
+site.brand.w2.layrad4desc = त्रिज्या 0.225 x बाजू, कोपऱ्यांचा गुळगुळीतपणा 0.6; प्रत्येक टाइल जुळावी यासाठी एकच वक्रता
+
+site.brand.w2.layrad4title = ॲप आयकन आणि QR टाइल
+
+site.brand.w2.layrad4val = संतत स्क्विर्कल
+
+site.brand.w2.layshapehead = आकार आणि कोपऱ्यांची गोलाई
+
+site.brand.w2.laysp1 = ओळीतील जवळचे अंतर
+
+site.brand.w2.laysp2 = नियंत्रण आणि आयकन अंतर
+
+site.brand.w2.laysp3 = आटोपशीर कार्डमधील मोकळी जागा
+
+site.brand.w2.laysp4 = डीफॉल्ट फील्ड आणि सूची लय
+
+site.brand.w2.laysp5 = पॅनेलमधील जागा (मोबाइल) आणि गट अंतर
+
+site.brand.w2.laysp6 = विभागातील उपभाग
+
+site.brand.w2.laysp7 = मुख्य मजकुरातील अंतर
+
+site.brand.w2.laysp8 = पट्टा आणि मुख्य भागाभोवतीची मोकळी जागा
+
+site.brand.w2.layspacehead = अंतर श्रेणी
+
+site.brand.w2.layspaceintro = लेआउट अंतराची श्रेणी आठ CSS custom properties म्हणून मिळते ({ $slot-1 }tokens.css{ $slot-2 } मधील { $slot-1 }--space-1{ $slot-2 } ते { $slot-1 }--space-8{ $slot-2 }):
+
+site.brand.w2.laytouch = किमान स्पर्श आकार
+
+site.brand.w2.laytouchdesc = मुख्य मोबाइल बटणे आणि इनपुटवर 46 px; बोट पोहोचू शकणाऱ्या कोणत्याही पृष्ठभागासाठी बंधनकारक
+
+site.brand.w2.sdd1do = dayground वर वेगवेगळी अपारदर्शक कागदी पॅनेल
+
+site.brand.w2.sdd1dobody = सूर्य पॅनेलमधील मोकळ्या जागेतच दिसू द्या, मजकुरामागे कधीही मिसळू देऊ नका.
+
+site.brand.w2.sdd1dont = अर्धपारदर्शक काचेसारखा प्रभाव किंवा एकात एक कार्डचे थर वापरू नका
+
+site.brand.w2.sdd1dontbody = backdrop-filter blur पॅनेल आणि कार्डच्या आत कार्ड ठेवणे टाळा.
+
+site.brand.w2.sdd2do = खऱ्या भागांभोवती शांत बारीक रेषेची चौकट ठेवा
+
+site.brand.w2.sdd2dobody = साध्या मथळ्यांशेजारी खऱ्या स्क्रीन आणि खरे आउटपुट दाखवा.
+
+site.brand.w2.sdd2dont = बनावट विंडो ठिपके किंवा क्रमांकित वर्तुळे जोडू नका
+
+site.brand.w2.sdd2dontbody = सजावटीचे ट्रॅफिक लाइट ठिपके, ग्रेडियंट कार्ड आणि रंगीत टप्प्यांच्या चकत्या टाळा.
+
+site.brand.w2.seccomponents = घटक आणि हालचाल
+
+site.brand.w2.secfoundations = मूलभूत तत्त्वे
+
+site.brand.w2.seclayout = मांडणी, अंतर आणि आकार
+
+site.brand.w2.studioalt = { $slot-1 } पार्श्वभूमीचा प्रिव्ह्यू
+
+site.brand.w2.studiodownloadok = डाउनलोड झाले
+
+site.brand.w2.studiogink = इंक (#1A1A1A)
+
+site.brand.w2.studiogsurface = surface cream (#FEFCF8)
+
+site.brand.w2.studiogtile = tile cream (#FCF3E4)
+
+site.brand.w2.studiohead = { $slot-1 } पार्श्वभूमी तयार करा
+
+site.brand.w2.studiointro = सोशल कार्ड, स्लाइड किंवा चौरसांसाठी एक्सपोर्ट करण्यासाठी तयार पार्श्वभूमी थेट तुमच्या ब्राउझरमध्ये तयार करा. कोणतीही नेटवर्क विनंती न करता सर्व काही लोकल तयार होते.
+
+site.brand.w2.studiolblground = पार्श्वभूमी
+
+site.brand.w2.studiolbllockup = लोगोची जुळणी
+
+site.brand.w2.studiolblmotif = नक्षीचा प्रकार
+
+site.brand.w2.studiolblsize = आकार
+
+site.brand.w2.studiolhoriz = { $slot-1 } (आडवी)
+
+site.brand.w2.studiolnone = काही नाही
+
+site.brand.w2.studiolstacked = { $slot-1 } (उभी)
+
+site.brand.w2.studiomdayevening = dayground: संध्याकाळ
+
+site.brand.w2.studiomdaymidday = dayground: माध्यान्ह
+
+site.brand.w2.studiomdaymorning = dayground: सकाळ
+
+site.brand.w2.studiomfconst = नक्षीचे क्षेत्र: बाह्यरेषा
+
+site.brand.w2.studiomffull = नक्षीचे क्षेत्र: पूर्ण रंग
+
+site.brand.w2.studiomfhalf = नक्षीचे क्षेत्र: अर्धा रंग
+
+site.brand.w2.studiomfsparse = नक्षीचे क्षेत्र: विरल रंग
+
+site.brand.w2.studiomsolar = सौर उपकरण
+
+site.brand.w2.studionojs = तुमच्या ब्राउझरमध्ये लोकल कस्टम पार्श्वभूमी तयार आणि एक्सपोर्ट करण्यासाठी javascript चालू करा.
+
+site.brand.w2.studionote = तुमच्या ब्राउझरमध्ये लोकल तयार होते. कोणत्याही सर्व्हरवर काहीही पाठवले जात नाही.
+
+site.brand.w2.studiosizeslide = स्लाइड (1920 x 1080)
+
+site.brand.w2.studiosizesocial = सोशल कार्ड (1200 x 630)
+
+site.brand.w2.studiosizesquare = चौरस (1080 x 1080)
+
+site.brand.w2.tdd1do = डिस्प्ले शीर्षके आणि लोगोच्या जुळण्यांसाठी Comfortaa ठेवा
+
+site.brand.w2.tdd1dobody = विभाग शीर्षके, परिच्छेद, बटणे आणि लेबल Inter मध्ये ठेवा.
+
+site.brand.w2.tdd1dont = मुख्य मजकूर किंवा बटणे Comfortaa मध्ये ठेवू नका
+
+site.brand.w2.tdd1dontbody = गोल भौमितिक डिस्प्ले फॉन्ट मुख्य मजकुराच्या लहान आकारात वाचायला कठीण होतात.
+
+site.brand.w2.tdd2do = नारिंगी रेषेची लहान अक्षरांतील शीर्षक ओळ वापरा
+
+site.brand.w2.tdd2dobody = 18 x 2 px रेषेनंतर वाचण्यायोग्य नारिंगी रंगात Inter Bold 13 px, अक्षरांमध्ये शून्य अतिरिक्त अंतर.
+
+site.brand.w2.tdd2dont = सर्व कॅपिटल अक्षरे, अतिरिक्त अंतर किंवा सजावटीच्या टॅगसारखी लहान शीर्षक ओळ वापरू नका
+
+site.brand.w2.tdd2dontbody = कॅपिटल अक्षरातील अतिरिक्त अंतर असलेली लेबल आणि सजावटीच्या टॅगसारख्या लहान शीर्षक ओळी आता वापरल्या जात नाहीत.
+
+site.brand.w2.typeappbody = ॲपचा मुख्य मजकूर
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }, नेटिव्ह ॲप्स आणि जर्नल डॅशबोर्डवरील आटोपशीर रचना
+
+site.brand.w2.typeddhead = फॉन्ट: करावे आणि करू नये
+
+site.brand.w2.typefloor = किमान मर्यादा
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; वेबवर किंवा ॲपमध्ये कुठेही 12 px पेक्षा लहान काहीही नाही
+
+site.brand.w2.typeintro = दोन ब्रँड फॉन्ट आणि सिस्टम मोनोस्पेस. Comfortaa आणि Inter ओपन सोर्स आहेत आणि फॉन्ट CDN वरून कधीही न घेता { $slot-1 } वरून स्वतः होस्ट केलेले आहेत. सर्व काही लहान अक्षरांत असते, त्यामुळे आकार, जाडी आणि रंग क्रमाने महत्त्व दाखवतात.
+
+site.brand.w2.typemultibody = { $slot-1 } ची साइट आणि ॲप्स स्वतः होस्ट केलेल्या लॅटिन फॉन्ट, सिस्टम लिपी फॉलबॅक आणि लिपीनुसार खास फॉन्ट नियमांसह अनेक लिपींमध्ये येतात. बर्मीजमध्ये एकावर एक येणारी मात्रा आणि चिन्हे एकमेकांवर आदळू नयेत म्हणून शीर्षकाची ओळ-उंची 1.65 केली आहे; कोरियनमध्ये शब्दांश तुटण्याऐवजी मोकळ्या जागेवर ओळी मोडाव्यात म्हणून रूटवर word-break: keep-all ठेवले आहे; आणि नेहमीची लहान अक्षरे CSS text-transform ने जबरदस्ती न करता थेट लिहिली आहेत, जेणेकरून विशेष नामे आणि लॅटिन नसलेल्या लिपी नैसर्गिकपणे दिसतील.
+
+site.brand.w2.typemultihead = बहुभाषिक कारागिरी
+
+site.brand.w2.typenamedhead = सात नाव दिलेल्या वेब शैली
+
+site.brand.w2.typepairact = हे कसे चालते ते वाचा →
+
+site.brand.w2.typepairbody = सर्व काही तुमच्या मालकीच्या कॉम्प्युटरवर तारखेनुसार फोल्डरमध्ये राहते. तुम्ही त्याचा बॅकअप घेऊ शकता, ते एक्सपोर्ट करू शकता किंवा तुम्ही आधीच वापरत असलेले AI एजंट जोडू शकता.
+
+site.brand.w2.typepaircap = एका अपारदर्शक कागदी पॅनेलमध्ये नाव दिलेल्या शैली एकत्र कशा बसतात:
+
+site.brand.w2.typepaireye = तुमचे जर्नल
+
+site.brand.w2.typepairh = प्रत्येक व्यक्ती, नोंद आणि ट्रान्सक्रिप्टमध्ये शोधा
+
+site.brand.w2.typepairhead = प्रत्यक्ष जुळणी
+
+site.brand.w2.typepairlede = { $slot-1 } ॲप तुम्ही ॲपसोबत जे शेअर करता ते घेते आणि ते सर्व तुमच्या जर्नलमध्ये जाते.
+
+site.brand.w2.typepairmeta = mac, windows आणि linux · ओपन सोर्स · खात्याची गरज नाही
+
+site.brand.w2.typescalehead = आकार श्रेणी आणि किमान मर्यादा
+
+site.brand.w2.typestack1face = Comfortaa Bold (700)
+
+site.brand.w2.typestack1role = डिस्प्ले
+
+site.brand.w2.typestack1use = ब्रँड जिथे बोलतो तिथे आवश्यक: पेजची शीर्षके, मुख्य मथळे आणि बाह्यरेषा असलेल्या लोगोच्या जुळण्या. परिच्छेद किंवा मुख्य UI साठी कधीही वापरला जात नाही.
+
+site.brand.w2.typestack2face = Inter (400 / 600 / 700)
+
+site.brand.w2.typestack2role = मुख्य मजकूर आणि UI
+
+site.brand.w2.typestack2use = विभाग शीर्षके, सलग मजकूर आणि नियंत्रणांसाठी प्राधान्य; जिथे Inter जोडलेला नाही अशा उपयुक्त पृष्ठभागांवर सिस्टमच्या सॅन्स फॉन्टवर सहजपणे उतरतो.
+
+site.brand.w2.typestack3face = सिस्टम मोनोस्पेस
+
+site.brand.w2.typestack3role = कोड आणि डेटा
+
+site.brand.w2.typestack3use = हेक्स मूल्ये, फाइलची नावे, टर्मिनल कमांड, SHA-256 हॅश आणि CSS custom properties.
+
+site.brand.w2.typestackshead = तीन फॉन्ट संच
+
+site.brand.w2.typewebbody = वेबचा मुख्य मजकूर
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, line-height 1.6
+
 site.brand.whitefordarkbackgrounds = पांढरा, गडद पार्श्वभूमीसाठी
 
 site.brand.whitefordarkbackgroundsgarments = पांढरा { $slot-1 } गडद पार्श्वभूमी { $slot-2 } कपड्यांसाठी
@@ -1130,7 +1506,7 @@ site.custodybrowser.alreadyheld = कॉपी आधीच आहे
 
 site.custodybrowser.answeredalreadyheld = उत्तर मिळाले: कॉपी आधीच आहे
 
-site.custodybrowser.answeredreceivednotwritten = उत्तर मिळाले: मिळाले, लिहिलेले नाही
+site.custodybrowser.answeredreceivednotwritten = उत्तराच्या प्रतीक्षेत
 
 site.custodybrowser.answeredwritten = उत्तर मिळाले: लिहिलेले
 
@@ -1138,13 +1514,13 @@ site.custodybrowser.audio1405to1410 = ऑडिओ, 14:05 ते 14:10
 
 site.custodybrowser.checking = तपासत आहे
 
-site.custodybrowser.eachfilegoestoyourjournalwith = प्रत्येक फाइल तिच्या फिंगरप्रिंटसह तुमच्या जर्नलकडे जाते. अपलोड पूर्ण होणे हे उत्तर नाही, त्यामुळे तिन्ही फाइल फोनवरच राहतात.
+site.custodybrowser.eachfilegoestoyourjournalwith = या उदाहरणात, फोन तिन्ही फाइल स्वतंत्रपणे पाठवतो. तुमच्या जर्नलकडून अहवालाची वाट पाहत असताना फोन प्रत्येक फाइल स्वतःकडे ठेवतो.
 
 site.custodybrowser.fiveminutesaretakeninandwait = पाच मिनिटांचा डेटा घेतला आहे आणि तो तुमच्या जर्नलसाठी फोनवर प्रतीक्षेत आहे. अजून काहीही कुठेही गेलेले नाही.
 
 site.custodybrowser.held = जतन केले
 
-site.custodybrowser.keptgoesagainlater = ठेवले आहे, नंतर पुन्हा जाईल
+site.custodybrowser.keptgoesagainlater = फोनवर ठेवले आहे
 
 site.custodybrowser.noanswerkept = उत्तर नाही, ठेवले आहे
 
@@ -1154,13 +1530,13 @@ site.custodybrowser.onitswaystillhere = वाटेत आहे, अजून 
 
 site.custodybrowser.onthisphone = या फोनवर
 
-site.custodybrowser.receivednotwritten = मिळाले, लिहिलेले नाही
+site.custodybrowser.receivednotwritten = अजून उत्तर नाही
 
 site.custodybrowser.removedfromthephone = फोनवरून काढून टाकले
 
 site.custodybrowser.screen1405to1410 = स्क्रीन, 14:05 ते 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = फोन स्वतःच्या कॉपी पुन्हा तपासतो आणि मग तुमच्या जर्नलकडे असलेल्या दोन फाइल काढून टाकतो. स्क्रीनची फाइल इथेच राहते आणि नंतर पुन्हा जाते.
+site.custodybrowser.thephonechecksitsowncopiesagain = ऑडिओ आणि स्थानाच्या फाइलचे फिंगरप्रिंट जुळतात, त्यामुळे फोन त्या कॉपी काढून टाकतो. अजून उत्तर नसल्याने फोन स्क्रीनची फाइल स्वतःकडे ठेवतो.
 
 site.custodybrowser.whereyouwere1405to14 = तुम्ही कुठे होतात, 14:05 ते 14:10
 
@@ -1168,7 +1544,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = उत्तर न
 
 site.custodybrowser.written = लिहिलेले
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = तुमचे जर्नल प्रत्येक फाइलची स्थिती कळवते. स्थानाची फाइल त्याच्याकडे आधीच होती आणि स्क्रीनची फाइल पोहोचली पण लिहिली गेली नाही.
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = तुमच्या जर्नलने ऑडिओ सेव्ह केला आणि स्थानाची फाइल त्याच्याकडे आधीच होती. स्क्रीनच्या फाइलबाबत फोन अजूनही उत्तराची वाट पाहत आहे.
 
 site.daygroundplayground.afternoon = दुपार
 
