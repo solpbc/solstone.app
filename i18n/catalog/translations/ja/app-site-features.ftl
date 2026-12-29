@@ -1230,7 +1230,7 @@ site.featurescustody.stepthroughit = 順を追って見る
 
 site.featurescustody.thedevice = デバイス
 
-site.featurescustody.thedeviceandyourjournalcompareeach = 同じファイルが届いたことを、デバイスはどうやって知るのでしょうか？ ジャーナルは、受信したファイルのフィンガープリントを送り返します。デバイスは、それが送ったファイルのフィンガープリントと一致することを確認します。
+site.featurescustody.thedeviceandyourjournalcompareeach = 同じファイルが届いたことを、デバイスはどうやって知るのでしょうか？ ジャーナルは、受信したファイルのフィンガープリントを送り返します。デバイスは、そのフィンガープリントが、送ったファイルのフィンガープリントと一致することを確認します。
 
 site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }デバイス{ $slot-2 }が、各ファイルの2つのフィンガープリントを比較します。
 
