@@ -345,20 +345,25 @@
   const related = document.getElementById('related');
   const list = related.querySelector('.rows');
   const reset = document.getElementById('reset-finder');
+  // A search typed without accents finds the accented words too. One typed with them has to match them.
+  const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').normalize('NFC').replace(/\u0111/g, 'd');
   // Move the actual rows so examples and deep links keep a single identity.
   const rows = groups.flatMap(group => [...group.querySelectorAll('.rows > li')].map(li => ({
     li, group, home: li.parentElement, devices: li.dataset.where.split(' '),
-    words: (li.textContent + ' ' + (li.dataset.alias || '')).toLowerCase()
+    words: (li.textContent + ' ' + (li.dataset.alias || '')).normalize('NFC').toLowerCase()
   })));
+  rows.forEach(row => { row.plain = plain(row.words); });
   function apply() {
-    const text = q.value.trim().toLowerCase();
+    const text = q.value.trim().normalize('NFC').toLowerCase();
+    const key = plain(text) === text ? 'plain' : 'words';
     const where = on.value;
     document.getElementById('glow-description').hidden = where === 'watch' || where === 'wear';
     document.querySelectorAll('#glow-guides a').forEach(a => { a.hidden = !!where && a.dataset.device !== where; });
     let shown = 0, extra = 0;
     reset.hidden = !(chip || text || where);
-    rows.forEach(({li, group, home, devices, words}) => {
-      const matches = (!chip || group.dataset.group === chip) && words.includes(text);
+    rows.forEach(row => {
+      const { li, group, home, devices } = row;
+      const matches = (!chip || group.dataset.group === chip) && row[key].includes(text);
       const direct = matches && (!where || devices.includes(where));
       const other = matches && !direct && devices.includes('journal');
       (other ? list : home).append(li);
