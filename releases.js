@@ -61,6 +61,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
     <style>
         @media (max-width: 520px) { html:lang(de) #page-title { font-size: clamp(21px, 7vw, 30px); } }
     .page-intro, .stream-switch, .releases { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+        html:is(:lang(hi), :lang(mr)) :is(.page-intro, .stream-switch, .releases) { hyphens: manual; }
         .ss-pill { max-width: 100%; }
         #versions { margin-block: 0 22px; scroll-margin-top: 12rem; }
         #versions summary { cursor: pointer; padding-block: 12px; font-weight: 600; }
