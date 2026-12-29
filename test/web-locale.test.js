@@ -637,8 +637,18 @@ test("releases.js localizes dates, configs, bundled journal links, and picker pe
   assert.match(explicitDe, /href="\/de\/releases#v2\.0\.5"/);
   assert.match(explicitDe, /href="\/de\/download\/macos"/);
   assert.match(explicitDe, /<li class="lang-picker-auto"><a href="\/releases\/macos" hreflang="x-default">/);
-  assert.match(explicitDe, /<p class="footer-english-notice">/);
-  assert.doesNotMatch(explicitDe, /<p class="footer-english-notice" style=/);
+  // The privacy policy is published in German, so there is nothing left to say is in English.
+  assert.doesNotMatch(explicitDe, /footer-english-notice/);
+
+  // Hindi checkout is still in English, so its pages keep a line.
+  const explicitHi = renderReleasesPage(items, "macos", {
+    locale: "hi",
+    explicit: true,
+    packaged: ["en-US", "hi"],
+    textFor: fakeTextFor,
+  });
+  assert.match(explicitHi, /<p class="footer-english-notice">/);
+  assert.doesNotMatch(explicitHi, /<p class="footer-english-notice" style=/);
 
   const bareDe = renderReleasesPage(items, "macos", {
     locale: "de",

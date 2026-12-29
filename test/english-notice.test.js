@@ -26,23 +26,27 @@ test('websiteTemplate omits English notice in en-US and injects escaped tier not
   const sample = '<html lang="en"><body><footer>links</footer></body></html>';
   assert.equal(websiteTemplate(sample, websiteText, SOURCE_LOCALE), sample);
 
-  const privacyLocale = SITE_PRIVACY_ONLY_LOCALES.find((locale) => !PRIVACY_LOCALES.includes(locale));
-  assert.ok(privacyLocale, 'a fully translated language whose privacy policy is still English');
   const sentinel = 'notice <tag> & support.solstone.app';
-  const renderedPrivacy = websiteTemplate(
-    sample,
-    (id) => (id === 'site.chrome.english.notice.privacyonly' ? sentinel : id),
-    privacyLocale,
-  );
-  assert.ok(renderedPrivacy.includes(`<html lang="${privacyLocale}">`));
-  assert.ok(renderedPrivacy.includes('footer-english-notice'));
-  assert.ok(renderedPrivacy.includes('notice &lt;tag&gt; &amp; support.solstone.app'));
+  // Gone once the privacy policy is published in every fully translated language.
+  const privacyLocale = SITE_PRIVACY_ONLY_LOCALES.find((locale) => !PRIVACY_LOCALES.includes(locale));
+  if (privacyLocale) {
+    const renderedPrivacy = websiteTemplate(
+      sample,
+      (id) => (id === 'site.chrome.english.notice.privacyonly' ? sentinel : id),
+      privacyLocale,
+    );
+    assert.ok(renderedPrivacy.includes(`<html lang="${privacyLocale}">`));
+    assert.ok(renderedPrivacy.includes('footer-english-notice'));
+    assert.ok(renderedPrivacy.includes('notice &lt;tag&gt; &amp; support.solstone.app'));
+  }
 
-  if (SITE_SOME_STEPS_LOCALES.length > 0) {
-    const someLocale = SITE_SOME_STEPS_LOCALES[0];
+  for (const someLocale of SITE_SOME_STEPS_LOCALES) {
+    const someId = PRIVACY_LOCALES.includes(someLocale)
+      ? 'site.chrome.english.notice.stepsonly'
+      : 'site.chrome.english.notice.somesteps';
     const renderedSome = websiteTemplate(
       sample,
-      (id) => (id === 'site.chrome.english.notice.somesteps' ? sentinel : id),
+      (id) => (id === someId ? sentinel : id),
       someLocale,
     );
     assert.ok(renderedSome.includes(`<html lang="${someLocale}">`));

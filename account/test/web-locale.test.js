@@ -702,7 +702,10 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
     expect(deHtml).not.toBe(enHtml);
     expect(thHtml).not.toBe(enHtml);
     expect(deHtml).not.toBe(thHtml);
-    expect(deTermsHtml).toContain('english-notice');
+    // German's privacy policy is published: its Terms link it in German and say nothing is in English.
+    expect(deTermsHtml).toContain('href="https://solpbc.org/de/privacy');
+    expect(deTermsHtml).not.toContain('english-notice');
+    expect(enHtml).not.toContain('/de/privacy');
   });
 
   it.runIf(HAS_MULTILOCALE)('localizes every non-contract converted module under de and separates ownerDataInventory cache', async () => {
