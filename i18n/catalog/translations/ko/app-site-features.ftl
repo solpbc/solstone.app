@@ -1148,23 +1148,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } 앱의 �
 
 site.featurescustody.anillustrationoffiveminutesona = 휴대전화의 5분을 나타낸 그림이에요. 앱의 실제 화면이 아니에요
 
-site.featurescustody.anythingelsestaysandgoesagainlater = 나머지는 남아 있고, 나중에 다시 보내요
+site.featurescustody.anythingelsestaysandgoesagainlater = 일치하지 않으면 사본은 그대로 남아요
 
 site.featurescustody.aquickcheckthatafilelooks = 무엇을 보낼지 정할 때는 파일이 바뀌지 않은 것처럼 보이는지 간단히 확인하지만, 그 결과를 저널이 파일을 보관하고 있다는 증거로 삼는 일은 결코 없어요. 연결에 성공하든, 업로드가 끝나든, 응답이 끝내 오지 않든 사본은 있던 자리에 남아요.
 
-site.featurescustody.areportoneveryfile = 모든 파일에 대한 결과
+site.featurescustody.areportoneveryfile = 각 파일의 지문이 담긴 결과
 
 site.featurescustody.available = 사용 가능
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = 항목을 보내기 전에, { $slot-2 }용 { $slot-1 } 앱은 여전히 같은 저널과 페어링되어 있는지 확인해요. 이미 시작한 전송은 결코 취소하지 않아요.
 
-site.featurescustody.checkseachfileagainst = 각 파일을 지문과 대조하고
+site.featurescustody.checkseachfileagainst = 받은 각 파일의 지문을 만들고
 
-site.featurescustody.checksitsowncopyagain = 가지고 있는 사본을 다시 확인
+site.featurescustody.checksitsowncopyagain = 지문 비교
 
-site.featurescustody.eachfilegoestoyourjournalwith = 각 파일은 지문과 함께 내 저널로 가요.
+site.featurescustody.eachfilegoestoyourjournalwith = 기기가 파일을 내 저널로 보내요.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = 기기에서 파일마다 { $slot-1 }으로 지문을 만들어요. 내 저널은 모든 파일을 지문과 대조한 다음 가능하면 저장하고, 파일마다 세 가지 상태 중 하나로 알려 줘요. { $slot-2 }, { $slot-3 }(바로 이 파일이 이미 있음), { $slot-4 }이에요. 앞의 두 상태일 때만 기기가 사본을 제거할 수 있고, 제거하기 전에 기기는 가지고 있는 파일이 보낸 지문과 여전히 일치하는지 확인해요.
+site.featurescustody.eachfileisfingerprintedwithsha256 = 이 예에서 기기와 내 저널은 { $slot-1 }으로 각 파일의 지문을 따로 만들어요. 내 저널은 자신이 만든 지문, 파일 크기, 세 가지 답 중 하나를 돌려보내요. { $slot-2 }은 파일을 저장했다는 뜻이에요. { $slot-3 }는 그 파일이 이미 있었다는 뜻이에요. { $slot-4 }은 파일을 받았지만 저장하지 않았다는 뜻이에요. 크기와 지문이 일치하고 내 저널이 앞의 두 가지 답 중 하나를 보냈을 때만 기기는 파일이 전달된 것으로 여겨요. 여러 파일을 함께 보낼 때는 묶음 전체가 이 확인을 통과해야 해요.
 
 site.featurescustody.eachfiletheapptakesinwaits = 앱이 받은 각 파일은 내 저널이 확인해 줄 때까지 컴퓨터에서 기다려요.
 
@@ -1194,9 +1194,9 @@ site.featurescustody.ifyouunpairormovetoanother = 페어링을 해제하거나 �
 
 site.featurescustody.inyourjournal = 내 저널에서
 
-site.featurescustody.itremovesonlywhatwaswrittenor = 저장되었거나 이미 있는 것만 제거해요. 나머지는 남아 있고, 나중에 다시 보내요.
+site.featurescustody.itremovesonlywhatwaswrittenor = 지문이 일치하고 내 저널이 그 파일이 있다고 확인해 주기 전에는, 기기가 사본을 그대로 남겨 둬요.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = 모든 파일에 대해 저장됨, 이미 있음, 받았지만 저장되지 않음 중 하나로 알려 줘요.
+site.featurescustody.itreportsoneveryfilewrittenalready = 각 지문을 돌려보내고, 파일마다 저장됨, 이미 있음, 받았지만 저장되지 않음 중 하나로 알려 줘요.
 
 site.featurescustody.itsfingerprintthenwritesitifit = 가능하면 저장
 
@@ -1230,21 +1230,21 @@ site.featurescustody.stepthroughit = 단계별로 보기
 
 site.featurescustody.thedevice = 기기
 
-site.featurescustody.thedeviceandyourjournalcompareeach = 기기와 내 저널은 지문으로 각 파일을 비교해요. 내 저널은 모든 파일에 대해 알려 주고, 기기는 제거하기 전에 가지고 있는 사본을 다시 확인해요.
+site.featurescustody.thedeviceandyourjournalcompareeach = 같은 파일이 도착했는지 기기는 어떻게 알까요? 내 저널은 받은 파일의 지문을 돌려보내요. 기기는 그 지문이 보낸 파일의 지문과 일치하는지 확인해요.
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }기기{ $slot-2 }가 가지고 있는 사본을 다시 확인해요.
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }기기{ $slot-2 }가 파일마다 두 지문을 비교해요.
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }기기{ $slot-2 }가 각 파일의 지문을 만들어요.
 
 site.featurescustody.theexactaccount = 정확한 설명
 
-site.featurescustody.thefileseachwithitsfingerprint = 지문이 붙은 파일들
+site.featurescustody.thefileseachwithitsfingerprint = 파일
 
 site.featurescustody.thesameoniphoneandipad = { $slot-1 }과 { $slot-2 }의 같은 코드
 
 site.featurescustody.thewatchshandofftothe = 워치가 휴대전화에 넘기는 과정
 
-site.featurescustody.twolanesthedeviceandyourjournal = 기기와 내 저널, 두 개의 줄이 있어요. 기기가 각 파일의 지문을 만들고, 각 파일은 지문과 함께 내 저널로 가요. 내 저널은 하나하나 확인해 가능하면 저장한 다음, 모든 파일에 대해 저장됨, 이미 있음, 받았지만 저장되지 않음 중 하나로 알려 줘요. 기기는 가지고 있는 사본을 다시 확인한 다음, 저장됨이나 이미 있음이라는 응답을 받은 파일만 제거해요. 다른 파일은 남아 있고 나중에 다시 보내요.
+site.featurescustody.twolanesthedeviceandyourjournal = 기기가 각 파일의 지문을 만들고 파일을 내 저널로 보내요. 내 저널은 각 파일의 지문을 직접 만들고, 파일마다 저장됨, 이미 있음, 받았지만 저장되지 않음 중 하나로 알려 줘요. 기기는 지문을 비교해요. 지문이 일치하면, 기기는 내 저널이 저장했거나 이미 가지고 있던 파일의 사본을 제거할 수 있어요.
 
 site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 } 앱이 받은 것은 내 저널이 각 파일을 보관하고 있다고 확인할 때까지 그 기기에서 기다려요.
 
@@ -1256,7 +1256,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = 저장됨 · 이미 
 
 site.featurescustody.yourjournal = 내 저널
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }내 저널{ $slot-2 }이 각 파일을 지문과 대조한 다음, 가능하면 저장해요.
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }내 저널{ $slot-2 }이 받은 각 파일의 지문을 직접 만들고, 가능하면 파일을 저장해요.
 
 site.index.adaysactivitieswiththeafternoonofthe = 데모 저널에 담긴 하루의 활동. 나무껍질 배 세 척을 깎은 일의 요약, 윌리엄이 수정한 내용, Clopton Bridge 장소 링크가 있음
 
@@ -2465,3 +2465,5 @@ site.worker.macbothjournal = 저널 앱 { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size },
+
+site.brandsystem.onanobjectthewordcomesfrom.v2 = 물건에서 단어는 두 가지 로고 조합 중 하나를 윤곽선으로 가져와요. 글꼴로 입력하지 않아요. 언제나 소문자이고, 태그라인이나 다른 글꼴을 함께 쓰지 않아요. 어느 로고 조합을 어디에 쓰는지와 파일은 { $slot-1 }로고{ $slot-2 } 섹션에 있어요.
