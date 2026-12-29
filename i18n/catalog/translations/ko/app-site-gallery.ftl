@@ -236,6 +236,890 @@ site.brand.using = 사용 방법
 
 site.brand.usingthese = 자료 사용하기
 
+site.brand.w1.altattention = { $slot-1 } 상태 로고: 확인 필요
+
+site.brand.w1.altconnecting = { $slot-1 } 상태 로고: 연결 중
+
+site.brand.w1.alterror = { $slot-1 } 상태 로고: 오류
+
+site.brand.w1.alticondark = { $slot-1 } 앱 아이콘, 어두운 정사각형
+
+site.brand.w1.alticonwatch = { $slot-1 } 앱 아이콘, 워치
+
+site.brand.w1.altjournalicon = 저널 앱 아이콘, 대기 타일
+
+site.brand.w1.altoffline = { $slot-1 } 상태 로고: 오프라인
+
+site.brand.w1.altpaused = { $slot-1 } 상태 로고: 일시 중지됨
+
+site.brand.w1.animsvg = 애니메이션 SVG
+
+site.brand.w1.appiconheading = { $slot-1 } 앱 아이콘
+
+site.brand.w1.appiconintro = 모든 { $slot-1 } 앱 아이콘은 평면 로고(#FFCC33 빛살과 #E8913A 고리)를 쓰고, 안에 그라데이션이나 그림자를 미리 넣지 않아요. 슬라이드와 문서에는 squircle을 먼저 쓰세요. OS가 자체 마스크를 적용하는 ios와 Google Play에는 가장자리까지 꽉 찬 정사각형을 쓰세요. 어두운 버전, 워치 버전, 투명 버전은 각각 맞는 표면에 쓰세요.
+
+site.brand.w1.auroraexc = 브랜드 팔레트의 유일한 예외는 dayground의 오로라에 쓰는 초록색(#6CF0A8)과 보라색(#A27CFF)이고, 한밤에만 나타나요.
+
+site.brand.w1.ba1bad = 쓰지 마세요: "Solstone은 하루 종일 내 화면을 지켜보고 내 활동을 모니터링해요."
+
+site.brand.w1.ba1good = { $slot-1 } 앱은 앱에 공유한 것을 받고, 그 모두가 내 저널에 들어가요.
+
+site.brand.w1.ba1why = 소문자로 쓰고, 두 부분을 모두 말하고, 감시를 뜻하는 동사가 없고, 같은 문장에 저널이 나와요.
+
+site.brand.w1.ba2bad = 쓰지 마세요: "무료 Solstone 계정에 가입해 클라우드 데이터베이스를 동기화하세요."
+
+site.brand.w1.ba2good = 내 기기에 { $slot-1 }을 설치하세요. 내 저널은 언제나 로컬에 있고, 언제나 비공개이며, 오직 나만의 것이에요.
+
+site.brand.w1.ba2why = 가입부터 요구하지 않고, 클라우드 데이터베이스 대신 내 저널을 말하고, 로컬에 저장된다는 점을 분명히 밝혀요.
+
+site.brand.w1.ba3bad = 쓰지 마세요: "개인정보 처리방침에서 데이터를 절대 판매하지 않겠다고 약속해요."
+
+site.brand.w1.ba3good = { $slot-1 }의 articles of incorporation(콜로라도주법에 따른 기본정관) 중 article 8은 내 데이터의 판매를 금지해요. 이 조항은 창업자 본인의 서명 없이는 개정할 수 없고, 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요.
+
+site.brand.w1.ba3why = 개인정보 처리방침의 약속이 아니라 회사 설립 문서에 담긴 구속력 있는 규정이고, 어떻게 바뀔 수 있고 어떻게 바뀔 수 없는지도 밝혀요.
+
+site.brand.w1.beforeafter = 고치기 전 및 고친 후
+
+site.brand.w1.brassrole = 소재: 금속 부품과 각인 전용, 잉크로는 절대 쓰지 않음
+
+site.brand.w1.cardlogo = 로고
+
+site.brand.w1.cardlogoink = 로고, 잉크색
+
+site.brand.w1.cardlogoinknote = 잉크색(#1A1A1A) 한 가지, 단색 인쇄와 색상 수가 제한된 인쇄용.
+
+site.brand.w1.cardlogonote = 풀 컬러: 금색 #FFCC33 빛살과 주황색 #E8913A 고리, 밝은 배경용.
+
+site.brand.w1.cardlogowhite = 로고, 흰색
+
+site.brand.w1.cardlogowhitenote = 흰색 한 가지, 어두운 배경용.
+
+site.brand.w1.cdd1do = 단색 #E8913A 위의 어두운 잉크 #1A1A1A
+
+site.brand.w1.cdd1dobody = 기본 버튼은 라이트와 다크 모두에서 단색 sol orange에 어두운 잉크(7.08:1)를 써요.
+
+site.brand.w1.cdd1dont = #E8913A 위의 흰색 텍스트 또는 그라데이션 채움
+
+site.brand.w1.cdd1dontbody = sol orange 위의 흰색은 2.46:1로 통과하지 못하고, 버튼에는 그라데이션을 절대 쓰지 않아요.
+
+site.brand.w1.cdd2do = 라이트의 주황색 텍스트에는 #A15F17, 다크에는 #F2A451
+
+site.brand.w1.cdd2dobody = 보통 크기의 주황색 링크는 모두 짝이 되는 바탕에서 AA를 통과해요.
+
+site.brand.w1.cdd2dont = 밝은 바탕의 텍스트에 쓴 #E8913A
+
+site.brand.w1.cdd2dontbody = sol orange는 surface cream 위에서 2.40:1, tile cream 위에서 2.23:1이에요.
+
+site.brand.w1.chipaction = 내 조치 필요
+
+site.brand.w1.chipactiondesc = 브랜드 주황색(라이트에서는 --orange-wash #FBEFDD 위에 잉크 #1A1A1A 텍스트. #A15F17은 이 옅은 배경색 위에서 4.44:1이기 때문이에요. 다크에서는 #493524 위의 #F2A451이고 5.6:1을 넘어요)
+
+site.brand.w1.chipcaution = 주의 / 대기 중
+
+site.brand.w1.chipcautiondesc = 금빛 호박색(라이트: --warn #C99A2E, #FBF1D6 위의 잉크 #7C4A0C. 다크: #443622 위의 #CEA245)
+
+site.brand.w1.chiperror = 오류 / 파괴적 작업
+
+site.brand.w1.chiperrordesc = 따뜻한 빨간색(라이트: #F8E9E6 위의 --danger #9F2D2D. 다크: #3F271F 위의 #D7998C)
+
+site.brand.w1.chiphealthy = 정상 / 완료
+
+site.brand.w1.chiphealthydesc = 초록색(라이트: --success #3F9D6A, #E7F1E9 위의 잉크 #166534. 다크: #333729 위의 #7AB58B)
+
+site.brand.w1.chipsheading = 의미를 나타내는 상태 칩
+
+site.brand.w1.chipsintro = 상태 칩에는 따뜻한 색만 쓰고, 시스템 어디에도 차가운 파란색은 없어요. 각 계열은 같은 구조를 따라요. 아이콘과 테두리에는 기본 색, 텍스트에는 접근성 기준에 맞는 잉크(모든 밝은 바탕과 그 계열의 옅은 배경색 위에서 4.5:1을 넘고, 어두운 표면에는 더 밝은 잉크를 써요), 배지와 구획에는 부드럽고 옅은 배경색을 써요.
+
+site.brand.w1.chipwaiting = 기다리는 중 / 중립
+
+site.brand.w1.chipwaitingdesc = 중립 칩(--cream-bright 위의 --ink-soft, --hairline-2 테두리. 색조가 이미 의미를 지니는 타임라인에서는 기다리는 항목을 속이 빈 윤곽선으로 그려요)
+
+site.brand.w1.clearobject = 물건에서는 선이 빛살 끝에서 약 3 mm 지난 곳에서 멈춰요. 이 값은 실물을 보며 조정하는 출발점이에요. 자리를 만들려고 패턴을 뚫어 내지 않아요.
+
+site.brand.w1.clearscreen = 화면에서는 로고의 빛살 끝 바깥으로 고리 반지름 하나만큼(빛살 끝 반지름의 약 0.48배)을 비워 두세요. 그 안에는 바탕만 들어가요. 플랫폼 인터페이스에서 32 px보다 작은 상태 로고는 표시 크기의 8%를 최소 여백으로 써요.
+
+site.brand.w1.colorddheading = 색상의 올바른 예 · 잘못된 예
+
+site.brand.w1.colorsintro = 브랜드 팔레트는 정해져 있어요. 로고 색조 둘, 라이트 모드에서 접근성 기준에 맞는 주황색 둘, 바탕 넷, 톤 둘, 소재 하나예요(UI 상태 색상과 다크 모드는 아래에 있어요). 색상 견본을 클릭하면 16진수 값이 복사돼요.
+
+site.brand.w1.colrole = 역할 및 다크 대비
+
+site.brand.w1.coltoken = 토큰
+
+site.brand.w1.copyanimsvg = 애니메이션 SVG 복사
+
+site.brand.w1.copycallout = 만들고 있는 것 안에 이 파일을 복사해 넣으세요. 거기에서 이 파일로 링크하지 마세요. 링크하면 소유자의 요청이 저희 서버로 전송돼요. 저희 토큰을 쓰는 데에는 네트워크가 전혀 필요 없어요.
+
+site.brand.w1.copyhex1a1a1a = 16진수 #1A1A1A 복사
+
+site.brand.w1.copyhexa15f17 = 16진수 #A15F17 복사
+
+site.brand.w1.copyhexe4d6bc = 16진수 #E4D6BC 복사
+
+site.brand.w1.copyhexefe4cf = 16진수 #EFE4CF 복사
+
+site.brand.w1.copyhexfbefdd = 16진수 #FBEFDD 복사
+
+site.brand.w1.copyhexffffff = 16진수 #FFFFFF 복사
+
+site.brand.w1.copytokenscss = tokens.css 복사
+
+site.brand.w1.copytokensdark = tokens-dark.css 복사
+
+site.brand.w1.ctabrowse = 로고 및 아이콘 둘러보기
+
+site.brand.w1.ctakit = 브랜드 키트 다운로드(.zip)
+
+site.brand.w1.darkappearance = 다크 모드
+
+site.brand.w1.darkheading = 라이트 및 다크 모드 토큰
+
+site.brand.w1.darkintro = 표면은 시계가 아니라 언제나 소유자의 시스템 화면 모드를 따라요. 모든 다크 값은 브랜드 색상을 OKLab으로 섞은 것이에요. 텍스트는 tile cream #FCF3E4 색이 되고, 컨테이너는 위로 떠오를수록 한 단계씩 밝아져요(#221C19, #2B231C, #332820 순서). 어두운 배경의 주황색 텍스트는 #F2A451 색으로 밝아져서 링크와 포커스가 7:1을 넘어요.
+
+site.brand.w1.dd1do = 가운데 고리 열어 두기
+
+site.brand.w1.dd1dobody = 열린 가운데가 곧 로고예요. 글자도, 머리글자도, 뒤에 받치는 판도 필요 없어요.
+
+site.brand.w1.dd1dont = 고리 안에 아무것도 넣지 않기
+
+site.brand.w1.dd1dontbody = 열린 원 안에 단어, 기호, 배지를 절대 넣지 마세요.
+
+site.brand.w1.dd2do = 브랜드 색상, 흰색 또는 잉크색 쓰기
+
+site.brand.w1.dd2dobody = 밝은 배경에서는 #FFCC33 빛살과 #E8913A 고리를 유지하고, 어두운 배경에서는 흰색으로 바꾸세요.
+
+site.brand.w1.dd2dont = 로고 색을 바꾸지 않기
+
+site.brand.w1.dd2dontbody = 색조를 옮기거나, 빛살에 색을 입히거나, 주황색 텍스트용 색을 로고에 쓰지 마세요.
+
+site.brand.w1.dd3do = 로고를 똑바로, 평면 그대로 두기
+
+site.brand.w1.dd3dobody = 변형하지 않은 벡터를 쓰고, 로고에 그림자, 빛 번짐, 그라데이션을 넣지 마세요.
+
+site.brand.w1.dd3dont = 늘이거나 회전시키거나 효과를 넣지 않기
+
+site.brand.w1.dd3dontbody = 늘이거나 기울이거나 그림자를 넣으면 빛살 열 개의 대칭이 깨져요.
+
+site.brand.w1.dd4do = 로고를 깨끗한 바탕에 놓기
+
+site.brand.w1.dd4dobody = 크림색, 흰색, 잉크색 바탕에 바로 놓고, 빛살 끝 둘레에 여백을 두세요.
+
+site.brand.w1.dd4dont = 로고를 배지 상자에 넣지 않기
+
+site.brand.w1.dd4dontbody = 로고를 주황색 블록이나 꽉 끼는 테두리 상자 안에 절대 가두지 마세요.
+
+site.brand.w1.dd5do = { $slot-1 } 이름은 소문자로 쓰기
+
+site.brand.w1.dd5dobody = { $slot-1 }, { $slot-2 }, { $slot-3 } 이름은 어디서나 소문자예요. 문장 첫머리에서도 마찬가지예요.
+
+site.brand.w1.dd5dont = 첫 글자나 단어 첫머리를 대문자로 쓰지 않기
+
+site.brand.w1.dd5dontbody = 본문이나 제목에 Solstone, SOLSTONE, SolStone이라고 절대 쓰지 마세요.
+
+site.brand.w1.dd6do = SVG에서 목표 크기로 렌더링하기
+
+site.brand.w1.dd6dobody = 벡터 원본에서 필요한 픽셀 크기로 바로 내보내세요.
+
+site.brand.w1.dd6dont = 큰 PNG를 줄여 쓰지 않기
+
+site.brand.w1.dd6dontbody = 1024 px PNG를 16 px로 줄이면 빛살 열 개가 흐릿하게 뭉개져요.
+
+site.brand.w1.deepdives = 함께 보는 가이드
+
+site.brand.w1.dltokenscss = tokens.css 다운로드
+
+site.brand.w1.dltokensdark = tokens-dark.css 다운로드
+
+site.brand.w1.dontmodify = 로고를 변형하지 마세요. 색을 바꾸거나(제공된 풀 컬러, 흰색, 잉크색 파일을 쓰세요) 늘이거나 회전시키거나 효과를 넣지 마세요
+
+site.brand.w1.downloadkit = { $slot-1 }{ $slot-2 } 자료 모두 다운로드(.zip){ $slot-3 }: 모든 로고, 상태별 버전, 로고 조합, 앱 아이콘, 저널 앱 아이콘, QR 코드, 전체 PNG 크기 단계(16~1024 px), 벡터 PDF, README.txt.
+
+site.brand.w1.fourrules = 어조의 네 가지 규칙
+
+site.brand.w1.goldrole = 로고 빛살, 색조 45°, 장식 전용
+
+site.brand.w1.groundsheading = 바탕, 톤 및 소재
+
+site.brand.w1.groundsintro = 두 가지 크림색은 서로 다르고 바꿔 쓸 수 없어요. tile cream은 더 따뜻해서 아이콘이나 QR 타일이 하나의 물건으로 보여요. surface cream은 흰색에 가까워 웹 페이지에 쓰고, 아이콘 바탕으로는 절대 쓰지 않아요. ink는 온전한 바탕이지, 다크 모드가 아니에요.
+
+site.brand.w1.herolede = { $slot-1 } 로고, 로고 조합, 상태 로고, 앱 아이콘, 색상, 시스템, 단어. 필요한 만큼 가져가세요. 언론 보도, { $slot-2 }에 대한 글, 프로젝트가 함께 작동한다는 것을 보여 줄 때 쓰세요. 계정도, 양식도, 허락을 구하는 이메일도 필요 없어요.
+
+site.brand.w1.horizintro = { $slot-1 } 이름 옆에 로고를 놓은 조합이에요. 도메인 부분은 없고, wordmark에 맞게 로고를 키웠어요. 후원사 벽, 파트너 목록, 그리고 다른 브랜드 이름 옆에서 세로 로고 조합이 너무 가벼워 보이는 모든 로고 줄에 쓰세요.
+
+site.brand.w1.horizlockup = 가로 로고 조합
+
+site.brand.w1.horizlockupnote = 풀 컬러, 밝은 배경용.
+
+site.brand.w1.horizlockupwhite = 가로 로고 조합, 흰색
+
+site.brand.w1.horizlockupwhitenote = 전부 흰색, 어두운 배경용.
+
+site.brand.w1.icondark = 어두운 정사각형
+
+site.brand.w1.icondarknote = 가장자리까지 꽉 찬 #221C19 정사각형, 97% 배율. ios, macos, android의 OS 다크 모드용.
+
+site.brand.w1.iconlight = 밝은 정사각형
+
+site.brand.w1.iconlightnote = 가장자리까지 꽉 찬 tile cream #FCF3E4 정사각형, 97% 배율. ios, Google Play, apple-touch-icon용(모서리는 OS가 마스킹해요).
+
+site.brand.w1.iconsquircle = squircle
+
+site.brand.w1.iconsquirclenote = 설치된 아이콘 모양: tile cream #FCF3E4 squircle, 97% 배율, 모서리는 투명. 슬라이드, 문서, 미리 보기용.
+
+site.brand.w1.icontransparent = 투명
+
+site.brand.w1.icontransparentnote = 가운데가 열림, 투명 배경에 가장자리까지 100%. windows, linux, 브라우저 확장 프로그램, 파비콘, Garmin용.
+
+site.brand.w1.iconwatch = 워치
+
+site.brand.w1.iconwatchnote = 가장자리까지 꽉 찬 OLED 검은색 #000000, 95% 배율. watchos와 wear os의 원형 런처용.
+
+site.brand.w1.idheading = 로고 색상 및 주황색 텍스트
+
+site.brand.w1.inkrole = 라이트의 기본 텍스트, 그리고 온전히 어두운 그래픽 바탕
+
+site.brand.w1.journaliconcard = 저널 앱 아이콘
+
+site.brand.w1.journaliconheading = 저널 앱 아이콘
+
+site.brand.w1.journaliconintro = 저널 앱에는 태양 로고를 쓰지 않아요. 아이콘은 소유자의 저널 표식이에요. tile cream #FCF3E4 바탕에 칩 두 개가 있고 그 아래에 소문자 단어 두 개가 있어요. 설치할 때와 초기 설정 전에는 저널 앱에 일반 대기 타일("journal" 위에 "your"가 있고, 점선으로 된 빈 칩 두 개)이 보여요. 내 저널에 표식이 생기면, 저널 앱이 내 칩 두 개와 단어 두 개를 로컬에서 합성해서 내 저널을 한눈에 알아볼 수 있어요.
+
+site.brand.w1.journaliconnote = tile cream #FCF3E4 바탕의 일반 대기 타일: surface cream #FEFCF8 위의 #B06A1A와 #A57F0E 점선 칩, #3F3830 색 Comfortaa Bold 단어.
+
+site.brand.w1.jumptosection = 섹션으로 이동
+
+site.brand.w1.labeldo = 올바른 예
+
+site.brand.w1.labeldont = 잘못된 예
+
+site.brand.w1.labelinsteadof = 이렇게 쓰는 대신
+
+site.brand.w1.labelwhy = 이유
+
+site.brand.w1.labelwrite = 이렇게 쓰세요
+
+site.brand.w1.lightappearance = 라이트 모드
+
+site.brand.w1.lineagent = { $slot-1 }에이전트 태그라인{ $slot-2 }내 에이전트가 바탕으로 삼아 일할 수 있는 기억. 내 기기에 있고, 내가 소유해요.
+
+site.brand.w1.linehomehead = { $slot-1 }홈 헤드라인{ $slot-2 }늘 바라던 저널, 나를 위해 간직돼요.
+
+site.brand.w1.linehomesub = { $slot-1 }홈 보조 문구{ $slot-2 }언제나 로컬 · 100% 오픈 소스 · 오직 나만의 것
+
+site.brand.w1.linepress = { $slot-1 }언론용 회사 소개{ $slot-2 }{ $slot-3 }는 디지털 자기결정을 위해 오픈 소스이며 프라이버시를 존중하는 도구를 만드는, 콜로라도주에 설립된 public benefit corporation(공익 목적 영리회사)이에요. 이 도구로 개인은 자신의 개인 데이터를 직접 모으고 그 데이터에서 통찰을 얻을 수 있어요. 회사의 대표 제품은 오픈 소스이며 로컬 우선인 개인 저널 플랫폼 { $slot-4 }이에요. { $slot-4 } 앱은 앱에 공유한 것을 받고, 그 모두가 내 저널에 들어가요. 내 저널은 내가 쓰는 AI 에이전트가 바탕으로 삼아 일할 수 있는 기억이고, 언제나 비공개이며, 오직 나만의 것이에요. { $slot-3 }의 articles of incorporation(콜로라도주법에 따른 기본정관) 중 article 8에 담긴 구속력 있는 확약에 따라 회사는 프라이버시 약속을 지킬 의무가 있어요. 어떤 승계인이든 보호 수준이 이보다 낮지 않은 확약을 승계해야 하고, 내 데이터는 결코 판매되지 않아요. 이 확약은 창업자 본인의 서명 없이는 개정할 수 없고, 창업자 이후에는 문구가 더 강해질 수만 있고, 결코 약해질 수 없어요. XMPP/Jabber를 만든 jeremie miller가 2026년에 설립했어요.
+
+site.brand.w1.lockups = 로고 조합
+
+site.brand.w1.lockupsintro = 로고 조합은 두 가지이고, 둘 다 Comfortaa Bold를 윤곽선으로 바꾼 것이라 글꼴 파일이 필요 없어요. 빛살과 글자는 함께 두고, 자르지 마세요.
+
+site.brand.w1.logofiles = 로고 파일
+
+site.brand.w1.metadesc = { $slot-1 } 로고, 로고 조합, 상태 로고, 앱 아이콘, 색상, 시스템, 어조, 디자인 토큰. 무료로 쓸 수 있고, 계정도 허락을 구하는 이메일도 필요 없어요. 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요.
+
+site.brand.w1.neutralbody = 따뜻한 잉크(옅은 잉크 #5B5246, 흐린 잉크 #6E6453)는 따뜻한 크림색 바탕에 쓰고, 따뜻한 가는 선(#ECE3D0과 #E2D7BF)과 함께 써요. 순백색 종이 바탕에서는 따뜻한 잉크가 먼지 낀 듯 보이므로 중립 잉크(옅은 잉크 #555555, 흐린 잉크 #767676)를 쓰세요. 기본 잉크 #1A1A1A는 둘 다에 쓸 수 있어요.
+
+site.brand.w1.neutralheading = 따뜻한 잉크 및 종이용 중립 잉크
+
+site.brand.w1.nobluerule = 정보를 알리는 상태와 기다리는 상태에는 절대 색을 주지 않고, 정보용 파란색도 없어요. 브랜드 주황색은 한 가지 상태만 나타내요. 바로 내 조치를 기다리는 것이에요.
+
+site.brand.w1.oncream = 크림색 바탕
+
+site.brand.w1.onink = 잉크색 바탕
+
+site.brand.w1.orangeink31 = orange ink(3:1)
+
+site.brand.w1.orangeink31role = 밝은 배경의 포커스 링, 텍스트가 아닌 UI, 큰 텍스트. 3:1은 넘지만 4.5:1은 넘지 않음
+
+site.brand.w1.orangerole = 로고 고리와 단색 기본 버튼 채움, 색조 30°, 장식 전용이며 텍스트에는 절대 쓰지 않음
+
+site.brand.w1.orangetextaa = 주황색 텍스트(AA)
+
+site.brand.w1.orangetextaarole = 밝은 배경의 보통 크기 주황색 텍스트와 링크. 흰색, surface cream, tile cream 위에서 4.5:1을 넘음
+
+site.brand.w1.orangewash = 옅은 주황색
+
+site.brand.w1.orangewashrole = 따뜻한 구획과 알약 모양 레이블에 쓰는 부드러운 색조. 라이트에서는 잉크 #1A1A1A 텍스트와 함께 사용
+
+site.brand.w1.printheading = 인쇄 및 별색
+
+site.brand.w1.qrcreamnote = 표준: { $slot-1 } 주소를 담음, 스캔 검증됨.
+
+site.brand.w1.qrcreamtitle = QR, 크림색
+
+site.brand.w1.qrheading = QR 코드
+
+site.brand.w1.qrintro = 디코더 두 개로 스캔을 검증했고, { $slot-1 } 주소를 담고 있어요. 인쇄할 때는 2 cm(0.8 in) 이상으로 하고, 여백 영역을 유지하고, 색을 바꾸거나 자르지 마세요. 크림색 타일은 크림색과 중간색 표면용 표준 버전이고, 흰색 타일은 순백색 표면에만 써요. #B06A1A 색인 모서리의 눈은 스캐너가 읽을 대비를 위해 둔 유일한 기능상 예외예요.
+
+site.brand.w1.qrwhitenote = 보조: 순백색 표면에만 사용.
+
+site.brand.w1.qrwhitetitle = QR, 흰색
+
+site.brand.w1.ramp16 = 파비콘, SVG만
+
+site.brand.w1.ramp22 = 상태 로고 최소 크기
+
+site.brand.w1.ramp32 = 기본 로고 최소 크기
+
+site.brand.w1.ramp48 = UI 및 배지
+
+site.brand.w1.ramp68 = 편집물 및 대표 영역
+
+site.brand.w1.readylines = 바로 복사해 쓰는 문구
+
+site.brand.w1.resbrandmd = 코딩 에이전트를 위해 일반 텍스트 마크다운 파일 하나로 만든 이 브랜드 가이드
+
+site.brand.w1.resdayground = dayground 명세, 참조 엔진(dayground.js), 계산이 끝난 테스트 수치(dayground.json)
+
+site.brand.w1.restokenscss = 라이트 팔레트, 타이포그래피, 간격, 모서리 반지름, 터치 영역
+
+site.brand.w1.restokensdark = prefers-color-scheme을 따르는, 선택해서 쓰는 다크 모드 토큰
+
+site.brand.w1.rule1body = 제목, 레이블, 버튼, 문장 첫머리를 모두 소문자로 써요. 공식 법률 문서에서만 문장의 첫 글자를 대문자로 써요. { $slot-1 }, { $slot-2 }, { $slot-3 } 이름은 언제나 소문자이고, 제3자의 이름, 지명, 표준 약어는 원래의 대소문자를 유지해요.
+
+site.brand.w1.rule1title = 어디서나 소문자로
+
+site.brand.w1.rule2body = { $slot-1 }을 실행하는 사람은 자신의 저널과 키를 소유해요. 그래서 저희는 소유자라고 불러요. 제품과 보도용 문구에서 고객이라는 말은 유료 서비스 관계에만 써요. 공식 법률 문서에서는 { $slot-2 }의 articles of incorporation(콜로라도주법에 따른 기본정관)에 정의된 더 넓은 용어를 써요. 그리고 소유자가 몇 명인지 절대 내세우지 않아요. 그 수를 추적하지 않도록 소프트웨어를 만들었기 때문이에요.
+
+site.brand.w1.rule2title = 사용자가 아니라 소유자
+
+site.brand.w1.rule3body = { $slot-1 }은 플랫폼이자 기기에 설치하는 앱이에요. 내 저널은 내가 공유한 것을 담고 있는 기억이에요. 앱이 무엇을 받는지 말할 때는 언제나 같은 문장에서 내 저널도 함께 말해요.
+
+site.brand.w1.rule3title = 두 부분: { $slot-1 } 앱과 내 저널
+
+site.brand.w1.rule4body = { $slot-1 } 앱은 앱에 공유한 것을 받고, 내 저널은 그것을 담고, 보관하고, 보존해요. 저희는 누가 보관하고 어떻게 작동하는지를 있는 그대로 설명하고, 지켜보기, 모니터링, 숨겨진 원격 분석처럼 표현하지 않아요.
+
+site.brand.w1.rule4title = 정직한 동사, 감시를 떠올리게 하는 표현 없이
+
+site.brand.w1.secappicons = 앱 아이콘 및 QR
+
+site.brand.w1.secstatus = 상태
+
+site.brand.w1.secthelogo = 로고
+
+site.brand.w1.sectokens = 토큰 및 에이전트
+
+site.brand.w1.sectokensheading = 디자인 토큰 및 에이전트용 자료
+
+site.brand.w1.sectypography = 타이포그래피
+
+site.brand.w1.secvoice = 어조 및 단어
+
+site.brand.w1.seelogobuilt = 로고를 그리는 방법 보기 →
+
+site.brand.w1.sixstatus = 여섯 가지 상태 로고
+
+site.brand.w1.sizeclear = 크기 및 여백
+
+site.brand.w1.sizerampintro = 하나의 도형을 모든 크기에 써요. 언제나 SVG에서 목표 픽셀 크기로 렌더링하세요. 큰 PNG를 줄이거나 작은 PNG를 키우지 마세요.
+
+site.brand.w1.specagents = 에이전트용
+
+site.brand.w1.specappearances = 화면 모드
+
+site.brand.w1.specappearancesval = 라이트 · 다크(시스템 설정을 따름)
+
+site.brand.w1.speccookies = 쿠키
+
+site.brand.w1.spechosts = 제3자 호스트
+
+site.brand.w1.speclanguages = 언어
+
+site.brand.w1.speclanguagesval = 다국어 · 쿠키 없음
+
+site.brand.w1.specsurfaces = 표면
+
+site.brand.w1.specsurfacesval = 웹, mac, windows, linux, iphone, ipad, android, 워치
+
+site.brand.w1.stackedlockup = 세로 로고 조합
+
+site.brand.w1.stackedlockupnote = { $slot-1 } 위에 로고를 세로로 배치한 조합이에요. 의류, 스티커, 인쇄에 써요. 풀 컬러는 따뜻한 크림색과 잉크색 바탕 모두에 그대로 써요.
+
+site.brand.w1.stackedlockupwhite = 세로 로고 조합, 흰색
+
+site.brand.w1.stackedlockupwhitenote = 전부 흰색, 어두운 배경과 어두운 의류용.
+
+site.brand.w1.staticsvg = 정지 SVG
+
+site.brand.w1.stattention = 확인 필요
+
+site.brand.w1.stattentionnote = 네, 하지만 내가 확인할 것이 있어요. 끝이 가늘어지는 느낌표가 열린 고리를 대신해요.
+
+site.brand.w1.statusfloor = 오프라인은 정직함의 하한선이에요. 어떤 표면도 경로를 확인하지 않았다면 정상이라고 절대 표시하지 않아요. 22 px보다 작으면 오프라인과 오류가 모양으로 구별되지 않으므로, 상태 로고의 최소 크기는 22 px이에요.
+
+site.brand.w1.statusintro = 상태 로고는 여섯 개이고, 일곱 번째는 없어요. 모두 한 가지 질문에 답해요. 지금 내 저널이 내가 공유한 것을 받고 있나요?
+
+site.brand.w1.stconnecting = 연결 중
+
+site.brand.w1.stconnectingnote = 곧 알게 돼요. 움직이는 틈이 고리의 절반을 차지하고 1.0 s에 한 바퀴 돌아요. 동작 줄이기에서는 정지 프레임을 보여 주세요.
+
+site.brand.w1.sterror = 오류
+
+site.brand.w1.sterrornote = 아니요. 무언가 고장 났기 때문이에요. 각진 X가 고리를 대신해요.
+
+site.brand.w1.sthealthy = 정상
+
+site.brand.w1.sthealthynote = 네. 내 저널이 내가 공유한 것을 받고 있어요. 기본 로고 그 자체예요.
+
+site.brand.w1.stoffline = 오프라인
+
+site.brand.w1.stofflinenote = 아니요. 그리고 내가 그렇게 선택해서도 아니에요. 110° 고리 조각 두 개 사이에 번개가 있어요.
+
+site.brand.w1.stpaused = 일시 중지됨
+
+site.brand.w1.stpausednote = 아니요. 내가 수신을 일시 중지했거나 초기 설정을 마치지 않았기 때문이에요. 끝이 둥근 가로 막대 하나예요.
+
+site.brand.w1.surfacecreamrole = 페이지와 웹 표면의 바탕, 아이콘 바탕으로는 절대 쓰지 않음
+
+site.brand.w1.sysintro = 로고 말고 { $slot-1 }을 그릴 때 쓰는 모든 것이에요. 몇 가지 숫자, 한 가지 선 굵기, 그림 하나, 배경 면 하나, 그리고 모든 물건에 적용되는 규칙 하나예요. 대부분은 로고 자체의 도형에서 나오고, 그림은 덴버의 하늘에서 나와요.
+
+site.brand.w1.tilecreamrole = 아이콘과 QR 타일의 바탕, 색조 37.5°
+
+site.brand.w1.tokcream = 페이지 / 들어간 패널(다크에서 잉크 15.3:1)
+
+site.brand.w1.tokcreambright = 카드, 입력란, 섹션 패널(다크에서 잉크 14.0:1)
+
+site.brand.w1.tokdanger = 오류 텍스트와 옅은 배경색(어두운 종이 위에서 6.0:1)
+
+site.brand.w1.tokensintro = 소유자의 저널을 바탕으로 소유자를 위한 타일, 함께 쓰는 앱, 연동을 만들고 있나요? 정확한 스타일시트와 일반 텍스트 명세를 가져가세요.
+
+site.brand.w1.tokhairline = 구분선과 테두리
+
+site.brand.w1.tokink = 기본 텍스트
+
+site.brand.w1.tokinkfaint = 따뜻한 바탕의 부가 정보와 캡션(다크에서 6.0:1 이상)
+
+site.brand.w1.tokinksoft = 따뜻한 바탕의 보조 텍스트(다크에서 8.5:1 이상)
+
+site.brand.w1.tokonbrand = 단색 #E8913A 또는 #FFCC33 채움 위의 텍스트(두 모드에서 고정, 7.08:1 / 11.55:1)
+
+site.brand.w1.tokondanger = 위험을 나타내는 채워진 표면의 레이블(라이트 7.27:1, 다크 7.31:1)
+
+site.brand.w1.tokorange = 주황색 텍스트, 링크, 포커스(어두운 종이 위에서 7.0:1)
+
+site.brand.w1.tokorangewash = 따뜻한 배지의 옅은 배경색(다크에서 잉크 10.5:1, #F2A451 5.6:1)
+
+site.brand.w1.tokpanel = dayground 위의 컨테이너
+
+site.brand.w1.tokpaper = 떠 있는 카드, 묶인 행(다크에서 잉크 13.0:1)
+
+site.brand.w1.toksuccess = 정상 / 완료 상태(어두운 종이 위에서 6.0:1)
+
+site.brand.w1.tokwarn = 주의 / 대기 중 상태(어두운 종이 위에서 6.1:1)
+
+site.brand.w1.tone1 = 톤 1
+
+site.brand.w1.tone2 = 톤 2
+
+site.brand.w1.tonesrole = tile cream에서 만든 색으로, 디보스와 같은 톤의 질감에 사용. 톤은 바탕으로 침
+
+site.brand.w1.tsaction = { $slot-1 }텍스트 동작{ $slot-2 } · Inter Bold, 16 px, 주황색 텍스트, 3 px 아래에 1 px 밑줄
+
+site.brand.w1.tsbody = { $slot-1 }본문{ $slot-2 } · Inter, 웹에서 17 px(앱에서 16 px), 잉크
+
+site.brand.w1.tsdisplay = { $slot-1 }디스플레이{ $slot-2 } · Comfortaa Bold, 소문자
+
+site.brand.w1.tseyebrow = { $slot-1 }작은 머리글{ $slot-2 } · Inter Bold, 13 px, 주황색 텍스트(라이트 #A15F17 / 다크 #F2A451), 짧은 주황 선 뒤에. 자간 없음, 대문자 없음.
+
+site.brand.w1.typeintro = 글꼴은 두 가지예요. 디스플레이에는 Comfortaa, 본문에는 Inter를 써요. 둘 다 오픈 소스이고 { $slot-1 }에서 자체 호스팅하며, 글꼴 CDN에서는 절대 불러오지 않아요. 모든 글자가 소문자라서, 이름을 붙인 일곱 가지 스타일로 크기와 굵기와 색이 위계를 만들어요.
+
+site.brand.w1.voiceintro = 바로 복사해 쓸 수 있는 소개 문구와 { $slot-1 }에 대해 쓸 때의 네 가지 규칙이에요.
+
+site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } / 배경 { $slot-1 }#FFFFFF{ $slot-2 } · 2.46:1 · { $slot-3 }텍스트로는 통과하지 못해요{ $slot-4 }. 로고와 어두운 잉크를 올린 채움에만 쓰세요
+
+site.brand.w1.wcag2 = { $slot-1 }#E8913A{ $slot-2 } / 배경 { $slot-1 }#FEFCF8{ $slot-2 }(surface cream) · 2.40:1 · { $slot-3 }텍스트로는 통과하지 못해요{ $slot-4 }. #A15F17 색(4.92:1)을 쓰고, 큰 텍스트와 포커스에는 #B06A1A 색(4.16:1)을 쓰세요
+
+site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } / 배경 { $slot-1 }#FCF3E4{ $slot-2 }(tile cream) · 2.23:1 · { $slot-3 }텍스트로는 통과하지 못해요{ $slot-4 }. #A15F17 색(4.58:1)을 쓰고, 큰 텍스트와 포커스에는 #B06A1A 색(3.88:1)을 쓰세요
+
+site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } / 배경 { $slot-1 }#E8913A{ $slot-2 }(기본 버튼) · 7.08:1 · 라이트와 다크 모두에서 { $slot-3 }통과(AAA){ $slot-4 }
+
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } / 배경 { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 }(다크 모드의 주황색 텍스트) · 7.0:1 / 7.5:1 / 8.2:1 · { $slot-3 }통과(AA/AAA){ $slot-4 }
+
+site.brand.w1.wcagbody = { $slot-1 } 로고는 모든 표면에서 조합이 하나예요. #E8913A 고리에 #FFCC33 빛살이에요. 로고는 텍스트가 아니라 그래픽이므로 WCAG 텍스트 대비 규칙이 적용되지 않고, sol orange는 크림색과 흰색 위에서도 그대로 써요. 주황색 텍스트는 달라요. 흰색, surface cream, tile cream 위에서 보통 크기의 주황색 텍스트와 링크에는 #A15F17 색을 써요(셋 모두에서 4.5:1을 넘어요. 옅은 주황색과 톤 위에는 #1A1A1A 색을 쓰세요). 포커스 링과 큰 텍스트에는 #B06A1A 색을 쓸 수 있어요(3:1을 넘어요). 그래픽 바탕으로 쓰는 순수한 ink #1A1A1A 위에서는 #E8913A 색이 로고와 장식용으로 7.08:1을 넘지만, 라이트용 주황색 텍스트 두 가지는 모두 4.5:1을 통과하지 못해요(#B06A1A 4.08:1, #A15F17 3.45:1). 그래서 순수한 ink 위의 텍스트에는 흰색 #FFFFFF를 써요. 웹과 앱의 다크 모드에서는 주황색 텍스트와 포커스에 #F2A451 색을 쓰고(#332820 위에서 7.0:1, #2B231C 위에서 7.5:1, #221C19 위에서 8.2:1), 기본 버튼은 언제나 단색 #E8913A 위에 어두운 잉크 #1A1A1A를 유지해요(7.08:1).
+
+site.brand.w1.wcagheading = 주황색: 로고와 텍스트의 차이 및 WCAG 대비
+
+site.brand.w1.white = 흰색
+
+site.brand.w1.whiterole = 종이 바탕과 떠 있는 카드
+
+site.brand.w1.whybody = { $slot-1 } 로고는 태양 그 자체예요. 열린 고리 둘레에 안쪽으로 휜 빛살 열 개가 있고, 안에는 아무것도 넣지 않아요. { $slot-2 }의 회사 wordmark는 같은 빛살과 고리를, 안에 "pbc"를 담을 수 있도록 더 넓게 그린 것이에요. { $slot-3 }의 고리는 일부러 열어 두었어요. 뒤에 상자나 판이 필요 없어요.
+
+site.brand.w2.cmpbtn1label = 기본 버튼
+
+site.brand.w2.cmpbtn1spec = 단색 #E8913A 채움, 잉크 #1A1A1A(두 모드에서 7.08:1), 마우스를 올리면 #DB8330
+
+site.brand.w2.cmpbtn2label = 보조 버튼
+
+site.brand.w2.cmpbtn2spec = 투명 채움, 1.5 px --hairline-2 테두리, --ink 텍스트
+
+site.brand.w2.cmpbtn2text = 문서 둘러보기
+
+site.brand.w2.cmpbtn3label = 위험 버튼
+
+site.brand.w2.cmpbtn3spec = --danger(라이트 #9F2D2D / 다크 #D7998C)로 채우고 --ink-on-danger(라이트 #FFFFFF 7.27:1 / 다크 #1A1A1A 7.31:1) 사용
+
+site.brand.w2.cmpbtn3text = 타일 제거
+
+site.brand.w2.cmpbtn4label = 텍스트 동작
+
+site.brand.w2.cmpbtn4spec = 구획마다 다음 단계 화살표 링크는 많아야 하나. 모든 카드에 화살표를 넣지 않음
+
+site.brand.w2.cmpbtn4text = 가이드 읽기 →
+
+site.brand.w2.cmpbtnshead = 버튼 및 링크
+
+site.brand.w2.cmpcopycss = CSS 복사
+
+site.brand.w2.cmpcsshead = 동작 줄이기 따르기
+
+site.brand.w2.cmperrbody = 이 컴퓨터에서 내 저널이 실행 중인지 확인한 다음 다시 시도하세요.
+
+site.brand.w2.cmperrhead = 오류 상자
+
+site.brand.w2.cmperrnote = --danger-wash 채움과 --danger 텍스트를 써요(두 화면 모드에서 4.5:1을 넘어요). 무엇이 실패했고 다음에 무엇을 하면 되는지 분명하게 알려 주세요.
+
+site.brand.w2.cmperrtitle = 내 저널에 연결하지 못했어요
+
+site.brand.w2.cmpintro = 소유자의 타일, 함께 쓰는 화면, 웹 도구를 위한 군더더기 없는 구성 요소예요. 아래의 모든 예시는 이 페이지에서 복사한 것과 같은 tokens.css와 tokens-dark.css를 써요.
+
+site.brand.w2.cmplinkbody = 색만으로 링크를 표시하지 않아요. 문장과 바닥글 줄의 링크는 평소에도 밑줄을 유지해요(1 px, 0.18 em 간격, 마우스를 올리면 2 px). 내비게이션 막대, 옆쪽 목차, 링크 목록, 테두리가 있는 버튼, 꺾쇠가 있는 행은 예외예요. 구획의 유일한 텍스트 동작은 평소에도 자체 1 px 밑줄을 유지해요.
+
+site.brand.w2.cmplinktitle = 본문 링크 규칙
+
+site.brand.w2.cmpmotionbody = 움직임에는 그럴 만한 이유가 있어야 해요. 소유자의 조치에 바로 답하거나, 실시간 상태를 나타내는 움직임이에요(1초에 한 바퀴 도는 연결 중 로고나 1분에 한 번씩 움직이는 dayground처럼요). 스크롤할 때 떠오르는 효과, 마우스를 올리면 들리는 카드, 장식용 반복 애니메이션은 넣지 말고, prefers-reduced-motion을 언제나 따르세요.
+
+site.brand.w2.cmpmotionhead = 차분한 움직임
+
+site.brand.w2.cmpmotionlive = 실시간 움직임(1.0 s/회전)
+
+site.brand.w2.cmpmotionstatic = 동작 줄이기(정지 프레임)
+
+site.brand.w2.cmpmotiontoggle = 동작 줄이기 미리 보기
+
+site.brand.w2.cmppanelhead = 불투명한 패널 및 묶인 행
+
+site.brand.w2.cmppanelnote = 구획마다 불투명한 패널 하나를 쓰고, 그 안의 행은 가는 선으로 나누며, 더 깊이 겹쳐 넣지 않아요.
+
+site.brand.w2.cmprow1k = 저널 주소
+
+site.brand.w2.cmprow1v = 이 컴퓨터의 로컬
+
+site.brand.w2.cmprow2k = 화면 모드
+
+site.brand.w2.cmprow2v = 시스템 설정을 따름
+
+site.brand.w2.cmprow3k = 업데이트
+
+site.brand.w2.cmprow3v = 설치 전에 검증됨
+
+site.brand.w2.cmpsettingshead = 설정 패널
+
+site.brand.w2.dlpng = PNG 다운로드
+
+site.brand.w2.dlpng2048 = PNG 다운로드(2048 px)
+
+site.brand.w2.dlsvg = SVG 다운로드
+
+site.brand.w2.doseconstruction = 선으로만(바깥쪽)
+
+site.brand.w2.dosefull = 면으로 채워(안쪽)
+
+site.brand.w2.dosehalf = 절반만 채워(안쪽)
+
+site.brand.w2.dosesparse = 드문드문 채워(안쪽)
+
+site.brand.w2.fielddosearia = 배경 면의 채움 정도
+
+site.brand.w2.fieldguidance = 물건의 바깥쪽에는 '선으로만'(윤곽선, 채움 없음) 하나만 쓸 수 있어요. 드문드문 채운 것, 절반만 채운 것, 면으로 채운 것은 안감, 면지, 색을 뿌린 책장 가장자리 같은 안쪽 면에 써요.
+
+site.brand.w2.fndcolground = 바탕 및 강조색
+
+site.brand.w2.fndcollogo = 로고 및 글꼴
+
+site.brand.w2.fndcolsurf = 표면
+
+site.brand.w2.fndcoltier = 단계
+
+site.brand.w2.fndintro = { $slot-1 }이 왜 지금의 모습과 느낌인지, 그리고 브랜드가 여러 표면으로 넓어지면서도 어떻게 흐트러지지 않는지 설명해요.
+
+site.brand.w2.fndnamebody = { $slot-1 }이라는 이름은 중세의 선스톤(아이슬란드어: sólarsteinn)에서 왔어요. 흐린 날에 뱃사람들이 태양의 위치를 찾는 데 쓰던 항해용 수정이에요. 뜻은 같아요. 구름 너머에서 또렷한 신호를 찾는 것이에요.
+
+site.brand.w2.fndnamehead = 이름
+
+site.brand.w2.fndp1body = 모든 표면은 { $slot-1 }이 만들어진 방식을 보여 줘요. 제3자 추적기는 하나도 없고, 글꼴은 자체 호스팅하거나 시스템 글꼴을 쓰고, 파일은 검증할 수 있고, 설명은 분명해요.
+
+site.brand.w2.fndp1title = 구조적 신뢰
+
+site.brand.w2.fndp2body = 따로 놓인 불투명한 종이 패널, 가는 구분선, 단색 브랜드 채움을 쓰고, 카드를 겹겹이 넣지 않아요. 움직임은 조치에 답하거나 실제 상태를 전할 때만 나타나요.
+
+site.brand.w2.fndp2title = 절제된 레이아웃
+
+site.brand.w2.fndp3body = dayground는 소유자의 시스템 화면 모드 안에서 태양을 따라가고, 시계에 맞춰 모드를 뒤집지 않아요. 다크 모드는 차가운 회색이 아니라 따뜻한 흙빛과 잉크색을 섞어요.
+
+site.brand.w2.fndp3title = 햇빛과 따뜻한 어둠
+
+site.brand.w2.fndp4body = 참여를 끌어내기보다 소유자를 위해 만들었어요. 카운트다운도, 홍보용 배지도, 정보용 파란색도, 다크 패턴도 없어요.
+
+site.brand.w2.fndp4title = 가만히 있을 때의 차분함
+
+site.brand.w2.fndprinhead = 네 가지 디자인 원칙
+
+site.brand.w2.fndt1ground = 따뜻한 크림색 또는 종이 흰색. 단색 주황색 채움과 접근성 기준에 맞는 주황색 텍스트
+
+site.brand.w2.fndt1logo = dayground 또는 대표 영역의 로고. 디스플레이는 Comfortaa Bold, 본문은 Inter
+
+site.brand.w2.fndt1name = 1단계 · 브랜드를 앞세움
+
+site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
+
+site.brand.w2.fndt2ground = 따뜻한 크림색 또는 중립 바탕. 저널 화면 안에서는 패싯별 색상 허용
+
+site.brand.w2.fndt2logo = 첫 시작 화면과 진입 화면에서는 브랜드를 온전히 드러내고, 작업 화면에서는 작고 차분한 로고 조합
+
+site.brand.w2.fndt2name = 2단계 · 제품 인터페이스
+
+site.brand.w2.fndt2surf = 저널 대시보드, { $slot-1 }
+
+site.brand.w2.fndt3ground = 자체 팔레트. { $slot-1 } 태양은 일부러 쓰지 않음
+
+site.brand.w2.fndt3logo = 자체 로고 또는 wordmark, 자체 글꼴. 소문자 어조와 절제는 공유
+
+site.brand.w2.fndt3name = 3단계 · 자매 브랜드
+
+site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndt4ground = 종이 또는 surface cream. 접근성 기준에 맞는 주황색 텍스트만 쓰고, 새로 만든 강조색은 쓰지 않음
+
+site.brand.w2.fndt4logo = 작은 로고 조합 또는 없음. 본문은 시스템 글꼴도 가능
+
+site.brand.w2.fndt4name = 4단계 · 유틸리티 및 포털
+
+site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
+
+site.brand.w2.fndtiershead = 네 가지 표면 단계
+
+site.brand.w2.fndtiersintro = 맞춘다는 것이 똑같게 만든다는 뜻은 아니에요. 모든 웹 표면은 소문자 문장과 절제를 함께 지키고, 모든 { $slot-1 } 표면은 토큰과 대비의 뼈대를 공유하며, 각 표면은 네 단계 중 하나에 속해요.
+
+site.brand.w2.groundaria = 바탕
+
+site.brand.w2.laybpdesktop = 데스크톱
+
+site.brand.w2.laybpdesktopdesc = 1280 x 800에서 테스트. 콘텐츠 폭 1120 px, 읽기 단 640 px
+
+site.brand.w2.laybphead = 중단점 및 터치 영역 하한
+
+site.brand.w2.laybpmobile = 모바일
+
+site.brand.w2.laybpmobiledesc = 모바일 우선 CSS, 390 x 844에서 테스트
+
+site.brand.w2.laybptablet = 태블릿
+
+site.brand.w2.laybptabletdesc = 768 x 1024에서 테스트
+
+site.brand.w2.layddhead = 모양의 올바른 예 · 잘못된 예
+
+site.brand.w2.layiconbody = 인터페이스 아이콘은 차분하고 가는 선 체계에 맞춰, 끝이 둥글고 굵기가 하나인 또렷한 선 그림으로 유지해요. { $slot-1 } 태양은 브랜드 로고, 상태 표시, dayground에만 쓰고, 기능 목록을 장식용 아이콘 타일로 채우지 마세요.
+
+site.brand.w2.layiconhead = 아이콘
+
+site.brand.w2.layintro = 여덟 단계의 간격 척도, 세 가지 레이아웃 중단점, 분명한 터치 영역 하한, 그리고 몇 가지 모서리 반지름이에요.
+
+site.brand.w2.laypointer = 포인터 전용 하한
+
+site.brand.w2.laypointerdesc = 데스크톱 메뉴 막대, 브라우저 확장 프로그램 팝업, 간결한 유틸리티 창. 확실하지 않으면 44 px 사용
+
+site.brand.w2.layrad1desc = dayground 위의 불투명한 종이 구획
+
+site.brand.w2.layrad1title = 섹션 패널
+
+site.brand.w2.layrad2title = 카드, 그룹 및 메뉴
+
+site.brand.w2.layrad3title = 버튼 및 입력란
+
+site.brand.w2.layrad4desc = 반지름은 변의 0.225배, 모서리 다듬기 0.6. 모든 타일이 맞도록 곡선 하나를 공유
+
+site.brand.w2.layrad4title = 앱 아이콘 및 QR 타일
+
+site.brand.w2.layrad4val = 이어지는 곡선의 squircle
+
+site.brand.w2.layshapehead = 모양 및 모서리 반지름
+
+site.brand.w2.laysp1 = 좁은 인라인 간격
+
+site.brand.w2.laysp2 = 컨트롤 및 아이콘 간격
+
+site.brand.w2.laysp3 = 간결한 카드의 안쪽 여백
+
+site.brand.w2.laysp4 = 기본 입력란 및 목록 간격
+
+site.brand.w2.laysp5 = 패널 안쪽 여백(모바일) 및 그룹 간격
+
+site.brand.w2.laysp6 = 섹션 안의 하위 블록
+
+site.brand.w2.laysp7 = 주요 콘텐츠 간격
+
+site.brand.w2.laysp8 = 구획 및 대표 영역의 여유 공간
+
+site.brand.w2.layspacehead = 간격 척도
+
+site.brand.w2.layspaceintro = 레이아웃 간격 척도는 CSS 사용자 지정 속성 여덟 개로 제공돼요({ $slot-1 }tokens.css{ $slot-2 } 파일의 { $slot-1 }--space-1{ $slot-2 }부터 { $slot-1 }--space-8{ $slot-2 }까지):
+
+site.brand.w2.laytouch = 터치 영역 하한
+
+site.brand.w2.laytouchdesc = 모바일의 기본 버튼과 입력란은 46 px. 손가락이 닿을 수 있는 모든 표면에 적용
+
+site.brand.w2.sdd1do = dayground 위에 불투명한 종이 패널을 따로 놓기
+
+site.brand.w2.sdd1dobody = 태양은 패널 사이의 틈에서만 보이게 하고, 텍스트 뒤로 절대 번지지 않게 하세요.
+
+site.brand.w2.sdd1dont = 반투명 유리 효과나 겹겹이 넣은 카드를 쓰지 않기
+
+site.brand.w2.sdd1dontbody = backdrop-filter로 흐리게 한 패널과 카드 안에 쌓은 카드는 피하세요.
+
+site.brand.w2.sdd2do = 실제 결과물에 차분하고 가는 선으로 테두리 두르기
+
+site.brand.w2.sdd2dobody = 실제 화면과 실제 출력물을 간단한 캡션과 함께 보여 주세요.
+
+site.brand.w2.sdd2dont = 가짜 창 버튼이나 번호를 넣은 원을 추가하지 않기
+
+site.brand.w2.sdd2dontbody = 장식용 신호등 버튼, 그라데이션 카드, 색을 입힌 단계 번호 원은 넣지 마세요.
+
+site.brand.w2.seccomponents = 구성 요소 및 움직임
+
+site.brand.w2.secfoundations = 기본 요소
+
+site.brand.w2.seclayout = 레이아웃, 간격 및 모양
+
+site.brand.w2.studioalt = { $slot-1 } 배경 이미지 미리 보기
+
+site.brand.w2.studiodownloadok = 다운로드됨
+
+site.brand.w2.studiogink = 잉크색(#1A1A1A)
+
+site.brand.w2.studiogsurface = surface cream(#FEFCF8)
+
+site.brand.w2.studiogtile = tile cream(#FCF3E4)
+
+site.brand.w2.studiohead = { $slot-1 } 배경 이미지 만들기
+
+site.brand.w2.studiointro = 소셜 카드, 슬라이드, 정사각형 이미지에 바로 내보낼 수 있는 배경 이미지를 브라우저에서 직접 구성하세요. 모든 것을 로컬에서 그리고, 네트워크 요청은 하나도 없어요.
+
+site.brand.w2.studiolblground = 바탕
+
+site.brand.w2.studiolbllockup = 로고 조합
+
+site.brand.w2.studiolblmotif = 모티프
+
+site.brand.w2.studiolblsize = 크기
+
+site.brand.w2.studiolhoriz = { $slot-1 }(가로)
+
+site.brand.w2.studiolnone = 없음
+
+site.brand.w2.studiolstacked = { $slot-1 }(세로)
+
+site.brand.w2.studiomdayevening = dayground: 저녁
+
+site.brand.w2.studiomdaymidday = dayground: 한낮
+
+site.brand.w2.studiomdaymorning = dayground: 아침
+
+site.brand.w2.studiomfconst = 배경 면: 선으로만
+
+site.brand.w2.studiomffull = 배경 면: 면으로 채워
+
+site.brand.w2.studiomfhalf = 배경 면: 절반만 채워
+
+site.brand.w2.studiomfsparse = 배경 면: 드문드문 채워
+
+site.brand.w2.studiomsolar = 태양 계기
+
+site.brand.w2.studionojs = 브라우저에서 로컬로 나만의 배경 이미지를 구성하고 내보내려면 JavaScript를 켜세요.
+
+site.brand.w2.studionote = 브라우저에서 로컬로 렌더링해요. 어떤 서버로도 아무것도 보내지 않아요.
+
+site.brand.w2.studiosizeslide = 슬라이드(1920 x 1080)
+
+site.brand.w2.studiosizesocial = 소셜 카드(1200 x 630)
+
+site.brand.w2.studiosizesquare = 정사각형(1080 x 1080)
+
+site.brand.w2.tdd1do = Comfortaa는 디스플레이 제목과 로고 조합에만 쓰기
+
+site.brand.w2.tdd1dobody = 제목, 문단, 버튼, 레이블은 Inter에 맡기세요.
+
+site.brand.w2.tdd1dont = 이어지는 본문이나 버튼에 Comfortaa를 쓰지 않기
+
+site.brand.w2.tdd1dontbody = 둥근 기하학적 디스플레이 글꼴은 본문 크기에서 읽기 어려워져요.
+
+site.brand.w2.tdd2do = 주황 선이 붙은 소문자 작은 머리글 쓰기
+
+site.brand.w2.tdd2dobody = 18 x 2 px 막대 뒤에 접근성 기준에 맞는 주황색 Inter Bold 13 px, 자간은 0이에요.
+
+site.brand.w2.tdd2dont = 자간을 벌린 대문자 머리글이나 장식용 알약 모양 머리글을 쓰지 않기
+
+site.brand.w2.tdd2dontbody = 자간을 벌린 대문자 레이블과 장식용 알약 모양 머리글은 더는 쓰지 않아요.
+
+site.brand.w2.typeappbody = 앱 본문
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }, 네이티브 앱과 저널 대시보드의 간결한 인터페이스
+
+site.brand.w2.typeddhead = 글꼴의 올바른 예 · 잘못된 예
+
+site.brand.w2.typefloor = 절대 하한
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }, 웹이나 앱 어디에서도 12 px보다 작게 쓰지 않음
+
+site.brand.w2.typeintro = 브랜드 글꼴 두 가지와 시스템 고정폭 글꼴을 써요. Comfortaa와 Inter는 오픈 소스이고 { $slot-1 }에서 자체 호스팅하며, 글꼴 CDN에서는 절대 불러오지 않아요. 모든 글자가 소문자라서 크기와 굵기와 색이 위계를 만들어요.
+
+site.brand.w2.typemultibody = { $slot-1 } 사이트와 앱은 자체 호스팅하는 라틴 글꼴, 시스템의 문자별 대체 글꼴, 문자별 타이포그래피 규칙으로 여러 문자 체계를 지원해요. 버마어는 위아래로 쌓이는 부호가 절대 부딪치지 않도록 제목의 줄 높이를 1.65로 높여요. 한국어는 음절 사이가 아니라 띄어쓰기에서 줄이 바뀌도록 루트에 word-break: keep-all을 설정해요. 그리고 고유명사와 라틴 문자가 아닌 문자가 자연스럽게 표시되도록, 저희의 소문자 표기는 CSS text-transform으로 바꾸지 않고 처음부터 소문자로 써요.
+
+site.brand.w2.typemultihead = 여러 언어를 위한 세심함
+
+site.brand.w2.typenamedhead = 이름을 붙인 웹 스타일 일곱 가지
+
+site.brand.w2.typepairact = 작동 방식 읽기 →
+
+site.brand.w2.typepairbody = 모든 것이 내가 소유한 컴퓨터의 날짜별 폴더에 남아 있어요. 백업하거나 내보내거나, 이미 쓰고 있는 AI 에이전트를 연결할 수 있어요.
+
+site.brand.w2.typepaircap = 이름을 붙인 스타일이 불투명한 종이 패널 하나 안에서 어떻게 어우러지는지 보여 줘요.
+
+site.brand.w2.typepaireye = 내 저널
+
+site.brand.w2.typepairh = 모든 사람, 메모, 전사문을 아우르는 검색
+
+site.brand.w2.typepairhead = 실제로 함께 쓰기
+
+site.brand.w2.typepairlede = { $slot-1 } 앱은 앱에 공유한 것을 받고, 그 모두가 내 저널에 들어가요.
+
+site.brand.w2.typepairmeta = mac, windows, linux · 오픈 소스 · 계정 필요 없음
+
+site.brand.w2.typescalehead = 크기 및 하한
+
+site.brand.w2.typestack1face = Comfortaa Bold(700)
+
+site.brand.w2.typestack1role = 디스플레이
+
+site.brand.w2.typestack1use = 브랜드가 말하는 곳이면 반드시 써요. 페이지 제목, 대표 헤드라인, 윤곽선으로 바꾼 로고 조합이에요. 문단이나 본문 UI에는 절대 쓰지 않아요.
+
+site.brand.w2.typestack2face = Inter(400 / 600 / 700)
+
+site.brand.w2.typestack2role = 본문 및 UI
+
+site.brand.w2.typestack2use = 섹션 제목, 이어지는 본문, 컨트롤에 우선으로 써요. Inter를 함께 담지 않는 유틸리티 표면에서는 시스템 산세리프 글꼴로 자연스럽게 바뀌어요.
+
+site.brand.w2.typestack3face = 시스템 고정폭 글꼴
+
+site.brand.w2.typestack3role = 코드 및 데이터
+
+site.brand.w2.typestack3use = 16진수 값, 파일 이름, 터미널 명령, SHA-256 다이제스트, CSS 사용자 지정 속성에 써요.
+
+site.brand.w2.typestackshead = 세 가지 글꼴 모음
+
+site.brand.w2.typewebbody = 웹 본문
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, 줄 높이 1.6
+
 site.brand.whitefordarkbackgrounds = 흰색, 어두운 배경용
 
 site.brand.whitefordarkbackgroundsgarments = 흰색 { $slot-1 } 어두운 배경 { $slot-2 } 의류용
@@ -288,6 +1172,8 @@ site.brandmerch.cloths = 천
 
 site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }색상.{ $slot-2 } 물건 하나에 몇 가지 색을 쓸 수 있는지는 { $slot-3 }색상과 바탕{ $slot-4 }에 있어요. 인쇄할 때는 { $slot-5 }브랜드 페이지{ $slot-6 }에 나온 대로 16진수 값을 변환하세요. 업체에 별색이 필요한 경우, 저희 시안에서는 sol orange가 PMS 144 C와, sol gold가 PMS 123 C와 맞았어요. 시안에서 16진수 값과 비교해 확인하세요.
 
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }색상.{ $slot-2 } 물건 하나에 몇 가지 색을 쓸 수 있는지는 { $slot-3 }색상{ $slot-4 }에 있어요. 인쇄할 때는 { $slot-5 }브랜드 페이지{ $slot-6 }에 나온 대로 16진수 값을 변환하세요. 업체에 별색이 필요한 경우, 저희 시안에서는 sol orange가 PMS 144 C와, sol gold가 PMS 123 C와 맞았어요. 시안에서 16진수 값과 비교해 확인하세요.
+
 site.brandmerch.coversunrise = 표지, 일출
 
 site.brandmerch.coversunset = 표지, 일몰
@@ -305,6 +1191,8 @@ site.brandmerch.eveningink = 저녁, 잉크색
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }이 페이지의 모든 크기, 거리, 위치는 시작점으로 삼는 안내예요.{ $slot-2 } 최종 결정은 디자인하고 시안을 볼 때 실제 물건 위에서 눈으로 보고 해요.
 
 site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }브랜드 시스템{ $slot-2 }을 실제 물건에 적용하는 방법이에요. 셔츠, 가방, 노트, 휴대전화 케이스, 머그잔, 천, 태그를 다뤄요. 지금 쓰고 있는 참고 자료이고, 계속 바뀔 거예요.
+
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = { $slot-1 }브랜드 시스템{ $slot-2 }을 실제 물건에 적용하는 방법이에요. 셔츠, 가방, 노트, 휴대전화 케이스, 머그잔, 천, 태그를 다뤄요. 지금 쓰고 있는 참고 자료이고, 계속 바뀔 거예요.
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = { $slot-1 } 브랜드 시스템을 셔츠, 가방, 노트, 휴대전화 케이스, 머그잔, 천, 태그에 적용하는 방법이에요. 지금 쓰고 있는 참고 자료예요.
 
@@ -561,6 +1449,7 @@ site.chrome.download = 다운로드
 site.chrome.earlydaysonamaconwindows = { $slot-1 }초기 단계예요.{ $slot-2 } mac과 { $slot-3 }, 그리고 휴대전화에는 { $slot-4 }을 여느 앱처럼 설치해요. { $slot-5 }에서는 설정할 때 터미널에서 한 단계를 거쳐요. 거친 부분이 몇 군데 있을 거예요. 발견하면 { $slot-6 }알려 주세요{ $slot-7 }.
 
 site.chrome.english.notice = 개인정보 처리방침과 서비스 포털의 계약 단계는 영어로 되어 있어요. 궁금한 점이 있으면 support.solstone.app에서 문의하세요.
+
 site.chrome.english.notice.privacyonly = 개인정보 처리방침은 영어로 되어 있어요. 궁금한 점이 있으면 support.solstone.app에서 문의하세요.
 
 site.chrome.footer = 바닥글
@@ -621,7 +1510,7 @@ site.custodybrowser.alreadyheld = 이미 있음
 
 site.custodybrowser.answeredalreadyheld = 응답: 이미 있음
 
-site.custodybrowser.answeredreceivednotwritten = 응답: 받았지만 저장되지 않음
+site.custodybrowser.answeredreceivednotwritten = 응답을 기다리는 중
 
 site.custodybrowser.answeredwritten = 응답: 저장됨
 
@@ -629,13 +1518,13 @@ site.custodybrowser.audio1405to1410 = 오디오, 14:05~14:10
 
 site.custodybrowser.checking = 확인 중
 
-site.custodybrowser.eachfilegoestoyourjournalwith = 각 파일은 지문과 함께 내 저널로 가요. 업로드가 끝난 것은 응답이 아니므로, 세 파일 모두 휴대전화에 남아 있어요.
+site.custodybrowser.eachfilegoestoyourjournalwith = 이 예에서 휴대전화는 파일 세 개를 따로따로 보내요. 내 저널의 보고를 기다리는 동안 휴대전화에 각 파일을 남겨 둬요.
 
 site.custodybrowser.fiveminutesaretakeninandwait = 5분을 받아 휴대전화에 두고 내 저널을 기다려요. 아직 어디로도 가지 않았어요.
 
 site.custodybrowser.held = 보관 중
 
-site.custodybrowser.keptgoesagainlater = 남겨 둠, 나중에 다시 보냄
+site.custodybrowser.keptgoesagainlater = 휴대전화에 남겨 둠
 
 site.custodybrowser.noanswerkept = 응답 없음, 남겨 둠
 
@@ -645,13 +1534,13 @@ site.custodybrowser.onitswaystillhere = 가는 중, 아직 여기에도 있음
 
 site.custodybrowser.onthisphone = 이 휴대전화에 있음
 
-site.custodybrowser.receivednotwritten = 받았지만 저장되지 않음
+site.custodybrowser.receivednotwritten = 아직 응답 없음
 
 site.custodybrowser.removedfromthephone = 휴대전화에서 제거됨
 
 site.custodybrowser.screen1405to1410 = 화면, 14:05~14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = 휴대전화가 가지고 있는 사본을 다시 확인한 다음, 내 저널이 보관하고 있는 두 개는 휴대전화에서 제거해요. 화면 파일은 남아 있다가 나중에 다시 가요.
+site.custodybrowser.thephonechecksitsowncopiesagain = 오디오 파일과 위치 파일은 지문이 일치하므로 휴대전화가 그 사본을 제거해요. 화면 파일은 아직 응답이 없으므로 남겨 둬요.
 
 site.custodybrowser.whereyouwere1405to14 = 있던 곳, 14:05~14:10
 
@@ -659,7 +1548,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = 응답이 없으면
 
 site.custodybrowser.written = 저장됨
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = 내 저널은 모든 파일에 대해 알려 줘요. 위치는 이미 있었고, 화면 파일은 도착했지만 저장되지 않았어요.
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = 내 저널은 오디오를 저장했고, 위치 파일은 이미 가지고 있었어요. 휴대전화는 화면 파일에 대한 응답을 아직 기다리고 있어요.
 
 site.daygroundplayground.afternoon = 오후
 
@@ -932,6 +1821,8 @@ site.daygroundspec.thecoordinatescomefromthefirstof = 좌표는 다음 세 단�
 site.daygroundspec.thecrossfadedaynightlinearacross = **교차 전환:** 낮 → 밤은 30분의 박명마다 선형으로, 밤 → 한밤은 { $slot-1 } 값으로 전환해요(§ 4a). 그래서 모서리의 빛이 꺼지는 만큼 바탕이 깊어지고, 빛이 돌아오는 만큼 바탕도 돌아와요.
 
 site.daygroundspec.thedaygroundcropsandfadesthelogo = dayground는 일부러 로고를 자르고 옅게 해요. [dayground의 한 순간]({ $slot-1 }을 담은 물건도 로고를 잘라요. 그 밖의 곳에서는 로고를 있는 그대로 두세요.
+
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = dayground는 일부러 로고를 자르고 옅게 해요. [dayground의 한 순간]({ $slot-1 }을 담은 물건도 로고를 잘라요. 그 밖의 곳에서는 로고를 있는 그대로 두세요.
 
 site.daygroundspec.thedaygroundisabackgroundeverythingthat = dayground는 배경이에요. 의미를 전하는 것은 모두 그 위에, 자체 컨테이너 안에 놓여요.
 
@@ -1785,7 +2676,9 @@ site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [앱 개발]({ $slot-1
 
 site.llmstxt.blog = [블로그]({ $slot-1 } { $slot-2 }, 저널, 앱과 그 작동 방식에 대한 업데이트, 단계별 안내, 글
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [브랜드]({ $slot-1 } { $slot-2 } 로고, 로고 조합, 앱 아이콘, 색상, 단어. 무료로 쓸 수 있고, 계정도 허락을 구하는 이메일도 필요 없어요.
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [브랜드]({ $slot-1 } { $slot-2 } 로고, 로고 조합, 상태 로고, 앱 아이콘, 색상, 브랜드 시스템, 어조, 디자인 토큰. 무료로 쓸 수 있고, 계정도 허락을 구하는 이메일도 필요 없어요.
+
+site.llmstxt.brandmd = [브랜드(일반 텍스트)]({ $slot-1 } 코딩 에이전트를 위해 일반 텍스트 마크다운 파일 하나로 만든 { $slot-2 } 브랜드 가이드: 자료 URL, 상태 로고, 색상, 다크 토큰, 시스템 도형, 어조.
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [브랜드 시스템]({ $slot-1 } { $slot-2 } 브랜드의 나머지: 숫자, 정해진 팔레트, 한 가지 선 굵기, 태양 계기, 배경 면, 하루 중 시간대별 로고, 단어, 이름을 붙인 텍스트 스타일.
 
