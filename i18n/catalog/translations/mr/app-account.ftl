@@ -878,7 +878,7 @@ account.portal.newest = सर्वात नवीन
 
 account.portal.no = नाही
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = ॲनालिटिक्स नाही, वर्तनाचा डेटा नाही, तृतीय पक्षाचे ट्रॅकिंग नाही: हे वचन नाही, ही रचनेतच असलेली बांधिलकी आहे, आणि तिचा आधार म्हणजे
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = ॲनालिटिक्स नाही, वर्तनाचा डेटा नाही, तृतीय पक्षांकडून होणारे ट्रॅकिंग नाही: हे वचन नाही, ही रचनेतच असलेली बांधिलकी आहे, आणि तिचा आधार म्हणजे
 
 account.portal.noticeversion = सूचनेची आवृत्ती
 
