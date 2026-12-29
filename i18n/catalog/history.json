@@ -9455,6 +9455,18 @@
       "selector": null
     },
     {
+      "id": "account.portal.english.notice.checkoutonly",
+      "resource": "m6163636f756e742e706f7274616c2e656e676c6973682e6e6f746963652e636865636b6f75746f6e6c79",
+      "namespace": "account.portal.english.notice",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
       "id": "account.portal.english.notice.withterms",
       "resource": "m6163636f756e742e706f7274616c2e656e676c6973682e6e6f746963652e776974687465726d73",
       "namespace": "account.portal.english.notice",
@@ -43898,6 +43910,18 @@
     {
       "id": "site.chrome.english.notice.somesteps",
       "resource": "m736974652e6368726f6d652e656e676c6973682e6e6f746963652e736f6d657374657073",
+      "namespace": "site.chrome.english.notice",
+      "owner": "website",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "site.chrome.english.notice.stepsonly",
+      "resource": "m736974652e6368726f6d652e656e676c6973682e6e6f746963652e73746570736f6e6c79",
       "namespace": "site.chrome.english.notice",
       "owner": "website",
       "tombstone": false,

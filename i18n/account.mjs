@@ -231,11 +231,13 @@ export function withRenewal(fn, locale = accountLocale()) {
 }
 
 // The message that says what is still in English, or null where nothing is left to say.
-export function englishNoticeId() {
+export function englishNoticeId(published = PRIVACY_LOCALES) {
   if (!termsTranslated()) return 'account.portal.english.notice';
   const id = noticeId(withdrawalLocale() !== SOURCE_LOCALE, cancelLocale() !== SOURCE_LOCALE, checkoutLocale() !== SOURCE_LOCALE);
-  // With every step translated the line names only the privacy policy.
-  return id === noticeId(true, true, true) && PRIVACY_LOCALES.includes(accountLocale()) ? null : id;
+  if (!published.includes(accountLocale())) return id;
+  // Once the privacy policy is in the reader's language, the line stops naming it.
+  if (id === noticeId(true, true, true)) return null;
+  return id === noticeId(true, true, false) ? 'account.portal.english.notice.checkoutonly' : id;
 }
 
 // Resolve labels before switching to the language of a particular step.

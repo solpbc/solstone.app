@@ -1,0 +1,16 @@
+{
+  "description": "One-line notice of what is still in English, for a language that has the services Terms, the withdraw and cancel steps and the privacy policy, while checkout is still in English. Takes the place of account.portal.english.notice.withwithdrawalcancel there.",
+  "context": "Services portal footer, sign-in, billing and service pages, only for a language listed in i18n/privacy.mjs. Arrives with approved rows (i18n/import-rows.mjs), so don't translate it on its own. Keep support.solstone.app verbatim.",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 220,
+  "source_revision": "1631d41b43d23de91bb249933c0894e48e6bef8e9f035136342a77473de0066c",
+  "risk": "legal",
+  "auto_merge": false
+}

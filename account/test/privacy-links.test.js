@@ -2,12 +2,14 @@ import { describe, expect, it } from 'vitest';
 import {
   PACKAGED_LOCALES,
   SOURCE_LOCALE,
+  english,
   englishNoticeId,
+  htmlText,
   localeSlug,
   withRequestLocale,
 } from '../../i18n/account.mjs';
 import { PRIVACY_LOCALES } from '../../i18n/privacy.mjs';
-import { TERMS_LOCALES } from '../../i18n/generated/terms-locales.mjs';
+import { CHECKOUT_LOCALES, TERMS_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import worker from '../src/index.js';
 import { renderEnableSpbConsent } from '../src/html.js';
 import { makeTestEnv } from './helpers.js';
@@ -15,6 +17,8 @@ import { makeTestEnv } from './helpers.js';
 const ORIGIN = 'https://services.solstone.app';
 // A fully translated language whose privacy policy is still English.
 const UNPUBLISHED = TERMS_LOCALES.find((locale) => !PRIVACY_LOCALES.includes(locale));
+// What a published language still says is in English: nothing, or only its checkout.
+const lineId = (locale) => withRequestLocale({ locale }, () => englishNoticeId());
 const privacyLinks = (page) => [...page.matchAll(/href="(https:\/\/solpbc\.org\/(?:[a-z0-9-]+\/)?privacy(?:#[^"]*)?)"/g)].map((m) => m[1]);
 const get = async (path, language) => (await worker.fetch(new Request(`${ORIGIN}${path}`, {
   headers: { 'Accept-Language': language },
@@ -41,7 +45,7 @@ describe('privacy links follow the reader\'s language', () => {
     for (const page of [await get(`/terms?lang=${slug}`, UNPUBLISHED), await get('/terms', locale)]) {
       expect(page).toContain(`<html lang="${locale}"`);
       expect(privacyLinks(page)).toEqual(at(links, slug));
-      expect(page).not.toContain('english-notice');
+      expect(page.includes('english-notice')).toBe(lineId(locale) !== null);
     }
   });
 
@@ -56,14 +60,23 @@ describe('privacy links follow the reader\'s language', () => {
     expect(privacyLinks(page)).toEqual(at(await english(), 'en'));
   });
 
-  it('draws no line on a pay page where nothing is left in English', () => {
+  it('draws a line on a pay page only where something is left in English', () => {
     expect(payPage(UNPUBLISHED)).toContain('english-notice');
     for (const locale of PRIVACY_LOCALES) {
       const page = payPage(locale);
-      expect(page).not.toContain('english-notice');
+      expect([null, 'account.portal.english.notice.checkoutonly']).toContain(lineId(locale));
+      expect(page.includes('english-notice')).toBe(lineId(locale) !== null);
       expect(privacyLinks(page).every((link) => link.includes(`/${localeSlug(locale)}/privacy`))).toBe(true);
-      expect(withRequestLocale({ locale }, englishNoticeId)).toBeNull();
     }
-    expect(withRequestLocale({ locale: SOURCE_LOCALE }, englishNoticeId)).not.toBeNull();
+  });
+
+  it('has a translated line that leaves the policy out where checkout is still in English', () => {
+    for (const locale of TERMS_LOCALES.filter((entry) => !CHECKOUT_LOCALES.includes(entry))) {
+      withRequestLocale({ locale }, () => {
+        const id = englishNoticeId([locale]);
+        expect(id).toBe('account.portal.english.notice.checkoutonly');
+        expect(htmlText(id)).not.toBe(english(() => htmlText(id)));
+      });
+    }
   });
 });

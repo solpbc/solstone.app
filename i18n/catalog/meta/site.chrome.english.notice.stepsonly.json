@@ -1,0 +1,16 @@
+{
+  "description": "One-line footer notice on solstone.app for a language that has the privacy policy while some steps in the services portal are still in English. Takes the place of site.chrome.english.notice.somesteps there.",
+  "context": "Marketing site footer, only for a language listed in i18n/privacy.mjs. Arrives with approved rows (i18n/import-rows.mjs), so don't translate it on its own. Do not name any step; keep support.solstone.app verbatim.",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 220,
+  "source_revision": "e36e7fb7c3e0c86b8a88e9f21ed338029671e3c1379c092c3ba99f4125cf4109",
+  "risk": "legal",
+  "auto_merge": false
+}

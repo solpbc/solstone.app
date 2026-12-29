@@ -206,7 +206,9 @@ export function websiteEnglishNoticeId(
   if (privacyOnly.includes(targetLocale)) {
     return published.includes(targetLocale) ? null : 'site.chrome.english.notice.privacyonly';
   }
-  if (someSteps.includes(targetLocale)) return 'site.chrome.english.notice.somesteps';
+  if (someSteps.includes(targetLocale)) {
+    return published.includes(targetLocale) ? 'site.chrome.english.notice.stepsonly' : 'site.chrome.english.notice.somesteps';
+  }
   return 'site.chrome.english.notice';
 }
 

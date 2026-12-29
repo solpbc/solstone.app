@@ -4,8 +4,8 @@ import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { PRIVACY_LOCALES, privacySlug, withPrivacyLanguage } from '../i18n/privacy.mjs';
-import { SITE_PRIVACY_ONLY_LOCALES } from '../i18n/generated/terms-locales.mjs';
-import { PACKAGED_LOCALES, SOURCE_LOCALE, websiteEnglishNoticeId, websiteLocaleSlug } from '../i18n/website.mjs';
+import { SITE_SOME_STEPS_LOCALES } from '../i18n/generated/terms-locales.mjs';
+import { PACKAGED_LOCALES, SOURCE_LOCALE, websiteEnglishNoticeId, websiteLocaleSlug, websiteTextFor } from '../i18n/website.mjs';
 import { buildDist } from '../scripts/render-website.mjs';
 import { renderReleasesPage } from '../releases.js';
 import { createWorker } from '../worker.js';
@@ -43,11 +43,18 @@ test('only links to the bare privacy address move, keeping their #fragment', () 
   assert.equal(withPrivacyLanguage(page, null), page);
 });
 
-test('a published language leaves nothing to say on the public site', () => {
+test('a published language has no line naming the policy on the public site', () => {
   for (const locale of PRIVACY_LOCALES) {
     assert.ok(PACKAGED_LOCALES.includes(locale), `${locale} is packaged`);
-    assert.ok(SITE_PRIVACY_ONLY_LOCALES.includes(locale), `${locale} has every other step translated`);
-    assert.equal(websiteEnglishNoticeId(locale), null);
+    assert.ok([null, 'site.chrome.english.notice.stepsonly'].includes(websiteEnglishNoticeId(locale)), locale);
+  }
+});
+
+test('a language with steps still in English has a translated line that leaves the policy out', () => {
+  for (const locale of SITE_SOME_STEPS_LOCALES) {
+    const id = websiteEnglishNoticeId(locale, { published: [locale] });
+    assert.equal(id, 'site.chrome.english.notice.stepsonly');
+    assert.notEqual(websiteTextFor(locale, id), websiteTextFor(SOURCE_LOCALE, id));
   }
 });
 
@@ -63,7 +70,7 @@ test('built and negotiated pages link the policy in their language', async (t) =
     for (const name of ['index.html', 'install.html', 'features.html', 'brand/dayground.html']) {
       const page = read(join(slug, name));
       linksTo(page, `/${slug}/privacy`);
-      assert.ok(!page.includes('footer-english-notice'), `${slug}/${name} draws no notice`);
+      assert.equal(page.includes('footer-english-notice'), websiteEnglishNoticeId(locale) !== null, `${slug}/${name}`);
     }
     assert.ok(read(join(slug, 'install.html')).includes(`href="https://solpbc.org/${slug}/privacy#recording-laws"`));
   }
@@ -103,7 +110,7 @@ test('the releases page links the policy in its language', () => {
     for (const explicit of [true, false]) {
       const page = renderReleasesPage([], 'journal', { locale, explicit });
       linksTo(page, `/${slug}/privacy`);
-      assert.ok(!page.includes('footer-english-notice'));
+      assert.equal(page.includes('footer-english-notice'), websiteEnglishNoticeId(locale) !== null);
     }
   }
   linksTo(renderReleasesPage([], 'journal', { locale: SOURCE_LOCALE, explicit: true }), '/en/privacy');

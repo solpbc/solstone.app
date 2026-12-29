@@ -3649,6 +3649,12 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.portal.english.notice.checkoutonly": {
+    resourceKey: "m6163636f756e742e706f7274616c2e656e676c6973682e6e6f746963652e636865636b6f75746f6e6c79",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "account.portal.english.notice.withterms": {
     resourceKey: "m6163636f756e742e706f7274616c2e656e676c6973682e6e6f746963652e776974687465726d73",
     formatIntent: "text",

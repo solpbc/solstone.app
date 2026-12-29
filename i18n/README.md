@@ -96,8 +96,8 @@ generated output together.
 The policy lives on solpbc.org. Once `https://solpbc.org/<slug>/privacy` answers
 in a language, add that locale to `PRIVACY_LOCALES` in [privacy.mjs](privacy.mjs).
 Privacy links on pages in that language then point there, and the line saying the
-policy is in English comes off. A language with other steps still in English also
-needs a line that says so without naming the policy.
+policy is in English comes off. A language whose checkout is still in English
+keeps a line that says so without naming the policy.
 
 ## Draft locales
 
