@@ -310,6 +310,10 @@ a.ts-action:hover, .ts-action a:hover, .btn-text:hover { color: var(--orange-tex
    a wrapped heading's lines run into each other. */
 html:lang(my) body :is(h1, h2, h3, .ts-display, .ts-heading) { line-height: 1.65; }
 
+/* Hindi and Marathi hang marks above and below the line of letters: a wrapped
+   heading set tighter than this can touch the line under it. */
+html:is(:lang(hi), :lang(mr)) body :is(h1, h2, h3, .ts-display, .ts-heading) { line-height: 1.3; }
+
 /* Korean is written with spaces, so a line ends at one and never inside a word.
    Only a run too long for its line breaks. */
 html:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }

@@ -57,7 +57,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
     <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/static/tokens.css?v=12a9b3e7b2">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=87c0e9ea5a">
-    <link rel="stylesheet" href="/static/site.css?v=3082c9fbb2">
+    <link rel="stylesheet" href="/static/site.css?v=4ad167358f">
     <style>
         @media (max-width: 520px) { html:lang(de) #page-title { font-size: clamp(21px, 7vw, 30px); } }
     .page-intro, .stream-switch, .releases { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
