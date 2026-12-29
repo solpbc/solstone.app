@@ -1112,7 +1112,7 @@ account.reclaim.step2 = trong terminal, ở thư mục chứa tệp truy cập, 
 
 account.reclaim.step3 = rồi khôi phục thư mục nhật ký của bạn từ bản sao đó. khi restic hỏi mật khẩu, nhập khóa khôi phục của bản sao lưu bằng chữ in hoa và bỏ dấu cách.
 
-account.reclaim.step4 = rồi khi đã cài ứng dụng journal, đặt thư mục đó làm nhật ký của bạn. bên trong thư mục đó, nhật ký nằm ở đường dẫn từng dùng trên máy tính cũ, nên hãy thêm phần còn lại của đường dẫn sau dấu / cuối trước khi chạy lệnh này. trên Mac, chạy lệnh từ "mở terminal quyền quản trị" trong menu journal của ứng dụng journal, rồi chuyển đến thư mục chứa tệp truy cập trước khi chạy.
+account.reclaim.step4 = rồi khi đã cài ứng dụng journal, đặt thư mục đó làm nhật ký của bạn. bên trong thư mục đó, nhật ký nằm ở đường dẫn từng dùng trên máy tính cũ, nên hãy thêm phần còn lại của đường dẫn sau dấu / cuối trước khi chạy lệnh này. trên mac, chạy lệnh từ "mở terminal quyền quản trị" trong menu journal của ứng dụng journal, rồi chuyển đến thư mục chứa tệp truy cập trước khi chạy.
 
 account.reclaim.stepsheading = lưu vào máy tính
 
@@ -1306,7 +1306,7 @@ account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , không bao g
 
 account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , không bao giờ gửi nhật ký của bạn, vì nhật ký luôn ở trên thiết bị chạy nhật ký. việc này chạy trên phần cứng bảo mật do { $slot-1 } vận hành, dùng mô hình do { $slot-2 } tự chạy và không có nhà cung cấp AI bên thứ ba nào ở giữa. không giữ nội dung · không ai xem lại · không dùng để huấn luyện.
 
-account.services.noanalyticsnobehavioralprofilingandno = không phân tích dữ liệu sử dụng, không lập hoặc dùng hồ sơ hành vi, và không có bên thứ ba nào ở giữa ngoài dịch vụ thông báo đẩy của điện thoại và, với iPhone, { $slot-1 } (chặng chuyển tiếp của chúng tôi chạy trên mạng của họ). thông báo không bao giờ trở thành cách để theo dõi bạn.
+account.services.noanalyticsnobehavioralprofilingandno = không phân tích dữ liệu sử dụng, không lập hoặc dùng hồ sơ hành vi, và không có bên thứ ba nào ở giữa ngoài dịch vụ thông báo đẩy của điện thoại và, với iphone, { $slot-1 } (chặng chuyển tiếp của chúng tôi chạy trên mạng của họ). thông báo không bao giờ trở thành cách để theo dõi bạn.
 
 account.services.nocontentisretainednohumanreviews = không giữ nội dung · không ai xem lại · không dùng để huấn luyện
 
