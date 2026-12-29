@@ -255,7 +255,7 @@ site.brand.w1.animsvg = アニメーションSVG
 
 site.brand.w1.appiconheading = { $slot-1 }のアプリアイコン
 
-site.brand.w1.appiconintro = { $slot-1 }のアプリアイコンはすべて、平面的なロゴ（#FFCC33の光線と#E8913Aの輪）を使い、内側のグラデーションや影は焼き込みません。スライドや文書では、まずスクワークルを使ってください。OSが独自のマスクを掛けるiosとGoogle Playでは、余白のない正方形を使います。ダーク、スマートウォッチ、透明の原版は、対応する面で使ってください。
+site.brand.w1.appiconintro = { $slot-1 }のアプリアイコンはすべて、平面的なロゴ（#FFCC33の光線と#E8913Aの輪）を使い、内側のグラデーションも影も焼き込みません。スライドと文書では、まずスクワークルを使ってください。OSが独自のマスクを掛けるiosとGoogle Playでは、余白のない正方形を使います。ダーク、スマートウォッチ、透明の原版は、対応する面で使ってください。
 
 site.brand.w1.auroraexc = ブランドのパレットで唯一の例外は、daygroundのオーロラの緑（#6CF0A8）と紫（#A27CFF）で、深夜にだけ現れます。
 
@@ -347,7 +347,7 @@ site.brand.w1.coltoken = トークン
 
 site.brand.w1.copyanimsvg = アニメーションSVGをコピー
 
-site.brand.w1.copycallout = 作るものの中に、このファイルをコピーしてください。そこからリンクしないでください。リンクすると、所有者のリクエストが私たちのサーバーに送られてしまいます。私たちのトークンを使うために、アプリにネットワークが必要になることは決してありません。
+site.brand.w1.copycallout = 作るものの中に、これらのファイルをコピーしてください。そこからリンクしないでください。リンクすると、所有者のリクエストが私たちのサーバーに送られてしまいます。私たちのトークンを使うために、アプリにネットワークが必要になることは決してありません。
 
 site.brand.w1.copyhex1a1a1a = HEX値#1A1A1Aをコピー
 
@@ -519,7 +519,7 @@ site.brand.w1.neutralbody = 暖かいインク色（柔らかい#5B5246、淡い
 
 site.brand.w1.neutralheading = 暖かいインク色と、紙用のニュートラルなインク色
 
-site.brand.w1.nobluerule = 情報や待機の状態に色が付くことは決してなく、情報を表す青もありません。ブランドのオレンジが示す状態は1つだけ、操作を待っているものがあるときです。
+site.brand.w1.nobluerule = 情報と待機の状態に色が付くことは決してなく、情報を表す青もありません。ブランドのオレンジが示す状態は1つだけ、操作を待っているものがあるときです。
 
 site.brand.w1.oncream = クリーム色の上
 
@@ -537,7 +537,7 @@ site.brand.w1.orangetextaarole = 明るい面での、通常サイズのオレ�
 
 site.brand.w1.orangewash = orange wash
 
-site.brand.w1.orangewashrole = 暖かい帯やピル型の要素に使う柔らかい色合い。明るい面では、インク色#1A1A1Aのテキストと組み合わせます
+site.brand.w1.orangewashrole = 暖かい帯とピル型の要素に使う柔らかい色合い。明るい面では、インク色#1A1A1Aのテキストと組み合わせます
 
 site.brand.w1.printheading = 印刷と特色
 
@@ -577,7 +577,7 @@ site.brand.w1.rule1body = 見出し、ラベル、ボタン、文の始まりは
 
 site.brand.w1.rule1title = どこでも小文字
 
-site.brand.w1.rule2body = { $slot-1 }を動かす人は、自分のジャーナルとキーを所有しています。だから、所有者と呼びます。製品と報道向けの文で「顧客」と言うのは、有料サービスの関係に限ります（正式な法的文書では、{ $slot-2 }のarticles of incorporation（基本定款）にある、より広い定義語を使います）。また、所有者の数を挙げることは決してありません。その数を追跡しないように、ソフトウェアを作ったからです。
+site.brand.w1.rule2body = { $slot-1 }を動かす人は、自分のジャーナルとキーを所有しています。だから、所有者と呼びます。製品と報道向けの文で「顧客」と言うのは、有料サービスの関係に限ります（正式な法的文書では、{ $slot-2 }のarticles of incorporation（基本定款）にある、より広い定義語を使います）。また、所有者の数を挙げることは決してありません。その数をトラッキングしないように、ソフトウェアを作ったからです。
 
 site.brand.w1.rule2title = ユーザーではなく、所有者
 
@@ -585,7 +585,7 @@ site.brand.w1.rule3body = { $slot-1 }は、プラットフォームであり、�
 
 site.brand.w1.rule3title = 2つの部分: { $slot-1 }アプリとジャーナル
 
-site.brand.w1.rule4body = 共有したものを{ $slot-1 }アプリが受け取り、ジャーナルが保管し、残し、保全します。保管のあり方と仕組みは、見張り、監視、隠れたテレメトリとしてではなく、ありのままに説明します。
+site.brand.w1.rule4body = 共有したものを{ $slot-1 }アプリが受け取り、ジャーナルが保管し、残し、保ちます。保管のあり方と仕組みは、見張り、監視、隠れたテレメトリとしてではなく、ありのままに説明します。
 
 site.brand.w1.rule4title = 正直な動詞で、監視のような言い方はなし
 
@@ -673,9 +673,9 @@ site.brand.w1.sysintro = ロゴ以外に{ $slot-1 }を描くためのすべて�
 
 site.brand.w1.tilecreamrole = アイコンとQRタイルの地色。色相37.5°
 
-site.brand.w1.tokcream = ページ / 一段下がったパネル（ダークのインク色で15.3:1）
+site.brand.w1.tokcream = ページ / 一段下がったパネル（ダークではインク色が15.3:1）
 
-site.brand.w1.tokcreambright = カード、入力欄、セクションのパネル（ダークのインク色で14.0:1）
+site.brand.w1.tokcreambright = カード、入力欄、セクションのパネル（ダークではインク色が14.0:1）
 
 site.brand.w1.tokdanger = エラーのテキストと淡い塗り（ダークの--paperの上で6.0:1）
 
@@ -699,7 +699,7 @@ site.brand.w1.tokorangewash = 暖かいバッジの淡い塗り（ダークで�
 
 site.brand.w1.tokpanel = daygroundの上のコンテナ
 
-site.brand.w1.tokpaper = 浮き上がったカード、グループ化した行（ダークのインク色で13.0:1）
+site.brand.w1.tokpaper = 浮き上がったカード、グループ化した行（ダークではインク色が13.0:1）
 
 site.brand.w1.toksuccess = 正常 / 完了のステータス（ダークの--paperの上で6.0:1）
 
@@ -717,7 +717,7 @@ site.brand.w1.tsbody = { $slot-1 }本文{ $slot-2 } · Inter、ウェブでは17
 
 site.brand.w1.tsdisplay = { $slot-1 }ディスプレイ{ $slot-2 } · Comfortaa Bold、小文字
 
-site.brand.w1.tseyebrow = { $slot-1 }見出しの上の語句{ $slot-2 } · Inter Bold、13 px、オレンジのテキスト（ライト #A15F17 / ダーク #F2A451）、短いオレンジの線のあと。字間は広げず、大文字は使いません。
+site.brand.w1.tseyebrow = { $slot-1 }見出しの上の語句{ $slot-2 } · Inter Bold、13 px、オレンジのテキスト（ライトは#A15F17、ダークは#F2A451）、短いオレンジの線のあと。字間は広げず、大文字は使いません。
 
 site.brand.w1.typeintro = 書体は2つです。ディスプレイにはComfortaa、テキストにはInterを使います。どちらもオープンソースで、{ $slot-1 }からセルフホストしており、フォントのCDNから読み込むことは決してありません。すべて小文字なので、大きさ、太さ、色で階層を表し、名前を付けた7つのスタイルにまとめています。
 
@@ -755,7 +755,7 @@ site.brand.w2.cmpbtn2text = ドキュメントを見る
 
 site.brand.w2.cmpbtn3label = 危険な操作のボタン
 
-site.brand.w2.cmpbtn3spec = --dangerの塗り（ライト #9F2D2D / ダーク #D7998C）に--ink-on-danger（ライト #FFFFFF 7.27:1 / ダーク #1A1A1A 7.31:1）
+site.brand.w2.cmpbtn3spec = --dangerの塗り（ライトは#9F2D2D、ダークは#D7998C）に--ink-on-danger（ライトは#FFFFFFで7.27:1、ダークは#1A1A1Aで7.31:1）
 
 site.brand.w2.cmpbtn3text = タイルを外す
 
@@ -969,11 +969,11 @@ site.brand.w2.laytouchdesc = モバイルの主ボタンと入力欄では46 px�
 
 site.brand.w2.sdd1do = daygroundの上に、不透明な紙のパネルを1枚ずつ離して置く
 
-site.brand.w2.sdd1dobody = 太陽はパネルの間のすき間に見せ、テキストの後ろにはみ出させることは決してありません。
+site.brand.w2.sdd1dobody = 太陽はパネルの間のすき間に見せ、テキストの後ろに透けさせることは決してありません。
 
 site.brand.w2.sdd1dont = すりガラスや、入れ子に重ねたカードを使わないでください
 
-site.brand.w2.sdd1dontbody = backdrop-filterでぼかしたパネルや、カードの中に重ねたカードは避けます。
+site.brand.w2.sdd1dontbody = backdrop-filterでぼかしたパネルと、カードの中に重ねたカードは避けます。
 
 site.brand.w2.sdd2do = 実物を、控えめな細い線で囲む
 
@@ -1083,7 +1083,7 @@ site.brand.w2.typepairbody = すべては、自分が持っているコンピュ
 
 site.brand.w2.typepaircap = 名前を付けたスタイルを、1枚の不透明な紙のパネルの中でどう並べるか:
 
-site.brand.w2.typepaireye = 自分のジャーナル
+site.brand.w2.typepaireye = ジャーナル
 
 site.brand.w2.typepairh = すべての人、メモ、文字起こしをまたいで検索
 
@@ -1099,7 +1099,7 @@ site.brand.w2.typestack1face = Comfortaa Bold (700)
 
 site.brand.w2.typestack1role = ディスプレイ
 
-site.brand.w2.typestack1use = ブランドが語る場所では必ず使います。ページのタイトル、ヒーローの見出し、アウトライン化したロゴの組み合わせです。段落やUIの本文には決して使いません。
+site.brand.w2.typestack1use = ブランドが語る場所では必ず使います。ページのタイトル、ヒーローの見出し、アウトライン化したロゴの組み合わせです。段落にもUIの本文にも決して使いません。
 
 site.brand.w2.typestack2face = Inter (400 / 600 / 700)
 
@@ -1111,7 +1111,7 @@ site.brand.w2.typestack3face = システムの等幅フォント
 
 site.brand.w2.typestack3role = コードとデータ
 
-site.brand.w2.typestack3use = HEX値、ファイル名、ターミナルのコマンド、SHA-256ダイジェスト、CSSカスタムプロパティ。
+site.brand.w2.typestack3use = HEX値、ファイル名、ターミナルのコマンド、SHA-256ハッシュ、CSSカスタムプロパティ。
 
 site.brand.w2.typestackshead = 3つのフォントスタック
 
