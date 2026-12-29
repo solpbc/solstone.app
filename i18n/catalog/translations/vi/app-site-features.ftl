@@ -948,7 +948,7 @@ site.features.thesolstoneappforlinuxtakesin = ứng dụng { $slot-1 } cho { $sl
 
 site.features.thesolstoneextensiontakesintextnot = tiện ích mở rộng { $slot-1 } nhận văn bản, không nhận hình ảnh{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = bản tóm tắt được tạo ra luôn tách riêng và không bao giờ viết lại những gì nhật ký giữ từ các nguồn của bạn.
+site.features.thesourcesyouaddtoyourjournal = bản tóm tắt được tạo tự động luôn tách riêng và không bao giờ viết đè lên những gì nhật ký của bạn giữ từ các nguồn của bạn.
 
 site.features.thethatsnotrightmenuon.v2 = menu { $slot-1 }chưa đúng{ $slot-2 } trên một cuộc họp, kèm ba lựa chọn
 

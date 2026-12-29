@@ -2140,7 +2140,7 @@ site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }ai đã nói.
 
 site.featuresevidence.yourcorrectionyou = chỉnh sửa của bạn{ $slot-1 }bạn{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = nhật ký của bạn giữ riêng những gì đã nói, ai đã nói, bản tóm tắt và các chỉnh sửa của bạn. mỗi bản diễn giải về ngày của bạn chỉ bổ sung vào ký ức và không bao giờ viết đè lên những gì đã nói. { $slot-1 }chỉnh sửa{ $slot-2 } là của bạn, và bạn có thể rút lại.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = nhật ký của bạn giữ tách biệt những gì đã nói, ai đã nói, bản tóm tắt của nhật ký và các chỉnh sửa của bạn. mỗi bản diễn giải về ngày của bạn bổ sung vào một ký ức và không bao giờ viết đè lên những gì đã nói. { $slot-1 }mỗi chỉnh sửa{ $slot-2 } là của bạn, và bạn có thể rút lại.
 
 site.home.altday = Thứ ba, trước rạng đông: trang minh họa một ngày trong nhật ký của William, trên nền căn phòng ánh nến
 
