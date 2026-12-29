@@ -4856,7 +4856,7 @@ site.brand.w1.cardlogoink = logo, tinta
 
 site.brand.w1.cardlogoinknote = tinta de un solo color (#1A1A1A), para impresión monocromática y de pocos colores.
 
-site.brand.w1.cardlogonote = todo color: rayos dorados #FFCC33 y anillo naranja #E8913A, para fondos claros.
+site.brand.w1.cardlogonote = a todo color: rayos dorados #FFCC33 y anillo naranja #E8913A, para fondos claros.
 
 site.brand.w1.cardlogowhite = logo, blanco
 
@@ -4870,7 +4870,7 @@ site.brand.w1.cdd1dont = texto blanco sobre #E8913A o rellenos con degradado
 
 site.brand.w1.cdd1dontbody = el blanco sobre naranja sol falla con 2.46:1, y los botones nunca usan degradados.
 
-site.brand.w1.cdd2do = #A15F17 para texto naranja claro, #F2A451 para oscuro
+site.brand.w1.cdd2do = #A15F17 para texto naranja en modo claro, #F2A451 para modo oscuro
 
 site.brand.w1.cdd2dobody = todo enlace naranja de tamaño normal supera AA sobre su fondo correspondiente.
 
@@ -5096,7 +5096,7 @@ site.brand.w1.onink = sobre tinta
 
 site.brand.w1.orangeink31 = tinta naranja (3:1)
 
-site.brand.w1.orangeink31role = anillos de enfoque, interfaz sin texto y texto grande sobre claro; supera 3:1, no 4.5:1
+site.brand.w1.orangeink31role = anillos de enfoque, elementos no textuales de la interfaz y texto grande sobre claro; supera 3:1, no 4.5:1
 
 site.brand.w1.orangerole = anillo del logo y relleno plano del botón principal; matiz 30°; solo decoración, nunca texto
 
@@ -5106,7 +5106,7 @@ site.brand.w1.orangetextaarole = texto y enlaces naranjas de tamaño normal sobr
 
 site.brand.w1.orangewash = tinte naranja
 
-site.brand.w1.orangewashrole = tinte suave para bandas cálidas y píldoras; combinar con texto en tinta #1A1A1A sobre claro
+site.brand.w1.orangewashrole = tinte suave para bandas cálidas y píldoras; combínalo con texto en tinta #1A1A1A sobre claro
 
 site.brand.w1.printheading = impresión y color directo
 
@@ -5116,7 +5116,7 @@ site.brand.w1.qrcreamtitle = QR, crema
 
 site.brand.w1.qrheading = código QR
 
-site.brand.w1.qrintro = verificado al escanearlo con dos decodificadores, codifica { $slot-1 }. mantenlo de al menos 2 cm (0.8 in) en impresión, conserva la zona de resguardo y no le cambies el color ni lo recortes. el mosaico crema es canónico para superficies crema y neutras; el mosaico blanco es solo para superficies blancas puras. sus patrones de localización #B06A1A son la única excepción funcional para el contraste del escáner.
+site.brand.w1.qrintro = verificado al escanearlo con dos decodificadores, codifica { $slot-1 }. mantén un tamaño de al menos 2 cm (0.8 in) en impresión, conserva la zona de resguardo y no le cambies el color ni lo recortes. el mosaico crema es canónico para superficies crema y neutras; el mosaico blanco es solo para superficies blancas puras. sus patrones de localización #B06A1A son la única excepción funcional para el contraste del escáner.
 
 site.brand.w1.qrwhitenote = secundario: solo para superficies blancas puras.
 
@@ -5254,7 +5254,7 @@ site.brand.w1.tokhairline = separadores y bordes
 
 site.brand.w1.tokink = texto principal
 
-site.brand.w1.tokinkfaint = metadatos y pies en fondos cálidos (6.0:1+ oscuro)
+site.brand.w1.tokinkfaint = metadatos y leyendas en fondos cálidos (6.0:1+ oscuro)
 
 site.brand.w1.tokinksoft = texto secundario en fondos cálidos (8.5:1+ oscuro)
 
@@ -5272,7 +5272,7 @@ site.brand.w1.tokpaper = tarjeta elevada, fila agrupada (tinta 13.0:1 oscuro)
 
 site.brand.w1.toksuccess = estado "en buen estado / listo" (6.0:1 sobre papel oscuro)
 
-site.brand.w1.tokwarn = estado precaución / pendiente (6.1:1 sobre papel oscuro)
+site.brand.w1.tokwarn = estado "precaución / pendiente" (6.1:1 sobre papel oscuro)
 
 site.brand.w1.tone1 = tono 1
 
@@ -5286,7 +5286,7 @@ site.brand.w1.tsbody = { $slot-1 }cuerpo{ $slot-2 } · Inter, 17 px en web (16 p
 
 site.brand.w1.tsdisplay = { $slot-1 }display{ $slot-2 } · Comfortaa Bold, minúsculas
 
-site.brand.w1.tseyebrow = { $slot-1 }antetítulo{ $slot-2 } · Inter Bold, 13 px, texto naranja (#A15F17 claro / #F2A451 oscuro), tras un filete naranja corto. sin espaciado entre letras, sin mayúsculas.
+site.brand.w1.tseyebrow = { $slot-1 }antetítulo{ $slot-2 } · Inter Bold, 13 px, texto naranja (#A15F17 en claro / #F2A451 en oscuro), tras un filete naranja corto. sin espaciado entre letras, sin mayúsculas.
 
 site.brand.w1.typeintro = dos tipografías: Comfortaa para display e Inter para texto. ambas son de código abierto y se alojan desde { $slot-1 }, nunca desde un CDN de fuentes. todo va en minúsculas, así que el tamaño, el peso y el color llevan la jerarquía mediante siete estilos con nombre.
 
@@ -5422,7 +5422,7 @@ site.brand.w2.fndp2body = paneles de papel opaco separados, separadores de líne
 
 site.brand.w2.fndp2title = sobriedad en el diseño
 
-site.brand.w2.fndp3body = el dayground sigue al sol en la apariencia del sistema de la persona propietaria, sin cambiar nunca según el reloj. el modo oscuro mezcla tierra cálida y tinta en lugar de gris frío.
+site.brand.w2.fndp3body = el dayground sigue al sol en la apariencia del sistema de la persona propietaria, sin alternar nunca entre claro y oscuro según el reloj. el modo oscuro mezcla tierra cálida y tinta en lugar de gris frío.
 
 site.brand.w2.fndp3title = luz diurna y oscuro cálido
 
@@ -5570,7 +5570,7 @@ site.brand.w2.studiogtile = crema de mosaico (#FCF3E4)
 
 site.brand.w2.studiohead = crea un fondo de { $slot-1 }
 
-site.brand.w2.studiointro = compone un fondo listo para exportar para tarjetas sociales, diapositivas o cuadrados directamente en tu navegador. todo se dibuja en local sin ninguna solicitud de red.
+site.brand.w2.studiointro = compón un fondo listo para exportar para tarjetas sociales, diapositivas o cuadrados directamente en tu navegador. todo se dibuja en local sin ninguna solicitud de red.
 
 site.brand.w2.studiolblground = fondo
 
@@ -5654,7 +5654,7 @@ site.brand.w2.typepaircap = cómo conviven los estilos con nombre dentro de un p
 
 site.brand.w2.typepaireye = tu diario
 
-site.brand.w2.typepairh = busca entre cada persona, nota y transcripción
+site.brand.w2.typepairh = busca en cada persona, nota y transcripción
 
 site.brand.w2.typepairhead = combinación en la práctica
 
@@ -5668,7 +5668,7 @@ site.brand.w2.typestack1face = Comfortaa Bold (700)
 
 site.brand.w2.typestack1role = display
 
-site.brand.w2.typestack1use = obligatoria donde habla la marca: títulos de página, titulares principales y composiciones en contornos. nunca se usa para párrafos ni interfaz de cuerpo.
+site.brand.w2.typestack1use = obligatoria donde habla la marca: títulos de página, titulares principales y composiciones en contornos. nunca se usa para párrafos ni para el texto de cuerpo de la interfaz.
 
 site.brand.w2.typestack2face = Inter (400 / 600 / 700)
 

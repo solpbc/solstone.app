@@ -4869,7 +4869,7 @@ site.brand.w1.cdd1dont = weißer Text auf #E8913A oder Verlaufsfüllungen
 
 site.brand.w1.cdd1dontbody = Weiß auf sol-Orange fällt mit 2,46:1 durch, und Schaltflächen nutzen nie Verläufe.
 
-site.brand.w1.cdd2do = #A15F17 für hellen Orangetext, #F2A451 für dunklen
+site.brand.w1.cdd2do = #A15F17 für Orangetext auf hellem Grund, #F2A451 auf dunklem
 
 site.brand.w1.cdd2dobody = jeder orangefarbene Link in normaler Größe erreicht AA auf seinem passenden Untergrund.
 
@@ -4905,7 +4905,7 @@ site.brand.w1.clearobject = auf einem Objekt enden Linien etwa 3 mm über die Sp
 
 site.brand.w1.clearscreen = halte auf einem Bildschirm über die Spitzen des Logos hinaus einen Freiraum von einem Ringradius (etwa das 0,48-Fache des Spitzenradius). darin liegt nur Untergrund. Statuslogos unter 32 px in der Oberfläche einer Plattform nutzen eine Untergrenze von 8 % der angezeigten Größe.
 
-site.brand.w1.colorddheading = Farbe: tun · nicht tun
+site.brand.w1.colorddheading = Farbe: tun · lassen
 
 site.brand.w1.colorsintro = die Markenpalette ist geschlossen: zwei Logofarbtöne, zwei barrierefreie Orangetöne für den hellen Modus, vier Untergründe, zwei Töne und ein Material (Statusfarben für die Oberfläche und der dunkle Modus stehen weiter unten). klicke auf ein Farbfeld, um seinen Hex-Wert zu kopieren.
 
@@ -5009,7 +5009,7 @@ site.brand.w1.groundsheading = Untergründe, Töne & Material
 
 site.brand.w1.groundsintro = die beiden Cremetöne sind verschieden und nicht austauschbar. Kachel-Creme ist wärmer, damit ein Symbol oder eine QR-Kachel wie ein Gegenstand wirkt; Flächen-Creme ist fast weiß für Webseiten und nie ein Symboluntergrund. Tinte ist ein voller Untergrund, kein dunkler Modus.
 
-site.brand.w1.herolede = das { $slot-1 }-Logo, Lockups, Statuslogos, App-Symbole, Farben, System und Wörter. nimm, was du brauchst: für die Presse, zum Schreiben über { $slot-2 }, oder um zu zeigen, dass dein Projekt damit funktioniert. keine Anmeldung, kein Formular, keine Erlaubnis-E-Mail.
+site.brand.w1.herolede = das { $slot-1 }-Logo, Lockups, Statuslogos, App-Symbole, Farben, System und Wörter. nimm, was du brauchst: für die Presse, zum Schreiben über { $slot-2 } oder um zu zeigen, dass dein Projekt damit funktioniert. keine Anmeldung, kein Formular, keine Erlaubnis-E-Mail.
 
 site.brand.w1.horizintro = das Logo neben { $slot-1 }, ohne Domain-Endung und größer skaliert, passend zur Wortmarke. nutze es für Sponsorenwände, Partnerübersichten und jede Logoreihe, in der das gestapelte Lockup neben den Namen anderer Marken zu schwach wirkt.
 
@@ -5067,7 +5067,7 @@ site.brand.w1.labelwrite = schreib
 
 site.brand.w1.lightappearance = helles Erscheinungsbild
 
-site.brand.w1.lineagent = { $slot-1 }Agenten-Slogan{ $slot-2 }ein Gedächtnis, mit dem deine Agenten arbeiten können. auf deinem Gerät, gehört dir.
+site.brand.w1.lineagent = { $slot-1 }Agenten-Slogan{ $slot-2 }ein Gedächtnis, mit dem deine Agenten arbeiten können. auf deinem Gerät, es gehört dir.
 
 site.brand.w1.linehomehead = { $slot-1 }Startseiten-Überschrift{ $slot-2 }das Journal, das du dir immer gewünscht hast, für dich behalten.
 
@@ -5085,7 +5085,7 @@ site.brand.w1.metadesc = das { $slot-1 }-Logo, Lockups, Statuslogos, App-Symbole
 
 site.brand.w1.neutralbody = warme Tinten (#5B5246 weich, #6E6453 zart) gehören auf warme cremefarbene Untergründe, zusammen mit warmen Haarlinien (#ECE3D0 und #E2D7BF). auf reinweißen Papieruntergründen wirkt warme Tinte staubig, nutze dort also neutrale Tinten (#555555 weich, #767676 zart). die Haupttinte #1A1A1A funktioniert auf beiden.
 
-site.brand.w1.neutralheading = warme vs. papierneutrale Tinten
+site.brand.w1.neutralheading = warme Tinten vs. neutrale Papiertinten
 
 site.brand.w1.nobluerule = Hinweis- und Wartezustände bekommen nie eine Farbe, und es gibt kein Info-Blau. Markenorange markiert nur einen einzigen Zustand: etwas wartet auf deine Aktion.
 
@@ -5105,7 +5105,7 @@ site.brand.w1.orangetextaarole = orangefarbener Text in normaler Größe und Lin
 
 site.brand.w1.orangewash = Orange-Tönung
 
-site.brand.w1.orangewashrole = zarte Tönung für warme Bänder und Pillen; auf hellem Grund mit Tinte #1A1A1A kombinieren
+site.brand.w1.orangewashrole = zarte Tönung für warme Bänder und Pillen; auf hellem Grund mit Text in Tinte #1A1A1A kombinieren
 
 site.brand.w1.printheading = Druck & Sonderfarbe
 
@@ -5125,7 +5125,7 @@ site.brand.w1.ramp16 = nur Favicon-SVG
 
 site.brand.w1.ramp22 = Untergrenze Statuslogo
 
-site.brand.w1.ramp32 = Minimum schlichtes Logo
+site.brand.w1.ramp32 = Minimum für das schlichte Logo
 
 site.brand.w1.ramp48 = UI & Badges
 
@@ -5209,7 +5209,7 @@ site.brand.w1.staticsvg = statisches SVG
 
 site.brand.w1.stattention = Achtung
 
-site.brand.w1.stattentionnote = ja, aber etwas braucht dich. ein zulaufendes Ausrufezeichen ersetzt den offenen Ring.
+site.brand.w1.stattentionnote = ja, aber etwas braucht dich. ein sich verjüngendes Ausrufezeichen ersetzt den offenen Ring.
 
 site.brand.w1.statusfloor = offline ist die ehrliche Untergrenze: eine Oberfläche zeigt nie "in Ordnung", solange sie den Pfad nicht bestätigt hat. unter 22 px lassen sich offline und Fehler an der Form nicht mehr unterscheiden, daher ist 22 px die Mindestgröße für die Statusfamilie.
 
@@ -5285,7 +5285,7 @@ site.brand.w1.tsbody = { $slot-1 }Fließtext{ $slot-2 } · Inter, 17 px im Web (
 
 site.brand.w1.tsdisplay = { $slot-1 }Display{ $slot-2 } · Comfortaa Bold, kleingeschrieben
 
-site.brand.w1.tseyebrow = { $slot-1 }Dachzeile{ $slot-2 } · Inter Bold, 13 px, Orangetext (#A15F17 hell / #F2A451 dunkel), nach einer kurzen orangefarbenen Linie. kein Zeichenabstand, keine Großbuchstaben.
+site.brand.w1.tseyebrow = { $slot-1 }Dachzeile{ $slot-2 } · Inter Bold, 13 px, Orangetext (#A15F17 hell / #F2A451 dunkel), nach einer kurzen orangefarbenen Linie. kein zusätzlicher Zeichenabstand, keine Großbuchstaben.
 
 site.brand.w1.typeintro = zwei Schriften: Comfortaa für Display und Inter für Text. beide sind quelloffen und selbst gehostet von { $slot-1 }, nie von einem Schrift-CDN. alles ist kleingeschrieben, also tragen Größe, Gewicht und Farbe die Hierarchie durch sieben benannte Stile.
 
@@ -5301,7 +5301,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } auf { $slot-1 }#E8913A{ $slo
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } auf { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (Orangetext im dunklen Modus) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }bestanden (AA/AAA){ $slot-4 }
 
-site.brand.w1.wcagbody = das { $slot-1 }-Logo hat auf jeder Oberfläche dasselbe Rezept: Ring in #E8913A mit Strahlen in #FFCC33. weil das Logo eine Grafik und kein Text ist, gelten die WCAG-Textkontrastregeln nicht dafür, und sol-Orange hält auf Creme und Weiß. bei Orangetext ist es anders. auf Weiß, Flächen-Creme und Kachel-Creme nutzen orangefarbener Text in normaler Größe und Links #A15F17 (schafft 4,5:1 auf allen dreien; nutze #1A1A1A auf Orange-Wash und Tönen), während Fokusringe und großer Text #B06A1A nutzen dürfen (schafft 3:1). auf reiner Tinte #1A1A1A als Grafikuntergrund erreicht #E8913A 7,08:1 für Logo und Dekoration, während beide hellen Textorangetöne 4,5:1 verfehlen (#B06A1A mit 4,08:1, #A15F17 mit 3,45:1), also nutzt Text auf reiner Tinte Weiß #FFFFFF. im dunklen Modus von Web und App nutzen Orangetext und Fokus #F2A451 (7,0:1 auf #332820, 7,5:1 auf #2B231C, 8,2:1 auf #221C19), und primäre Schaltflächen behalten immer dunkle Tinte #1A1A1A auf flachem #E8913A (7,08:1).
+site.brand.w1.wcagbody = das { $slot-1 }-Logo hat auf jeder Oberfläche dasselbe Rezept: Ring in #E8913A mit Strahlen in #FFCC33. weil das Logo eine Grafik und kein Text ist, gelten die WCAG-Textkontrastregeln nicht dafür, und sol-Orange funktioniert auf Creme und Weiß. bei Orangetext ist es anders. auf Weiß, Flächen-Creme und Kachel-Creme nutzen orangefarbener Text in normaler Größe und Links #A15F17 (schafft 4,5:1 auf allen dreien; nutze #1A1A1A auf der Orange-Tönung und den Tönen), während Fokusringe und großer Text #B06A1A nutzen dürfen (schafft 3:1). auf reiner Tinte #1A1A1A als Grafikuntergrund erreicht #E8913A 7,08:1 für Logo und Dekoration, während beide Textorangetöne für den hellen Modus 4,5:1 verfehlen (#B06A1A mit 4,08:1, #A15F17 mit 3,45:1), also nutzt Text auf reiner Tinte Weiß #FFFFFF. im dunklen Modus von Web und App nutzen Orangetext und Fokus #F2A451 (7,0:1 auf #332820, 7,5:1 auf #2B231C, 8,2:1 auf #221C19), und primäre Schaltflächen behalten immer dunkle Tinte #1A1A1A auf flachem #E8913A (7,08:1).
 
 site.brand.w1.wcagheading = Orange: Logo vs. Text & WCAG-Kontrast
 
@@ -5349,11 +5349,11 @@ site.brand.w2.cmperrtitle = dein Journal war nicht erreichbar
 
 site.brand.w2.cmpintro = schlanke Bausteine für deine Kacheln, Begleitansichten und Webwerkzeuge. jedes Muster unten nutzt dieselben tokens.css und tokens-dark.css, kopiert von dieser Seite.
 
-site.brand.w2.cmplinkbody = Farbe allein kennzeichnet nie einen Link. Links in Fließtext und Fußzeilen bleiben auch in Ruhe unterstrichen (1 px, 0,18 em Versatz, 2 px beim Überfahren). Navigationsleisten, Inhaltsverzeichnis-Spalten, Linklisten, umrahmte Schaltflächen und Zeilen mit Pfeil sind ausgenommen; die einzelne Textaktion eines Bands behält ihre eigene 1 px Unterstreichung in Ruhe.
+site.brand.w2.cmplinkbody = Farbe allein kennzeichnet nie einen Link. Links in Fließtext und Fußzeilen bleiben auch im Ruhezustand unterstrichen (1 px, 0,18 em Versatz, 2 px beim Überfahren). Navigationsleisten, Inhaltsverzeichnis-Spalten, Linklisten, umrahmte Schaltflächen und Zeilen mit Pfeil sind ausgenommen; die einzelne Textaktion eines Bands behält ihre eigene 1-px-Unterstreichung im Ruhezustand.
 
 site.brand.w2.cmplinktitle = Regel für Inline-Links
 
-site.brand.w2.cmpmotionbody = Bewegung muss sich lohnen: sofortige Rückmeldung auf deine Aktion, oder eine Bewegung, die einen Live-Zustand abbildet (wie das Logo beim Verbinden, das sich einmal pro Sekunde dreht, oder der dayground, der einmal pro Minute weiterspringt). verzichte auf Einblendungen beim Scrollen, Karten, die sich beim Überfahren anheben, und dekorative Schleifen, und beachte immer prefers-reduced-motion.
+site.brand.w2.cmpmotionbody = Bewegung muss sich lohnen: als sofortige Rückmeldung auf deine Aktion oder als Bewegung, die einen Live-Zustand abbildet (wie das Logo beim Verbinden, das sich einmal pro Sekunde dreht, oder der dayground, der einmal pro Minute weiterspringt). verzichte auf Einblendungen beim Scrollen, Karten, die sich beim Überfahren anheben, und dekorative Schleifen, und beachte immer prefers-reduced-motion.
 
 site.brand.w2.cmpmotionhead = ruhige Bewegung
 
@@ -5407,7 +5407,7 @@ site.brand.w2.fndcolsurf = Flächen
 
 site.brand.w2.fndcoltier = Stufe
 
-site.brand.w2.fndintro = warum { $slot-1 } so aussieht und sich so anfühlt, und wie sich die Marke über verschiedene Flächen erstreckt, ohne abzudriften.
+site.brand.w2.fndintro = warum { $slot-1 } so aussieht und sich so anfühlt und wie sich die Marke über verschiedene Flächen erstreckt, ohne abzudriften.
 
 site.brand.w2.fndnamebody = { $slot-1 } hat seinen Namen vom mittelalterlichen Sonnenstein (isländisch: sólarsteinn), dem Navigationskristall, mit dem Seefahrer an bewölkten Tagen die Sonne fanden. die Idee ist dieselbe: klares Signal durch die Wolken finden.
 
@@ -5459,7 +5459,7 @@ site.brand.w2.fndt4ground = Papier oder Flächen-Creme; nur barrierefreier Orang
 
 site.brand.w2.fndt4logo = kleines Lockup oder keines; System-Fließtextstapel akzeptabel
 
-site.brand.w2.fndt4name = Stufe 4 · Dienstprogramme & Portale
+site.brand.w2.fndt4name = Stufe 4 · Utility-Flächen & Portale
 
 site.brand.w2.fndt4surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
 
@@ -5487,13 +5487,13 @@ site.brand.w2.layddhead = Form: tun · lassen
 
 site.brand.w2.layiconbody = Oberflächensymbole bleiben klare, einheitlich starke Liniensymbole mit runden Enden, passend zum ruhigen Haarlinien-System. reserviere die { $slot-1 }-Sonne für das Markenlogo, die Statusanzeige und den dayground, statt Funktionszeilen mit dekorativen Symbolkacheln zu füllen.
 
-site.brand.w2.layiconhead = Iconography
+site.brand.w2.layiconhead = Ikonografie
 
 site.brand.w2.layintro = eine achtstufige Abstandsskala, drei Layout-Breakpoints, klare Mindestgrößen und ein kleines Radien-Set.
 
 site.brand.w2.laypointer = Mindestgröße nur für Zeiger
 
-site.brand.w2.laypointerdesc = Desktop-Menüleisten, Popups der Browser-Erweiterung und kompakte Hilfsfenster; im Zweifel 44 px nutzen
+site.brand.w2.laypointerdesc = Desktop-Menüleisten, Popups der Browser-Erweiterung und kompakte Hilfsfenster; nutze im Zweifel 44 px
 
 site.brand.w2.layrad1desc = deckende Papierbänder über dem dayground
 
@@ -5501,9 +5501,9 @@ site.brand.w2.layrad1title = Abschnitts-Panels
 
 site.brand.w2.layrad2title = Karten, Gruppen & Menüs
 
-site.brand.w2.layrad3title = Schaltflächen & Eingaben
+site.brand.w2.layrad3title = Schaltflächen & Eingabefelder
 
-site.brand.w2.layrad4desc = Radius 0,225 × Seite, Eckenglättung 0,6; eine gemeinsame Kurve, damit jede Kachel zusammenpasst
+site.brand.w2.layrad4desc = Radius 0,225 × Seite, Eckenglättung 0,6; eine gemeinsame Kurve, damit alle Kacheln zusammenpassen
 
 site.brand.w2.layrad4title = App-Symbole & QR-Kacheln
 
@@ -5533,7 +5533,7 @@ site.brand.w2.layspaceintro = die Layout-Abstandsskala besteht aus acht eigenen 
 
 site.brand.w2.laytouch = Mindestgröße für Tippflächen
 
-site.brand.w2.laytouchdesc = 46 px für primäre mobile Schaltflächen und Eingaben; gilt für jede Fläche, die ein Finger erreicht
+site.brand.w2.laytouchdesc = 46 px für primäre mobile Schaltflächen und Eingabefelder; gilt für jede Fläche, die ein Finger erreicht
 
 site.brand.w2.sdd1do = getrennte deckende Papier-Panels über dem dayground
 
@@ -5621,7 +5621,7 @@ site.brand.w2.tdd1dontbody = gerundete geometrische Display-Schriften verlieren 
 
 site.brand.w2.tdd2do = kleingeschriebene Dachzeile mit oranger Linie nutzen
 
-site.brand.w2.tdd2dobody = Inter Bold 13 px in barrierefreiem Orange nach einem 18 × 2 px Balken, ohne zusätzlichen Zeichenabstand.
+site.brand.w2.tdd2dobody = Inter Bold 13 px in barrierefreiem Orange nach einem 18 × 2 px großen Balken, ohne zusätzlichen Zeichenabstand.
 
 site.brand.w2.tdd2dont = keine gesperrten Versal-Dachzeilen oder dekorativen Pillen-Dachzeilen
 
@@ -5639,7 +5639,7 @@ site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; nichts kleiner a
 
 site.brand.w2.typeintro = zwei Markenschriften plus System-Monospace. Comfortaa und Inter sind quelloffen und selbst gehostet von { $slot-1 }, nie von einem Schrift-CDN geladen. alles ist kleingeschrieben, also tragen Größe, Gewicht und Farbe die Hierarchie.
 
-site.brand.w2.typemultibody = Website und Apps von { $slot-1 } erscheinen in mehreren Schriftsystemen mit selbst gehosteten lateinischen Schriften, System-Ersatzschriften und schriftspezifischen Typografieregeln. Birmanisch hebt die Zeilenhöhe von Überschriften auf 1,65 an, damit gestapelte Diakritika nie zusammenstoßen; Koreanisch setzt word-break: keep-all an der Wurzel, damit Zeilen an Leerzeichen umbrechen statt Silben zu trennen; und die hauseigene Kleinschreibung wird direkt geschrieben statt über CSS text-transform erzwungen, damit Eigennamen und nicht-lateinische Schriften natürlich erscheinen.
+site.brand.w2.typemultibody = Website und Apps von { $slot-1 } erscheinen in mehreren Schriftsystemen mit selbst gehosteten lateinischen Schriften, System-Ersatzschriften und schriftspezifischen Typografieregeln. Birmanisch hebt die Zeilenhöhe von Überschriften auf 1,65 an, damit gestapelte Diakritika nie zusammenstoßen; Koreanisch setzt word-break: keep-all an der Wurzel, damit Zeilen an Leerzeichen umbrechen, statt Silben zu trennen; und die hauseigene Kleinschreibung wird direkt geschrieben statt über CSS text-transform erzwungen, damit Eigennamen und nicht-lateinische Schriften natürlich erscheinen.
 
 site.brand.w2.typemultihead = mehrsprachiges Handwerk
 

@@ -2509,7 +2509,7 @@ site.brand.w1.ba3why = aturan piagam perusahaan yang mengikat, bukan janji kebij
 
 site.brand.w1.beforeafter = sebelum dan sesudah
 
-site.brand.w1.brassrole = bahan: hanya untuk perangkat keras dan ukiran, tidak pernah sebagai tinta
+site.brand.w1.brassrole = bahan: hanya untuk aksesori logam dan ukiran, tidak pernah sebagai tinta
 
 site.brand.w1.cardlogo = logo
 
@@ -2557,7 +2557,7 @@ site.brand.w1.chiphealthydesc = hijau (--success #3F9D6A, tinta #166534 di atas 
 
 site.brand.w1.chipsheading = chip status semantik
 
-site.brand.w1.chipsintro = chip status hanya memakai warna hangat, tanpa biru dingin di bagian mana pun dalam sistem. setiap keluarga mengikuti satu struktur: warna dasar untuk ikon dan batas, tinta aksesibel untuk teks (lolos 4,5:1 di setiap dasar terang dan di atas sapuannya sendiri, dengan tinta yang dinaikkan untuk permukaan gelap), dan sapuan lembut untuk badge dan bidang pita.
+site.brand.w1.chipsintro = chip status hanya memakai warna hangat, tanpa biru dingin di bagian mana pun dalam sistem. setiap keluarga mengikuti satu struktur: warna dasar untuk ikon dan batas, tinta aksesibel untuk teks (lolos 4,5:1 di setiap dasar terang dan di atas sapuannya sendiri, dengan tinta yang lebih terang untuk permukaan gelap), dan sapuan lembut untuk badge dan bidang pita.
 
 site.brand.w1.chipwaiting = menunggu / netral
 
@@ -2697,7 +2697,7 @@ site.brand.w1.iconsquirclenote = tampilan ikon terinstal: squircle krem petak #F
 
 site.brand.w1.icontransparent = transparan
 
-site.brand.w1.icontransparentnote = tengah terbuka, 100% tepi ke tepi di atas transparan. untuk windows, linux, ekstensi browser, favicon, dan Garmin.
+site.brand.w1.icontransparentnote = bagian tengah terbuka, 100% tepi ke tepi di atas dasar transparan. untuk windows, linux, ekstensi browser, favicon, dan Garmin.
 
 site.brand.w1.iconwatch = jam tangan
 
@@ -2729,9 +2729,9 @@ site.brand.w1.labelwrite = tulis
 
 site.brand.w1.lightappearance = tampilan terang
 
-site.brand.w1.lineagent = { $slot-1 }tagline agen{ $slot-2 }ingatan yang menjadi bahan kerja agen Anda. di perangkat Anda, milik Anda sendiri.
+site.brand.w1.lineagent = { $slot-1 }tagline agen{ $slot-2 }ingatan yang dapat digunakan agen Anda. di perangkat Anda, milik Anda sendiri.
 
-site.brand.w1.linehomehead = { $slot-1 }judul beranda{ $slot-2 }jurnal yang selalu Anda inginkan, disimpan untuk Anda.
+site.brand.w1.linehomehead = { $slot-1 }judul beranda{ $slot-2 }jurnal yang selalu Anda inginkan, tersimpan untuk Anda.
 
 site.brand.w1.linehomesub = { $slot-1 }subjudul beranda{ $slot-2 }selalu lokal · 100% sumber terbuka · hanya milik Anda
 
@@ -2807,7 +2807,7 @@ site.brand.w1.rule1body = judul, label, tombol, dan awal kalimat tetap huruf kec
 
 site.brand.w1.rule1title = huruf kecil di mana pun
 
-site.brand.w1.rule2body = orang yang menjalankan { $slot-1 } memiliki jurnal dan kunci mereka, jadi kami menyebut mereka pemilik. dalam teks produk dan pers, kami menyebut pelanggan hanya untuk hubungan layanan berbayar (dokumen hukum resmi memakai istilah terdefinisi yang lebih luas dari articles of incorporation milik { $slot-2 } (dokumen pendirian perusahaan di Colorado)), dan kami tidak pernah mengklaim jumlah pemilik, karena perangkat lunak ini kami bangun tanpa pelacakan jumlah itu.
+site.brand.w1.rule2body = orang yang menjalankan { $slot-1 } memiliki jurnal dan kunci mereka, jadi kami menyebut mereka pemilik. dalam teks produk dan pers, kami menyebut pelanggan hanya untuk hubungan layanan berbayar (dokumen hukum resmi memakai istilah lebih luas yang didefinisikan dalam articles of incorporation milik { $slot-2 } (dokumen pendirian perusahaan di Colorado)), dan kami tidak pernah mengklaim jumlah pemilik, karena perangkat lunak ini kami bangun tanpa pelacakan jumlah itu.
 
 site.brand.w1.rule2title = pemilik, bukan pengguna
 
@@ -2887,7 +2887,7 @@ site.brand.w1.sterrornote = tidak, karena ada yang rusak. tanda X berfaset mengg
 
 site.brand.w1.sthealthy = berfungsi baik
 
-site.brand.w1.sthealthynote = ya. jurnal Anda sedang menerima apa yang Anda bagikan. ini adalah logo polosnya sendiri.
+site.brand.w1.sthealthynote = ya. jurnal Anda sedang menerima apa yang Anda bagikan. ini adalah logo polos itu sendiri.
 
 site.brand.w1.stoffline = offline
 
@@ -2909,7 +2909,7 @@ site.brand.w1.tokcreambright = kartu, input, panel bagian (tinta 14,0:1 gelap)
 
 site.brand.w1.tokdanger = teks dan sapuan kesalahan (6,0:1 pada kertas gelap)
 
-site.brand.w1.tokensintro = sedang membangun petak, aplikasi pendamping, atau integrasi untuk pemilik dari jurnalnya? ambil lembar gaya persisnya dan spesifikasi teks biasa.
+site.brand.w1.tokensintro = sedang membangun petak, aplikasi pendamping, atau integrasi untuk pemilik berdasarkan jurnalnya? ambil lembar gaya persisnya dan spesifikasi teks biasa.
 
 site.brand.w1.tokhairline = pembatas dan garis tepi
 
@@ -2981,7 +2981,7 @@ site.brand.w2.cmpbtn2label = tombol sekunder
 
 site.brand.w2.cmpbtn2spec = isian transparan, garis tepi 1,5 px --hairline-2, teks --ink
 
-site.brand.w2.cmpbtn2text = lihat dokumen
+site.brand.w2.cmpbtn2text = lihat dokumentasi
 
 site.brand.w2.cmpbtn3label = tombol bahaya
 
@@ -3083,7 +3083,7 @@ site.brand.w2.fndp2body = panel kertas padat yang terpisah, pembatas garis rambu
 
 site.brand.w2.fndp2title = kesederhanaan tata letak
 
-site.brand.w2.fndp3body = latar hari mengikuti matahari dalam tampilan sistem pemilik, tidak pernah berubah menurut jam. mode gelap memadukan nuansa bumi hangat dan tinta, bukan abu-abu dingin.
+site.brand.w2.fndp3body = latar hari mengikuti matahari dalam tampilan sistem pemilik, tidak pernah beralih antara terang dan gelap berdasarkan jam. mode gelap memadukan nuansa bumi hangat dan tinta, bukan abu-abu dingin.
 
 site.brand.w2.fndp3title = cahaya siang dan gelap hangat
 
@@ -3153,7 +3153,7 @@ site.brand.w2.layiconhead = ikonografi
 
 site.brand.w2.layintro = skala spasi delapan langkah, tiga titik henti tata letak, batas minimum target yang jelas, dan serangkaian kecil radius.
 
-site.brand.w2.laypointer = batas minimum penunjuk
+site.brand.w2.laypointer = batas minimum khusus penunjuk
 
 site.brand.w2.laypointerdesc = bilah menu desktop, jendela pop-up ekstensi browser, dan panel utilitas ringkas; jika ragu, gunakan 44 px
 
@@ -3211,7 +3211,7 @@ site.brand.w2.sdd2dobody = tampilkan layar nyata dan output nyata di samping ket
 
 site.brand.w2.sdd2dont = jangan tambahkan titik jendela palsu atau lingkaran bernomor
 
-site.brand.w2.sdd2dontbody = lewati lampu lalu lintas dekoratif, kartu gradien, dan cakram langkah berwarna.
+site.brand.w2.sdd2dontbody = lewati titik jendela dekoratif ala lampu lalu lintas, kartu gradien, dan cakram langkah berwarna.
 
 site.brand.w2.seccomponents = komponen dan gerakan
 

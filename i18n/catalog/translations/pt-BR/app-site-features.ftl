@@ -1202,7 +1202,7 @@ site.featurescustody.thesameoniphoneandipad = o mesmo no { $slot-1 } e no { $slo
 
 site.featurescustody.thewatchshandofftothe = a transferência do relógio para o celular
 
-site.featurescustody.twolanesthedeviceandyourjournal = o dispositivo gera a impressão digital de cada arquivo e envia os arquivos para o seu diário. o seu diário gera a própria impressão digital de cada arquivo e informa se gravou o arquivo, se já o tinha ou se o recebeu sem gravá-lo. o dispositivo compara as impressões digitais. se corresponderem, o dispositivo pode remover a cópia dele de um arquivo que o seu diário gravou ou do qual já há uma cópia.
+site.featurescustody.twolanesthedeviceandyourjournal = o dispositivo gera a impressão digital de cada arquivo e envia os arquivos para o seu diário. o seu diário gera a própria impressão digital de cada arquivo e informa se gravou o arquivo, se já o tinha ou se o recebeu sem gravá-lo. o dispositivo compara as impressões digitais. se corresponderem, o dispositivo pode remover a cópia dele de um arquivo que o seu diário gravou ou já tinha.
 
 site.featurescustody.whatasolstoneapptakesinwaits = o que um app { $slot-1 } recebe espera nesse dispositivo até o seu diário confirmar que guarda cada arquivo.
 

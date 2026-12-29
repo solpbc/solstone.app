@@ -1152,7 +1152,7 @@ site.custodybrowser.audio1405to1410 = audio, dalle 14:05 alle 14:10
 
 site.custodybrowser.checking = controllo in corso
 
-site.custodybrowser.eachfilegoestoyourjournalwith = in questo esempio, il telefono invia i tre file separatamente. ne conserva ciascuno mentre attende un rapporto dal tuo diario.
+site.custodybrowser.eachfilegoestoyourjournalwith = in questo esempio, il telefono invia i tre file separatamente. conserva ciascun file mentre attende un rapporto dal tuo diario.
 
 site.custodybrowser.fiveminutesaretakeninandwait = il telefono riceve cinque minuti di materiale e li tiene in attesa del tuo diario. non è ancora partito niente.
 
@@ -4810,9 +4810,9 @@ site.brand.w1.altconnecting = logo di stato di { $slot-1 }: connessione in corso
 
 site.brand.w1.alterror = logo di stato di { $slot-1 }: errore
 
-site.brand.w1.alticondark = icona dell'app { $slot-1 }, quadrato scuro
+site.brand.w1.alticondark = icona dell'app di { $slot-1 }, quadrato scuro
 
-site.brand.w1.alticonwatch = icona dell'app { $slot-1 }, orologio
+site.brand.w1.alticonwatch = icona dell'app di { $slot-1 }, orologio
 
 site.brand.w1.altjournalicon = icona dell'app del diario, riquadro in attesa
 
@@ -4822,11 +4822,11 @@ site.brand.w1.altpaused = logo di stato di { $slot-1 }: in pausa
 
 site.brand.w1.animsvg = svg animato
 
-site.brand.w1.appiconheading = l'icona dell'app { $slot-1 }
+site.brand.w1.appiconheading = l'icona dell'app di { $slot-1 }
 
-site.brand.w1.appiconintro = ogni icona dell'app { $slot-1 } usa il logo piatto (raggi #FFCC33 e anello #E8913A) senza sfumature interne incorporate né ombre esterne. parti dallo squircle per slide e documenti; usa il quadrato a tutta superficie per ios e Google Play dove il sistema operativo applica la propria maschera; usa le versioni scura, per orologio e trasparente sulle superfici corrispondenti.
+site.brand.w1.appiconintro = ogni icona dell'app di { $slot-1 } usa il logo piatto (raggi #FFCC33 e anello #E8913A) senza sfumature interne incorporate né ombre esterne. parti dallo squircle per slide e documenti; usa il quadrato a tutta superficie per ios e Google Play dove il sistema operativo applica la propria maschera; usa le versioni scura, per orologio e trasparente sulle superfici corrispondenti.
 
-site.brand.w1.auroraexc = l'unica eccezione della palette del brand sono il verde (#6CF0A8) e il viola (#A27CFF) dell'aurora boreale del dayground, che compaiono solo nello scuro autentico.
+site.brand.w1.auroraexc = l'unica eccezione della palette del brand sono il verde (#6CF0A8) e il viola (#A27CFF) dell'aurora boreale del dayground, che compaiono solo nel vero buio.
 
 site.brand.w1.ba1bad = non scrivere: "Solstone osserva il tuo schermo e monitora la tua attività tutto il giorno."
 
@@ -4848,7 +4848,7 @@ site.brand.w1.ba3why = una regola vincolante del charter, invece di una promessa
 
 site.brand.w1.beforeafter = prima e dopo
 
-site.brand.w1.brassrole = materiale: solo hardware e incisione, mai un inchiostro
+site.brand.w1.brassrole = materiale: solo minuteria e incisione, mai un inchiostro
 
 site.brand.w1.cardlogo = logo
 
@@ -4882,7 +4882,7 @@ site.brand.w1.chipaction = richiede una tua azione
 
 site.brand.w1.chipactiondesc = arancione del brand (--orange-wash #FBEFDD con testo inchiostro #1A1A1A in chiaro, perché #A15F17 misura 4,44:1 sulla velatura; #F2A451 su #493524 in scuro, superando 5,6:1)
 
-site.brand.w1.chipcaution = cautela / in attesa
+site.brand.w1.chipcaution = cautela / in sospeso
 
 site.brand.w1.chipcautiondesc = oro-ambra (--warn #C99A2E, inchiostro #7C4A0C su #FBF1D6 chiaro; #CEA245 su #443622 scuro)
 
@@ -4974,7 +4974,7 @@ site.brand.w1.dd4dobody = mettilo direttamente su crema, bianco o inchiostro con
 
 site.brand.w1.dd4dont = non riquadrare il logo in un badge
 
-site.brand.w1.dd4dontbody = non chiudere mai il logo dentro un blocco arancione o un riquadro con bordo stretto.
+site.brand.w1.dd4dontbody = non chiudere mai il logo dentro un blocco arancione o un riquadro stretto e bordato.
 
 site.brand.w1.dd5do = scrivi { $slot-1 } in minuscolo
 
@@ -4998,7 +4998,7 @@ site.brand.w1.dltokenscss = scarica tokens.css
 
 site.brand.w1.dltokensdark = scarica tokens-dark.css
 
-site.brand.w1.dontmodify = non modificare i loghi: nessuna ricolorazione (usa i file forniti a colori, bianchi o inchiostro), nessun allungamento, nessuna rotazione e nessun effetto aggiunto
+site.brand.w1.dontmodify = non modificare i loghi: nessuna ricolorazione (usa i file forniti a colori, in bianco o in inchiostro), nessun allungamento, nessuna rotazione e nessun effetto aggiunto
 
 site.brand.w1.downloadkit = { $slot-1 }scarica tutto { $slot-2 } (.zip){ $slot-3 }: ogni logo, variante di stato, lockup, icona dell'app, icona dell'app del diario, codice QR, serie completa dei PNG (da 16 a 1024 px), PDF vettoriali e README.txt.
 
@@ -5008,7 +5008,7 @@ site.brand.w1.goldrole = raggi del logo; tonalità 45°; solo decorazione
 
 site.brand.w1.groundsheading = sfondi, toni e materiale
 
-site.brand.w1.groundsintro = i due toni crema sono distinti e non intercambiabili. la crema dei riquadri è più calda, così un'icona o un riquadro QR risulta un oggetto; la crema di superficie è quasi bianca per le pagine web e non è mai uno sfondo per icone. l'inchiostro è uno sfondo completo, non una modalità scura.
+site.brand.w1.groundsintro = le due creme sono distinte e non intercambiabili. la crema dei riquadri è più calda, così un'icona o un riquadro QR risulta un oggetto; la crema di superficie è quasi bianca per le pagine web e non è mai uno sfondo per icone. l'inchiostro è uno sfondo completo, non una modalità scura.
 
 site.brand.w1.herolede = il logo { $slot-1 }, i lockup, i loghi di stato, le icone dell'app, i colori, il sistema e le parole. prendi ciò che ti serve: per la stampa, per scrivere di { $slot-2 } o per mostrare che il tuo progetto funziona con esso. nessun account, nessun modulo, nessuna email per chiedere il permesso.
 
@@ -5068,7 +5068,7 @@ site.brand.w1.labelwrite = scrivi
 
 site.brand.w1.lightappearance = aspetto chiaro
 
-site.brand.w1.lineagent = { $slot-1 }tagline per agenti{ $slot-2 }una memoria su cui i tuoi agenti possono lavorare. sul tuo dispositivo, di tua proprietà.
+site.brand.w1.lineagent = { $slot-1 }tagline per agenti{ $slot-2 }una memoria su cui i tuoi agenti possono basarsi. sul tuo dispositivo, di tua proprietà.
 
 site.brand.w1.linehomehead = { $slot-1 }titolo home{ $slot-2 }il diario che hai sempre voluto, tenuto per te.
 
@@ -5116,7 +5116,7 @@ site.brand.w1.qrcreamtitle = QR, crema
 
 site.brand.w1.qrheading = codice QR
 
-site.brand.w1.qrintro = verificato alla scansione con due decodificatori, codifica { $slot-1 }. tienilo ad almeno 2 cm (0,8 in) in stampa, preserva la zona di rispetto e non ricolorare né ritagliare. il riquadro crema è canonico per superfici crema e neutre; il riquadro bianco è solo per superfici bianche pure. i suoi occhi di ricerca #B06A1A sono l'unica eccezione funzionale per il contrasto dello scanner.
+site.brand.w1.qrintro = verificato alla scansione con due decodificatori, codifica { $slot-1 }. tienilo ad almeno 2 cm (0,8 in) in stampa, preserva la zona di rispetto e non ricolorare né ritagliare. il riquadro crema è canonico per superfici crema e neutre; il riquadro bianco è solo per superfici bianche pure. i suoi marcatori di posizione #B06A1A sono l'unica eccezione funzionale per il contrasto dello scanner.
 
 site.brand.w1.qrwhitenote = secondario: solo per superfici bianche pure.
 
@@ -5212,7 +5212,7 @@ site.brand.w1.stattention = attenzione
 
 site.brand.w1.stattentionnote = sì, ma qualcosa richiede la tua attenzione. un punto esclamativo affusolato sostituisce l'anello aperto.
 
-site.brand.w1.statusfloor = non in linea è il minimo onesto: una superficie non mostra mai in buono stato se non ha confermato il percorso. sotto i 22 px, non in linea ed errore non si distinguono più per forma, quindi 22 px è la dimensione minima per la famiglia di stato.
+site.brand.w1.statusfloor = non in linea è il minimo onesto: una superficie non mostra mai "in buono stato" se non ha confermato il percorso. sotto i 22 px, non in linea ed errore non si distinguono più per forma, quindi 22 px è la dimensione minima per la famiglia di stato.
 
 site.brand.w1.statusintro = sei loghi di stato, e nessun settimo. ognuno risponde a una sola domanda: il tuo diario sta ricevendo ciò che condividi in questo momento?
 
@@ -5270,9 +5270,9 @@ site.brand.w1.tokpanel = contenitore sopra il dayground
 
 site.brand.w1.tokpaper = scheda rialzata, riga raggruppata (inchiostro 13,0:1 scuro)
 
-site.brand.w1.toksuccess = stato in buono stato / fatto (6,0:1 su carta scura)
+site.brand.w1.toksuccess = stato: in buono stato / fatto (6,0:1 su carta scura)
 
-site.brand.w1.tokwarn = stato cautela / in attesa (6,1:1 su carta scura)
+site.brand.w1.tokwarn = stato: cautela / in sospeso (6,1:1 su carta scura)
 
 site.brand.w1.tone1 = tono 1
 
@@ -5302,7 +5302,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } su { $slot-1 }#E8913A{ $slot
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } su { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (testo arancione in modalità scura) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }supera (AA/AAA){ $slot-4 }
 
-site.brand.w1.wcagbody = il logo { $slot-1 } ha una sola ricetta su ogni superficie: anello #E8913A con raggi #FFCC33. poiché il logo è una grafica e non testo, le regole WCAG sul contrasto del testo non si applicano e sol orange regge su crema e bianco. il testo arancione è diverso. su bianco, crema di superficie e crema dei riquadri, il testo e i link arancioni di dimensione normale usano #A15F17 (supera 4,5:1 su tutti e tre; usa #1A1A1A su velatura arancione e toni), mentre anelli di focus e testo grande possono usare #B06A1A (supera 3:1). su inchiostro puro #1A1A1A come sfondo grafico, #E8913A supera 7,08:1 per logo e decorazione mentre entrambi i testi arancioni chiari non raggiungono 4,5:1 (#B06A1A a 4,08:1, #A15F17 a 3,45:1), quindi il testo su inchiostro puro usa bianco #FFFFFF. in modalità scura web e app, testo e focus arancioni usano #F2A451 (7,0:1 su #332820, 7,5:1 su #2B231C, 8,2:1 su #221C19), e i pulsanti primari mantengono sempre inchiostro scuro #1A1A1A su #E8913A pieno (7,08:1).
+site.brand.w1.wcagbody = il logo { $slot-1 } ha una sola ricetta su ogni superficie: anello #E8913A con raggi #FFCC33. poiché il logo è una grafica e non testo, le regole WCAG sul contrasto del testo non si applicano e sol orange regge su crema e bianco. il testo arancione è diverso. su bianco, crema di superficie e crema dei riquadri, il testo e i link arancioni di dimensione normale usano #A15F17 (supera 4,5:1 su tutti e tre; usa #1A1A1A su velatura arancione e toni), mentre anelli di focus e testo grande possono usare #B06A1A (supera 3:1). su inchiostro puro #1A1A1A come sfondo grafico, #E8913A supera 7,08:1 per logo e decorazione mentre entrambi gli arancioni per il testo in modalità chiara non raggiungono 4,5:1 (#B06A1A a 4,08:1, #A15F17 a 3,45:1), quindi il testo su inchiostro puro usa bianco #FFFFFF. in modalità scura web e app, testo e focus arancioni usano #F2A451 (7,0:1 su #332820, 7,5:1 su #2B231C, 8,2:1 su #221C19), e i pulsanti primari mantengono sempre inchiostro scuro #1A1A1A su #E8913A pieno (7,08:1).
 
 site.brand.w1.wcagheading = arancione: logo vs. testo e contrasto WCAG
 
@@ -5310,7 +5310,7 @@ site.brand.w1.white = bianco
 
 site.brand.w1.whiterole = sfondi di carta e schede rialzate
 
-site.brand.w1.whybody = il logo { $slot-1 } è il sole stesso: dieci raggi curvati verso l'interno intorno a un anello aperto, senza nulla collocato al suo interno. il logotipo aziendale di { $slot-2 } usa gli stessi raggi e lo stesso anello, disegnato più largo per contenere "pbc" al suo interno. l'anello di { $slot-3 } resta aperto di proposito: non ha bisogno di una scatola o di una piastra dietro.
+site.brand.w1.whybody = il logo { $slot-1 } è il sole stesso: dieci raggi curvati verso l'interno intorno a un anello aperto, senza nulla collocato al suo interno. il logotipo aziendale di { $slot-2 } usa gli stessi raggi e lo stesso anello, disegnato più largo per contenere "pbc" al suo interno. l'anello di { $slot-3 } resta aperto di proposito: non ha bisogno di un riquadro o di una piastra dietro.
 
 site.brand.w2.cmpbtn1label = pulsante primario
 
@@ -5422,7 +5422,7 @@ site.brand.w2.fndp2body = pannelli separati in carta opaca, divisori a filetto, 
 
 site.brand.w2.fndp2title = sobrietà nella disposizione
 
-site.brand.w2.fndp3body = il dayground segue il sole secondo l'aspetto di sistema di chi possiede il diario, senza mai cambiare in base all'orologio. la modalità scura mescola terra calda e inchiostro anziché grigio freddo.
+site.brand.w2.fndp3body = il dayground segue il sole secondo l'aspetto di sistema di chi possiede il diario, senza mai passare da chiaro a scuro in base all'orologio. la modalità scura mescola terra calda e inchiostro anziché grigio freddo.
 
 site.brand.w2.fndp3title = luce del giorno e scuro caldo
 
@@ -5458,7 +5458,7 @@ site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
 
 site.brand.w2.fndt4ground = carta o crema di superficie; solo testo arancione accessibile, nessun accento inventato
 
-site.brand.w2.fndt4logo = piccolo lockup o nessuno; stack del corpo di sistema accettabile
+site.brand.w2.fndt4logo = piccolo lockup o nessuno; stack di caratteri di sistema accettabile per il corpo del testo
 
 site.brand.w2.fndt4name = livello 4 · utilità e portali
 
@@ -5490,7 +5490,7 @@ site.brand.w2.layiconbody = le icone di interfaccia restano nitide, glifi linear
 
 site.brand.w2.layiconhead = iconografia
 
-site.brand.w2.layintro = una scala di spaziatura a otto livelli, tre breakpoint di layout, misure minime chiare e un piccolo insieme di raggi di curvatura.
+site.brand.w2.layintro = una scala di spaziatura a otto livelli, tre breakpoint della disposizione, misure minime chiare e un piccolo insieme di raggi di curvatura.
 
 site.brand.w2.laypointer = minimo per solo puntatore
 
@@ -5556,7 +5556,7 @@ site.brand.w2.seccomponents = componenti e movimento
 
 site.brand.w2.secfoundations = fondamenti
 
-site.brand.w2.seclayout = layout, spaziatura e forma
+site.brand.w2.seclayout = disposizione, spaziatura e forma
 
 site.brand.w2.studioalt = anteprima sfondo { $slot-1 }
 
@@ -5594,11 +5594,11 @@ site.brand.w2.studiomdaymorning = dayground: mattina
 
 site.brand.w2.studiomfconst = il campo: costruzione
 
-site.brand.w2.studiomffull = il campo: piena
+site.brand.w2.studiomffull = il campo: dose piena
 
-site.brand.w2.studiomfhalf = il campo: mezza
+site.brand.w2.studiomfhalf = il campo: mezza dose
 
-site.brand.w2.studiomfsparse = il campo: sparsa
+site.brand.w2.studiomfsparse = il campo: dose sparsa
 
 site.brand.w2.studiomsolar = strumento solare
 
@@ -5640,7 +5640,7 @@ site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; niente di più p
 
 site.brand.w2.typeintro = due caratteri del brand più il monospazio di sistema. Comfortaa e Inter sono open source e self-hosted da { $slot-1 }, mai caricati da una CDN di font. tutto è in minuscolo, quindi dimensione, peso e colore guidano la gerarchia.
 
-site.brand.w2.typemultibody = il sito e le app di { $slot-1 } vengono distribuiti in più scritture con font latini self-hosted, font di sistema di fallback per ciascuna scrittura e regole tipografiche specifiche per scrittura. il birmano alza line-height dei titoli a 1.65 così i segni diacritici impilati non si sovrappongono mai; il coreano imposta word-break: keep-all alla radice così le righe vanno a capo negli spazi invece di spezzare le sillabe; e il minuscolo della casa viene scritto direttamente anziché forzato con text-transform CSS così che i nomi propri e le scritture non latine vengano resi in modo naturale.
+site.brand.w2.typemultibody = il sito e le app di { $slot-1 } vengono distribuiti in più scritture con font latini self-hosted, font di sistema di fallback per ciascuna scrittura e regole tipografiche specifiche per scrittura. il birmano alza l'interlinea dei titoli a 1,65 così i segni diacritici impilati non si sovrappongono mai; il coreano imposta word-break: keep-all alla radice così le righe vanno a capo negli spazi invece di spezzare le sillabe; e il minuscolo della casa viene scritto direttamente anziché forzato con text-transform CSS così che i nomi propri e le scritture non latine vengano resi in modo naturale.
 
 site.brand.w2.typemultihead = cura multilingue
 
@@ -5654,7 +5654,7 @@ site.brand.w2.typepaircap = come convivono gli stili con nome dentro un pannello
 
 site.brand.w2.typepaireye = il tuo diario
 
-site.brand.w2.typepairh = cerca tra ogni persona, nota e trascrizione
+site.brand.w2.typepairh = cerca tra tutte le persone, note e trascrizioni
 
 site.brand.w2.typepairhead = accostamento in pratica
 

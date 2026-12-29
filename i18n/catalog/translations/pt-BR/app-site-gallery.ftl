@@ -647,7 +647,7 @@ site.custodybrowser.removedfromthephone = removido do celular
 
 site.custodybrowser.screen1405to1410 = tela, 14:05 a 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = as impressões digitais correspondem para os arquivos de áudio e de localização, então o celular remove essas cópias. ele mantém o arquivo de tela porque ainda não há resposta.
+site.custodybrowser.thephonechecksitsowncopiesagain = as impressões digitais dos arquivos de áudio e de localização correspondem, então o celular remove essas cópias. ele mantém o arquivo de tela porque ainda não há resposta.
 
 site.custodybrowser.whereyouwere1405to14 = onde você estava, 14:05 a 14:10
 
@@ -2476,7 +2476,7 @@ site.brand.w1.ba3why = uma regra vinculante da carta constitutiva em vez de uma 
 
 site.brand.w1.beforeafter = antes e depois
 
-site.brand.w1.brassrole = material: apenas hardware e gravação, nunca tinta
+site.brand.w1.brassrole = material: apenas ferragens e gravação, nunca tinta
 
 site.brand.w1.cardlogo = logo
 
@@ -2508,7 +2508,7 @@ site.brand.w1.cdd2dontbody = sol orange mede 2,40:1 sobre creme de superfície e
 
 site.brand.w1.chipaction = precisa da sua ação
 
-site.brand.w1.chipactiondesc = laranja da marca (--orange-wash #FBEFDD com texto em tinta #1A1A1A no modo claro, porque #A15F17 mede 4,44:1 sobre esse tom claro; #F2A451 sobre #493524 no modo escuro, superando 5,6:1)
+site.brand.w1.chipactiondesc = laranja da marca (--orange-wash #FBEFDD com texto em tinta #1A1A1A no modo claro, porque #A15F17 mede 4,44:1 sobre esse fundo suave; #F2A451 sobre #493524 no modo escuro, superando 5,6:1)
 
 site.brand.w1.chipcaution = cautela / pendente
 
@@ -2628,7 +2628,7 @@ site.brand.w1.dltokensdark = baixar tokens-dark.css
 
 site.brand.w1.dontmodify = não modifique os logos: sem trocar cores (use os arquivos fornecidos em cores, branco ou tinta), sem esticar, sem girar e sem adicionar efeitos
 
-site.brand.w1.downloadkit = { $slot-1 }baixar tudo de { $slot-2 } (.zip){ $slot-3 }: cada logo, variante de status, composição da marca, ícone de app, ícone do app do diário, código QR, sequência completa de PNGs (16 a 1024 px), PDFs vetoriais e README.txt.
+site.brand.w1.downloadkit = { $slot-1 }baixar tudo do { $slot-2 } (.zip){ $slot-3 }: cada logo, variante de status, composição da marca, ícone de app, ícone do app do diário, código QR, sequência completa de PNGs (16 a 1024 px), PDFs vetoriais e README.txt.
 
 site.brand.w1.fourrules = quatro regras de voz
 
@@ -2678,7 +2678,7 @@ site.brand.w1.journaliconcard = ícone do app do diário
 
 site.brand.w1.journaliconheading = o ícone do app do diário
 
-site.brand.w1.journaliconintro = o app do diário não usa o logo do sol. o ícone dele é a marca do diário do titular: duas fichas sobre duas palavras em minúsculas em creme do tile #FCF3E4. na instalação e antes da configuração inicial, o app do diário mostra o tile de espera genérico ("seu" sobre "diário", com duas fichas vazias tracejadas). depois que o seu diário tem a própria marca, o app do diário compõe localmente as suas duas fichas e duas palavras para você reconhecer o seu diário num relance.
+site.brand.w1.journaliconintro = o app do diário não usa o logo do sol. o ícone dele é a marca do diário do titular: duas fichas sobre duas palavras em minúsculas, num fundo creme do tile #FCF3E4. na instalação e antes da configuração inicial, o app do diário mostra o tile de espera genérico ("seu" sobre "diário", com duas fichas vazias tracejadas). depois que o seu diário tem a própria marca, o app do diário compõe localmente as suas duas fichas e duas palavras para você reconhecer o seu diário num relance.
 
 site.brand.w1.journaliconnote = tile de espera genérico em creme do tile #FCF3E4: fichas tracejadas em #B06A1A e #A57F0E sobre creme de superfície #FEFCF8, palavras em Comfortaa Bold em #3F3830.
 
@@ -2716,7 +2716,7 @@ site.brand.w1.neutralbody = tintas quentes (#5B5246 suave, #6E6453 tênue) perte
 
 site.brand.w1.neutralheading = tintas quentes vs. neutras para papel
 
-site.brand.w1.nobluerule = estados informativos e de espera nunca ganham cor, e não existe azul informativo. o laranja da marca marca só um estado: algo aguardando a sua ação.
+site.brand.w1.nobluerule = estados informativos e de espera nunca ganham cor, e não existe azul informativo. o laranja da marca sinaliza só um estado: algo aguardando a sua ação.
 
 site.brand.w1.oncream = sobre creme
 
@@ -2734,7 +2734,7 @@ site.brand.w1.orangetextaarole = texto e links laranja de tamanho normal no clar
 
 site.brand.w1.orangewash = fundo laranja suave
 
-site.brand.w1.orangewashrole = matiz suave para faixas quentes e pílulas; combine com texto em tinta #1A1A1A no claro
+site.brand.w1.orangewashrole = tonalidade suave para faixas quentes e pílulas; combine com texto em tinta #1A1A1A no claro
 
 site.brand.w1.printheading = impressão e cor especial
 
@@ -2840,7 +2840,7 @@ site.brand.w1.stattention = atenção
 
 site.brand.w1.stattentionnote = sim, mas algo precisa de você. um ponto de exclamação afilado substitui o anel aberto.
 
-site.brand.w1.statusfloor = offline é o piso honesto: uma superfície nunca mostra funcionando a menos que tenha confirmado o caminho. abaixo de 22 px, offline e erro deixam de se distinguir pela forma, então 22 px é o tamanho mínimo da família de status.
+site.brand.w1.statusfloor = offline é o piso honesto: uma superfície nunca mostra o estado "funcionando" a menos que tenha confirmado o caminho. abaixo de 22 px, offline e erro deixam de se distinguir pela forma, então 22 px é o tamanho mínimo da família de status.
 
 site.brand.w1.statusintro = seis logos de status, e nenhum sétimo. cada um responde a uma única pergunta: o seu diário está recebendo o que você compartilha agora?
 
@@ -2876,7 +2876,7 @@ site.brand.w1.tokcreambright = cartão, campo de entrada, painel de seção (tin
 
 site.brand.w1.tokdanger = texto e fundo suave de erro (6,0:1 no papel escuro)
 
-site.brand.w1.tokensintro = criando um tile, um app complementar ou uma integração para um titular a partir do próprio diário? pegue as folhas de estilo exatas e a especificação em texto simples.
+site.brand.w1.tokensintro = criando um tile, um app complementar ou uma integração para um titular a partir do diário dessa pessoa? pegue as folhas de estilo exatas e a especificação em texto simples.
 
 site.brand.w1.tokhairline = divisórias e bordas
 
@@ -2930,7 +2930,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sobre { $slot-1 }#E8913A{ $s
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto laranja no modo escuro) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }passa (AA/AAA){ $slot-4 }
 
-site.brand.w1.wcagbody = o logo do { $slot-1 } tem uma única receita em toda superfície: anel #E8913A com raios #FFCC33. como o logo é um gráfico e não texto, as regras de contraste de texto WCAG não se aplicam a ele, e o sol orange funciona sobre creme e branco. texto laranja é diferente. sobre branco, creme de superfície e creme do tile, texto e links laranja de tamanho normal usam #A15F17 (supera 4,5:1 nos três; use #1A1A1A sobre fundo laranja suave e tons), enquanto anéis de foco e texto grande podem usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fundo gráfico, #E8913A supera 7,08:1 para o logo e decoração, enquanto os dois laranjas de texto claro falham 4,5:1 (#B06A1A com 4,08:1, #A15F17 com 3,45:1), então texto sobre tinta pura usa branco #FFFFFF. no modo escuro da web e dos apps, texto e foco laranja usam #F2A451 (7,0:1 sobre #332820, 7,5:1 sobre #2B231C, 8,2:1 sobre #221C19), e botões principais sempre mantêm tinta escura #1A1A1A sobre #E8913A chapado (7,08:1).
+site.brand.w1.wcagbody = o logo do { $slot-1 } tem uma única receita em toda superfície: anel #E8913A com raios #FFCC33. como o logo é um gráfico e não texto, as regras de contraste de texto WCAG não se aplicam a ele, e o sol orange funciona sobre creme e branco. texto laranja é diferente. sobre branco, creme de superfície e creme do tile, texto e links laranja de tamanho normal usam #A15F17 (supera 4,5:1 nos três; use #1A1A1A sobre fundo laranja suave e tons), enquanto anéis de foco e texto grande podem usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fundo gráfico, #E8913A supera 7,08:1 para o logo e decoração, enquanto os dois laranjas de texto do modo claro não atingem 4,5:1 (#B06A1A com 4,08:1, #A15F17 com 3,45:1), então texto sobre tinta pura usa branco #FFFFFF. no modo escuro da web e dos apps, texto e foco laranja usam #F2A451 (7,0:1 sobre #332820, 7,5:1 sobre #2B231C, 8,2:1 sobre #221C19), e botões principais sempre mantêm tinta escura #1A1A1A sobre #E8913A chapado (7,08:1).
 
 site.brand.w1.wcagheading = laranja: logo vs. texto e contraste WCAG
 
@@ -3266,7 +3266,7 @@ site.brand.w2.typefloor = piso rígido
 
 site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; nada menor que 12 px em nenhum lugar da web ou num app
 
-site.brand.w2.typeintro = duas fontes tipográficas da marca mais monoespaçada do sistema. Comfortaa e Inter são open source e auto-hospedadas em { $slot-1 }, nunca carregadas de uma CDN de fontes. tudo fica em minúsculas, então tamanho, peso e cor carregam a hierarquia.
+site.brand.w2.typeintro = duas fontes tipográficas da marca, além da monoespaçada do sistema. Comfortaa e Inter são open source e auto-hospedadas em { $slot-1 }, nunca carregadas de uma CDN de fontes. tudo fica em minúsculas, então tamanho, peso e cor carregam a hierarquia.
 
 site.brand.w2.typemultibody = o site e os apps do { $slot-1 } são publicados em vários sistemas de escrita com fontes latinas auto-hospedadas, fallbacks de escrita do sistema e regras tipográficas específicas para cada sistema. o birmanês sobe a altura de linha dos títulos para 1,65 para que diacríticos empilhados nunca colidam; o coreano define word-break: keep-all na raiz para que as linhas quebrem nos espaços em vez de dividir sílabas; e as minúsculas da casa são escritas diretamente em vez de forçadas com text-transform no CSS, para que nomes próprios e escritas não latinas sejam renderizados naturalmente.
 
