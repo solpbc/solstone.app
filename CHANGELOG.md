@@ -41,6 +41,7 @@
 
 ### fixed
 
+- solstone.app/features and its evidence page no longer say sources are kept verbatim or that your journal keeps the audio. they now say generated summaries are always separate and never rewrite what your journal keeps from your sources, and list what was said, who said it, the summary and your corrections as separate things.
 - solstone.app/features/custody now shows how your device checks the fingerprint your journal sends back.
 - solstone.app/features and its evidence page no longer say your journal guesses who spoke when no voice matches. they now say only saved voices match, context like a calendar invite can narrow which saved voices are checked, and unmatched lines stay unnamed.
 - in German, headings on solstone.app keep their capital letters. before, some were all lowercase.
