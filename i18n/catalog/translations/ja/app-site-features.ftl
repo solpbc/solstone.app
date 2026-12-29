@@ -1148,23 +1148,23 @@ site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 }の送信�
 
 site.featurescustody.anillustrationoffiveminutesona = スマートフォンでの5分間を描いた図で、アプリの画面ではありません
 
-site.featurescustody.anythingelsestaysandgoesagainlater = それ以外は残り、あとでもう一度送られます
+site.featurescustody.anythingelsestaysandgoesagainlater = 一致しなければ、コピーは残ります
 
 site.featurescustody.aquickcheckthatafilelooks = ファイルが変わっていないように見えるかどうかの簡単な確認は、何を送るかを決めるために使います。ジャーナルが保管していることの証明として扱うことは決してありません。接続できても、アップロードが終わっても、応答が届かなくても、コピーは元の場所に残ります。
 
-site.featurescustody.areportoneveryfile = すべてのファイルについての報告
+site.featurescustody.areportoneveryfile = 各ファイルのフィンガープリントを含む報告
 
 site.featurescustody.available = 利用可能
 
 site.featurescustody.beforeanythinggoesthesolstoneappfor = { $slot-2 }用の{ $slot-1 }アプリは、何かを送る前に、同じジャーナルとペアリングされたままであることを確認します。始まった送信をキャンセルすることは決してありません。
 
-site.featurescustody.checkseachfileagainst = 各ファイルをフィンガープリント
+site.featurescustody.checkseachfileagainst = 受信した各ファイルのフィンガープリントを作り、
 
-site.featurescustody.checksitsowncopyagain = 自分のコピーをもう一度確認する
+site.featurescustody.checksitsowncopyagain = フィンガープリントを比較する
 
-site.featurescustody.eachfilegoestoyourjournalwith = 各ファイルが、フィンガープリントとともにジャーナルに送られます。
+site.featurescustody.eachfilegoestoyourjournalwith = デバイスが、ファイルをジャーナルに送ります。
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = デバイスは、{ $slot-1 }で各ファイルのフィンガープリントを作ります。ジャーナルは、すべてのファイルをフィンガープリントと照合してから、可能なら書き込みます。そして、ファイルごとに3つの状態のどれかを報告します。{ $slot-2 }、{ $slot-3 }（まったく同じファイルがすでにありました）、または{ $slot-4 }です。デバイスがコピーを削除できるのは、最初の2つの場合だけです。その前に、デバイスは、自分のファイルが、送ったフィンガープリントと今も一致することを確認します。
+site.featurescustody.eachfileisfingerprintedwithsha256 = この例では、デバイスとジャーナルが、それぞれ{ $slot-1 }を使って、各ファイルのフィンガープリントを別々に作ります。ジャーナルは、自分が作ったフィンガープリント、ファイルサイズ、3つの応答のうちの1つを送り返します。{ $slot-2 }は、ジャーナルがファイルを保存したという意味です。{ $slot-3 }は、すでに持っていたという意味です。{ $slot-4 }は、ファイルを受信したものの、保存しなかったという意味です。デバイスがファイルを到着済みとして数えるのは、サイズとフィンガープリントが一致し、ジャーナルの応答が最初の2つのどちらかだった場合だけです。複数のファイルを一緒に送る場合は、そのまとまり全体がこの確認に通る必要があります。
 
 site.featurescustody.eachfiletheapptakesinwaits = アプリが受け取った各ファイルは、ジャーナルが確認するまでコンピューターで待機します。
 
@@ -1194,11 +1194,11 @@ site.featurescustody.ifyouunpairormovetoanother = ペアリングを解除した
 
 site.featurescustody.inyourjournal = ジャーナル内
 
-site.featurescustody.itremovesonlywhatwaswrittenor = 削除するのは、書き込み済みか、すでにあったものだけです。それ以外は残り、あとでもう一度送られます。
+site.featurescustody.itremovesonlywhatwaswrittenor = フィンガープリントが一致し、そのファイルがあることをジャーナルが確認した場合を除き、デバイスは自分のコピーを残します。
 
-site.featurescustody.itreportsoneveryfilewrittenalready = すべてのファイルについて報告します。書き込み済み、コピーはすでにあります、または受信済み、未書き込みのどれかです。
+site.featurescustody.itreportsoneveryfilewrittenalready = それぞれのフィンガープリントを送り返し、ファイルを書き込んだか、すでに持っていたか、受信したものの書き込まなかったかを伝えます。
 
-site.featurescustody.itsfingerprintthenwritesitifit = と照合し、可能なら書き込む
+site.featurescustody.itsfingerprintthenwritesitifit = 可能なら書き込む
 
 site.featurescustody.macwindowslinux = mac、{ $slot-1 }、{ $slot-2 }
 
@@ -1230,21 +1230,21 @@ site.featurescustody.stepthroughit = 順を追って見る
 
 site.featurescustody.thedevice = デバイス
 
-site.featurescustody.thedeviceandyourjournalcompareeach = デバイスとジャーナルは、フィンガープリントで各ファイルを照合します。ジャーナルはすべてのファイルについて報告し、デバイスは何かを削除する前に、自分のコピーをもう一度確認します。
+site.featurescustody.thedeviceandyourjournalcompareeach = 同じファイルが届いたことを、デバイスはどうやって知るのでしょうか？ ジャーナルは、受信したファイルのフィンガープリントを送り返します。デバイスは、それが送ったファイルのフィンガープリントと一致することを確認します。
 
-site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }デバイス{ $slot-2 }が、自分のコピーをもう一度確認します。
+site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }デバイス{ $slot-2 }が、各ファイルの2つのフィンガープリントを比較します。
 
 site.featurescustody.thedevicefingerprintseachfile = { $slot-1 }デバイス{ $slot-2 }が、各ファイルのフィンガープリントを作ります。
 
 site.featurescustody.theexactaccount = 正確な説明
 
-site.featurescustody.thefileseachwithitsfingerprint = ファイルと、それぞれのフィンガープリント
+site.featurescustody.thefileseachwithitsfingerprint = ファイル
 
 site.featurescustody.thesameoniphoneandipad = { $slot-1 }と{ $slot-2 }での同じ仕組み
 
 site.featurescustody.thewatchshandofftothe = スマートウォッチからスマートフォンへの受け渡し
 
-site.featurescustody.twolanesthedeviceandyourjournal = デバイスとジャーナルの2つの列。デバイスが各ファイルのフィンガープリントを作り、各ファイルがフィンガープリントとともにジャーナルに送られ、ジャーナルがそれぞれを照合して可能なら書き込み、すべてのファイルについて報告します。報告は、書き込み済み、コピーはすでにあります、または受信済み、未書き込みのどれかです。デバイスは自分のコピーをもう一度確認し、書き込み済みか、すでにあると応答されたファイルだけを削除します。それ以外のファイルは残り、あとでもう一度送られます。
+site.featurescustody.twolanesthedeviceandyourjournal = デバイスが各ファイルのフィンガープリントを作り、ファイルをジャーナルに送ります。ジャーナルは、各ファイルのフィンガープリントを独自に作り、ファイルを書き込んだか、すでに持っていたか、受信したものの書き込まなかったかを報告します。デバイスはフィンガープリントを比較します。一致した場合、デバイスは、ジャーナルが書き込んだファイル、またはすでに持っていたファイルについて、自分のコピーを削除できます。
 
 site.featurescustody.whatasolstoneapptakesinwaits = { $slot-1 }アプリが受け取ったものは、ジャーナルが各ファイルを保管したことを確認するまで、そのデバイスで待機します。
 
@@ -1256,7 +1256,7 @@ site.featurescustody.writtenalreadyheldreceivednotwritten = 書き込み済み �
 
 site.featurescustody.yourjournal = ジャーナル
 
-site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }ジャーナル{ $slot-2 }が、各ファイルをフィンガープリントと照合し、可能なら書き込みます。
+site.featurescustody.yourjournalcheckseachfileagainstits = { $slot-1 }ジャーナル{ $slot-2 }が、受信した各ファイルのフィンガープリントを独自に作り、可能ならファイルを書き込みます。
 
 site.index.adaysactivitieswiththeafternoonofthe = デモジャーナルの1日のアクティビティ。樹皮の舟を3つ作ったときの要約、Williamによる修正、Clopton Bridgeへの場所のリンクがあります
 
@@ -2465,3 +2465,5 @@ site.worker.macbothjournal = journalアプリ{ $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }、
+
+site.brandsystem.onanobjectthewordcomesfrom.v2 = 物の上では、ワードマークは2つのロゴの組み合わせのどちらかから、アウトラインとして取ります。フォントで文字を打つことは決してありません。いつも小文字で、キャッチコピーも2つ目の書体も決して添えません。どちらの組み合わせをどこに使うかとファイルは、{ $slot-1 }ロゴ{ $slot-2 }のセクションにあります。
