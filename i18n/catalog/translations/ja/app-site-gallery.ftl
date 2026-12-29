@@ -235,6 +235,890 @@ site.brand.using = 使い方
 
 site.brand.usingthese = 使い方
 
+site.brand.w1.altattention = { $slot-1 }のステータスロゴ: 要確認
+
+site.brand.w1.altconnecting = { $slot-1 }のステータスロゴ: 接続中
+
+site.brand.w1.alterror = { $slot-1 }のステータスロゴ: エラー
+
+site.brand.w1.alticondark = { $slot-1 }のアプリアイコン、ダークの正方形
+
+site.brand.w1.alticonwatch = { $slot-1 }のアプリアイコン、スマートウォッチ
+
+site.brand.w1.altjournalicon = journalアプリのアイコン、待機用タイル
+
+site.brand.w1.altoffline = { $slot-1 }のステータスロゴ: オフライン
+
+site.brand.w1.altpaused = { $slot-1 }のステータスロゴ: 一時停止中
+
+site.brand.w1.animsvg = アニメーションSVG
+
+site.brand.w1.appiconheading = { $slot-1 }のアプリアイコン
+
+site.brand.w1.appiconintro = { $slot-1 }のアプリアイコンはすべて、平面的なロゴ（#FFCC33の光線と#E8913Aの輪）を使い、内側のグラデーションや影は焼き込みません。スライドや文書では、まずスクワークルを使ってください。OSが独自のマスクを掛けるiosとGoogle Playでは、余白のない正方形を使います。ダーク、スマートウォッチ、透明の原版は、対応する面で使ってください。
+
+site.brand.w1.auroraexc = ブランドのパレットで唯一の例外は、daygroundのオーロラの緑（#6CF0A8）と紫（#A27CFF）で、深夜にだけ現れます。
+
+site.brand.w1.ba1bad = 書かないでください: 「Solstoneは、1日中あなたの画面を見張り、行動を監視します。」
+
+site.brand.w1.ba1good = 共有したものを{ $slot-1 }アプリが受け取り、そのすべてがジャーナルに入ります。
+
+site.brand.w1.ba1why = 小文字で書き、2つの部分をどちらも名前で呼び、監視を表す動詞を使わず、同じ文の中でジャーナルまで述べています。
+
+site.brand.w1.ba2bad = 書かないでください: 「無料のSolstoneアカウントに登録して、クラウドデータベースを同期してください。」
+
+site.brand.w1.ba2good = 自分のデバイスに{ $slot-1 }をインストールしてください。ジャーナルはいつもローカルで、いつも非公開で、あなただけのものです。
+
+site.brand.w1.ba2why = 登録の壁がなく、クラウドデータベースではなくジャーナルと書き、ローカルに保存されることをそのまま述べています。
+
+site.brand.w1.ba3bad = 書かないでください: 「私たちのプライバシーポリシーは、あなたのデータを決して販売しないと約束します。」
+
+site.brand.w1.ba3good = { $slot-1 }のarticles of incorporation（基本定款）のarticle 8は、あなたのデータの販売を禁じています。この定めは、創業者本人の署名がなければ改正できません。創業者の後は、文言を強めることしかできず、弱めることは決してできません。
+
+site.brand.w1.ba3why = プライバシーポリシーの約束ではなく、会社の設立文書にある拘束力のある規則で、どう変えられ、どう変えられないかを述べています。
+
+site.brand.w1.beforeafter = 書き換えの前と後
+
+site.brand.w1.brassrole = 素材: 金具と刻印だけに使います。描く色として使うことは決してありません
+
+site.brand.w1.cardlogo = ロゴ
+
+site.brand.w1.cardlogoink = ロゴ、インク色
+
+site.brand.w1.cardlogoinknote = インク色（#1A1A1A）1色。モノクロ印刷や、色数の限られた印刷用です。
+
+site.brand.w1.cardlogonote = フルカラー: ゴールド#FFCC33の光線とオレンジ#E8913Aの輪。明るい地色用です。
+
+site.brand.w1.cardlogowhite = ロゴ、白
+
+site.brand.w1.cardlogowhitenote = 白1色。暗い地色用です。
+
+site.brand.w1.cdd1do = 平らな#E8913Aの上に暗いインク色#1A1A1A
+
+site.brand.w1.cdd1dobody = 主ボタンは、ライトでもダークでも、平らなsol orangeに暗いインク色を使います（7.08:1）。
+
+site.brand.w1.cdd1dont = #E8913Aの上の白いテキスト、またはグラデーションの塗り
+
+site.brand.w1.cdd1dontbody = sol orangeの上の白は2.46:1で不合格です。また、ボタンにグラデーションを使うことは決してありません。
+
+site.brand.w1.cdd2do = オレンジのテキストは、ライトで#A15F17、ダークで#F2A451
+
+site.brand.w1.cdd2dobody = 通常サイズのオレンジのリンクはすべて、対応する地色の上でAAを満たします。
+
+site.brand.w1.cdd2dont = 明るい地色の上のテキストに#E8913A
+
+site.brand.w1.cdd2dontbody = sol orangeは、サーフェスのクリーム色の上で2.40:1、タイルのクリーム色の上で2.23:1です。
+
+site.brand.w1.chipaction = 操作が必要
+
+site.brand.w1.chipactiondesc = ブランドのオレンジ（ライトでは--orange-wash #FBEFDDの上にインク色#1A1A1Aのテキスト。この塗りの上では#A15F17が4.44:1になるためです。ダークでは#493524の上に#F2A451で、5.6:1を満たします）
+
+site.brand.w1.chipcaution = 注意 / 保留中
+
+site.brand.w1.chipcautiondesc = 金に近い琥珀色（--warn #C99A2E。ライトは#FBF1D6の上に文字色#7C4A0C、ダークは#443622の上に#CEA245）
+
+site.brand.w1.chiperror = エラー / 破壊的な操作
+
+site.brand.w1.chiperrordesc = 暖かい赤（--danger。ライトは#F8E9E6の上に#9F2D2D、ダークは#3F271Fの上に#D7998C）
+
+site.brand.w1.chiphealthy = 正常 / 完了
+
+site.brand.w1.chiphealthydesc = 緑（--success #3F9D6A。ライトは#E7F1E9の上に文字色#166534、ダークは#333729の上に#7AB58B）
+
+site.brand.w1.chipsheading = 意味を持つステータスチップ
+
+site.brand.w1.chipsintro = ステータスチップは暖色だけで、このシステムのどこにも寒色の青はありません。どの系統も、同じ1つの構造です。アイコンと枠線には基本色を使います。テキストには読みやすい文字色を使います。すべての明るい地色と、その系統の淡い塗りの上で4.5:1を満たし、暗い面には明るくした文字色があります。バッジと帯には、柔らかい淡い塗りを使います。
+
+site.brand.w1.chipwaiting = 待機中 / ニュートラル
+
+site.brand.w1.chipwaitingdesc = ニュートラルなチップ（--cream-brightの上に--ink-soft、枠線は--hairline-2。色相がすでに意味を持つタイムラインでは、待機中の項目を中抜きの輪郭で描きます）
+
+site.brand.w1.clearobject = 物の上では、線は先端を約3 mm過ぎたところで止まります。これは出発点の目安で、実物に合わせて調整します。場所を空けるためにパターンをくり抜くことはありません。
+
+site.brand.w1.clearscreen = 画面の上では、ロゴの先端から輪の半径1つ分（先端の半径の約0.48倍）を空けてください。その内側に置けるのは地色だけです。プラットフォームのUIに置く32 px未満のステータスロゴでは、表示サイズの8%を下限にします。
+
+site.brand.w1.colorddheading = 色の良い例 · 悪い例
+
+site.brand.w1.colorsintro = ブランドのパレットは限定しています。ロゴの2つの色相、ライトモード用の読みやすいオレンジ2色、4つの地色、2つの色調、1つの素材です（UIのステータスの色とダークモードは下にあります）。色見本をクリックすると、HEX値をコピーできます。
+
+site.brand.w1.colrole = 役割とダークでのコントラスト
+
+site.brand.w1.coltoken = トークン
+
+site.brand.w1.copyanimsvg = アニメーションSVGをコピー
+
+site.brand.w1.copycallout = 作るものの中に、このファイルをコピーしてください。そこからリンクしないでください。リンクすると、所有者のリクエストが私たちのサーバーに送られてしまいます。私たちのトークンを使うために、アプリにネットワークが必要になることは決してありません。
+
+site.brand.w1.copyhex1a1a1a = HEX値#1A1A1Aをコピー
+
+site.brand.w1.copyhexa15f17 = HEX値#A15F17をコピー
+
+site.brand.w1.copyhexe4d6bc = HEX値#E4D6BCをコピー
+
+site.brand.w1.copyhexefe4cf = HEX値#EFE4CFをコピー
+
+site.brand.w1.copyhexfbefdd = HEX値#FBEFDDをコピー
+
+site.brand.w1.copyhexffffff = HEX値#FFFFFFをコピー
+
+site.brand.w1.copytokenscss = tokens.cssをコピー
+
+site.brand.w1.copytokensdark = tokens-dark.cssをコピー
+
+site.brand.w1.ctabrowse = ロゴとアイコンを見る
+
+site.brand.w1.ctakit = ブランドキットをダウンロード（.zip）
+
+site.brand.w1.darkappearance = ダークモード
+
+site.brand.w1.darkheading = ライトとダークの外観モードのトークン
+
+site.brand.w1.darkintro = 面は、所有者のシステムの外観モードに従い、時計に従うことは決してありません。ダークの値はすべて、ブランドの色をOKLabで混ぜたものです。テキストはタイルのクリーム色#FCF3E4になり、コンテナは手前に重なるほど段階的に明るくなります（#221C19、#2B231C、#332820の順）。ダークでのオレンジのテキストは#F2A451まで明るくなり、リンクとフォーカスは7:1を満たします。
+
+site.brand.w1.dd1do = 中央の輪を開いたままにする
+
+site.brand.w1.dd1dobody = 開いた中央こそがロゴです。文字も、頭文字も、後ろの台も要りません。
+
+site.brand.w1.dd1dont = 輪の中には何も置かないでください
+
+site.brand.w1.dd1dontbody = 開いた円の中に、言葉、記号、バッジを決して置かないでください。
+
+site.brand.w1.dd2do = ブランドの色、白、またはインク色を使う
+
+site.brand.w1.dd2dobody = 明るい面では#FFCC33の光線と#E8913Aの輪のままにし、暗い面では白に切り替えます。
+
+site.brand.w1.dd2dont = ロゴの色を変えないでください
+
+site.brand.w1.dd2dontbody = 決して、色相を変えたり、光線に色を重ねたり、テキスト用のオレンジをロゴに使ったりしないでください。
+
+site.brand.w1.dd3do = ロゴは傾けず、平面のまま使う
+
+site.brand.w1.dd3dobody = 手を加えていないベクターデータを使い、ロゴに影、光、グラデーションを付けません。
+
+site.brand.w1.dd3dont = 引き伸ばしたり、回転させたり、効果を加えたりしないでください
+
+site.brand.w1.dd3dontbody = 引き伸ばし、傾き、影は、10本の光線の対称性を崩します。
+
+site.brand.w1.dd4do = ロゴをすっきりした地色の上に置く
+
+site.brand.w1.dd4dobody = クリーム色、白、インク色のどれかの上に直接置き、先端のまわりに余白を取ります。
+
+site.brand.w1.dd4dont = ロゴを枠で囲んでバッジにしないでください
+
+site.brand.w1.dd4dontbody = オレンジ色のブロックや、すき間のない枠線の中に、ロゴを決して閉じ込めないでください。
+
+site.brand.w1.dd5do = { $slot-1 }は小文字で書く
+
+site.brand.w1.dd5dobody = { $slot-1 }、{ $slot-2 }、{ $slot-3 }は、どこでも小文字のままです。文の始まりでも同じです。
+
+site.brand.w1.dd5dont = 大文字にしたり、単語の先頭を大文字にしたりしないでください
+
+site.brand.w1.dd5dontbody = 本文でも見出しでも、Solstone、SOLSTONE、SolStoneとは決して書かないでください。
+
+site.brand.w1.dd6do = SVGから、使うサイズで描画する
+
+site.brand.w1.dd6dobody = ベクターの原版から、必要なピクセル寸法ちょうどで直接書き出します。
+
+site.brand.w1.dd6dont = 大きなPNGを縮小しないでください
+
+site.brand.w1.dd6dontbody = 1024 pxのPNGを16 pxまで縮小すると、10本の光線がぼやけてしまいます。
+
+site.brand.w1.deepdives = 関連ガイド
+
+site.brand.w1.dltokenscss = tokens.cssをダウンロード
+
+site.brand.w1.dltokensdark = tokens-dark.cssをダウンロード
+
+site.brand.w1.dontmodify = ロゴに手を加えないでください: 色の変更（用意してあるフルカラー、白、インク色のファイルを使ってください）、引き伸ばし、回転、効果の追加はできません
+
+site.brand.w1.downloadkit = { $slot-1 }{ $slot-2 }をすべてダウンロード（.zip）{ $slot-3 }: すべてのロゴ、ステータスロゴ、ロゴの組み合わせ、アプリアイコン、journalアプリのアイコン、QRコード、すべてのサイズのPNG（16～1024 px）、ベクターPDF、README.txt。
+
+site.brand.w1.fourrules = 語り口の4つの規則
+
+site.brand.w1.goldrole = ロゴの光線。色相45°。装飾だけに使います
+
+site.brand.w1.groundsheading = 地色、色調、素材
+
+site.brand.w1.groundsintro = 2つのクリーム色は別のもので、互いに置き換えることはできません。タイルのクリーム色は、アイコンやQRのタイルが1つの物として見えるように、より暖かい色です。サーフェスのクリーム色は、ウェブページに使う白に近い色で、アイコンの地色には決して使いません。インク色は独立した地色で、ダークモードではありません。
+
+site.brand.w1.herolede = { $slot-1 }のロゴ、ロゴの組み合わせ、ステータスロゴ、アプリアイコン、色、ブランドシステム、言葉です。報道に、{ $slot-2 }について書くときに、自分のプロジェクトが対応していることを示すために、必要なものを使ってください。アカウントもフォームも、許可を求めるメールも要りません。
+
+site.brand.w1.horizintro = { $slot-1 }の横にロゴを置いたものです。ドメインの部分は付けず、ロゴはワードマークに合う大きさに拡大しています。スポンサーの壁面、パートナーの一覧、ロゴが並ぶ列など、縦に重ねた組み合わせが、ほかのブランドの名前と並ぶと弱く見える場所に使ってください。
+
+site.brand.w1.horizlockup = 横並びのロゴの組み合わせ
+
+site.brand.w1.horizlockupnote = フルカラー。明るい地色用です。
+
+site.brand.w1.horizlockupwhite = 横並びのロゴの組み合わせ、白
+
+site.brand.w1.horizlockupwhitenote = すべて白。暗い地色用です。
+
+site.brand.w1.icondark = ダークの正方形
+
+site.brand.w1.icondarknote = 余白のない#221C19の正方形、縮尺97%。ios、macos、androidのOSのダークモード用です。
+
+site.brand.w1.iconlight = ライトの正方形
+
+site.brand.w1.iconlightnote = 余白のない、タイルのクリーム色#FCF3E4の正方形、縮尺97%。ios、Google Play、apple-touch-icon用です（角はOSがマスクします）。
+
+site.brand.w1.iconsquircle = スクワークル
+
+site.brand.w1.iconsquirclenote = インストール後のアイコンの見た目: タイルのクリーム色#FCF3E4のスクワークル、縮尺97%、角は透明。スライド、文書、プレビュー用です。
+
+site.brand.w1.icontransparent = 透明
+
+site.brand.w1.icontransparentnote = 中央は開いたままで、透明の地の端から端まで100%。windows、linux、ブラウザの拡張機能、ファビコン、Garmin用です。
+
+site.brand.w1.iconwatch = スマートウォッチ
+
+site.brand.w1.iconwatchnote = 余白のない有機ELの黒#000000、縮尺95%。watchosとwear osの円形ランチャー用です。
+
+site.brand.w1.idheading = ロゴの色とオレンジのテキスト
+
+site.brand.w1.inkrole = 明るい面での主なテキストと、独立した暗い地色
+
+site.brand.w1.journaliconcard = journalアプリのアイコン
+
+site.brand.w1.journaliconheading = journalアプリのアイコン
+
+site.brand.w1.journaliconintro = journalアプリは、太陽のロゴを付けません。アイコンは、所有者のジャーナルのしるしです。タイルのクリーム色#FCF3E4の上に、2つのチップと、その下に小文字の2つの言葉があります。インストール時とセットアップ前は、journalアプリは汎用の待機用タイル（「your」の下に「journal」、中が空の破線のチップが2つ）を表示します。ジャーナルにしるしが付くと、journalアプリが自分の2つのチップと2つの言葉をローカルで組み合わせるので、ひと目で自分のジャーナルだと分かります。
+
+site.brand.w1.journaliconnote = タイルのクリーム色#FCF3E4の上の、汎用の待機用タイル: サーフェスのクリーム色#FEFCF8の上に#B06A1Aと#A57F0Eの破線のチップ、言葉は#3F3830のComfortaa Bold。
+
+site.brand.w1.jumptosection = セクションに移動
+
+site.brand.w1.labeldo = 良い例
+
+site.brand.w1.labeldont = 悪い例
+
+site.brand.w1.labelinsteadof = これではなく
+
+site.brand.w1.labelwhy = 理由
+
+site.brand.w1.labelwrite = こう書く
+
+site.brand.w1.lightappearance = ライトモード
+
+site.brand.w1.lineagent = { $slot-1 }エージェント向けのキャッチコピー{ $slot-2 }エージェントが作業に生かせる記憶。自分のデバイスにあり、所有するのは自分です。
+
+site.brand.w1.linehomehead = { $slot-1 }ホームの見出し{ $slot-2 }ずっとほしかったジャーナルを、代わりにつけます。
+
+site.brand.w1.linehomesub = { $slot-1 }ホームのサブ見出し{ $slot-2 }いつもローカル · 100%オープンソース · あなただけのもの
+
+site.brand.w1.linepress = { $slot-1 }報道向けの会社紹介文{ $slot-2 }{ $slot-3 }は、米国コロラド州のpublic benefit corporation（公益の実現を目的に定めた会社形態）です。デジタルにおける自己決定のために、プライバシーを尊重するオープンソースのツールを作っています。一人ひとりが自分の個人データを直接集め、そこから気づきを得られるようにするツールです。同社の主力製品は{ $slot-4 }で、オープンソースでローカルファーストの、個人のためのジャーナルプラットフォームです。共有したものを{ $slot-4 }アプリが受け取り、そのすべてがジャーナルに入ります。ジャーナルは、使っているAIエージェントが作業に生かせる記憶です。いつも非公開で、あなただけのものです。{ $slot-3 }のarticles of incorporation（基本定款）のarticle 8にある、法的拘束力のある誓約が、同社のプライバシーについての約束を固定しています。どの承継者も、保護の水準がこれを下回らない誓約を引き受けなければならず、あなたのデータが販売されることは決してありません。この誓約は、創業者本人の署名がなければ改正できません。創業者の後は、文言を強めることしかできず、弱めることは決してできません。2026年に、jeremie miller（XMPP/Jabberの作者）が創業しました。
+
+site.brand.w1.lockups = ロゴの組み合わせ
+
+site.brand.w1.lockupsintro = ロゴの組み合わせは2つあり、どちらもComfortaa Boldをアウトライン化したパスで組んでいるので、フォントファイルは要りません。光線と文字は離さないでください。切り落とさないでください。
+
+site.brand.w1.logofiles = ロゴのファイル
+
+site.brand.w1.metadesc = { $slot-1 }のロゴ、ロゴの組み合わせ、ステータスロゴ、アプリアイコン、色、ブランドシステム、語り口、デザイントークン。無料で使え、アカウントも許可を求めるメールも要りません。このページは、ほかの誰のサーバーからも何も読み込みません。
+
+site.brand.w1.neutralbody = 暖かいインク色（柔らかい#5B5246、淡い#6E6453）は、暖かいクリーム色の地で、暖かい細い線（#ECE3D0と#E2D7BF）と組み合わせて使います。真っ白な紙の地では、暖かいインク色はくすんで見えるので、ニュートラルなインク色（柔らかい#555555、淡い#767676）を使ってください。主なインク色#1A1A1Aは、どちらでも使えます。
+
+site.brand.w1.neutralheading = 暖かいインク色と、紙用のニュートラルなインク色
+
+site.brand.w1.nobluerule = 情報や待機の状態に色が付くことは決してなく、情報を表す青もありません。ブランドのオレンジが示す状態は1つだけ、操作を待っているものがあるときです。
+
+site.brand.w1.oncream = クリーム色の上
+
+site.brand.w1.onink = インク色の上
+
+site.brand.w1.orangeink31 = orange ink（3:1）
+
+site.brand.w1.orangeink31role = 明るい面での、フォーカスリング、テキスト以外のUI、大きなテキスト。3:1を満たしますが、4.5:1は満たしません
+
+site.brand.w1.orangerole = ロゴの輪と、主ボタンの平らな塗り。色相30°。装飾だけに使い、テキストには決して使いません
+
+site.brand.w1.orangetextaa = オレンジのテキスト（AA）
+
+site.brand.w1.orangetextaarole = 明るい面での、通常サイズのオレンジのテキストとリンク。白、サーフェスのクリーム色、タイルのクリーム色の上で4.5:1を満たします
+
+site.brand.w1.orangewash = orange wash
+
+site.brand.w1.orangewashrole = 暖かい帯やピル型の要素に使う柔らかい色合い。明るい面では、インク色#1A1A1Aのテキストと組み合わせます
+
+site.brand.w1.printheading = 印刷と特色
+
+site.brand.w1.qrcreamnote = 基本の版: { $slot-1 }が入っています。読み取り確認済みです。
+
+site.brand.w1.qrcreamtitle = QR、クリーム色
+
+site.brand.w1.qrheading = QRコード
+
+site.brand.w1.qrintro = 2つのデコーダーで読み取りを確認済みで、{ $slot-1 }が入っています。印刷では2 cm（0.8インチ）以上にし、まわりの余白を残し、色を変えたり切り落としたりしないでください。基本となるクリーム色のタイルは、クリーム色や中間色の面に使います。白のタイルは、真っ白な面にだけ使います。隅にある位置検出パターンの#B06A1Aは、読み取り時のコントラストを確保するための、機能上の唯一の例外です。
+
+site.brand.w1.qrwhitenote = 予備の版: 真っ白な面にだけ使います。
+
+site.brand.w1.qrwhitetitle = QR、白
+
+site.brand.w1.ramp16 = ファビコンのSVGのみ
+
+site.brand.w1.ramp22 = ステータスロゴの下限
+
+site.brand.w1.ramp32 = 通常のロゴの最小サイズ
+
+site.brand.w1.ramp48 = UIとバッジ
+
+site.brand.w1.ramp68 = 記事とヒーロー
+
+site.brand.w1.readylines = そのままコピーできる文
+
+site.brand.w1.resbrandmd = このブランドガイドを1つのプレーンテキストのMarkdownファイルにまとめたもの。コーディングエージェント向けです
+
+site.brand.w1.resdayground = daygroundの仕様、参照用エンジン（dayground.js）、テスト用の計算例の数値（dayground.json）
+
+site.brand.w1.restokenscss = ライトのパレット、タイポグラフィ、間隔、角の半径、タッチターゲット
+
+site.brand.w1.restokensdark = prefers-color-schemeに従う、任意で使うダークの外観モードのトークン
+
+site.brand.w1.rule1body = 見出し、ラベル、ボタン、文の始まりは、小文字のままです。文頭を大文字にするのは、正式な法的文書だけです。{ $slot-1 }、{ $slot-2 }、{ $slot-3 }は小文字のままです。第三者の名前、地名、標準的な頭字語は、それぞれの表記を保ちます。
+
+site.brand.w1.rule1title = どこでも小文字
+
+site.brand.w1.rule2body = { $slot-1 }を動かす人は、自分のジャーナルとキーを所有しています。だから、所有者と呼びます。製品と報道向けの文で「顧客」と言うのは、有料サービスの関係に限ります（正式な法的文書では、{ $slot-2 }のarticles of incorporation（基本定款）にある、より広い定義語を使います）。また、所有者の数を挙げることは決してありません。その数を追跡しないように、ソフトウェアを作ったからです。
+
+site.brand.w1.rule2title = ユーザーではなく、所有者
+
+site.brand.w1.rule3body = { $slot-1 }は、プラットフォームであり、デバイスにインストールするアプリでもあります。ジャーナルは、共有したものを保管する記憶です。アプリが何を受け取るかを述べるときは、必ず同じ文の中でジャーナルにも触れます。
+
+site.brand.w1.rule3title = 2つの部分: { $slot-1 }アプリとジャーナル
+
+site.brand.w1.rule4body = 共有したものを{ $slot-1 }アプリが受け取り、ジャーナルが保管し、残し、保全します。保管のあり方と仕組みは、見張り、監視、隠れたテレメトリとしてではなく、ありのままに説明します。
+
+site.brand.w1.rule4title = 正直な動詞で、監視のような言い方はなし
+
+site.brand.w1.secappicons = アプリアイコンとQR
+
+site.brand.w1.secstatus = ステータス
+
+site.brand.w1.secthelogo = ロゴ
+
+site.brand.w1.sectokens = トークンとエージェント
+
+site.brand.w1.sectokensheading = デザイントークンとエージェント向けの情報
+
+site.brand.w1.sectypography = タイポグラフィ
+
+site.brand.w1.secvoice = 語り口と言葉
+
+site.brand.w1.seelogobuilt = ロゴの作り方を見る →
+
+site.brand.w1.sixstatus = 6つのステータスロゴ
+
+site.brand.w1.sizeclear = サイズと余白
+
+site.brand.w1.sizerampintro = どのサイズにも、1つの図形で対応します。いつもSVGから、使うピクセルサイズで描画してください。決して、大きなPNGを縮小したり、小さなPNGを拡大したりしないでください。
+
+site.brand.w1.specagents = エージェント向け
+
+site.brand.w1.specappearances = 外観モード
+
+site.brand.w1.specappearancesval = ライト · ダーク（システム設定に合わせます）
+
+site.brand.w1.speccookies = Cookie
+
+site.brand.w1.spechosts = 第三者のホスト
+
+site.brand.w1.speclanguages = 言語
+
+site.brand.w1.speclanguagesval = 多言語 · Cookieなし
+
+site.brand.w1.specsurfaces = 対応環境
+
+site.brand.w1.specsurfacesval = ウェブ、mac、windows、linux、iphone、ipad、android、スマートウォッチ
+
+site.brand.w1.stackedlockup = 縦に重ねたロゴの組み合わせ
+
+site.brand.w1.stackedlockupnote = { $slot-1 }の上にロゴを重ねたもの。衣類、ステッカー、印刷物用です。フルカラーは、暖かいクリーム色の上でもインク色の上でもそのまま使えます。
+
+site.brand.w1.stackedlockupwhite = 縦に重ねたロゴの組み合わせ、白
+
+site.brand.w1.stackedlockupwhitenote = すべて白。暗い地色と暗い色の衣類用です。
+
+site.brand.w1.staticsvg = 静止SVG
+
+site.brand.w1.stattention = 要確認
+
+site.brand.w1.stattentionnote = はい。ただし、確認が必要なことがあります。開いた輪の代わりに、先の細い感嘆符が入ります。
+
+site.brand.w1.statusfloor = オフラインは、正直であるための下限です。経路を確認できていない限り、どの面も「正常」と表示することは決してありません。22 px未満では、オフラインとエラーを形で見分けられなくなるため、ステータスロゴの最小サイズは22 pxです。
+
+site.brand.w1.statusintro = ステータスロゴは6つで、7つ目はありません。どれも、ただ1つの問いに答えます。ジャーナルは今、共有したものを受け取っていますか？
+
+site.brand.w1.stconnecting = 接続中
+
+site.brand.w1.stconnectingnote = まもなく分かります。輪の半分を占める切れ目が、1回転1.0秒で動きます。動きを減らす設定では、静止したフレームを表示してください。
+
+site.brand.w1.sterror = エラー
+
+site.brand.w1.sterrornote = いいえ。何かが壊れているためです。輪の代わりに、切り子面のあるXが入ります。
+
+site.brand.w1.sthealthy = 正常
+
+site.brand.w1.sthealthynote = はい。ジャーナルは、共有したものを受け取っています。これは、通常のロゴそのものです。
+
+site.brand.w1.stoffline = オフライン
+
+site.brand.w1.stofflinenote = いいえ。自分で選んだことではありません。110°の輪の断片2つの間に、稲妻が入ります。
+
+site.brand.w1.stpaused = 一時停止中
+
+site.brand.w1.stpausednote = いいえ。受け取りを一時停止したか、セットアップが終わっていないためです。両端の丸い横棒が1本入ります。
+
+site.brand.w1.surfacecreamrole = ページとウェブの面の地色。アイコンの地色には決して使いません
+
+site.brand.w1.sysintro = ロゴ以外に{ $slot-1 }を描くためのすべてです。いくつかの数値、1種類の線の太さ、1つの線画、1つのパターンの面、そしてすべての物に共通する1つの規則です。ほとんどはロゴ自体の図形から来ています。線画は、デンバーの空から来ています。
+
+site.brand.w1.tilecreamrole = アイコンとQRタイルの地色。色相37.5°
+
+site.brand.w1.tokcream = ページ / 一段下がったパネル（ダークのインク色で15.3:1）
+
+site.brand.w1.tokcreambright = カード、入力欄、セクションのパネル（ダークのインク色で14.0:1）
+
+site.brand.w1.tokdanger = エラーのテキストと淡い塗り（ダークの--paperの上で6.0:1）
+
+site.brand.w1.tokensintro = 所有者のジャーナルをもとに、所有者のためのタイル、コンパニオンアプリ、連携機能を作っていますか？ スタイルシートとプレーンテキストの仕様を、そのまま使ってください。
+
+site.brand.w1.tokhairline = 区切り線と枠線
+
+site.brand.w1.tokink = 主なテキスト
+
+site.brand.w1.tokinkfaint = 暖かい地色の上の補足情報とキャプション（ダークで6.0:1以上）
+
+site.brand.w1.tokinksoft = 暖かい地色の上の補助テキスト（ダークで8.5:1以上）
+
+site.brand.w1.tokonbrand = 平らな#E8913Aまたは#FFCC33の塗りに載せるテキスト（どちらのモードでも固定、7.08:1 / 11.55:1）
+
+site.brand.w1.tokondanger = --dangerで塗った面に載せるラベル（ライトで7.27:1、ダークで7.31:1）
+
+site.brand.w1.tokorange = オレンジのテキスト、リンク、フォーカス（ダークの--paperの上で7.0:1）
+
+site.brand.w1.tokorangewash = 暖かいバッジの淡い塗り（ダークでは、インク色が10.5:1、#F2A451が5.6:1）
+
+site.brand.w1.tokpanel = daygroundの上のコンテナ
+
+site.brand.w1.tokpaper = 浮き上がったカード、グループ化した行（ダークのインク色で13.0:1）
+
+site.brand.w1.toksuccess = 正常 / 完了のステータス（ダークの--paperの上で6.0:1）
+
+site.brand.w1.tokwarn = 注意 / 保留中のステータス（ダークの--paperの上で6.1:1）
+
+site.brand.w1.tone1 = 色調1
+
+site.brand.w1.tone2 = 色調2
+
+site.brand.w1.tonesrole = タイルのクリーム色から作り、型押しや、同じ色調の質感に使います。色調は地色として数えます
+
+site.brand.w1.tsaction = { $slot-1 }テキストの操作{ $slot-2 } · Inter Bold、16 px、オレンジのテキスト、3 px下に1 pxの下線
+
+site.brand.w1.tsbody = { $slot-1 }本文{ $slot-2 } · Inter、ウェブでは17 px（アプリでは16 px）、インク色
+
+site.brand.w1.tsdisplay = { $slot-1 }ディスプレイ{ $slot-2 } · Comfortaa Bold、小文字
+
+site.brand.w1.tseyebrow = { $slot-1 }見出しの上の語句{ $slot-2 } · Inter Bold、13 px、オレンジのテキスト（ライト #A15F17 / ダーク #F2A451）、短いオレンジの線のあと。字間は広げず、大文字は使いません。
+
+site.brand.w1.typeintro = 書体は2つです。ディスプレイにはComfortaa、テキストにはInterを使います。どちらもオープンソースで、{ $slot-1 }からセルフホストしており、フォントのCDNから読み込むことは決してありません。すべて小文字なので、大きさ、太さ、色で階層を表し、名前を付けた7つのスタイルにまとめています。
+
+site.brand.w1.voiceintro = そのままコピーできる説明文と、{ $slot-1 }について書くときの4つの規則です。
+
+site.brand.w1.wcag1 = { $slot-1 }#FFFFFF{ $slot-2 }の上の{ $slot-1 }#E8913A{ $slot-2 } · 2.46:1 · { $slot-3 }テキストとしては不合格{ $slot-4 }。ロゴと、暗いインク色を載せる塗りにだけ使います
+
+site.brand.w1.wcag2 = { $slot-1 }#FEFCF8{ $slot-2 }（サーフェスのクリーム色）の上の{ $slot-1 }#E8913A{ $slot-2 } · 2.40:1 · { $slot-3 }テキストとしては不合格{ $slot-4 }。#A15F17（4.92:1）、または大きなテキストとフォーカスには#B06A1A（4.16:1）を使います
+
+site.brand.w1.wcag3 = { $slot-1 }#FCF3E4{ $slot-2 }（タイルのクリーム色）の上の{ $slot-1 }#E8913A{ $slot-2 } · 2.23:1 · { $slot-3 }テキストとしては不合格{ $slot-4 }。#A15F17（4.58:1）、または大きなテキストとフォーカスには#B06A1A（3.88:1）を使います
+
+site.brand.w1.wcag4 = { $slot-1 }#E8913A{ $slot-2 }の上の{ $slot-1 }#1A1A1A{ $slot-2 }（主ボタン） · 7.08:1 · ライトでもダークでも{ $slot-3 }合格（AAA）{ $slot-4 }
+
+site.brand.w1.wcag5 = { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 }の上の{ $slot-1 }#F2A451{ $slot-2 }（ダークモードのオレンジのテキスト） · 7.0:1 / 7.5:1 / 8.2:1 · { $slot-3 }合格（AA/AAA）{ $slot-4 }
+
+site.brand.w1.wcagbody = { $slot-1 }のロゴは、どの面でも同じ1つの配色です。#E8913Aの輪に、#FFCC33の光線です。ロゴはテキストではなく図形なので、WCAGのテキストのコントラストの規則は当てはまらず、sol orangeはクリーム色や白の上でもそのまま使えます。オレンジのテキストは違います。白、サーフェスのクリーム色、タイルのクリーム色の上では、通常サイズのオレンジのテキストとリンクに#A15F17を使います（3つすべての上で4.5:1を満たします。orange washと色調の上では#1A1A1Aを使ってください）。フォーカスリングと大きなテキストには#B06A1Aを使えます（3:1を満たします）。純粋なインク色#1A1A1Aを図柄の地色にすると、#E8913Aはロゴと装飾で7.08:1を満たしますが、ライト用のオレンジのテキスト2色はどちらも4.5:1を満たしません（#B06A1Aは4.08:1、#A15F17は3.45:1）。そのため、純粋なインク色の上のテキストには白#FFFFFFを使います。ウェブとアプリのダークモードでは、オレンジのテキストとフォーカスに#F2A451を使います（#332820の上で7.0:1、#2B231Cの上で7.5:1、#221C19の上で8.2:1）。主ボタンは、平らな#E8913Aの上にいつも暗いインク色#1A1A1Aを使います（7.08:1）。
+
+site.brand.w1.wcagheading = オレンジ: ロゴとテキストの違い、WCAGのコントラスト
+
+site.brand.w1.white = 白
+
+site.brand.w1.whiterole = 紙の地色と、浮き上がったカード
+
+site.brand.w1.whybody = { $slot-1 }のロゴは、太陽そのものです。開いた輪のまわりに、内側へ反った10本の光線があり、輪の中には何も置いていません。会社である{ $slot-2 }のワードマークも同じ光線と輪を使い、中に「pbc」が入るように幅を広げています。{ $slot-3 }の輪は、あえて開いたままにしています。後ろに枠も台も要りません。
+
+site.brand.w2.cmpbtn1label = 主ボタン
+
+site.brand.w2.cmpbtn1spec = 平らな#E8913Aの塗り、インク色#1A1A1A（どちらのモードでも7.08:1）、ホバーは#DB8330
+
+site.brand.w2.cmpbtn2label = 補助ボタン
+
+site.brand.w2.cmpbtn2spec = 透明の塗り、1.5 pxの--hairline-2の枠線、--inkのテキスト
+
+site.brand.w2.cmpbtn2text = ドキュメントを見る
+
+site.brand.w2.cmpbtn3label = 危険な操作のボタン
+
+site.brand.w2.cmpbtn3spec = --dangerの塗り（ライト #9F2D2D / ダーク #D7998C）に--ink-on-danger（ライト #FFFFFF 7.27:1 / ダーク #1A1A1A 7.31:1）
+
+site.brand.w2.cmpbtn3text = タイルを外す
+
+site.brand.w2.cmpbtn4label = テキストの操作
+
+site.brand.w2.cmpbtn4spec = 次の手順を示す矢印のリンクは、1つの帯に多くても1つです。すべてのカードに矢印を付けることは決してしません
+
+site.brand.w2.cmpbtn4text = ガイドを読む →
+
+site.brand.w2.cmpbtnshead = ボタンとリンク
+
+site.brand.w2.cmpcopycss = CSSをコピー
+
+site.brand.w2.cmpcsshead = 動きを減らす設定への対応
+
+site.brand.w2.cmperrbody = このコンピューターでジャーナルが動いていることを確認してから、もう一度お試しください。
+
+site.brand.w2.cmperrhead = エラーの枠
+
+site.brand.w2.cmperrnote = --danger-washの塗りと--dangerのテキストを使います（どちらの外観モードでも4.5:1を満たします）。何が失敗したかと、次にすることを、率直に書いてください。
+
+site.brand.w2.cmperrtitle = ジャーナルに接続できませんでした
+
+site.brand.w2.cmpintro = 所有者のタイル、コンパニオン画面、ウェブツールのための、無駄のない部品です。下の見本はすべて、このページからコピーしたものと同じtokens.cssとtokens-dark.cssを使っています。
+
+site.brand.w2.cmplinkbody = 色だけでリンクを示すことは決してありません。文章とフッターの行のリンクには、何もしていないときも下線を付けます（1 px、0.18 em離し、ホバーで2 px）。ナビゲーションバー、目次の列、リンクの一覧、枠線付きのボタン、矢印付きの行は例外です。帯に1つだけ置くテキストの操作は、何もしていないときも独自の1 pxの下線を保ちます。
+
+site.brand.w2.cmplinktitle = 文中のリンクの規則
+
+site.brand.w2.cmpmotionbody = 動きには理由が要ります。所有者の操作へのその場での反応か、今の状態を伝える動きです（1秒に1回転する接続中のロゴや、1分に1回動くdaygroundなど）。スクロールで浮かび上がる演出、ホバーで持ち上がるカード、飾りの繰り返しは使わず、いつもprefers-reduced-motionに従ってください。
+
+site.brand.w2.cmpmotionhead = 控えめな動き
+
+site.brand.w2.cmpmotionlive = 実際の動き（1回転1.0秒）
+
+site.brand.w2.cmpmotionstatic = 動きを減らす設定（静止したフレーム）
+
+site.brand.w2.cmpmotiontoggle = 動きを減らす設定をプレビュー
+
+site.brand.w2.cmppanelhead = 不透明なパネルとグループ化した行
+
+site.brand.w2.cmppanelnote = 1つの帯に不透明なパネルを1枚置き、その中に細い線で区切った行を並べ、それより深い入れ子は作りません。
+
+site.brand.w2.cmprow1k = ジャーナルのアドレス
+
+site.brand.w2.cmprow1v = このコンピューター上（ローカル）
+
+site.brand.w2.cmprow2k = 外観モード
+
+site.brand.w2.cmprow2v = システム設定に合わせる
+
+site.brand.w2.cmprow3k = アップデート
+
+site.brand.w2.cmprow3v = インストール前に検証
+
+site.brand.w2.cmpsettingshead = 設定パネル
+
+site.brand.w2.dlpng = PNGをダウンロード
+
+site.brand.w2.dlpng2048 = PNGをダウンロード（2048 px）
+
+site.brand.w2.dlsvg = SVGをダウンロード
+
+site.brand.w2.doseconstruction = 輪郭（外側）
+
+site.brand.w2.dosefull = 塗り（内側）
+
+site.brand.w2.dosehalf = 半分（内側）
+
+site.brand.w2.dosesparse = まばら（内側）
+
+site.brand.w2.fielddosearia = パターンの面の濃さ
+
+site.brand.w2.fieldguidance = 物の外側に使えるのは、輪郭（線だけで、塗りはなし）に限ります。まばら、半分、塗りは、裏地、見返し、色を付けた小口など、内側の面に使います。
+
+site.brand.w2.fndcolground = 地色とアクセント
+
+site.brand.w2.fndcollogo = ロゴと書体
+
+site.brand.w2.fndcolsurf = 面
+
+site.brand.w2.fndcoltier = 階層
+
+site.brand.w2.fndintro = { $slot-1 }の見た目と使い心地がなぜこうなっているのか、そして、ブランドがぶれることなくさまざまな面にどう広がるのかを説明します。
+
+site.brand.w2.fndnamebody = { $slot-1 }の名前は、中世のサンストーン（アイスランド語: sólarsteinn）から来ています。船乗りが、曇りの日に太陽の位置を知るために使った航海用の結晶です。考え方は同じで、雲の向こうにはっきりした手がかりを見つけることです。
+
+site.brand.w2.fndnamehead = 名前
+
+site.brand.w2.fndp1body = どの面も、{ $slot-1 }の作り方を映しています。第三者のトラッカーはゼロ、フォントはセルフホストかシステムのもの、ファイルは検証でき、言葉は率直です。
+
+site.brand.w2.fndp1title = 構造による信頼
+
+site.brand.w2.fndp2body = 1枚ずつ離した不透明な紙のパネル、細い区切り線、平らなブランドの塗り。カードを入れ子に重ねることはありません。動きが現れるのは、操作に応えるときか、実際の状態を伝えるときだけです。
+
+site.brand.w2.fndp2title = 控えめなレイアウト
+
+site.brand.w2.fndp3body = daygroundは、所有者のシステムの外観モードの中で太陽を追い、時計に合わせて切り替わることは決してありません。ダークモードは、冷たい灰色ではなく、暖かい土の色とインク色を混ぜています。
+
+site.brand.w2.fndp3title = 日の光と、暖かい暗さ
+
+site.brand.w2.fndp4body = エンゲージメントのためではなく、所有者のために作っています。カウントダウンも、宣伝のバッジも、情報を表す青も、ダークパターンもありません。
+
+site.brand.w2.fndp4title = ふだんは静か
+
+site.brand.w2.fndprinhead = デザインの4つの原則
+
+site.brand.w2.fndt1ground = 暖かいクリーム色または紙の白。平らなオレンジの塗りと、読みやすいオレンジのテキスト
+
+site.brand.w2.fndt1logo = daygroundまたはヒーローのロゴ。ディスプレイはComfortaa Bold、本文はInter
+
+site.brand.w2.fndt1name = 階層1 · ブランドを前面に
+
+site.brand.w2.fndt1surf = { $slot-1 }、{ $slot-2 }
+
+site.brand.w2.fndt2ground = 暖かいクリーム色または中間色の地色。ジャーナルの画面の中では、分野ごとの色を使えます
+
+site.brand.w2.fndt2logo = 初回設定と入口の画面ではブランドをしっかり見せ、作業中の画面では小さく控えめなロゴの組み合わせ
+
+site.brand.w2.fndt2name = 階層2 · 製品のUI
+
+site.brand.w2.fndt2surf = ジャーナルのダッシュボード、{ $slot-1 }
+
+site.brand.w2.fndt3ground = 独自のパレット。{ $slot-1 }の太陽は、意図して使いません
+
+site.brand.w2.fndt3logo = 独自のロゴまたはワードマークと、独自の書体。小文字の語り口と控えめさは共有します
+
+site.brand.w2.fndt3name = 階層3 · 姉妹ブランド
+
+site.brand.w2.fndt3surf = { $slot-1 }、{ $slot-2 }、{ $slot-3 }
+
+site.brand.w2.fndt4ground = 紙の白またはサーフェスのクリーム色。読みやすいオレンジのテキストだけを使い、独自のアクセントは作りません
+
+site.brand.w2.fndt4logo = 小さなロゴの組み合わせ、またはなし。本文はシステムのフォントでもかまいません
+
+site.brand.w2.fndt4name = 階層4 · ユーティリティとポータル
+
+site.brand.w2.fndt4surf = { $slot-1 }、{ $slot-2 }、{ $slot-3 }
+
+site.brand.w2.fndtiershead = 面の4つの階層
+
+site.brand.w2.fndtiersintro = そろえることは、同じにすることではありません。ウェブの面はすべて、小文字の文章と控えめさを共有します。{ $slot-1 }の面はすべて、トークンとコントラストの1つの骨組みを共有します。そして、どの面も4つの階層のどれかに入ります。
+
+site.brand.w2.groundaria = 地色
+
+site.brand.w2.laybpdesktop = デスクトップ
+
+site.brand.w2.laybpdesktopdesc = 1280 x 800でテスト済み。コンテンツの幅は1120 px、読む列の幅は640 px
+
+site.brand.w2.laybphead = ブレークポイントとターゲットの下限
+
+site.brand.w2.laybpmobile = モバイル
+
+site.brand.w2.laybpmobiledesc = モバイルファーストのCSS。390 x 844でテスト済み
+
+site.brand.w2.laybptablet = タブレット
+
+site.brand.w2.laybptabletdesc = 768 x 1024でテスト済み
+
+site.brand.w2.layddhead = 形の良い例 · 悪い例
+
+site.brand.w2.layiconbody = UIのアイコンは、くっきりした、太さが1種類の線のグリフで、端は丸く、控えめな細い線の体系に合わせます。{ $slot-1 }の太陽は、ブランドのロゴ、ステータスの表示、daygroundのために取っておき、機能を並べた行を飾りのアイコンのタイルで埋めることはしません。
+
+site.brand.w2.layiconhead = アイコン
+
+site.brand.w2.layintro = 8段階の間隔、レイアウトの3つのブレークポイント、明確なターゲットの下限、数を絞った角の半径。
+
+site.brand.w2.laypointer = ポインターだけで使う面の下限
+
+site.brand.w2.laypointerdesc = デスクトップのメニューバー、ブラウザの拡張機能のポップアップ、コンパクトなユーティリティのパネル。迷ったら44 pxを使います
+
+site.brand.w2.layrad1desc = daygroundの上に置く不透明な紙の帯
+
+site.brand.w2.layrad1title = セクションのパネル
+
+site.brand.w2.layrad2title = カード、グループ、メニュー
+
+site.brand.w2.layrad3title = ボタンと入力欄
+
+site.brand.w2.layrad4desc = 半径は辺の0.225倍、角の滑らかさ0.6。共通の1つの曲線を使うので、どのタイルもそろいます
+
+site.brand.w2.layrad4title = アプリアイコンとQRタイル
+
+site.brand.w2.layrad4val = 連続曲線のスクワークル
+
+site.brand.w2.layshapehead = 形と角の半径
+
+site.brand.w2.laysp1 = 行内の狭い間隔
+
+site.brand.w2.laysp2 = コントロールとアイコンの間隔
+
+site.brand.w2.laysp3 = コンパクトなカードの内側の余白
+
+site.brand.w2.laysp4 = 標準の入力欄とリストの間隔
+
+site.brand.w2.laysp5 = パネルの内側の余白（モバイル）とグループの間隔
+
+site.brand.w2.laysp6 = セクションの中のブロック
+
+site.brand.w2.laysp7 = 主なコンテンツの間隔
+
+site.brand.w2.laysp8 = 帯とヒーローのゆとり
+
+site.brand.w2.layspacehead = 間隔の段階
+
+site.brand.w2.layspaceintro = レイアウトの間隔の段階は、8つのCSSカスタムプロパティです（{ $slot-1 }tokens.css{ $slot-2 }の{ $slot-1 }--space-1{ $slot-2 }から{ $slot-1 }--space-8{ $slot-2 }まで）:
+
+site.brand.w2.laytouch = タッチターゲットの下限
+
+site.brand.w2.laytouchdesc = モバイルの主ボタンと入力欄では46 px。指が届くすべての面に当てはまります
+
+site.brand.w2.sdd1do = daygroundの上に、不透明な紙のパネルを1枚ずつ離して置く
+
+site.brand.w2.sdd1dobody = 太陽はパネルの間のすき間に見せ、テキストの後ろにはみ出させることは決してありません。
+
+site.brand.w2.sdd1dont = すりガラスや、入れ子に重ねたカードを使わないでください
+
+site.brand.w2.sdd1dontbody = backdrop-filterでぼかしたパネルや、カードの中に重ねたカードは避けます。
+
+site.brand.w2.sdd2do = 実物を、控えめな細い線で囲む
+
+site.brand.w2.sdd2dobody = 実際の画面と実際の出力を、簡潔なキャプションの横に見せます。
+
+site.brand.w2.sdd2dont = 偽のウィンドウのボタンや、丸で囲んだ番号を加えないでください
+
+site.brand.w2.sdd2dontbody = 飾りの信号機型ボタン、グラデーションのカード、色付きの丸い手順番号は使いません。
+
+site.brand.w2.seccomponents = コンポーネントと動き
+
+site.brand.w2.secfoundations = 基本
+
+site.brand.w2.seclayout = レイアウト、間隔、形
+
+site.brand.w2.studioalt = { $slot-1 }の背景のプレビュー
+
+site.brand.w2.studiodownloadok = ダウンロードしました
+
+site.brand.w2.studiogink = インク色（#1A1A1A）
+
+site.brand.w2.studiogsurface = サーフェスのクリーム色（#FEFCF8）
+
+site.brand.w2.studiogtile = タイルのクリーム色（#FCF3E4）
+
+site.brand.w2.studiohead = { $slot-1 }の背景を作る
+
+site.brand.w2.studiointro = SNS用のカード、スライド、正方形の画像に使う、そのまま書き出せる背景を、ブラウザの中で直接組み立てられます。すべてローカルで描画し、ネットワークへのリクエストはゼロです。
+
+site.brand.w2.studiolblground = 地色
+
+site.brand.w2.studiolbllockup = ロゴの組み合わせ
+
+site.brand.w2.studiolblmotif = モチーフ
+
+site.brand.w2.studiolblsize = サイズ
+
+site.brand.w2.studiolhoriz = { $slot-1 }（横並び）
+
+site.brand.w2.studiolnone = なし
+
+site.brand.w2.studiolstacked = { $slot-1 }（縦重ね）
+
+site.brand.w2.studiomdayevening = dayground: 夕方
+
+site.brand.w2.studiomdaymidday = dayground: 日中
+
+site.brand.w2.studiomdaymorning = dayground: 朝
+
+site.brand.w2.studiomfconst = パターンの面: 輪郭
+
+site.brand.w2.studiomffull = パターンの面: 塗り
+
+site.brand.w2.studiomfhalf = パターンの面: 半分
+
+site.brand.w2.studiomfsparse = パターンの面: まばら
+
+site.brand.w2.studiomsolar = 太陽の計器
+
+site.brand.w2.studionojs = 独自の背景をブラウザの中でローカルに組み立てて書き出すには、JavaScriptをオンにしてください。
+
+site.brand.w2.studionote = ブラウザの中でローカルに描画しています。どのサーバーにも、何も送信しません。
+
+site.brand.w2.studiosizeslide = スライド（1920 x 1080）
+
+site.brand.w2.studiosizesocial = SNS用のカード（1200 x 630）
+
+site.brand.w2.studiosizesquare = 正方形（1080 x 1080）
+
+site.brand.w2.tdd1do = Comfortaaはディスプレイの見出しとロゴの組み合わせに使う
+
+site.brand.w2.tdd1dobody = 見出し、段落、ボタン、ラベルはInterに任せます。
+
+site.brand.w2.tdd1dont = 本文やボタンをComfortaaで組まないでください
+
+site.brand.w2.tdd1dontbody = 丸みのある幾何学的なディスプレイ書体は、本文のサイズでは読みにくくなります。
+
+site.brand.w2.tdd2do = 見出しの上の語句は、オレンジの線を付けて小文字で組む
+
+site.brand.w2.tdd2dobody = 18 x 2 pxの棒のあとに、Inter Bold 13 px、読みやすいオレンジで組み、字間はゼロです。
+
+site.brand.w2.tdd2dont = 見出しの上の語句を、すべて大文字で字間を広げたり、飾りのピル型にしたりしないでください
+
+site.brand.w2.tdd2dontbody = 大文字で字間を広げたラベルと、見出しの上に置く飾りのピル型は、廃止しました。
+
+site.brand.w2.typeappbody = アプリの本文
+
+site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }、ネイティブアプリとジャーナルのダッシュボードに共通のコンパクトなUI
+
+site.brand.w2.typeddhead = 書体の良い例 · 悪い例
+
+site.brand.w2.typefloor = 絶対の下限
+
+site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }。ウェブでもアプリでも、12 pxより小さいものはどこにもありません
+
+site.brand.w2.typeintro = ブランドの書体は2つで、これにシステムの等幅フォントが加わります。ComfortaaとInterはオープンソースで、{ $slot-1 }からセルフホストしており、フォントのCDNから読み込むことは決してありません。すべて小文字なので、大きさ、太さ、色で階層を表します。
+
+site.brand.w2.typemultibody = { $slot-1 }のサイトとアプリは、複数の文字体系で提供しています。ラテン文字のフォントはセルフホストし、ほかの文字体系にはシステムのフォントを代わりに使い、文字体系ごとの組版の規則を設けています。ミャンマー語では、重なった記号がぶつからないように、見出しの行の高さを1.65に上げています。韓国語では、音節の途中ではなく空白で改行されるように、ルートでword-break: keep-allを指定しています。また、固有名詞やラテン文字以外の文字が自然に表示されるように、独自の小文字の表記は、CSSのtext-transformで強制せず、最初から小文字で書いています。
+
+site.brand.w2.typemultihead = 多言語の組版
+
+site.brand.w2.typenamedhead = 名前を付けた7つのウェブ用スタイル
+
+site.brand.w2.typepairact = 仕組みを読む →
+
+site.brand.w2.typepairbody = すべては、自分が持っているコンピューターの、日付ごとのフォルダに残ります。バックアップすることも、エクスポートすることも、すでに使っているAIエージェントを接続することもできます。
+
+site.brand.w2.typepaircap = 名前を付けたスタイルを、1枚の不透明な紙のパネルの中でどう並べるか:
+
+site.brand.w2.typepaireye = 自分のジャーナル
+
+site.brand.w2.typepairh = すべての人、メモ、文字起こしをまたいで検索
+
+site.brand.w2.typepairhead = 組み合わせの実例
+
+site.brand.w2.typepairlede = 共有したものを{ $slot-1 }アプリが受け取り、そのすべてがジャーナルに入ります。
+
+site.brand.w2.typepairmeta = mac、windows、linux · オープンソース · アカウント不要
+
+site.brand.w2.typescalehead = サイズの段階と下限
+
+site.brand.w2.typestack1face = Comfortaa Bold (700)
+
+site.brand.w2.typestack1role = ディスプレイ
+
+site.brand.w2.typestack1use = ブランドが語る場所では必ず使います。ページのタイトル、ヒーローの見出し、アウトライン化したロゴの組み合わせです。段落やUIの本文には決して使いません。
+
+site.brand.w2.typestack2face = Inter (400 / 600 / 700)
+
+site.brand.w2.typestack2role = 本文とUI
+
+site.brand.w2.typestack2use = セクションの見出し、本文、コントロールに優先して使います。Interを同梱しないユーティリティの面では、システムのサンセリフのスタックに問題なく切り替わります。
+
+site.brand.w2.typestack3face = システムの等幅フォント
+
+site.brand.w2.typestack3role = コードとデータ
+
+site.brand.w2.typestack3use = HEX値、ファイル名、ターミナルのコマンド、SHA-256ダイジェスト、CSSカスタムプロパティ。
+
+site.brand.w2.typestackshead = 3つのフォントスタック
+
+site.brand.w2.typewebbody = ウェブの本文
+
+site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }、行の高さ1.6
+
 site.brand.whitefordarkbackgrounds = 白、暗い背景用
 
 site.brand.whitefordarkbackgroundsgarments = 白 { $slot-1 } 暗い背景 { $slot-2 } 衣類用
@@ -287,6 +1171,8 @@ site.brandmerch.cloths = クロス
 
 site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }色。{ $slot-2 }1つの物に使える色数は、{ $slot-3 }色と地色{ $slot-4 }にあります。印刷では、{ $slot-5 }ブランドページ{ $slot-6 }のとおりHEXから変換します。業者に特色が必要な場合、私たちの校正では、sol orangeはPMS 144 C、sol goldはPMS 123 Cに合いました。校正刷りで、HEXと見比べて確認してください。
 
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }色。{ $slot-2 }1つの物に使える色数は、{ $slot-3 }色{ $slot-4 }にあります。印刷では、{ $slot-5 }ブランドページ{ $slot-6 }のとおりHEXから変換します。業者に特色が必要な場合、私たちの校正では、sol orangeはPMS 144 C、sol goldはPMS 123 Cに合いました。校正刷りで、HEXと見比べて確認してください。
+
 site.brandmerch.coversunrise = 表紙、日の出
 
 site.brandmerch.coversunset = 表紙、日の入り
@@ -304,6 +1190,8 @@ site.brandmerch.eveningink = 夕方、インク色
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }このページのサイズ、距離、位置は、すべて出発点の目安です。{ $slot-2 }最終的には、デザインと校正の段階で、実物を目で見て決めます。
 
 site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }ブランドシステム{ $slot-2 }を実際の物にどう載せるかをまとめました。シャツ、バッグ、ノート、スマートフォンケース、マグカップ、クロス、タグです。作業用の参考資料なので、これからも変わっていきます。
+
+site.brandmerch.howthebrandsystemgoesontophysical.v2 = { $slot-1 }ブランドシステム{ $slot-2 }を実際の物にどう載せるかをまとめました。シャツ、バッグ、ノート、スマートフォンケース、マグカップ、クロス、タグです。作業用の参考資料なので、これからも変わっていきます。
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = { $slot-1 }のブランドシステムを、シャツ、バッグ、ノート、スマートフォンケース、マグカップ、クロス、タグにどう載せるか。作業用の参考資料です。
 
@@ -620,7 +1508,7 @@ site.custodybrowser.alreadyheld = コピーはすでにあります
 
 site.custodybrowser.answeredalreadyheld = 応答: コピーはすでにあります
 
-site.custodybrowser.answeredreceivednotwritten = 応答: 受信済み、未書き込み
+site.custodybrowser.answeredreceivednotwritten = 応答を待っています
 
 site.custodybrowser.answeredwritten = 応答: 書き込み済み
 
@@ -628,13 +1516,13 @@ site.custodybrowser.audio1405to1410 = 音声、14:05～14:10
 
 site.custodybrowser.checking = 確認中
 
-site.custodybrowser.eachfilegoestoyourjournalwith = 各ファイルは、ファイルのフィンガープリントとともにジャーナルへ送られます。アップロードが終わっただけでは応答とはみなさないので、3つともスマートフォンに残ります。
+site.custodybrowser.eachfilegoestoyourjournalwith = この例では、スマートフォンが3つのファイルを1つずつ別々に送ります。ジャーナルからの報告を待つ間、どのファイルもスマートフォンに残します。
 
 site.custodybrowser.fiveminutesaretakeninandwait = 5分間のデータを受け取り、ジャーナルに届けるまでスマートフォンで待機しています。まだどこにも送られていません。
 
 site.custodybrowser.held = 保管済み
 
-site.custodybrowser.keptgoesagainlater = 残っています。あとでもう一度送ります
+site.custodybrowser.keptgoesagainlater = スマートフォンに残っています
 
 site.custodybrowser.noanswerkept = 応答なし。残っています
 
@@ -644,13 +1532,13 @@ site.custodybrowser.onitswaystillhere = 送信中。ここにも残っていま�
 
 site.custodybrowser.onthisphone = このスマートフォンにあります
 
-site.custodybrowser.receivednotwritten = 受信済み、未書き込み
+site.custodybrowser.receivednotwritten = まだ応答がありません
 
 site.custodybrowser.removedfromthephone = スマートフォンから削除済み
 
 site.custodybrowser.screen1405to1410 = 画面、14:05～14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = スマートフォンは自分のコピーをもう一度確認してから、ジャーナルが保管している2つを削除します。画面のファイルは残り、あとでもう一度送られます。
+site.custodybrowser.thephonechecksitsowncopiesagain = 音声と位置情報のファイルはフィンガープリントが一致したので、スマートフォンはその2つのコピーを削除します。画面のファイルは、まだ応答がないので残します。
 
 site.custodybrowser.whereyouwere1405to14 = いた場所、14:05～14:10
 
@@ -658,7 +1546,7 @@ site.custodybrowser.withnoanswernothingisremovedeverything = 応答がなけれ�
 
 site.custodybrowser.written = 書き込み済み
 
-site.custodybrowser.yourjournalreportsoneveryfileit.v2 = ジャーナルは、すべてのファイルについて報告します。位置情報はすでにあり、画面のファイルは届きましたが、書き込まれていません。
+site.custodybrowser.yourjournalreportsoneveryfileit.v2 = ジャーナルは音声を保存しました。位置情報のファイルは、すでにありました。画面のファイルについては、スマートフォンがまだ応答を待っています。
 
 site.daygroundplayground.afternoon = 午後
 
@@ -931,6 +1819,8 @@ site.daygroundspec.thecoordinatescomefromthefirstof = 座標は、次の3つの�
 site.daygroundspec.thecrossfadedaynightlinearacross = **クロスフェード:** 昼 → 夜は、それぞれ30分の薄明の間に直線的に変わり、夜 → 深夜は{ $slot-1 }で変わります（§ 4a）。そのため、角の光が消えるのとちょうど同じように地色が深まり、光が戻るとともに戻ります。
 
 site.daygroundspec.thedaygroundcropsandfadesthelogo = daygroundは、意図してロゴを切り取り、薄くします。[daygroundの1つの場面]({ $slot-1 }を載せる物も、ロゴを切り取ります。それ以外の場所では、ロゴをそのまま使ってください。
+
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = daygroundは、意図してロゴを切り取り、薄くします。[daygroundの1つの場面]({ $slot-1 }を載せる物も、ロゴを切り取ります。それ以外の場所では、ロゴをそのまま使ってください。
 
 site.daygroundspec.thedaygroundisabackgroundeverythingthat = daygroundは、背景です。意味を持つものはすべて、その上の、専用のコンテナに載せます。
 
@@ -1784,7 +2674,9 @@ site.llmstxt.appdevelopmenthttpsgithubcomsolpbcsolstone = [アプリ開発]({ $s
 
 site.llmstxt.blog = [ブログ]({ $slot-1 } { $slot-2 }、ジャーナル、アプリ、その仕組みについてのお知らせ、使い方の紹介、メモ
 
-site.llmstxt.brandhttpssolstoneappbrandthesolstone = [ブランド]({ $slot-1 } { $slot-2 }のロゴ、ロゴの組み合わせ、アプリアイコン、色、言葉。無料で使え、アカウントも許可を求めるメールも要りません。
+site.llmstxt.brandhttpssolstoneappbrandthesolstone = [ブランド]({ $slot-1 } { $slot-2 }のロゴ、ロゴの組み合わせ、ステータスロゴ、アプリアイコン、色、ブランドシステム、語り口、デザイントークン。無料で使え、アカウントも許可を求めるメールも要りません。
+
+site.llmstxt.brandmd = [ブランド（プレーンテキスト）]({ $slot-1 } { $slot-2 }のブランドガイドを1つのプレーンテキストのMarkdownファイルにまとめた、コーディングエージェント向けのもの: 素材のURL、ステータスロゴ、色、ダークのトークン、ブランドシステムの図形、語り口。
 
 site.llmstxt.brandsystemhttpssolstoneappbrandsystem = [ブランドシステム]({ $slot-1 } { $slot-2 }のブランドのそのほかの要素: 数値、限定したパレット、1種類の線の太さ、太陽の計器、パターンの面、ある時刻のロゴ、ワードマーク、名前を付けたテキストスタイル。
 
