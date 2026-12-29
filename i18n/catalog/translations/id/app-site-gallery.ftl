@@ -2445,7 +2445,7 @@ site.brand.w1.darkappearance = tampilan gelap
 
 site.brand.w1.darkheading = token tampilan terang dan gelap
 
-site.brand.w1.darkintro = permukaan mengikuti tampilan sistem pemilik, tidak pernah mengikuti jam. setiap nilai gelap adalah campuran OKLab dari warna merek: teks berubah menjadi krem petak #FCF3E4, wadah makin terang seiring elevasinya naik (#221C19 ke #2B231C ke #332820), dan teks oranye mode gelap naik ke #F2A451 agar tautan dan fokus lolos 7:1.
+site.brand.w1.darkintro = permukaan mengikuti tampilan sistem pemilik, tidak pernah mengikuti jam. setiap nilai gelap adalah campuran OKLab dari warna merek: teks berubah menjadi krem petak #FCF3E4, wadah makin terang seiring elevasinya naik (#221C19 ke #2B231C ke #332820), dan teks oranye mode gelap naik ke #F2A451 agar tautan dan fokus lolos 4,5:1.
 
 site.brand.w1.dd1do = biarkan cincin tengah tetap terbuka
 
@@ -2757,15 +2757,15 @@ site.brand.w1.tokhairline = pembatas dan garis tepi
 
 site.brand.w1.tokink = teks utama
 
-site.brand.w1.tokinkfaint = meta dan keterangan pada dasar hangat (6,0:1+ gelap)
+site.brand.w1.tokinkfaint = meta dan keterangan pada dasar hangat (5,9:1+ gelap)
 
-site.brand.w1.tokinksoft = teks sekunder pada dasar hangat (8,5:1+ gelap)
+site.brand.w1.tokinksoft = teks sekunder pada dasar hangat (8,4:1+ gelap)
 
 site.brand.w1.tokonbrand = teks pada isian datar #E8913A atau #FFCC33 (tetap di kedua mode, 7,08:1 / 11,55:1)
 
 site.brand.w1.tokondanger = label pada permukaan bahaya yang terisi (7,27:1 terang, 7,31:1 gelap)
 
-site.brand.w1.tokorange = teks oranye, tautan, dan fokus (7,0:1 pada kertas gelap)
+site.brand.w1.tokorange = teks oranye, tautan, dan fokus (6,96:1 pada kertas gelap)
 
 site.brand.w1.tokorangewash = sapuan badge hangat (tinta 10,5:1, #F2A451 5,6:1 gelap)
 
@@ -2801,9 +2801,9 @@ site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } di atas { $slot-1 }#FCF3E4{ 
 
 site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } di atas { $slot-1 }#E8913A{ $slot-2 } (tombol utama) · 7,08:1 · { $slot-3 }lolos (AAA){ $slot-4 } di mode terang maupun gelap
 
-site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } di atas { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (teks oranye mode gelap) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }lolos (AA/AAA){ $slot-4 }
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } di atas { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (teks oranye mode gelap) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }lolos (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = logo { $slot-1 } memakai satu resep di setiap permukaan: cincin #E8913A dengan sinar #FFCC33. karena logo adalah grafis dan bukan teks, aturan kontras teks WCAG tidak berlaku untuknya, dan sol orange tetap bertahan di atas krem maupun putih. teks oranye berbeda. di atas putih, krem permukaan, dan krem petak, teks dan tautan oranye ukuran normal memakai #A15F17 (lolos 4,5:1 di ketiganya; gunakan #1A1A1A di atas sapuan oranye dan nada sewarna), sedangkan cincin fokus dan teks besar boleh memakai #B06A1A (lolos 3:1). di atas tinta murni #1A1A1A sebagai dasar grafis, #E8913A lolos 7,08:1 untuk logo dan dekorasi sedangkan kedua oranye untuk teks mode terang gagal 4,5:1 (#B06A1A pada 4,08:1, #A15F17 pada 3,45:1), sehingga teks di atas tinta murni memakai putih #FFFFFF. pada mode gelap web dan aplikasi, teks oranye dan fokus memakai #F2A451 (7,0:1 di atas #332820, 7,5:1 di atas #2B231C, 8,2:1 di atas #221C19), dan tombol utama selalu mempertahankan tinta gelap #1A1A1A di atas #E8913A datar (7,08:1).
+site.brand.w1.wcagbody = logo { $slot-1 } memakai satu resep di setiap permukaan: cincin #E8913A dengan sinar #FFCC33. karena logo adalah grafis dan bukan teks, aturan kontras teks WCAG tidak berlaku untuknya, dan sol orange tetap bertahan di atas krem maupun putih. teks oranye berbeda. di atas putih, krem permukaan, dan krem petak, teks dan tautan oranye ukuran normal memakai #A15F17 (lolos 4,5:1 di ketiganya; gunakan #1A1A1A di atas sapuan oranye dan nada sewarna), sedangkan cincin fokus dan teks besar boleh memakai #B06A1A (lolos 3:1). di atas tinta murni #1A1A1A sebagai dasar grafis, #E8913A lolos 7,08:1 untuk logo dan dekorasi sedangkan kedua oranye untuk teks mode terang gagal 4,5:1 (#B06A1A pada 4,08:1, #A15F17 pada 3,45:1), sehingga teks di atas tinta murni memakai putih #FFFFFF. pada mode gelap web dan aplikasi, teks oranye dan fokus memakai #F2A451 (6,96:1 di atas #332820, 7,50:1 di atas #2B231C, 8,18:1 di atas #221C19), dan tombol utama selalu mempertahankan tinta gelap #1A1A1A di atas #E8913A datar (7,08:1).
 
 site.brand.w1.wcagheading = oranye: logo vs. teks dan kontras WCAG
 

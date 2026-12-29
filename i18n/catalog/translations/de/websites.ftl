@@ -4717,7 +4717,7 @@ site.brand.w1.darkappearance = dunkles Erscheinungsbild
 
 site.brand.w1.darkheading = Tokens für helles & dunkles Erscheinungsbild
 
-site.brand.w1.darkintro = Oberflächen folgen dem System-Erscheinungsbild der Person, der das Journal gehört, nie der Uhrzeit. jeder dunkle Wert ist eine OKLab-Mischung aus Markenfarben: Text wird Kachel-Creme #FCF3E4, Container werden mit steigender Ebene heller (#221C19 zu #2B231C zu #332820), und dunkler Orangetext wird auf #F2A451 angehoben, sodass Links und Fokus 7:1 schaffen.
+site.brand.w1.darkintro = Oberflächen folgen dem System-Erscheinungsbild der Person, der das Journal gehört, nie der Uhrzeit. jeder dunkle Wert ist eine OKLab-Mischung aus Markenfarben: Text wird Kachel-Creme #FCF3E4, Container werden mit steigender Ebene heller (#221C19 zu #2B231C zu #332820), und dunkler Orangetext wird auf #F2A451 angehoben, sodass Links und Fokus 4,5:1 schaffen.
 
 site.brand.w1.dd1do = den mittleren Ring offen halten
 
@@ -5029,15 +5029,15 @@ site.brand.w1.tokhairline = Trennlinien und Rahmen
 
 site.brand.w1.tokink = Haupttext
 
-site.brand.w1.tokinkfaint = Meta-Text und Beschriftungen auf warmen Untergründen (6,0:1+ dunkel)
+site.brand.w1.tokinkfaint = Meta-Text und Beschriftungen auf warmen Untergründen (5,9:1+ dunkel)
 
-site.brand.w1.tokinksoft = Sekundärtext auf warmen Untergründen (8,5:1+ dunkel)
+site.brand.w1.tokinksoft = Sekundärtext auf warmen Untergründen (8,4:1+ dunkel)
 
 site.brand.w1.tokonbrand = Text auf flachen Füllungen in #E8913A oder #FFCC33 (in beiden Modi fest, 7,08:1 / 11,55:1)
 
 site.brand.w1.tokondanger = Beschriftung auf gefüllter Fehlerfläche (7,27:1 hell, 7,31:1 dunkel)
 
-site.brand.w1.tokorange = Orangetext, Links und Fokus (7,0:1 auf dunklem Papier)
+site.brand.w1.tokorange = Orangetext, Links und Fokus (6,96:1 auf dunklem Papier)
 
 site.brand.w1.tokorangewash = warme Badge-Tönung (Tinte 10,5:1, #F2A451 5,6:1 dunkel)
 
@@ -5073,9 +5073,9 @@ site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } auf { $slot-1 }#FCF3E4{ $slo
 
 site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } auf { $slot-1 }#E8913A{ $slot-2 } (primäre Schaltfläche) · 7,08:1 · { $slot-3 }bestanden (AAA){ $slot-4 } in hell und dunkel
 
-site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } auf { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (Orangetext im dunklen Modus) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }bestanden (AA/AAA){ $slot-4 }
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } auf { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (Orangetext im dunklen Modus) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }bestanden (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = das { $slot-1 }-Logo hat auf jeder Oberfläche dasselbe Rezept: Ring in #E8913A mit Strahlen in #FFCC33. weil das Logo eine Grafik und kein Text ist, gelten die WCAG-Textkontrastregeln nicht dafür, und sol-Orange funktioniert auf Creme und Weiß. bei Orangetext ist es anders. auf Weiß, Flächen-Creme und Kachel-Creme nutzen orangefarbener Text in normaler Größe und Links #A15F17 (schafft 4,5:1 auf allen dreien; nutze #1A1A1A auf der Orange-Tönung und den Tönen), während Fokusringe und großer Text #B06A1A nutzen dürfen (schafft 3:1). auf reiner Tinte #1A1A1A als Grafikuntergrund erreicht #E8913A 7,08:1 für Logo und Dekoration, während beide Textorangetöne für den hellen Modus 4,5:1 verfehlen (#B06A1A mit 4,08:1, #A15F17 mit 3,45:1), also nutzt Text auf reiner Tinte Weiß #FFFFFF. im dunklen Modus von Web und App nutzen Orangetext und Fokus #F2A451 (7,0:1 auf #332820, 7,5:1 auf #2B231C, 8,2:1 auf #221C19), und primäre Schaltflächen behalten immer dunkle Tinte #1A1A1A auf flachem #E8913A (7,08:1).
+site.brand.w1.wcagbody = das { $slot-1 }-Logo hat auf jeder Oberfläche dasselbe Rezept: Ring in #E8913A mit Strahlen in #FFCC33. weil das Logo eine Grafik und kein Text ist, gelten die WCAG-Textkontrastregeln nicht dafür, und sol-Orange funktioniert auf Creme und Weiß. bei Orangetext ist es anders. auf Weiß, Flächen-Creme und Kachel-Creme nutzen orangefarbener Text in normaler Größe und Links #A15F17 (schafft 4,5:1 auf allen dreien; nutze #1A1A1A auf der Orange-Tönung und den Tönen), während Fokusringe und großer Text #B06A1A nutzen dürfen (schafft 3:1). auf reiner Tinte #1A1A1A als Grafikuntergrund erreicht #E8913A 7,08:1 für Logo und Dekoration, während beide Textorangetöne für den hellen Modus 4,5:1 verfehlen (#B06A1A mit 4,08:1, #A15F17 mit 3,45:1), also nutzt Text auf reiner Tinte Weiß #FFFFFF. im dunklen Modus von Web und App nutzen Orangetext und Fokus #F2A451 (6,96:1 auf #332820, 7,50:1 auf #2B231C, 8,18:1 auf #221C19), und primäre Schaltflächen behalten immer dunkle Tinte #1A1A1A auf flachem #E8913A (7,08:1).
 
 site.brand.w1.wcagheading = Orange: Logo vs. Text & WCAG-Kontrast
 

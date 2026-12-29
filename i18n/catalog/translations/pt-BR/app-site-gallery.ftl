@@ -2412,7 +2412,7 @@ site.brand.w1.darkappearance = aparência escura
 
 site.brand.w1.darkheading = tokens de aparência clara e escura
 
-site.brand.w1.darkintro = as superfícies seguem a aparência do sistema do titular, nunca a hora do dia. cada valor escuro é uma mistura OKLab das cores da marca: o texto vira creme do tile #FCF3E4, os contêineres ficam mais claros conforme se elevam (#221C19 para #2B231C para #332820), e o texto laranja no escuro sobe para #F2A451 para que links e foco superem 7:1.
+site.brand.w1.darkintro = as superfícies seguem a aparência do sistema do titular, nunca a hora do dia. cada valor escuro é uma mistura OKLab das cores da marca: o texto vira creme do tile #FCF3E4, os contêineres ficam mais claros conforme se elevam (#221C19 para #2B231C para #332820), e o texto laranja no escuro sobe para #F2A451 para que links e foco superem 4,5:1.
 
 site.brand.w1.dd1do = mantenha o anel central aberto
 
@@ -2724,15 +2724,15 @@ site.brand.w1.tokhairline = divisórias e bordas
 
 site.brand.w1.tokink = texto principal
 
-site.brand.w1.tokinkfaint = metadados e legendas em fundos quentes (6,0:1+ no escuro)
+site.brand.w1.tokinkfaint = metadados e legendas em fundos quentes (5,9:1+ no escuro)
 
-site.brand.w1.tokinksoft = texto secundário em fundos quentes (8,5:1+ no escuro)
+site.brand.w1.tokinksoft = texto secundário em fundos quentes (8,4:1+ no escuro)
 
 site.brand.w1.tokonbrand = texto sobre preenchimentos chapados #E8913A ou #FFCC33 (fixo nos dois modos, 7,08:1 / 11,55:1)
 
 site.brand.w1.tokondanger = rótulo sobre superfície de perigo preenchida (7,27:1 no claro, 7,31:1 no escuro)
 
-site.brand.w1.tokorange = texto, links e foco laranja (7,0:1 no papel escuro)
+site.brand.w1.tokorange = texto, links e foco laranja (6,96:1 no papel escuro)
 
 site.brand.w1.tokorangewash = fundo suave de badge quente (tinta 10,5:1, #F2A451 5,6:1 no escuro)
 
@@ -2768,9 +2768,9 @@ site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-1 }#FCF3E4{ $s
 
 site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sobre { $slot-1 }#E8913A{ $slot-2 } (botão principal) · 7,08:1 · { $slot-3 }passa (AAA){ $slot-4 } tanto no claro quanto no escuro
 
-site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto laranja no modo escuro) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }passa (AA/AAA){ $slot-4 }
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto laranja no modo escuro) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }passa (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = o logo do { $slot-1 } tem uma única receita em toda superfície: anel #E8913A com raios #FFCC33. como o logo é um gráfico e não texto, as regras de contraste de texto WCAG não se aplicam a ele, e o sol orange funciona sobre creme e branco. texto laranja é diferente. sobre branco, creme de superfície e creme do tile, texto e links laranja de tamanho normal usam #A15F17 (supera 4,5:1 nos três; use #1A1A1A sobre fundo laranja suave e tons), enquanto anéis de foco e texto grande podem usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fundo gráfico, #E8913A supera 7,08:1 para o logo e decoração, enquanto os dois laranjas de texto do modo claro não atingem 4,5:1 (#B06A1A com 4,08:1, #A15F17 com 3,45:1), então texto sobre tinta pura usa branco #FFFFFF. no modo escuro da web e dos apps, texto e foco laranja usam #F2A451 (7,0:1 sobre #332820, 7,5:1 sobre #2B231C, 8,2:1 sobre #221C19), e botões principais sempre mantêm tinta escura #1A1A1A sobre #E8913A chapado (7,08:1).
+site.brand.w1.wcagbody = o logo do { $slot-1 } tem uma única receita em toda superfície: anel #E8913A com raios #FFCC33. como o logo é um gráfico e não texto, as regras de contraste de texto WCAG não se aplicam a ele, e o sol orange funciona sobre creme e branco. texto laranja é diferente. sobre branco, creme de superfície e creme do tile, texto e links laranja de tamanho normal usam #A15F17 (supera 4,5:1 nos três; use #1A1A1A sobre fundo laranja suave e tons), enquanto anéis de foco e texto grande podem usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fundo gráfico, #E8913A supera 7,08:1 para o logo e decoração, enquanto os dois laranjas de texto do modo claro não atingem 4,5:1 (#B06A1A com 4,08:1, #A15F17 com 3,45:1), então texto sobre tinta pura usa branco #FFFFFF. no modo escuro da web e dos apps, texto e foco laranja usam #F2A451 (6,96:1 sobre #332820, 7,50:1 sobre #2B231C, 8,18:1 sobre #221C19), e botões principais sempre mantêm tinta escura #1A1A1A sobre #E8913A chapado (7,08:1).
 
 site.brand.w1.wcagheading = laranja: logo vs. texto e contraste WCAG
 

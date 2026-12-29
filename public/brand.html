@@ -40,7 +40,7 @@
     <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/static/tokens.css?v=12a9b3e7b2">
-    <link rel="stylesheet" href="/static/tokens-dark.css?v=87c0e9ea5a">
+    <link rel="stylesheet" href="/static/tokens-dark.css?v=ee44a38d33">
     <link rel="stylesheet" href="/static/site.css?v=4ad167358f">
     <link rel="stylesheet" href="/static/brand.css?v=695490c07d">
 </head>
@@ -1009,7 +1009,7 @@
                             </div>
 
                             <h3 class="sub ts-eyebrow">light & dark appearance tokens</h3>
-                            <p class="desc">surfaces follow the owner's system appearance, never the clock. every dark value is an OKLab mix of brand colors: text turns tile cream #FCF3E4, containers step lighter as they elevate (#221C19 to #2B231C to #332820), and dark orange text lifts to #F2A451 so links and focus clear 7:1.</p>
+                            <p class="desc">surfaces follow the owner's system appearance, never the clock. every dark value is an OKLab mix of brand colors: text turns tile cream #FCF3E4, containers step lighter as they elevate (#221C19 to #2B231C to #332820), and dark orange text lifts to #F2A451 so links and focus clear 4.5:1.</p>
                             <div class="appear-grid">
                                 <div class="appear-preview is-light">
                                     <p class="appear-label">light</p>
@@ -1046,10 +1046,10 @@
                                         <tr><td class="mono">--paper</td><td class="mono"><span class="tok-dot" style="background:#FFFFFF"></span>#FFFFFF</td><td class="mono"><span class="tok-dot" style="background:#332820"></span>#332820</td><td>raised card, grouped row (ink 13.0:1 dark)</td></tr>
                                         <tr><td class="mono">--panel</td><td class="mono">rgb(254 252 248 / 0.95)</td><td class="mono">rgb(34 28 25 / 0.90)</td><td>container over the dayground</td></tr>
                                         <tr><td class="mono">--ink</td><td class="mono"><span class="tok-dot" style="background:#1A1A1A"></span>#1A1A1A</td><td class="mono"><span class="tok-dot" style="background:#FCF3E4"></span>#FCF3E4</td><td>primary text</td></tr>
-                                        <tr><td class="mono">--ink-soft</td><td class="mono"><span class="tok-dot" style="background:#5B5246"></span>#5B5246</td><td class="mono"><span class="tok-dot" style="background:#D0C6B8"></span>#D0C6B8</td><td>secondary text on warm grounds (8.5:1+ dark)</td></tr>
-                                        <tr><td class="mono">--ink-faint</td><td class="mono"><span class="tok-dot" style="background:#6E6453"></span>#6E6453</td><td class="mono"><span class="tok-dot" style="background:#B0A699"></span>#B0A699</td><td>meta and captions on warm grounds (6.0:1+ dark)</td></tr>
+                                        <tr><td class="mono">--ink-soft</td><td class="mono"><span class="tok-dot" style="background:#5B5246"></span>#5B5246</td><td class="mono"><span class="tok-dot" style="background:#D0C6B8"></span>#D0C6B8</td><td>secondary text on warm grounds (8.4:1+ dark)</td></tr>
+                                        <tr><td class="mono">--ink-faint</td><td class="mono"><span class="tok-dot" style="background:#6E6453"></span>#6E6453</td><td class="mono"><span class="tok-dot" style="background:#B0A699"></span>#B0A699</td><td>meta and captions on warm grounds (5.9:1+ dark)</td></tr>
                                         <tr><td class="mono">--hairline<br>--hairline-2</td><td class="mono"><span class="tok-dot" style="background:#ECE3D0"></span>#ECE3D0<br><span class="tok-dot" style="background:#E2D7BF"></span>#E2D7BF</td><td class="mono"><span class="tok-dot" style="background:#484038"></span>#484038<br><span class="tok-dot" style="background:#514840"></span>#514840</td><td>dividers and borders</td></tr>
-                                        <tr><td class="mono">--orange-text-aa<br>--orange-ink<br>--focus</td><td class="mono"><span class="tok-dot" style="background:#A15F17"></span>#A15F17<br><span class="tok-dot" style="background:#B06A1A"></span>#B06A1A<br><span class="tok-dot" style="background:#B06A1A"></span>#B06A1A</td><td class="mono"><span class="tok-dot" style="background:#F2A451"></span>#F2A451</td><td>orange text, links and focus (7.0:1 on dark paper)</td></tr>
+                                        <tr><td class="mono">--orange-text-aa<br>--orange-ink<br>--focus</td><td class="mono"><span class="tok-dot" style="background:#A15F17"></span>#A15F17<br><span class="tok-dot" style="background:#B06A1A"></span>#B06A1A<br><span class="tok-dot" style="background:#B06A1A"></span>#B06A1A</td><td class="mono"><span class="tok-dot" style="background:#F2A451"></span>#F2A451</td><td>orange text, links and focus (6.96:1 on dark paper)</td></tr>
                                         <tr><td class="mono">--orange-wash</td><td class="mono"><span class="tok-dot" style="background:#FBEFDD"></span>#FBEFDD</td><td class="mono"><span class="tok-dot" style="background:#493524"></span>#493524</td><td>warm badge wash (ink 10.5:1, #F2A451 5.6:1 dark)</td></tr>
                                         <tr><td class="mono">--ink-on-brand</td><td class="mono"><span class="tok-dot" style="background:#1A1A1A"></span>#1A1A1A</td><td class="mono"><span class="tok-dot" style="background:#1A1A1A"></span>#1A1A1A</td><td>text on flat #E8913A or #FFCC33 fills (fixed in both modes, 7.08:1 / 11.55:1)</td></tr>
                                         <tr><td class="mono">--danger<br>--danger-wash</td><td class="mono"><span class="tok-dot" style="background:#9F2D2D"></span>#9F2D2D<br><span class="tok-dot" style="background:#F8E9E6"></span>#F8E9E6</td><td class="mono"><span class="tok-dot" style="background:#D7998C"></span>#D7998C<br><span class="tok-dot" style="background:#3F271F"></span>#3F271F</td><td>error text and wash (6.0:1 on dark paper)</td></tr>
@@ -1061,13 +1061,13 @@
                             </div>
 
                             <h3 class="sub ts-eyebrow">orange: logo vs. text & WCAG contrast</h3>
-                            <p>the solstone logo is one recipe on every surface: #E8913A ring with #FFCC33 beams. because the logo is a graphic rather than text, WCAG text-contrast rules do not apply to it, and sol orange holds on cream and white. orange text is different. on white, surface cream and tile cream, normal-size orange text and links use #A15F17 (clears 4.5:1 on all three; use #1A1A1A on orange wash and tones), while focus rings and large text may use #B06A1A (clears 3:1). on pure ink #1A1A1A as a graphic ground, #E8913A clears 7.08:1 for the logo and decoration while both light text oranges fail 4.5:1 (#B06A1A at 4.08:1, #A15F17 at 3.45:1), so text on pure ink uses white #FFFFFF. in web and app dark mode, orange text and focus use #F2A451 (7.0:1 on #332820, 7.5:1 on #2B231C, 8.2:1 on #221C19), and primary buttons always keep dark ink #1A1A1A on flat #E8913A (7.08:1).</p>
+                            <p>the solstone logo is one recipe on every surface: #E8913A ring with #FFCC33 beams. because the logo is a graphic rather than text, WCAG text-contrast rules do not apply to it, and sol orange holds on cream and white. orange text is different. on white, surface cream and tile cream, normal-size orange text and links use #A15F17 (clears 4.5:1 on all three; use #1A1A1A on orange wash and tones), while focus rings and large text may use #B06A1A (clears 3:1). on pure ink #1A1A1A as a graphic ground, #E8913A clears 7.08:1 for the logo and decoration while both light text oranges fail 4.5:1 (#B06A1A at 4.08:1, #A15F17 at 3.45:1), so text on pure ink uses white #FFFFFF. in web and app dark mode, orange text and focus use #F2A451 (6.96:1 on #332820, 7.50:1 on #2B231C, 8.18:1 on #221C19), and primary buttons always keep dark ink #1A1A1A on flat #E8913A (7.08:1).</p>
                             <ul class="wcag">
                                 <li><span class="hex">#E8913A</span> on <span class="hex">#FFFFFF</span> · 2.46:1 · <span class="fail">fails as text</span>; logo and dark-ink fills only</li>
                                 <li><span class="hex">#E8913A</span> on <span class="hex">#FEFCF8</span> (surface cream) · 2.40:1 · <span class="fail">fails as text</span>; use #A15F17 (4.92:1) or #B06A1A for large/focus (4.16:1)</li>
                                 <li><span class="hex">#E8913A</span> on <span class="hex">#FCF3E4</span> (tile cream) · 2.23:1 · <span class="fail">fails as text</span>; use #A15F17 (4.58:1) or #B06A1A for large/focus (3.88:1)</li>
                                 <li><span class="hex">#1A1A1A</span> on <span class="hex">#E8913A</span> (primary button) · 7.08:1 · <span class="pass">pass (AAA)</span> in both light and dark</li>
-                                <li><span class="hex">#F2A451</span> on <span class="hex">#332820</span> / <span class="hex">#2B231C</span> / <span class="hex">#221C19</span> (dark mode orange text) · 7.0:1 / 7.5:1 / 8.2:1 · <span class="pass">pass (AA/AAA)</span></li>
+                                <li><span class="hex">#F2A451</span> on <span class="hex">#332820</span> / <span class="hex">#2B231C</span> / <span class="hex">#221C19</span> (dark mode orange text) · 6.96:1 / 7.50:1 / 8.18:1 · <span class="pass">pass (AA)</span></li>
                             </ul>
 
                             <h3 class="sub ts-eyebrow">color do · don't</h3>
@@ -1882,7 +1882,7 @@
                             <ul class="resource-list">
                                 <li><a href="/brand.md">/brand.md</a><span>this brand guide as one plain-text markdown file for coding agents</span></li>
                                 <li><a href="/static/tokens.css?v=12a9b3e7b2"><code>/static/tokens.css</code></a><span>light palette, typography, spacing, radii and touch targets</span></li>
-                                <li><a href="/static/tokens-dark.css?v=87c0e9ea5a"><code>/static/tokens-dark.css</code></a><span>opt-in dark appearance tokens following prefers-color-scheme</span></li>
+                                <li><a href="/static/tokens-dark.css?v=ee44a38d33"><code>/static/tokens-dark.css</code></a><span>opt-in dark appearance tokens following prefers-color-scheme</span></li>
                                 <li><a href="/brand/dayground.md">/brand/dayground.md</a><span>dayground spec, reference engine (dayground.js) and worked test numbers (dayground.json)</span></li>
                             </ul>
 
@@ -2026,7 +2026,7 @@
                                     <span class="token-name">tokens-dark.css</span>
                                     <div class="token-actions">
                                         <button type="button" class="copy-btn" data-copy-from="#src-tokens-dark-css">copy tokens-dark.css</button>
-                                        <a class="dl-plain" href="/static/tokens-dark.css?v=87c0e9ea5a">download tokens-dark.css</a>
+                                        <a class="dl-plain" href="/static/tokens-dark.css?v=ee44a38d33">download tokens-dark.css</a>
                                     </div>
                                 </div>
                                 <pre class="token-code"><code id="src-tokens-dark-css">/* ============================================================================
@@ -2064,7 +2064,7 @@
  *
  * CONTRAST (WCAG, opaque fill):
  *   on paper / cream-bright / cream     ink 13.0/14.0/15.3  ink-soft 8.5/9.2/10.0
- *                                       ink-faint 6.0/6.4/7.0  orange text 7.0/7.5/8.2
+ *                                       ink-faint 6.0/6.4/7.0  orange text 6.96/7.50/8.18
  *                                       danger 6.0, success 6.0, warn 6.1 (on paper)
  *   own ink on its wash                 orange 5.6, danger 5.8, success 5.1, warn 4.9
  *   --ink-on-brand on --orange 7.08, on --gold 11.55

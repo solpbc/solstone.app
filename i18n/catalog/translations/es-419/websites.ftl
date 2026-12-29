@@ -4718,7 +4718,7 @@ site.brand.w1.darkappearance = apariencia oscura
 
 site.brand.w1.darkheading = tokens de apariencia clara y oscura
 
-site.brand.w1.darkintro = las superficies siguen la apariencia del sistema de la persona propietaria, nunca la hora. cada valor oscuro es una mezcla OKLab de colores de marca: el texto pasa a crema de mosaico #FCF3E4, los contenedores se aclaran al elevarse (#221C19 a #2B231C a #332820) y el texto naranja en modo oscuro sube a #F2A451 para que los enlaces y el enfoque superen 7:1.
+site.brand.w1.darkintro = las superficies siguen la apariencia del sistema de la persona propietaria, nunca la hora. cada valor oscuro es una mezcla OKLab de colores de marca: el texto pasa a crema de mosaico #FCF3E4, los contenedores se aclaran al elevarse (#221C19 a #2B231C a #332820) y el texto naranja en modo oscuro sube a #F2A451 para que los enlaces y el enfoque superen 4.5:1.
 
 site.brand.w1.dd1do = mantén abierto el anillo central
 
@@ -5030,15 +5030,15 @@ site.brand.w1.tokhairline = separadores y bordes
 
 site.brand.w1.tokink = texto principal
 
-site.brand.w1.tokinkfaint = metadatos y leyendas en fondos cálidos (6.0:1+ oscuro)
+site.brand.w1.tokinkfaint = metadatos y leyendas en fondos cálidos (5.9:1+ oscuro)
 
-site.brand.w1.tokinksoft = texto secundario en fondos cálidos (8.5:1+ oscuro)
+site.brand.w1.tokinksoft = texto secundario en fondos cálidos (8.4:1+ oscuro)
 
 site.brand.w1.tokonbrand = texto sobre rellenos planos #E8913A o #FFCC33 (fijo en ambos modos, 7.08:1 / 11.55:1)
 
 site.brand.w1.tokondanger = etiqueta sobre superficie de peligro rellena (7.27:1 claro, 7.31:1 oscuro)
 
-site.brand.w1.tokorange = texto naranja, enlaces y enfoque (7.0:1 sobre papel oscuro)
+site.brand.w1.tokorange = texto naranja, enlaces y enfoque (6.96:1 sobre papel oscuro)
 
 site.brand.w1.tokorangewash = tinte cálido de insignia (tinta 10.5:1, #F2A451 5.6:1 oscuro)
 
@@ -5074,9 +5074,9 @@ site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } sobre { $slot-1 }#FCF3E4{ $s
 
 site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sobre { $slot-1 }#E8913A{ $slot-2 } (botón principal) · 7.08:1 · { $slot-3 }pasa (AAA){ $slot-4 } en claro y en oscuro
 
-site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto naranja en modo oscuro) · 7.0:1 / 7.5:1 / 8.2:1 · { $slot-3 }pasa (AA/AAA){ $slot-4 }
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto naranja en modo oscuro) · 6.96:1 / 7.50:1 / 8.18:1 · { $slot-3 }pasa (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = el logo de { $slot-1 } es una sola receta en cada superficie: anillo #E8913A con rayos #FFCC33. como el logo es un gráfico y no texto, las reglas WCAG de contraste de texto no se le aplican, y el naranja sol funciona sobre crema y blanco. el texto naranja es distinto. sobre blanco, crema de superficie y crema de mosaico, el texto y los enlaces naranjas de tamaño normal usan #A15F17 (supera 4.5:1 sobre los tres; usa #1A1A1A sobre tinte naranja y tonos), mientras que los anillos de enfoque y el texto grande pueden usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fondo gráfico, #E8913A da 7.08:1 para el logo y la decoración, mientras que ambos naranjas de texto en claro no superan 4.5:1 (#B06A1A en 4.08:1, #A15F17 en 3.45:1), así que el texto sobre tinta pura usa blanco #FFFFFF. en modo oscuro de web y apps, el texto y el enfoque naranjas usan #F2A451 (7.0:1 sobre #332820, 7.5:1 sobre #2B231C, 8.2:1 sobre #221C19), y los botones principales siempre mantienen tinta oscura #1A1A1A sobre #E8913A plano (7.08:1).
+site.brand.w1.wcagbody = el logo de { $slot-1 } es una sola receta en cada superficie: anillo #E8913A con rayos #FFCC33. como el logo es un gráfico y no texto, las reglas WCAG de contraste de texto no se le aplican, y el naranja sol funciona sobre crema y blanco. el texto naranja es distinto. sobre blanco, crema de superficie y crema de mosaico, el texto y los enlaces naranjas de tamaño normal usan #A15F17 (supera 4.5:1 sobre los tres; usa #1A1A1A sobre tinte naranja y tonos), mientras que los anillos de enfoque y el texto grande pueden usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fondo gráfico, #E8913A da 7.08:1 para el logo y la decoración, mientras que ambos naranjas de texto en claro no superan 4.5:1 (#B06A1A en 4.08:1, #A15F17 en 3.45:1), así que el texto sobre tinta pura usa blanco #FFFFFF. en modo oscuro de web y apps, el texto y el enfoque naranjas usan #F2A451 (6.96:1 sobre #332820, 7.50:1 sobre #2B231C, 8.18:1 sobre #221C19), y los botones principales siempre mantienen tinta oscura #1A1A1A sobre #E8913A plano (7.08:1).
 
 site.brand.w1.wcagheading = naranja: logo vs. texto y contraste WCAG
 

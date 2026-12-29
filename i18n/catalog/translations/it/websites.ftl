@@ -4718,7 +4718,7 @@ site.brand.w1.darkappearance = aspetto scuro
 
 site.brand.w1.darkheading = token per aspetto chiaro e scuro
 
-site.brand.w1.darkintro = le superfici seguono l'aspetto di sistema di chi possiede il diario, mai l'orologio. ogni valore scuro è una miscela OKLab dei colori del brand: il testo diventa crema dei riquadri #FCF3E4, i contenitori si schiariscono man mano che si elevano (da #221C19 a #2B231C a #332820) e il testo arancione scuro sale a #F2A451 così che link e focus superino 7:1.
+site.brand.w1.darkintro = le superfici seguono l'aspetto di sistema di chi possiede il diario, mai l'orologio. ogni valore scuro è una miscela OKLab dei colori del brand: il testo diventa crema dei riquadri #FCF3E4, i contenitori si schiariscono man mano che si elevano (da #221C19 a #2B231C a #332820) e il testo arancione scuro sale a #F2A451 così che link e focus superino 4,5:1.
 
 site.brand.w1.dd1do = tieni aperto l'anello centrale
 
@@ -5030,15 +5030,15 @@ site.brand.w1.tokhairline = divisori e bordi
 
 site.brand.w1.tokink = testo principale
 
-site.brand.w1.tokinkfaint = metadati e didascalie su sfondi caldi (6,0:1+ scuro)
+site.brand.w1.tokinkfaint = metadati e didascalie su sfondi caldi (5,9:1+ scuro)
 
-site.brand.w1.tokinksoft = testo secondario su sfondi caldi (8,5:1+ scuro)
+site.brand.w1.tokinksoft = testo secondario su sfondi caldi (8,4:1+ scuro)
 
 site.brand.w1.tokonbrand = testo su riempimenti piatti #E8913A o #FFCC33 (fisso in entrambi gli aspetti, 7,08:1 / 11,55:1)
 
 site.brand.w1.tokondanger = etichetta su superficie di errore piena (7,27:1 chiaro, 7,31:1 scuro)
 
-site.brand.w1.tokorange = testo, link e focus arancioni (7,0:1 su carta scura)
+site.brand.w1.tokorange = testo, link e focus arancioni (6,96:1 su carta scura)
 
 site.brand.w1.tokorangewash = velatura calda per badge (inchiostro 10,5:1, #F2A451 5,6:1 scuro)
 
@@ -5074,9 +5074,9 @@ site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } su { $slot-1 }#FCF3E4{ $slot
 
 site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } su { $slot-1 }#E8913A{ $slot-2 } (pulsante primario) · 7,08:1 · { $slot-3 }supera (AAA){ $slot-4 } sia in chiaro sia in scuro
 
-site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } su { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (testo arancione in modalità scura) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }supera (AA/AAA){ $slot-4 }
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } su { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (testo arancione in modalità scura) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }supera (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = il logo { $slot-1 } ha una sola ricetta su ogni superficie: anello #E8913A con raggi #FFCC33. poiché il logo è una grafica e non testo, le regole WCAG sul contrasto del testo non si applicano e sol orange regge su crema e bianco. il testo arancione è diverso. su bianco, crema di superficie e crema dei riquadri, il testo e i link arancioni di dimensione normale usano #A15F17 (supera 4,5:1 su tutti e tre; usa #1A1A1A su velatura arancione e toni), mentre anelli di focus e testo grande possono usare #B06A1A (supera 3:1). su inchiostro puro #1A1A1A come sfondo grafico, #E8913A supera 7,08:1 per logo e decorazione mentre entrambi gli arancioni per il testo in modalità chiara non raggiungono 4,5:1 (#B06A1A a 4,08:1, #A15F17 a 3,45:1), quindi il testo su inchiostro puro usa bianco #FFFFFF. in modalità scura web e app, testo e focus arancioni usano #F2A451 (7,0:1 su #332820, 7,5:1 su #2B231C, 8,2:1 su #221C19), e i pulsanti primari mantengono sempre inchiostro scuro #1A1A1A su #E8913A pieno (7,08:1).
+site.brand.w1.wcagbody = il logo { $slot-1 } ha una sola ricetta su ogni superficie: anello #E8913A con raggi #FFCC33. poiché il logo è una grafica e non testo, le regole WCAG sul contrasto del testo non si applicano e sol orange regge su crema e bianco. il testo arancione è diverso. su bianco, crema di superficie e crema dei riquadri, il testo e i link arancioni di dimensione normale usano #A15F17 (supera 4,5:1 su tutti e tre; usa #1A1A1A su velatura arancione e toni), mentre anelli di focus e testo grande possono usare #B06A1A (supera 3:1). su inchiostro puro #1A1A1A come sfondo grafico, #E8913A supera 7,08:1 per logo e decorazione mentre entrambi gli arancioni per il testo in modalità chiara non raggiungono 4,5:1 (#B06A1A a 4,08:1, #A15F17 a 3,45:1), quindi il testo su inchiostro puro usa bianco #FFFFFF. in modalità scura web e app, testo e focus arancioni usano #F2A451 (6,96:1 su #332820, 7,50:1 su #2B231C, 8,18:1 su #221C19), e i pulsanti primari mantengono sempre inchiostro scuro #1A1A1A su #E8913A pieno (7,08:1).
 
 site.brand.w1.wcagheading = arancione: logo vs. testo e contrasto WCAG
 

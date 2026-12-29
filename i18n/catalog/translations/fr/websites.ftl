@@ -4717,7 +4717,7 @@ site.brand.w1.darkappearance = apparence sombre
 
 site.brand.w1.darkheading = jetons des apparences claire et sombre
 
-site.brand.w1.darkintro = les surfaces suivent l’apparence système du propriétaire, jamais l’horloge. chaque valeur sombre est un mélange OKLab de couleurs de la marque : le texte devient crème de l’icône #FCF3E4, les conteneurs s’éclaircissent à mesure qu’ils s’élèvent (#221C19 vers #2B231C vers #332820), et le texte orange en mode sombre s’éclaircit à #F2A451 pour que les liens et le focus dépassent 7:1.
+site.brand.w1.darkintro = les surfaces suivent l’apparence système du propriétaire, jamais l’horloge. chaque valeur sombre est un mélange OKLab de couleurs de la marque : le texte devient crème de l’icône #FCF3E4, les conteneurs s’éclaircissent à mesure qu’ils s’élèvent (#221C19 vers #2B231C vers #332820), et le texte orange en mode sombre s’éclaircit à #F2A451 pour que les liens et le focus dépassent 4,5:1.
 
 site.brand.w1.dd1do = garde l’anneau central ouvert
 
@@ -5029,15 +5029,15 @@ site.brand.w1.tokhairline = séparateurs et bordures
 
 site.brand.w1.tokink = texte principal
 
-site.brand.w1.tokinkfaint = métadonnées et légendes sur fonds chauds (6,0:1+ sombre)
+site.brand.w1.tokinkfaint = métadonnées et légendes sur fonds chauds (5,9:1+ sombre)
 
-site.brand.w1.tokinksoft = texte secondaire sur fonds chauds (8,5:1+ sombre)
+site.brand.w1.tokinksoft = texte secondaire sur fonds chauds (8,4:1+ sombre)
 
 site.brand.w1.tokonbrand = texte sur aplats #E8913A ou #FFCC33 (fixe dans les deux modes, 7,08:1 / 11,55:1)
 
 site.brand.w1.tokondanger = libellé sur surface de danger pleine (7,27:1 clair, 7,31:1 sombre)
 
-site.brand.w1.tokorange = texte orange, liens et focus (7,0:1 sur papier sombre)
+site.brand.w1.tokorange = texte orange, liens et focus (6,96:1 sur papier sombre)
 
 site.brand.w1.tokorangewash = lavis de badge chaud (encre 10,5:1, #F2A451 5,6:1 sombre)
 
@@ -5073,9 +5073,9 @@ site.brand.w1.wcag3 = { $slot-1 }#E8913A{ $slot-2 } sur { $slot-1 }#FCF3E4{ $slo
 
 site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sur { $slot-1 }#E8913A{ $slot-2 } (bouton principal) · 7,08:1 · { $slot-3 }conforme (AAA){ $slot-4 } en mode clair et sombre
 
-site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sur { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texte orange en mode sombre) · 7,0:1 / 7,5:1 / 8,2:1 · { $slot-3 }conforme (AA/AAA){ $slot-4 }
+site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sur { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texte orange en mode sombre) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }conforme (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = le logo { $slot-1 } suit une seule recette sur chaque surface : anneau #E8913A et rayons #FFCC33. comme le logo est un élément graphique plutôt que du texte, les règles de contraste WCAG pour le texte ne s’y appliquent pas, et l’orange sol tient sur le crème comme sur le blanc. pour le texte orange, c’est différent. sur blanc, crème de fond et crème de l’icône, le texte orange et les liens de taille normale utilisent #A15F17 (dépasse 4,5:1 sur les trois ; utilise #1A1A1A sur le lavis orange et les tons), tandis que les contours de focus et le texte de grande taille peuvent utiliser #B06A1A (dépasse 3:1). sur l’encre pure #1A1A1A en tant que fond graphique, #E8913A atteint 7,08:1 pour le logo et la décoration, mais les deux oranges de texte du mode clair échouent à 4,5:1 (#B06A1A à 4,08:1, #A15F17 à 3,45:1) : le texte sur encre pure utilise donc du blanc #FFFFFF. en mode sombre web et app, le texte orange et le focus utilisent #F2A451 (7,0:1 sur #332820, 7,5:1 sur #2B231C, 8,2:1 sur #221C19), et les boutons principaux gardent toujours une encre sombre #1A1A1A sur aplat #E8913A (7,08:1).
+site.brand.w1.wcagbody = le logo { $slot-1 } suit une seule recette sur chaque surface : anneau #E8913A et rayons #FFCC33. comme le logo est un élément graphique plutôt que du texte, les règles de contraste WCAG pour le texte ne s’y appliquent pas, et l’orange sol tient sur le crème comme sur le blanc. pour le texte orange, c’est différent. sur blanc, crème de fond et crème de l’icône, le texte orange et les liens de taille normale utilisent #A15F17 (dépasse 4,5:1 sur les trois ; utilise #1A1A1A sur le lavis orange et les tons), tandis que les contours de focus et le texte de grande taille peuvent utiliser #B06A1A (dépasse 3:1). sur l’encre pure #1A1A1A en tant que fond graphique, #E8913A atteint 7,08:1 pour le logo et la décoration, mais les deux oranges de texte du mode clair échouent à 4,5:1 (#B06A1A à 4,08:1, #A15F17 à 3,45:1) : le texte sur encre pure utilise donc du blanc #FFFFFF. en mode sombre web et app, le texte orange et le focus utilisent #F2A451 (6,96:1 sur #332820, 7,50:1 sur #2B231C, 8,18:1 sur #221C19), et les boutons principaux gardent toujours une encre sombre #1A1A1A sur aplat #E8913A (7,08:1).
 
 site.brand.w1.wcagheading = orange : logo contre texte, contraste WCAG
 

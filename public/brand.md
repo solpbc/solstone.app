@@ -85,9 +85,9 @@ brass is a material for hardware and engraving only, never an ink. the brand pal
 
 surfaces follow the owner's system setting, never the clock. containers step lighter with elevation: `--cream #221C19` -> `--cream-bright #2B231C` -> `--paper #332820`.
 
-- text: `--ink #FCF3E4` (13.0:1+ on paper), `--ink-soft #D0C6B8` (8.5:1+), `--ink-faint #B0A699` (6.0:1+)
+- text: `--ink #FCF3E4` (13.0:1+ on paper), `--ink-soft #D0C6B8` (8.4:1+), `--ink-faint #B0A699` (5.9:1+)
 - lines: `--hairline #484038`, `--hairline-2 #514840`
-- orange text & focus: `--orange-text-aa` / `--orange-ink` / `--focus` = `#F2A451` (7.0:1 on `#332820`, 7.5:1 on `#2B231C`, 8.2:1 on `#221C19`); `--orange-wash #493524`
+- orange text & focus: `--orange-text-aa` / `--orange-ink` / `--focus` = `#F2A451` (6.96:1 on `#332820`, 7.50:1 on `#2B231C`, 8.18:1 on `#221C19`); `--orange-wash #493524`
 - fixed button ink: `--ink-on-brand #1A1A1A` on flat `--orange #E8913A` (7.08:1 in both modes)
 - danger fill label: `--ink-on-danger #FFFFFF` light (7.27:1) / `#1A1A1A` dark on `#D7998C` (7.31:1)
 
