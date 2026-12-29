@@ -160,7 +160,7 @@ account.backuperase.metaproofpasskey = आधीची पासकी
 
 account.backuperase.metaproofrecoverykey = रिकव्हरी की
 
-account.backuperase.metaverifiedempty = रिकामे असल्याची पडताळणी
+account.backuperase.metaverifiedempty = रिकामे असल्याचे पडताळले
 
 account.backuperase.newerpasskeybody = बॅकअप सुरू झाले तेव्हा साइन-इन नोंदणीवर फक्त ईमेल असेल, तर त्या ईमेलपर्यंत पोहोचणारी कोणतीही व्यक्ती नंतर पासकी जोडू शकते. बॅकअप सुरू होण्याआधी रजिस्टर केलेली पासकी किंवा त्या बॅकअपची रिकव्हरी की आवश्यक असल्यामुळे, ज्याच्याकडे फक्त तुमचा ईमेल आहे अशी कोणतीही व्यक्ती बॅकअप लगेच हटवू शकत नाही.
 

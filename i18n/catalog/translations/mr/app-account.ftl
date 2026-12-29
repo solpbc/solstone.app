@@ -290,7 +290,7 @@ account.enable.confidentialprocessingisavailableapprovedscoutsyou = गोपन
 
 account.enable.confidentialprocessingneedsanactivesubscriptionbef = गोपनीय प्रोसेसिंग चालू होण्यासाठी सुरू असलेले सदस्यत्व आवश्यक आहे. तुमची संमती सेव्ह केली आहे. सदस्यत्व घ्या, आणि तुमचे जर्नल प्रतीक्षेत असेपर्यंत, जास्तीत जास्त एक तास, ते स्वतःच गोपनीय प्रोसेसिंग पूर्णपणे चालू करते.
 
-account.enable.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग तुमची विचारप्रक्रिया तुमच्या डिव्हाइसबाहेर पाठवते, तुमचे जर्नल कधीही नाही; ते ज्या डिव्हाइसवर चालते तिथेच राहते. { $slot-1 } स्वतः चालवते अशा मॉडेलवर हे काम होते, आणि ते मॉडेल काहीही ठेवत नाही: कोणताही मजकूर ठेवला जात नाही, कोणीही माणूस तो तपासून पाहत नाही, आणि काहीही प्रशिक्षणासाठी वापरले जात नाही. काहीही पाठवण्याआधी तुमच्या जर्नलने सेवेची पडताळणी करणे आवश्यक आहे. पडताळणी करता आली नाही, तर काहीही पाठवले जात नाही. कोणताही तृतीय पक्ष AI प्रदाता मध्ये नसतो.
+account.enable.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग तुमची विचारप्रक्रिया तुमच्या डिव्हाइसबाहेर पाठवते, तुमचे जर्नल कधीही नाही; ते ज्या डिव्हाइसवर चालते तिथेच राहते. { $slot-1 } स्वतः चालवते अशा मॉडेलवर हे काम होते, आणि ते मॉडेल काहीही ठेवत नाही: कोणताही कंटेंट ठेवला जात नाही, कोणतीही व्यक्ती तो तपासून पाहत नाही, आणि काहीही प्रशिक्षणासाठी वापरले जात नाही. काहीही पाठवण्याआधी तुमच्या जर्नलने सेवेची पडताळणी करणे आवश्यक आहे. पडताळणी करता आली नाही, तर काहीही पाठवले जात नाही. या मार्गात कोणताही तृतीय पक्ष AI प्रदाता नसतो.
 
 account.enable.continuewithscout = scout सह पुढे सुरू ठेवा
 
@@ -318,7 +318,7 @@ account.enable.iunderstandwhatthissendsandthat = यातून काय प�
 
 account.enable.moveyoursubscriptionthisjournalreleaseother = तुमचे सदस्यत्व दुसऱ्या जर्नलवर हलवण्यासाठी, ते सध्या ज्या जर्नलसाठी आहे ते जर्नल तुमच्या गोपनीय प्रोसेसिंग पेजवर सदस्यत्वातून मोकळे करा, मग तुम्हाला हव्या असलेल्या जर्नलमधून ते पुन्हा चालू करा. दोन्ही वापरण्यासाठी, वेगळी साइन-इन नोंदणी वापरा आणि तिथे दुसऱ्या जर्नलसाठी सदस्यत्व घ्या.
 
-account.enable.nojournalcontentcomeswithit = यासोबत जर्नलमधील कोणताही मजकूर येत नाही, फक्त विनंती ओळखणारी माहिती येते.
+account.enable.nojournalcontentcomeswithit = यासोबत जर्नलमधील कोणताही कंटेंट येत नाही, फक्त विनंती ओळखणारी माहिती येते.
 
 account.enable.nothingisselectedyet = अजून काहीही निवडलेले नाही.
 
@@ -400,7 +400,7 @@ account.enable.splretired.working = खाजगी नेटवर्क आध
 
 account.enable.subscriptionisneeded = सदस्यत्व आवश्यक आहे
 
-account.enable.thetextandimagesandyouraudiorecordings = { $slot-1 } चालवते त्या मॉडेलकडे जाणारा मजकूर आणि इमेज, तसेच ऑडिओचा स्विच चालू असेपर्यंत ट्रान्सक्रिप्शनसाठी जाणारी तुमची ऑडिओ रेकॉर्डिंग (तो डीफॉल्टने चालू असतो; तुम्ही तो बंद करू शकता). तुम्ही एखाद्या डिव्हाइसचा ऑडिओ पुन्हा चालू केल्यास, त्या दिवसापासून त्याची रेकॉर्डिंगही जातात. कोणताही मजकूर ठेवला जात नाही, कोणीही माणूस तो तपासून पाहत नाही, काहीही प्रशिक्षणासाठी वापरले जात नाही.
+account.enable.thetextandimagesandyouraudiorecordings = { $slot-1 } चालवते त्या मॉडेलकडे जाणारा मजकूर आणि इमेज, तसेच ऑडिओचा स्विच चालू असेपर्यंत ट्रान्सक्रिप्शनसाठी जाणारी तुमची ऑडिओ रेकॉर्डिंग (तो डीफॉल्टने चालू असतो; तुम्ही तो बंद करू शकता). तुम्ही एखाद्या डिव्हाइसचा ऑडिओ पुन्हा चालू केल्यास, त्या दिवसापासून त्याची रेकॉर्डिंगही जातात. कोणताही कंटेंट ठेवला जात नाही, कोणतीही व्यक्ती तो तपासून पाहत नाही, काहीही प्रशिक्षणासाठी वापरले जात नाही.
 
 account.enable.throughthisconnectionyouragentcan = या कनेक्शनमधून तुमचा एजंट तुमच्या जर्नलमध्ये शोधू शकतो, ते वाचू शकतो, स्वतःच्या नोट्स ठेवू शकतो किंवा तुम्ही स्वीकारेपर्यंत प्रतीक्षेत राहणारे बदल सुचवू शकतो. तो इतर काहीही बदलू किंवा हटवू शकत नाही.
 
@@ -414,7 +414,7 @@ account.enable.turnonprivatenetwork = खाजगी नेटवर्क च�
 
 account.enable.turnonsolstoneme = { $slot-1 } चालू करा
 
-account.enable.turntheaudioswitchoffanytime = जर्नलच्या विचारप्रक्रिया व्ह्यूमध्ये, गोपनीय प्रोसेसिंगखालील ऑडिओचा स्विच कधीही बंद करा, म्हणजे बोलणे तुमच्या डिव्हाइसवरच मजकुरात बदलेल. तुमचे जर्नल स्वतः ज्या डिव्हाइसवर चालते तिथून कधीही बाहेर जात नाही. व्हॉइसप्रिंट आणि वक्त्यांची प्रोफाइल सेवेवर कधीही तयार केली जात नाहीत. { $slot-1 } स्वतः चालवते अशा मॉडेलवर हे प्रोसेस केले जाते, आणि कोणताही तृतीय पक्ष AI प्रदाता मध्ये नसतो.
+account.enable.turntheaudioswitchoffanytime = जर्नलच्या विचारप्रक्रिया व्ह्यूमध्ये, गोपनीय प्रोसेसिंगखालील ऑडिओचा स्विच कधीही बंद करा, म्हणजे बोलणे तुमच्या डिव्हाइसवरच मजकुरात बदलेल. तुमचे जर्नल स्वतः ज्या डिव्हाइसवर चालते तिथून कधीही बाहेर जात नाही. व्हॉइसप्रिंट आणि वक्त्यांची प्रोफाइल सेवेवर कधीही तयार केली जात नाहीत. { $slot-1 } स्वतः चालवते अशा मॉडेलवर हे प्रोसेस केले जाते, आणि या मार्गात कोणताही तृतीय पक्ष AI प्रदाता नसतो.
 
 account.enable.whatanagentgets = एजंटला काय मिळते
 
@@ -438,7 +438,7 @@ account.enable.yourjournalmustverifybeforeitsends = पाठवण्याआ�
 
 account.enable.yoursubscriptioncoversanotherjournal = तुमचे सदस्यत्व दुसऱ्या जर्नलसाठी आहे
 
-account.export.afterrequestclosesonlyitsidentifierdates = विनंती बंद झाल्यानंतर फक्त तिचा आयडेंटिफायर, तारखा, स्थिती आणि मजकूर काढून टाकल्याचा मार्कर उरतात
+account.export.afterrequestclosesonlyitsidentifierdates = विनंती बंद झाल्यानंतर फक्त तिचा आयडेंटिफायर, तारखा, स्थिती आणि कंटेंट काढून टाकल्याचा मार्कर उरतात
 
 account.export.closedsupportrequestscouldnotberead = बंद झालेल्या सपोर्ट विनंत्या पूर्ण वाचता आल्या नाहीत
 
@@ -552,11 +552,11 @@ account.ownerexport.thatcodeisinvalidorexpired = तो कोड अवैध �
 
 account.ownerexportpath.notfound = सापडले नाही
 
-account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = एन्क्रिप्टेड बॅकअपमधला मजकूर येथे वाचता येत नाही; तुमच्या साइन-इन नोंदणीसोबत ठेवलेल्या बॅकअपच्या जोडण्या या फाइलमध्ये आहेत
+account.ownerexportretained.encryptedbackupcontentsarenotreadablehere = एन्क्रिप्टेड बॅकअपमधला कंटेंट येथे वाचता येत नाही; या फाइलमध्ये तुमच्या साइन-इन नोंदणीसोबत ठेवलेल्या बॅकअप जोडण्या आहेत
 
 account.ownerexportretained.supportrequestssentwithoutanemailaddress = ईमेल पत्त्याशिवाय पाठवलेल्या सपोर्ट विनंत्या या साइन-इन नोंदणीशी जोडता येत नाहीत
 
-account.ownerexportretained.yourjournalcontentsstayinyourjournal = तुमच्या जर्नलमधला मजकूर तुमच्या जर्नलमध्येच राहतो आणि सेवांच्या या साइन-इन नोंदणीसोबत ठेवला जात नाही
+account.ownerexportretained.yourjournalcontentsstayinyourjournal = तुमच्या जर्नलमधला कंटेंट तुमच्या जर्नलमध्येच राहतो आणि सेवांच्या या साइन-इन नोंदणीसोबत ठेवला जात नाही
 
 account.ownerexportretained.yourreceiptsandpastchargesareheld = तुमच्या पावत्या आणि मागील पेमेंट { $slot-1 } कडे असतात आणि यात समाविष्ट नाहीत; हे सर्व { $slot-2 } च्या बिलिंग पोर्टलमध्ये पहा आणि डाउनलोड करा: ते { $slot-3 } येथील "बिलिंग व्यवस्थापित करा" बटणाने उघडा. तुमच्या साइन-इन नोंदणीसोबत ठेवलेला { $slot-4 } कडील संदर्भ क्रमांक या फाइलमध्ये आहे
 
@@ -690,7 +690,7 @@ account.pay.stoppedwaiting = तुमच्या जर्नलने वा�
 
 account.pay.stoppedwaitingguest = तुमच्या जर्नलने वाट पाहणे थांबवले आहे, त्यामुळे { $service } अजून बंद आहे. पुन्हा पैसे भरण्याआधी खरेदीच्या पुष्टीचा ईमेल पहा किंवा खरेदीवरील ईमेलने साइन इन करा.
 
-account.pay.theresnothingtopay = solstone.me साठी काहीही पैसे भरायचे नाहीत. या विनंतीसोबत जर्नलमधील कोणताही मजकूर येत नाही, फक्त ती ओळखणारी माहिती येते.
+account.pay.theresnothingtopay = solstone.me साठी कोणतेही पैसे भरायचे नाहीत. या विनंतीसोबत जर्नलमधील कोणताही कंटेंट येत नाही, फक्त विनंती ओळखणारी माहिती येते.
 
 account.pay.therightemail = बरोबर ईमेल
 
@@ -706,7 +706,7 @@ account.pay.wrongemailfixit = चुकीचा ईमेल? दुरुस�
 
 account.pay.youcanchangethisonce = तुम्ही हे एकदाच बदलू शकता.
 
-account.pay.yougivestripeyouremail = पैसे भरताना तुम्ही जो ईमेल एंटर करता, तो { $slot-1 } कडून { $slot-2 } ला दिला जातो. तुमची खरेदी त्या ईमेलच्या साइन-इन नोंदणीवर, किंवा ती नसेल तर नवीन साइन-इन नोंदणीवर जाते. या विनंतीसोबत जर्नलमधील कोणताही मजकूर येत नाही, फक्त ती ओळखणारी माहिती येते.
+account.pay.yougivestripeyouremail = पैसे भरताना तुम्ही जो ईमेल एंटर करता, तो { $slot-1 } कडून { $slot-2 } ला दिला जातो. तुमची खरेदी त्या ईमेलच्या साइन-इन नोंदणीवर, किंवा ती नसेल तर नवीन साइन-इन नोंदणीवर जाते. या विनंतीसोबत जर्नलमधील कोणताही कंटेंट येत नाही, फक्त विनंती ओळखणारी माहिती येते.
 
 account.pay.yourallowingitiskept = तुम्ही अनुमती दिल्याची नोंद होते, आणि तुम्ही पैसे भरल्यावर ती त्या साइन-इन नोंदणीसोबत ठेवली जाते.
 
@@ -754,7 +754,7 @@ account.portal.catchupnotice = उशिरा पाठवलेली सू�
 
 account.portal.confidentialprocessing = गोपनीय प्रोसेसिंग
 
-account.portal.confidentialprocessingnocontentisretainedno = गोपनीय प्रोसेसिंग: कोणताही मजकूर ठेवला जात नाही · कोणीही माणूस तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही. काहीही पाठवण्याआधी तुमच्या जर्नलने सेवेची पडताळणी करणे आवश्यक आहे.
+account.portal.confidentialprocessingnocontentisretainedno = गोपनीय प्रोसेसिंग: कोणताही कंटेंट ठेवला जात नाही · कोणतीही व्यक्ती तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही. काहीही पाठवण्याआधी तुमच्या जर्नलने सेवेची पडताळणी करणे आवश्यक आहे.
 
 account.portal.confirmitsyou = हे तुम्हीच आहात याची पुष्टी करा
 
@@ -946,7 +946,7 @@ account.portal.restated20260501and = (2026-05-01 रोजी सुधारू
 
 account.portal.sayswhoelsecanseethemthereandwhy = तिथे ते तपशील आणखी कोण पाहू शकते आणि का, हे सांगते.
 
-account.portal.scoutacknowledgementsaved = scout कार्यक्रमाची माहिती मान्य केल्याची नोंद सेव्ह केली.
+account.portal.scoutacknowledgementsaved = scout कार्यक्रमाच्या माहितीची पोच सेव्ह केली.
 
 account.portal.scoutrequestreceived = scout साठीची विनंती मिळाली.
 
@@ -1046,7 +1046,7 @@ account.portal.whatyoutoldusyouduse = तुम्ही सांगितल�
 
 account.portal.whereitgoes = ते कुठे जाते
 
-account.portal.yes = हो
+account.portal.yes = होय
 
 account.portal.yesterday = काल
 
@@ -1070,7 +1070,7 @@ account.portal.yourservicesstopassoonasyou = तुम्ही पुष्ट�
 
 account.portal.yoursignin = तुमची साइन-इन नोंदणी
 
-account.push.youhavenewnotification = तुमच्यासाठी नवीन नोटिफिकेशन आहे.
+account.push.youhavenewnotification = तुम्हाला नवीन नोटिफिकेशन आले आहे.
 
 account.reclaim.confirmagain = तुमच्या ईमेलची पुन्हा पुष्टी करा
 
@@ -1102,7 +1102,7 @@ account.reclaim.getaccessaria = जर्नल { $instanceId } च्या ए
 
 account.reclaim.keepbody = रिस्टोअर केल्यानंतर, तुम्ही ज्या कॉम्प्युटरवर रिस्टोअर केले तिथे ब्राउझरमध्ये त्याच ईमेलने येथे साइन इन करा आणि त्या साइन-इन नोंदणीवर एन्क्रिप्टेड बॅकअपचे सदस्यत्व घ्या. मग या पेजवर तुमच्या ईमेलची पुन्हा पुष्टी करा आणि 10 मिनिटांच्या आत, रिस्टोअर केलेल्या जर्नलमधून एन्क्रिप्टेड बॅकअप चालू करा. मग ठेवलेला बॅकअप त्याच्या इतिहासासह रिस्टोअर केलेल्या जर्नलवरून पुढे सुरू राहतो. जुनी साइन-इन नोंदणी आणि तिचे बिलिंग बंदच राहते.
 
-account.reclaim.keepsummary = हा एन्क्रिप्टेड बॅकअप वापरत रहा (ऐच्छिक)
+account.reclaim.keepsummary = हा एन्क्रिप्टेड बॅकअप वापरत राहा (ऐच्छिक)
 
 account.reclaim.keystays = प्रत एन्क्रिप्टेड राहते, आणि फक्त तिची रिकव्हरी की ती उघडते. तुम्ही ती की तुमच्या कॉम्प्युटरवर टाइप करता, त्यामुळे ती कधीही { $slot-1 } पर्यंत पोहोचत नाही.
 
@@ -1158,7 +1158,7 @@ account.scout.free = मोफत
 
 account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }या साइन-इन नोंदणीसाठी scout ॲक्सेस मंजूर आहे
 
-account.scout.nocontentisretainednohumanreviewsitnothingisus = कोणताही मजकूर ठेवला जात नाही · कोणीही माणूस तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही
+account.scout.nocontentisretainednohumanreviewsitnothingisus = कोणताही कंटेंट ठेवला जात नाही · कोणतीही व्यक्ती तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही
 
 account.scout.pending = निर्णय बाकी
 
@@ -1202,7 +1202,7 @@ account.services.available = उपलब्ध
 
 account.services.available2 = उपलब्ध
 
-account.services.availableapprovedscoutsthinkoffyourdevice = मंजूर scout साठी उपलब्ध. { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, तुमच्या डिव्हाइसबाहेर विचार करा. सेवा प्रॉम्प्ट किंवा उत्तरातील कोणताही मजकूर ठेवत नाही.
+account.services.availableapprovedscoutsthinkoffyourdevice = मंजूर scout साठी उपलब्ध. { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, तुमच्या डिव्हाइसबाहेर विचारप्रक्रिया चालवा. ही सेवा प्रॉम्प्ट किंवा उत्तरातील कोणताही कंटेंट ठेवत नाही.
 
 account.services.availableenablefromyourjournal = तुमच्या जर्नलमधून चालू करण्यासाठी उपलब्ध
 
@@ -1218,7 +1218,7 @@ account.services.backupretentionscout = तुम्ही मंजूर scout
 
 account.services.billing = बिलिंग
 
-account.services.blindbyconstruction = रचनेमुळेच आतील मजकूर पाहू शकत नाही
+account.services.blindbyconstruction = रचनेमुळेच आतील कंटेंट पाहू शकत नाही
 
 account.services.builtin = आधीपासूनच समाविष्ट
 
@@ -1236,7 +1236,7 @@ account.services.complimentaryforapprovedscoutsturniton = मंजूर scout 
 
 account.services.complimentarywhileyoureanapprovedscout2 = तुम्ही मंजूर scout असेपर्यंत मोफत.
 
-account.services.confidentialgpusinmicrosoftazurethatsol = { $slot-1 } मधील गोपनीय GPU, जे { $slot-2 } चालवते. जे प्रोसेस होते त्यापासून क्लाउड होस्टला हार्डवेअरची सीमा बाहेर ठेवते, आणि त्यावर चालणारे मॉडेल { $slot-3 } चे स्वतःचे आहे. कोणताही तृतीय पक्ष AI प्रदाता मध्ये नसतो.
+account.services.confidentialgpusinmicrosoftazurethatsol = { $slot-1 } मधील गोपनीय GPU, जे { $slot-2 } चालवते. जे प्रोसेस होते त्यापासून क्लाउड होस्टला हार्डवेअरची सीमा बाहेर ठेवते, आणि त्यावर चालणारे मॉडेल { $slot-3 } चे स्वतःचे आहे. या मार्गात कोणताही तृतीय पक्ष AI प्रदाता नसतो.
 
 account.services.confidentialprocessing = गोपनीय प्रोसेसिंग
 
@@ -1254,7 +1254,7 @@ account.services.confidentialprocessingsends = गोपनीय प्रो�
 
 account.services.confidentialprocessingsends2 = गोपनीय प्रोसेसिंग
 
-account.services.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग तुमची विचारप्रक्रिया तुमच्या डिव्हाइसबाहेर पाठवते, तुमचे जर्नल कधीही नाही; ते ज्या डिव्हाइसवर चालते तिथेच राहते. { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, { $slot-2 } स्वतः चालवते अशा मॉडेलने हे काम होते, आणि कोणताही तृतीय पक्ष AI प्रदाता मध्ये नसतो.
+account.services.confidentialprocessingsendsyourthinkingoffyour = गोपनीय प्रोसेसिंग तुमची विचारप्रक्रिया तुमच्या डिव्हाइसबाहेर पाठवते, तुमचे जर्नल कधीही नाही; ते ज्या डिव्हाइसवर चालते तिथेच राहते. { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, { $slot-2 } स्वतः चालवते अशा मॉडेलने हे काम होते, आणि या मार्गात कोणताही तृतीय पक्ष AI प्रदाता नसतो.
 
 account.services.confirmscoutcovenant = scout साठीच्या बंधनकारक वचनाची पुष्टी करा
 
@@ -1302,9 +1302,9 @@ account.services.keepanencryptedcopyyourjournalsomewhere2 = तुमच्य�
 
 account.services.modelissameeitherwayparakeettdt = तुमचे जर्नल हेच ओपन स्पीच मॉडेल तुमच्या डिव्हाइसवरही चालवू शकते. तुमचा ऑडिओ पाठवण्याआधी तुमचे जर्नल सेवेच्या प्रसिद्ध केलेल्या बिल्डची पडताळणी करते. कोणतीही प्रीमियम पातळी नाही: सेवेसाठी काहीही राखून ठेवलेले नाही.
 
-account.services.modelsolpbcrunsitselfnothird = { $slot-1 } स्वतः चालवते असे मॉडेल. कोणताही तृतीय पक्ष AI प्रदाता मध्ये नसतो.
+account.services.modelsolpbcrunsitselfnothird = { $slot-1 } स्वतः चालवते असे मॉडेल. या मार्गात कोणताही तृतीय पक्ष AI प्रदाता नसतो.
 
-account.services.modelsolpbcrunsitselfwithno = { $slot-1 } स्वतः चालवते असे मॉडेल, आणि कोणताही तृतीय पक्ष AI प्रदाता मध्ये नसतो. ते { $slot-2 } मधील गोपनीय GPU वर चालते, जे { $slot-3 } चालवते; तिथे जे प्रोसेस होते त्यापासून क्लाउड होस्टला हार्डवेअरची सीमा बाहेर ठेवते.
+account.services.modelsolpbcrunsitselfwithno = { $slot-1 } स्वतः चालवते असे मॉडेल. या मार्गात कोणताही तृतीय पक्ष AI प्रदाता नसतो. ते { $slot-2 } मधील गोपनीय GPU वर चालते, जे { $slot-3 } चालवते; तिथे जे प्रोसेस होते त्यापासून क्लाउड होस्टला हार्डवेअरची सीमा बाहेर ठेवते.
 
 account.services.nbspconfidentialprocessingisavailabletothissig = { $slot-1 }या साइन-इन नोंदणीसाठी गोपनीय प्रोसेसिंग उपलब्ध आहे
 
@@ -1314,15 +1314,15 @@ account.services.nbspyourpaymentisuptodate = { $coveredPill } { $slot-1 }तु�
 
 account.services.nbspyourprivatenetworkison = { $slot-1 }तुमचे खाजगी नेटवर्क चालू आहे
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , तुमचे जर्नल कधीही नाही; ते ज्या डिव्हाइसवर चालते तिथेच राहते. { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, { $slot-2 } स्वतः चालवते अशा मॉडेलने हे काम होते, आणि कोणताही तृतीय पक्ष AI प्रदाता मध्ये नसतो.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni = , तुमचे जर्नल कधीही नाही; ते ज्या डिव्हाइसवर चालते तिथेच राहते. { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, { $slot-2 } स्वतः चालवते अशा मॉडेलने हे काम होते, आणि या मार्गात कोणताही तृतीय पक्ष AI प्रदाता नसतो.
 
-account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , तुमचे जर्नल कधीही नाही; ते ज्या डिव्हाइसवर चालते तिथेच राहते. { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, { $slot-2 } स्वतः चालवते अशा मॉडेलने हे काम होते, आणि कोणताही तृतीय पक्ष AI प्रदाता मध्ये नसतो. कोणताही मजकूर ठेवला जात नाही · कोणीही माणूस तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही.
+account.services.neveryourjournalwhichstaysonthedeviceitrunsoni2 = , तुमचे जर्नल कधीही नाही; ते ज्या डिव्हाइसवर चालते तिथेच राहते. { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, { $slot-2 } स्वतः चालवते अशा मॉडेलने हे काम होते, आणि या मार्गात कोणताही तृतीय पक्ष AI प्रदाता नसतो. कोणताही कंटेंट ठेवला जात नाही · कोणतीही व्यक्ती तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही.
 
 account.services.noanalyticsnobehavioralprofilingandno = ॲनालिटिक्स नाही, वर्तनावर आधारित प्रोफाइलिंग नाही आणि मध्ये कोणताही तृतीय पक्ष नाही. अपवाद फक्त तुमच्या फोनच्या पुश सेवेचा, आणि iPhone साठी { $slot-1 } चा, ज्याच्या नेटवर्कवर आमचा मधला टप्पा चालतो. नोटिफिकेशन कधीही तुमच्यावर पाळत ठेवण्याचा मार्ग बनत नाहीत.
 
-account.services.nocontentisretainednohumanreviews = कोणताही मजकूर ठेवला जात नाही · कोणीही माणूस तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही
+account.services.nocontentisretainednohumanreviews = कोणताही कंटेंट ठेवला जात नाही · कोणतीही व्यक्ती तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही
 
-account.services.nocontentisretainednohumanreviews2 = कोणताही मजकूर ठेवला जात नाही · कोणीही माणूस तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही.
+account.services.nocontentisretainednohumanreviews2 = कोणताही कंटेंट ठेवला जात नाही · कोणतीही व्यक्ती तो तपासून पाहत नाही · काहीही प्रशिक्षणासाठी वापरले जात नाही.
 
 account.services.notapproved = मंजूर नाही
 
@@ -1384,7 +1384,7 @@ account.services.privatenetwork = खाजगी नेटवर्क
 
 account.services.privatenetwork2 = खाजगी नेटवर्क
 
-account.services.privatenetworkfreeanywherebody = { $slot-1 } आतील मजकूर न पाहू शकणारा रिले चालवते, त्यामुळे तुम्ही बाहेर असतानाही तुमची डिव्हाइस तुमच्या जर्नलपर्यंत पोहोचू शकतात, फक्त तुमचे जर्नल चालवणारा कॉम्प्युटर जागा असणे आवश्यक आहे. तुमच्या जर्नलमध्ये हे चालू करा, साइन-इनची गरज नाही.
+account.services.privatenetworkfreeanywherebody = { $slot-1 } आतील कंटेंट न पाहू शकणारा रिले चालवते, त्यामुळे तुम्ही बाहेर असतानाही तुमची डिव्हाइस तुमच्या जर्नलपर्यंत पोहोचू शकतात, फक्त तुमचे जर्नल चालवणारा कॉम्प्युटर जागा असणे आवश्यक आहे. तुमच्या जर्नलमध्ये हे चालू करा, साइन-इनची गरज नाही.
 
 account.services.privatenetworkfreeanywherehead = कुठूनही, तेही मोफत
 
@@ -1434,7 +1434,7 @@ account.services.scouts = scout
 
 account.services.services = सेवा
 
-account.services.serviceturnsspeechtextinmemoryon = { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, सेवा मेमरीमध्येच बोलणे मजकुरात बदलते आणि ट्रान्सक्रिप्ट तुमच्या जर्नलला परत देते. काहीही लिहिले जात नाही, काहीही ठेवले जात नाही, कोणीही माणूस ते तपासून पाहत नाही, काहीही प्रशिक्षणासाठी वापरले जात नाही.
+account.services.serviceturnsspeechtextinmemoryon = { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, सेवा मेमरीमध्येच बोलणे मजकुरात बदलते आणि ट्रान्सक्रिप्ट तुमच्या जर्नलला परत देते. काहीही लिहिले जात नाही, काहीही ठेवले जात नाही, कोणतीही व्यक्ती ते तपासून पाहत नाही, काहीही प्रशिक्षणासाठी वापरले जात नाही.
 
 account.services.sessionspasskeysandemailaddresses = सेशन, पासकी आणि ईमेल पत्ते.
 
@@ -1442,9 +1442,9 @@ account.services.setuppasskeyfornexttime = पुढच्या वेळेस
 
 account.services.solpbckeepsanencryptedcopyyour = { $slot-1 } तुमच्यासाठी तुमच्या जर्नलची एन्क्रिप्टेड प्रत ठेवते. ती बाहेर जाण्याआधीच तुमच्या डिव्हाइसवर एन्क्रिप्ट होते, त्यामुळे फक्त तुम्हीच ती वाचू शकता.
 
-account.services.solpbcrunsblindrelaysoyour = { $slot-1 } आतील मजकूर न पाहू शकणारा रिले चालवते, त्यामुळे तुमची डिव्हाइस स्लीप मोडमध्ये किंवा घरापासून दूर असतानाही त्यांच्याशी संपर्क होतो.
+account.services.solpbcrunsblindrelaysoyour = { $slot-1 } आतील कंटेंट न पाहू शकणारा रिले चालवते, त्यामुळे तुमची डिव्हाइस स्लीप मोडमध्ये किंवा घरापासून दूर असतानाही त्यांच्याशी संपर्क होतो.
 
-account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } आतील मजकूर न पाहू शकणारा रिले चालवते, त्यामुळे तुम्ही घरापासून दूर असताना किंवा झोपेत असतानाही तुमच्या डिव्हाइसशी संपर्क होतो. तुमची डिव्हाइस जिथे असतील तिथे तुमचे खाजगी नेटवर्क पोहोचते. { $slot-2 } चालवते.
+account.services.solpbcrunsblindrelaysoyour2 = { $slot-1 } आतील कंटेंट न पाहू शकणारा रिले चालवते, त्यामुळे तुम्ही घरापासून दूर असताना किंवा झोपेत असतानाही तुमच्या डिव्हाइसशी संपर्क होतो. तुमची डिव्हाइस जिथे असतील तिथे तुमचे खाजगी नेटवर्क पोहोचते. हे { $slot-2 } चालवते.
 
 account.services.solpbcrunssolstonemerelayin = मधला { $slot-2 } रिले { $slot-1 } चालवते, त्यामुळे तुम्ही स्वतःचे काहीही न चालवता तुमचा एजंट तुमचे जर्नल शोधू शकतो. तुम्ही चालू करेपर्यंत ते बंद असते, आणि तुम्ही ते जर्नलमधून कधीही बंद करू शकता.
 
@@ -1478,7 +1478,7 @@ account.services.thesolstoneapprunsonyourdevicesandyourjournall = solstone ॲ�
 
 account.services.thinkingleaves = विचारप्रक्रिया बाहेर जाते
 
-account.services.thinkoffyourdeviceonconfidentialhardware = { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, तुमच्या डिव्हाइसबाहेर विचार करा. सेवा प्रॉम्प्ट किंवा उत्तरातील कोणताही मजकूर ठेवत नाही.
+account.services.thinkoffyourdeviceonconfidentialhardware = { $slot-1 } चालवते त्या गोपनीय हार्डवेअरवर, तुमच्या डिव्हाइसबाहेर विचारप्रक्रिया चालवा. ही सेवा प्रॉम्प्ट किंवा उत्तरातील कोणताही कंटेंट ठेवत नाही.
 
 account.services.torequestaccess = पेजवर जा.
 
@@ -1532,7 +1532,7 @@ account.services.year = / वर्ष
 
 account.services.youchoosewhatitmayseeyourwholejournaloronlythe = तो काय पाहू शकतो ते तुम्ही निवडता: तुमचे संपूर्ण जर्नल, किंवा फक्त तुम्ही निवडलेले पैलू. या कनेक्शनमधून तुमचा एजंट तुमच्या जर्नलमध्ये शोधू शकतो, ते वाचू शकतो, स्वतःच्या नोट्स ठेवू शकतो, किंवा तुम्ही स्वीकारेपर्यंत प्रतीक्षेत राहणारे बदल सुचवू शकतो. तो इतर काहीही बदलू किंवा हटवू शकत नाही.
 
-account.services.yougetshortheadsuponyour = तुम्हाला तुमच्या फोनवर किंवा लॅपटॉपवर एक छोटी माहिती मिळते, मूळ मजकूर कधीही नाही.
+account.services.yougetshortheadsuponyour = तुम्हाला तुमच्या फोनवर किंवा लॅपटॉपवर एक छोटी माहिती मिळते, प्रत्यक्ष कंटेंट कधीही नाही.
 
 account.services.youneverhavepayusbringyour = आम्हाला पैसे देण्याची तुम्हाला कधीही गरज नाही. तुमची स्वतःची बकेट (Backblaze B2, S3, किंवा कोणतीही बकेट) मोफत वापरा; ती तुमच्या जर्नलमधून सेट अप करा. हे फक्त { $slot-1 } तुमच्यासाठी चालवते त्या स्टोरेजसाठी आहे.
 
@@ -1558,7 +1558,7 @@ account.services.yourjournalmustverifyservicebeforeanything3 = काहीह�
 
 account.services.yourjournalmustverifytheservicebeforeanythingi = काहीही पाठवण्याआधी तुमच्या जर्नलने सेवेची पडताळणी करणे आवश्यक आहे. पडताळणी करता आली नाही, तर ते काहीही पाठवत नाही.
 
-account.services.yourjournalsagentsappworkswith = तुमच्या जर्नलचे एजंट ॲप तुमच्या स्वतःच्या मार्गासोबत किंवा { $slot-1 } सोबत काम करते; { $slot-2 } हा पत्ता आहे, आणि काय कनेक्ट होते ते तुम्ही एजंट ॲपमध्ये व्यवस्थापित करता.
+account.services.yourjournalsagentsappworkswith = तुमच्या जर्नलचे एजंट ॲप तुमच्या स्वतःच्या मार्गाने किंवा { $slot-1 } सह काम करते; { $slot-2 } हा पत्ता आहे, आणि काय कनेक्ट होते हे तुम्ही एजंट ॲपमध्ये व्यवस्थापित करता.
 
 account.services.yourjournalstaysondeviceitruns = तुमचे जर्नल ज्या डिव्हाइसवर चालते तिथेच राहते. व्हॉइसप्रिंट आणि वक्त्यांची प्रोफाइल तुमच्या डिव्हाइसवरच तयार होतात आणि कधीही बाहेर जात नाहीत. कोणत्याही तृतीय पक्ष AI प्रदात्याकडे काहीही जात नाही.
 
@@ -1758,7 +1758,7 @@ account.support.open = सुरू
 
 account.support.openrequest = विनंती उघडा
 
-account.support.optionalopenaboutchoosecopyandpaste = ऐच्छिक. About उघडा, Copy निवडा आणि येथे पेस्ट करा.
+account.support.optionalopenaboutchoosecopyandpaste = ऐच्छिक. "solstone विषयी" उघडा, "कॉपी करा" निवडा आणि ते येथे पेस्ट करा.
 
 account.support.optionalscreenshotslogs = ऐच्छिक स्क्रीनशॉट/लॉग
 
@@ -1844,7 +1844,7 @@ account.support.viewrequest = विनंती पहा
 
 account.support.waitingonyou = तुमची वाट पाहत आहे
 
-account.support.weareremovingsubmitteddetailsthispage = सबमिट केलेले तपशील काढून टाकले जात आहेत. हे काम पूर्ण होईपर्यंत या पेजवर कोणताही मजकूर दिसणार नाही.
+account.support.weareremovingsubmitteddetailsthispage = सबमिट केलेले तपशील काढून टाकले जात आहेत. हे काम पूर्ण होईपर्यंत या पेजवर कोणताही कंटेंट दिसणार नाही.
 
 account.support.wecouldnotfindthatrequest = ती विनंती सापडली नाही.
 
@@ -1872,7 +1872,7 @@ account.support.yoursupport = तुमचा सपोर्ट
 
 account.support.yourversions = तुमच्या आवृत्त्या
 
-account.supportabout.yourversionsmustbetextpasteblock = तुमच्या आवृत्त्या मजकुरात असणे आवश्यक आहे. About मधील मजकूर पेस्ट करा.
+account.supportabout.yourversionsmustbetextpasteblock = तुमच्या आवृत्त्या मजकूर स्वरूपातच हव्यात. "solstone विषयी" मधून कॉपी केलेला मजकूर पेस्ट करा.
 
 account.supportdraft.fieldapp = ॲप
 
@@ -1882,7 +1882,7 @@ account.supportdraft.fielderrorcode = त्रुटी कोड
 
 account.supportdraft.fieldos = OS
 
-account.supportdraft.fieldosversion = OS आवृत्ती
+account.supportdraft.fieldosversion = OS ची आवृत्ती
 
 account.supportdraft.fieldroute = मार्ग
 
@@ -1890,7 +1890,7 @@ account.supportdraft.fieldstate = स्थिती
 
 account.supportdraft.fieldversion = आवृत्ती
 
-account.supportdraft.recenterrorstatelines2 = अलीकडील त्रुटी/स्थिती ओळी:
+account.supportdraft.recenterrorstatelines2 = अलीकडच्या त्रुटी आणि स्थितीच्या ओळी:
 
 account.supportdraft.reportfrom2 = अहवालाचा स्रोत:{ $slot-1 }
 
@@ -1906,7 +1906,7 @@ account.transparency.accepted = स्वीकारले
 
 account.transparency.acknowledged = पोच दिली
 
-account.transparency.action = कृती
+account.transparency.action = क्रिया
 
 account.transparency.active = सक्रिय
 
@@ -2132,7 +2132,7 @@ account.transparency.pastdue = पैसे भरणे बाकी
 
 account.transparency.pending = बाकी
 
-account.transparency.peppereddigestthatsuppressesduplicatesend = डुप्लिकेट पाठवणे थांबवणारा पेपर केलेला हॅश
+account.transparency.peppereddigestthatsuppressesduplicatesend = डुप्लिकेट पाठवणे थांबवणारा गुप्त मूल्य मिसळलेला हॅश
 
 account.transparency.permanenthostnamereservationwithnoaccountjoin = हटवल्यानंतर खात्याशी जोडणी नसलेले कायमचे होस्टनाव आरक्षण
 
@@ -2182,7 +2182,7 @@ account.transparency.requested = विनंती केली
 
 account.transparency.reservationcreationtimeremainswithpermanentlabel = आरक्षण तयार केल्याची वेळ कायमच्या लेबलसोबत राहते
 
-account.transparency.restore = रिस्टोअर
+account.transparency.restore = रिस्टोअर करा
 
 account.transparency.retainedattemptcount = ठेवलेली प्रयत्नांची संख्या
 
@@ -2264,7 +2264,7 @@ account.transparency.solstoneservices = solstone सेवा
 
 account.transparency.stableidentifier = स्थिर ID
 
-account.transparency.state = अवस्था
+account.transparency.state = स्थिती
 
 account.transparency.status = स्थिती
 
