@@ -1174,7 +1174,7 @@ site.custodybrowser.removedfromthephone = rimosso dal telefono
 
 site.custodybrowser.screen1405to1410 = schermo, dalle 14:05 alle 14:10
 
-site.custodybrowser.thephonechecksitsowncopiesagain = le impronte corrispondono per i file audio e posizione, quindi il telefono rimuove quelle copie. conserva il file dello schermo perché non c'è ancora una risposta.
+site.custodybrowser.thephonechecksitsowncopiesagain = le impronte corrispondono per i file audio e della posizione, quindi il telefono rimuove quelle copie. conserva il file dello schermo perché non c'è ancora una risposta.
 
 site.custodybrowser.whereyouwere1405to14 = dove eri, dalle 14:05 alle 14:10
 
@@ -4844,7 +4844,7 @@ site.brand.w1.ba3bad = non scrivere: "La nostra informativa sulla privacy promet
 
 site.brand.w1.ba3good = l'article 8 degli articles of incorporation di { $slot-1 } (documento di costituzione in Colorado) vieta di vendere i tuoi dati; non può essere modificato senza la firma personale del fondatore e, dopo di lui, il testo può solo diventare più forte, mai più debole.
 
-site.brand.w1.ba3why = una regola vincolante dei documenti costitutivi, invece di una promessa nell'informativa sulla privacy, che indica come può e non può cambiare.
+site.brand.w1.ba3why = una regola vincolante del charter, invece di una promessa nell'informativa sulla privacy, che indica come può e non può cambiare.
 
 site.brand.w1.beforeafter = prima e dopo
 
@@ -4868,9 +4868,9 @@ site.brand.w1.cdd1dobody = i pulsanti primari usano sol orange pieno con inchios
 
 site.brand.w1.cdd1dont = testo bianco su #E8913A o riempimenti sfumati
 
-site.brand.w1.cdd1dontbody = il bianco su sol orange non supera con 2,46:1, e i pulsanti non usano mai sfumature.
+site.brand.w1.cdd1dontbody = il bianco su sol orange fallisce a 2,46:1, e i pulsanti non usano mai sfumature.
 
-site.brand.w1.cdd2do = #A15F17 per il testo arancione chiaro, #F2A451 per lo scuro
+site.brand.w1.cdd2do = #A15F17 per il testo arancione in chiaro, #F2A451 per lo scuro
 
 site.brand.w1.cdd2dobody = ogni link arancione di dimensione normale supera il livello AA sul proprio sfondo corrispondente.
 
@@ -4896,7 +4896,7 @@ site.brand.w1.chiphealthydesc = verde (--success #3F9D6A, inchiostro #166534 su 
 
 site.brand.w1.chipsheading = chip di stato semantici
 
-site.brand.w1.chipsintro = i chip di stato sono solo caldi, senza blu freddo da nessuna parte nel sistema. ogni famiglia segue una struttura unica: un colore di base per icone e bordi, un inchiostro accessibile per il testo (che supera 4,5:1 su ogni sfondo chiaro e sulla propria velatura, con inchiostri schiariti per le superfici scure) e una velatura morbida per badge e fasce.
+site.brand.w1.chipsintro = i chip di stato sono solo caldi, senza blu freddo da nessuna parte nel sistema. ogni famiglia segue un'unica struttura: un colore di base per icone e bordi, un inchiostro accessibile per il testo (che supera 4,5:1 su ogni sfondo chiaro e sulla propria velatura, con inchiostri schiariti per le superfici scure) e una velatura morbida per badge e fasce.
 
 site.brand.w1.chipwaiting = in attesa / neutro
 
@@ -4954,7 +4954,7 @@ site.brand.w1.dd1dontbody = non inserire mai parole, simboli o badge dentro il c
 
 site.brand.w1.dd2do = usa i colori del brand, bianco o inchiostro
 
-site.brand.w1.dd2dobody = tieni raggi #FFCC33 e anello #E8913A su chiaro; passa al bianco su scuro.
+site.brand.w1.dd2dobody = tieni i raggi #FFCC33 e l'anello #E8913A su chiaro; passa al bianco su scuro.
 
 site.brand.w1.dd2dont = non ricolorare il logo
 
@@ -5008,7 +5008,7 @@ site.brand.w1.goldrole = raggi del logo; tonalità 45°; solo decorazione
 
 site.brand.w1.groundsheading = sfondi, toni e materiale
 
-site.brand.w1.groundsintro = i due toni crema sono distinti e non intercambiabili. la crema dei riquadri è più calda, così un'icona o un riquadro QR risulta un oggetto; la crema di superficie è quasi bianca per le pagine web e non è mai uno sfondo per icone. inchiostro è un fondo completo, non una modalità scura.
+site.brand.w1.groundsintro = i due toni crema sono distinti e non intercambiabili. la crema dei riquadri è più calda, così un'icona o un riquadro QR risulta un oggetto; la crema di superficie è quasi bianca per le pagine web e non è mai uno sfondo per icone. l'inchiostro è uno sfondo completo, non una modalità scura.
 
 site.brand.w1.herolede = il logo { $slot-1 }, i lockup, i loghi di stato, le icone dell'app, i colori, il sistema e le parole. prendi ciò che ti serve: per la stampa, per scrivere di { $slot-2 } o per mostrare che il tuo progetto funziona con esso. nessun account, nessun modulo, nessuna email per chiedere il permesso.
 
@@ -5040,7 +5040,7 @@ site.brand.w1.icontransparentnote = centro aperto, 100% da bordo a bordo su sfon
 
 site.brand.w1.iconwatch = orologio
 
-site.brand.w1.iconwatchnote = nero OLED #000000 a tutta superficie in scala 95%. per schermate di avvio circolari su watchos e wear os.
+site.brand.w1.iconwatchnote = nero OLED #000000 a tutta superficie in scala 95%. per i launcher circolari su watchos e wear os.
 
 site.brand.w1.idheading = identità e testo arancione
 
@@ -5086,7 +5086,7 @@ site.brand.w1.metadesc = il logo { $slot-1 }, i lockup, i loghi di stato, le ico
 
 site.brand.w1.neutralbody = gli inchiostri caldi (#5B5246 tenue, #6E6453 leggero) appartengono agli sfondi crema caldi, abbinati a filetti caldi (#ECE3D0 e #E2D7BF). su sfondi bianchi puri di carta, l'inchiostro caldo appare polveroso, quindi usa inchiostri neutri (#555555 tenue, #767676 leggero). l'inchiostro primario #1A1A1A funziona su entrambi.
 
-site.brand.w1.neutralheading = inchiostri neutri caldi vs. su carta
+site.brand.w1.neutralheading = inchiostri caldi vs. neutri per la carta
 
 site.brand.w1.nobluerule = gli stati informativi e di attesa non guadagnano mai un colore, e non esiste alcun blu informativo. l'arancione del brand segnala un solo stato: qualcosa che aspetta una tua azione.
 
@@ -5138,7 +5138,7 @@ site.brand.w1.resbrandmd = questa guida del brand come un unico file markdown in
 
 site.brand.w1.resdayground = specifica del dayground, implementazione di riferimento (dayground.js) e numeri di prova elaborati (dayground.json)
 
-site.brand.w1.restokenscss = palette chiara, tipografia, spaziatura, raggi e aree di tocco
+site.brand.w1.restokenscss = palette chiara, tipografia, spaziatura, raggi di bordo e aree di tocco
 
 site.brand.w1.restokensdark = token opzionali per l'aspetto scuro che seguono prefers-color-scheme
 
@@ -5146,11 +5146,11 @@ site.brand.w1.rule1body = titoli, etichette, pulsanti e inizi di frase restano i
 
 site.brand.w1.rule1title = minuscolo ovunque
 
-site.brand.w1.rule2body = le persone che usano { $slot-1 } possiedono il proprio diario e le proprie chiavi, quindi le chiamiamo titolari. nei testi di prodotto e stampa usiamo cliente solo per un rapporto di servizio a pagamento (i documenti legali formali usano il termine definito più ampio degli articles of incorporation di { $slot-2 } (documento di costituzione in Colorado)), e non dichiariamo mai un numero di titolari che abbiamo progettato il software per non tracciare.
+site.brand.w1.rule2body = le persone che usano { $slot-1 } possiedono il proprio diario e le proprie chiavi, quindi le chiamiamo titolari. nei testi di prodotto e stampa usiamo cliente solo per un rapporto di servizio a pagamento (i documenti legali formali usano il termine definito più ampio degli articles of incorporation di { $slot-2 } (documento di costituzione in Colorado)), e non dichiariamo mai un numero di titolari, perché abbiamo costruito il software per non tracciarlo.
 
 site.brand.w1.rule2title = titolari, non utenti
 
-site.brand.w1.rule3body = { $slot-1 } è la piattaforma e l'app che installi su un dispositivo. il tuo diario è la memoria che tiene ciò che condividi. qualsiasi affermazione su ciò che l'app prende nomina il tuo diario nello stesso respiro.
+site.brand.w1.rule3body = { $slot-1 } è la piattaforma e l'app che installi su un dispositivo. il tuo diario è la memoria che tiene ciò che condividi. qualsiasi affermazione su ciò che l'app prende nomina il tuo diario nella stessa frase.
 
 site.brand.w1.rule3title = due parti: l'app di { $slot-1 } e il tuo diario
 
@@ -5184,7 +5184,7 @@ site.brand.w1.specagents = per agenti
 
 site.brand.w1.specappearances = aspetti
 
-site.brand.w1.specappearancesval = chiaro · scuro (segue il sistema)
+site.brand.w1.specappearancesval = chiaro · scuro (segue il tuo sistema)
 
 site.brand.w1.speccookies = cookie
 
@@ -5212,13 +5212,13 @@ site.brand.w1.stattention = attenzione
 
 site.brand.w1.stattentionnote = sì, ma qualcosa richiede la tua attenzione. un punto esclamativo affusolato sostituisce l'anello aperto.
 
-site.brand.w1.statusfloor = non in linea è il minimo onesto: una superficie non mostra mai lo stato in buono stato se non ha confermato il percorso. sotto i 22 px, non in linea ed errore non si distinguono più per forma, quindi 22 px è la dimensione minima per la famiglia di stato.
+site.brand.w1.statusfloor = non in linea è il minimo onesto: una superficie non mostra mai in buono stato se non ha confermato il percorso. sotto i 22 px, non in linea ed errore non si distinguono più per forma, quindi 22 px è la dimensione minima per la famiglia di stato.
 
 site.brand.w1.statusintro = sei loghi di stato, e nessun settimo. ognuno risponde a una sola domanda: il tuo diario sta ricevendo ciò che condividi in questo momento?
 
 site.brand.w1.stconnecting = connessione in corso
 
-site.brand.w1.stconnectingnote = quasi pronto a saperlo. uno spazio in movimento occupa metà dell'anello a 1,0 s per giro; con movimento ridotto, mostra il frame statico.
+site.brand.w1.stconnectingnote = sta per saperlo. uno spazio in movimento occupa metà dell'anello a 1,0 s per giro; con movimento ridotto, mostra il frame statico.
 
 site.brand.w1.sterror = errore
 
@@ -5238,7 +5238,7 @@ site.brand.w1.stpausednote = no, perché hai messo in pausa la ricezione o non h
 
 site.brand.w1.surfacecreamrole = sfondo di pagina e superfici web; mai sfondo per icone
 
-site.brand.w1.sysintro = tutto ciò con cui { $slot-1 } è disegnato oltre al logo stesso: pochi numeri, un solo spessore di linea, un solo disegno, un solo campo e una sola regola per ogni oggetto. quasi tutto nasce dalla geometria stessa del logo; il disegno viene dal cielo sopra Denver.
+site.brand.w1.sysintro = tutto ciò con cui { $slot-1 } è disegnato oltre al logo stesso: pochi numeri, un solo spessore di linea, un solo disegno, un solo campo e una sola regola per ogni oggetto. la maggior parte nasce dalla geometria stessa del logo; il disegno viene dal cielo sopra Denver.
 
 site.brand.w1.tilecreamrole = sfondo per icone e riquadri QR; tonalità 37,5°
 
@@ -5248,7 +5248,7 @@ site.brand.w1.tokcreambright = scheda, campo, pannello di sezione (inchiostro 14
 
 site.brand.w1.tokdanger = testo e velatura di errore (6,0:1 su carta scura)
 
-site.brand.w1.tokensintro = stai costruendo un riquadro, un'app complementare o un'integrazione per chi possiede il diario? prendi i fogli di stile esatti e la specifica in testo semplice.
+site.brand.w1.tokensintro = stai costruendo un riquadro, un'app complementare o un'integrazione per chi possiede il diario, a partire dal suo diario? prendi i fogli di stile esatti e la specifica in testo semplice.
 
 site.brand.w1.tokhairline = divisori e bordi
 
@@ -5278,7 +5278,7 @@ site.brand.w1.tone1 = tono 1
 
 site.brand.w1.tone2 = tono 2
 
-site.brand.w1.tonesrole = derivato dalla crema dei riquadri per rilievo a secco e texture tonali; un tono vale come sfondo
+site.brand.w1.tonesrole = derivato dalla crema dei riquadri per impressione a secco e texture tonali; un tono vale come sfondo
 
 site.brand.w1.tsaction = { $slot-1 }azione testuale{ $slot-2 } · Inter Bold, 16 px, testo arancione, sottolineatura di 1 px a 3 px sotto
 
@@ -5432,7 +5432,7 @@ site.brand.w2.fndp4title = calma a riposo
 
 site.brand.w2.fndprinhead = quattro principi di design
 
-site.brand.w2.fndt1ground = crema caldo o bianco carta; riempimenti arancioni piatti e testo arancione accessibile
+site.brand.w2.fndt1ground = crema calda o bianco carta; riempimenti arancioni piatti e testo arancione accessibile
 
 site.brand.w2.fndt1logo = dayground o logo hero; Comfortaa Bold display, Inter corpo
 
@@ -5440,7 +5440,7 @@ site.brand.w2.fndt1name = livello 1 · orientato al brand
 
 site.brand.w2.fndt1surf = { $slot-1 }, { $slot-2 }
 
-site.brand.w2.fndt2ground = crema caldo o sfondo neutro; colore per singola faccetta consentito nelle viste del diario
+site.brand.w2.fndt2ground = crema calda o sfondo neutro; colore per singola faccetta consentito nelle viste del diario
 
 site.brand.w2.fndt2logo = voce piena in configurazione iniziale e schermate di ingresso; piccolo lockup discreto nelle viste operative
 
@@ -5458,7 +5458,7 @@ site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
 
 site.brand.w2.fndt4ground = carta o crema di superficie; solo testo arancione accessibile, nessun accento inventato
 
-site.brand.w2.fndt4logo = piccolo lockup o nessuno; stack di caratteri di sistema accettabile
+site.brand.w2.fndt4logo = piccolo lockup o nessuno; stack del corpo di sistema accettabile
 
 site.brand.w2.fndt4name = livello 4 · utilità e portali
 
@@ -5504,7 +5504,7 @@ site.brand.w2.layrad2title = schede, gruppi e menu
 
 site.brand.w2.layrad3title = pulsanti e campi
 
-site.brand.w2.layrad4desc = raggio 0,225 x lato, smussatura angoli 0,6; un'unica curva condivisa così ogni riquadro combacia
+site.brand.w2.layrad4desc = raggio 0,225 x lato, corner smoothing 0,6; un'unica curva condivisa così ogni riquadro combacia
 
 site.brand.w2.layrad4title = icone dell'app e riquadri QR
 
@@ -5516,7 +5516,7 @@ site.brand.w2.laysp1 = spazio in linea ridotto
 
 site.brand.w2.laysp2 = spazio tra controllo e icona
 
-site.brand.w2.laysp3 = spaziatura interna compatta
+site.brand.w2.laysp3 = spaziatura interna compatta delle schede
 
 site.brand.w2.laysp4 = ritmo base di campi ed elenchi
 
@@ -5616,7 +5616,7 @@ site.brand.w2.tdd1do = tieni Comfortaa per i titoli display e i lockup
 
 site.brand.w2.tdd1dobody = lascia che Inter gestisca titoli di sezione, paragrafi, pulsanti ed etichette.
 
-site.brand.w2.tdd1dont = non comporre testo o pulsanti in Comfortaa
+site.brand.w2.tdd1dont = non comporre testo corrente o pulsanti in Comfortaa
 
 site.brand.w2.tdd1dontbody = i caratteri display geometrici arrotondati perdono leggibilità alle dimensioni del corpo.
 
@@ -5640,7 +5640,7 @@ site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; niente di più p
 
 site.brand.w2.typeintro = due caratteri del brand più il monospazio di sistema. Comfortaa e Inter sono open source e self-hosted da { $slot-1 }, mai caricati da una CDN di font. tutto è in minuscolo, quindi dimensione, peso e colore guidano la gerarchia.
 
-site.brand.w2.typemultibody = il sito e le app di { $slot-1 } vengono distribuiti in più scritture con font latini self-hosted, font di sistema di fallback per ciascuna scrittura e regole tipografiche specifiche. il birmano alza line-height dei titoli a 1.65 così i segni diacritici impilati non si sovrappongono mai; il coreano imposta word-break: keep-all alla radice così le righe vanno a capo negli spazi invece di spezzare le sillabe; e il minuscolo della casa viene scritto direttamente anziché forzato con text-transform CSS così che i nomi propri e le scritture non latine vengano resi in modo naturale.
+site.brand.w2.typemultibody = il sito e le app di { $slot-1 } vengono distribuiti in più scritture con font latini self-hosted, font di sistema di fallback per ciascuna scrittura e regole tipografiche specifiche per scrittura. il birmano alza line-height dei titoli a 1.65 così i segni diacritici impilati non si sovrappongono mai; il coreano imposta word-break: keep-all alla radice così le righe vanno a capo negli spazi invece di spezzare le sillabe; e il minuscolo della casa viene scritto direttamente anziché forzato con text-transform CSS così che i nomi propri e le scritture non latine vengano resi in modo naturale.
 
 site.brand.w2.typemultihead = cura multilingue
 
@@ -5694,6 +5694,6 @@ site.brandmerch.howthebrandsystemgoesontophysical.v2 = come si applica { $slot-1
 
 site.brandsystem.onanobjectthewordcomesfrom.v2 = su un oggetto la parola viene da uno dei due lockup, come tracciati, mai composta in un font. è sempre in minuscolo, mai con un payoff o un secondo carattere. quale lockup va dove, e i file, si trovano sotto { $slot-1 }il logo{ $slot-2 }.
 
-site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = il dayground ritaglia e sfuma il logo di proposito, e anche un oggetto che porta [un momento del dayground]({ $slot-1 } ritaglia il logo. ovunque altro, lascia il logo com'è.
+site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = il dayground ritaglia e sfuma il logo di proposito, e anche un oggetto che porta [un momento del dayground]({ $slot-1 } ritaglia il logo. altrove, lascia il logo com'è.
 
 site.llmstxt.brandmd = [Brand (testo semplice)]({ $slot-1 } la guida del brand di { $slot-2 } come un unico file markdown in testo semplice per agenti di programmazione: URL delle risorse, loghi di stato, colori, token scuri, geometria del sistema e voce.

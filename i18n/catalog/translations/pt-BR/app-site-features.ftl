@@ -1156,7 +1156,7 @@ site.featurescustody.itremovesonlywhatwaswrittenor = o dispositivo mantém a có
 
 site.featurescustody.itreportsoneveryfilewrittenalready = ele envia de volta cada impressão digital e informa se gravou o arquivo, se já o tinha ou se o recebeu sem gravá-lo.
 
-site.featurescustody.itsfingerprintthenwritesitifit = e o grava se puder
+site.featurescustody.itsfingerprintthenwritesitifit = e grava o arquivo se puder
 
 site.featurescustody.macwindowslinux = mac, { $slot-1 }, { $slot-2 }
 

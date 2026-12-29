@@ -2452,7 +2452,7 @@ site.brand.w1.animsvg = svg animado
 
 site.brand.w1.appiconheading = o ícone de app { $slot-1 }
 
-site.brand.w1.appiconintro = todo ícone de app { $slot-1 } usa o logo plano (raios #FFCC33 e anel #E8913A) sem gradientes internos nem sombras projetadas. use o squircle como principal em slides e documentos; use o quadrado com preenchimento total para ios e Google Play, onde o sistema aplica a própria máscara; use os originais escuro, de relógio e transparente nas superfícies correspondentes.
+site.brand.w1.appiconintro = todo ícone de app { $slot-1 } usa o logo plano (raios #FFCC33 e anel #E8913A) sem gradientes internos nem sombras projetadas. use o squircle como principal em slides e documentos; use o quadrado de ponta a ponta para ios e Google Play, onde o sistema aplica a própria máscara; use o original escuro, o de relógio e o transparente nas superfícies correspondentes.
 
 site.brand.w1.auroraexc = a única exceção da paleta da marca são o verde (#6CF0A8) e o violeta (#A27CFF) da aurora boreal do fundo do dia, que aparecem apenas no escuro pleno.
 
@@ -2476,7 +2476,7 @@ site.brand.w1.ba3why = uma regra vinculante da carta constitutiva em vez de uma 
 
 site.brand.w1.beforeafter = antes e depois
 
-site.brand.w1.brassrole = material: apenas hardware e gravação em metal, nunca tinta
+site.brand.w1.brassrole = material: apenas hardware e gravação, nunca tinta
 
 site.brand.w1.cardlogo = logo
 
@@ -2544,7 +2544,7 @@ site.brand.w1.coltoken = token
 
 site.brand.w1.copyanimsvg = copiar svg animado
 
-site.brand.w1.copycallout = copie estes arquivos para o que você construir. não crie links para eles. um link enviaria as solicitações do titular para o nosso servidor, e o seu app nunca precisa de rede para usar os nossos tokens.
+site.brand.w1.copycallout = copie estes arquivos para o que você construir. não crie links para eles a partir dali. um link enviaria as solicitações do titular para o nosso servidor, e o seu app nunca precisa de rede para usar os nossos tokens.
 
 site.brand.w1.copyhex1a1a1a = copiar hex #1A1A1A
 
@@ -2570,7 +2570,7 @@ site.brand.w1.darkappearance = aparência escura
 
 site.brand.w1.darkheading = tokens de aparência clara e escura
 
-site.brand.w1.darkintro = as superfícies seguem a aparência do sistema do titular, nunca o relógio. cada valor escuro é uma mistura OKLab das cores da marca: o texto vira creme do tile #FCF3E4, os contêineres ficam mais claros conforme se elevam (#221C19 para #2B231C para #332820), e o texto laranja escuro sobe para #F2A451 para que links e foco superem 7:1.
+site.brand.w1.darkintro = as superfícies seguem a aparência do sistema do titular, nunca a hora do dia. cada valor escuro é uma mistura OKLab das cores da marca: o texto vira creme do tile #FCF3E4, os contêineres ficam mais claros conforme se elevam (#221C19 para #2B231C para #332820), e o texto laranja no escuro sobe para #F2A451 para que links e foco superem 7:1.
 
 site.brand.w1.dd1do = mantenha o anel central aberto
 
@@ -2696,7 +2696,7 @@ site.brand.w1.labelwrite = escreva
 
 site.brand.w1.lightappearance = aparência clara
 
-site.brand.w1.lineagent = { $slot-1 }slogan para agentes{ $slot-2 }uma memória com a qual os seus agentes podem trabalhar. no seu dispositivo, pertencente a você.
+site.brand.w1.lineagent = { $slot-1 }slogan para agentes{ $slot-2 }uma memória a partir da qual os seus agentes podem trabalhar. no seu dispositivo, pertencente a você.
 
 site.brand.w1.linehomehead = { $slot-1 }título da página inicial{ $slot-2 }o diário que você sempre quis, guardado para você.
 
@@ -2710,11 +2710,11 @@ site.brand.w1.lockupsintro = duas composições da marca, ambas em Comfortaa Bol
 
 site.brand.w1.logofiles = arquivos do logo
 
-site.brand.w1.metadesc = o logo do { $slot-1 }, composições da marca, logos de status, ícones de app, cores, sistema, voz e tokens de design. livre para usar, sem conta e sem e-mail de permissão. esta página não carrega nada do servidor de ninguém.
+site.brand.w1.metadesc = o logo do { $slot-1 }, composições da marca, logos de status, ícones de app, cores, sistema, voz e tokens de design. livre para usar, sem conta e sem e-mail de permissão. esta página não carrega nada do servidor de mais ninguém.
 
 site.brand.w1.neutralbody = tintas quentes (#5B5246 suave, #6E6453 tênue) pertencem a fundos creme quentes, combinadas com fios quentes (#ECE3D0 e #E2D7BF). em fundos de papel branco puro, a tinta quente fica empoeirada, então use tintas neutras (#555555 suave, #767676 tênue). a tinta principal #1A1A1A funciona nos dois.
 
-site.brand.w1.neutralheading = tintas neutras: quentes vs. papel
+site.brand.w1.neutralheading = tintas quentes vs. neutras para papel
 
 site.brand.w1.nobluerule = estados informativos e de espera nunca ganham cor, e não existe azul informativo. o laranja da marca marca só um estado: algo aguardando a sua ação.
 
@@ -2766,7 +2766,7 @@ site.brand.w1.resbrandmd = este guia da marca como um único arquivo Markdown em
 
 site.brand.w1.resdayground = especificação do fundo do dia, mecanismo de referência (dayground.js) e números de teste resolvidos (dayground.json)
 
-site.brand.w1.restokenscss = paleta clara, tipografia, espaçamento, raios e alvos de toque
+site.brand.w1.restokenscss = paleta clara, tipografia, espaçamento, raios de canto e alvos de toque
 
 site.brand.w1.restokensdark = tokens opcionais de aparência escura que seguem prefers-color-scheme
 
@@ -2774,7 +2774,7 @@ site.brand.w1.rule1body = títulos, rótulos, botões e inícios de frase ficam 
 
 site.brand.w1.rule1title = minúsculas em todo lugar
 
-site.brand.w1.rule2body = as pessoas que usam o { $slot-1 } são donas do próprio diário e das próprias chaves, então nós as chamamos de titulares. em textos de produto e de imprensa, dizemos cliente apenas para uma relação de serviço pago (documentos legais formais usam o termo definido mais amplo dos articles of incorporation de { $slot-2 }), e nunca declaramos uma contagem de titulares que construímos o software para não rastrear.
+site.brand.w1.rule2body = as pessoas que executam o { $slot-1 } são donas do próprio diário e das próprias chaves, então nós as chamamos de titulares. em textos de produto e de imprensa, dizemos cliente apenas para uma relação de serviço pago (documentos legais formais usam o termo definido mais amplo dos articles of incorporation de { $slot-2 }), e nunca declaramos uma contagem de titulares: construímos o software para não rastrear essa contagem.
 
 site.brand.w1.rule2title = titulares, não usuários
 
@@ -2858,7 +2858,7 @@ site.brand.w1.sthealthynote = sim. o seu diário está recebendo o que você com
 
 site.brand.w1.stoffline = offline
 
-site.brand.w1.stofflinenote = não, e não porque você escolheu isso. um raio fica entre dois fragmentos de anel de 110°.
+site.brand.w1.stofflinenote = não, e não porque você escolheu isso. um relâmpago fica entre dois fragmentos de anel de 110°.
 
 site.brand.w1.stpaused = em pausa
 
@@ -2876,7 +2876,7 @@ site.brand.w1.tokcreambright = cartão, campo de entrada, painel de seção (tin
 
 site.brand.w1.tokdanger = texto e fundo suave de erro (6,0:1 no papel escuro)
 
-site.brand.w1.tokensintro = criando um tile, um app complementar ou uma integração para um titular a partir do diário dele? pegue as folhas de estilo exatas e a especificação em texto simples.
+site.brand.w1.tokensintro = criando um tile, um app complementar ou uma integração para um titular a partir do próprio diário? pegue as folhas de estilo exatas e a especificação em texto simples.
 
 site.brand.w1.tokhairline = divisórias e bordas
 
@@ -2908,15 +2908,15 @@ site.brand.w1.tone2 = tom 2
 
 site.brand.w1.tonesrole = derivado do creme do tile para baixo-relevo e texturas tonais; um tom conta como fundo
 
-site.brand.w1.tsaction = { $slot-1 }ação de texto{ $slot-2 } · Inter Bold, 16 px, texto laranja, sublinhado de 1 px a 3 px abaixo
+site.brand.w1.tsaction = { $slot-1 }ação de texto{ $slot-2 } · Inter Bold, 16 px, texto laranja, sublinhado de 1 px, 3 px abaixo
 
 site.brand.w1.tsbody = { $slot-1 }corpo do texto{ $slot-2 } · Inter, 17 px na web (16 px nos apps), tinta
 
-site.brand.w1.tsdisplay = { $slot-1 }destaque{ $slot-2 } · Comfortaa Bold, minúsculas
+site.brand.w1.tsdisplay = { $slot-1 }display{ $slot-2 } · Comfortaa Bold, minúsculas
 
 site.brand.w1.tseyebrow = { $slot-1 }eyebrow{ $slot-2 } · Inter Bold, 13 px, texto laranja (#A15F17 no claro / #F2A451 no escuro), depois de um traço laranja curto. sem espaçamento entre letras, sem maiúsculas.
 
-site.brand.w1.typeintro = duas fontes tipográficas: Comfortaa para destaque e Inter para texto. as duas são open source e auto-hospedadas em { $slot-1 }, nunca em uma CDN de fontes. tudo fica em minúsculas, então tamanho, peso e cor carregam a hierarquia por meio de sete estilos nomeados.
+site.brand.w1.typeintro = duas fontes tipográficas: Comfortaa para display e Inter para texto. as duas são open source e auto-hospedadas em { $slot-1 }, nunca em uma CDN de fontes. tudo fica em minúsculas, então tamanho, peso e cor carregam a hierarquia por meio de sete estilos nomeados.
 
 site.brand.w1.voiceintro = descrições prontas para copiar e as quatro regras para escrever sobre o { $slot-1 }.
 
@@ -2978,11 +2978,11 @@ site.brand.w2.cmperrtitle = não foi possível conectar ao seu diário
 
 site.brand.w2.cmpintro = blocos simples para tiles do titular, páginas complementares e ferramentas web. cada exemplo abaixo usa os mesmos tokens.css e tokens-dark.css copiados desta página.
 
-site.brand.w2.cmplinkbody = a cor nunca marca um link sozinha. links em texto corrido e no rodapé ficam sublinhados em repouso (1 px, deslocamento de 0,18 em, 2 px no hover). barras de navegação, trilhas de sumário, listas de links, botões com borda e linhas com chevron ficam isentos; a única ação de texto de uma faixa mantém o próprio sublinhado de 1 px em repouso.
+site.brand.w2.cmplinkbody = a cor nunca marca um link sozinha. links em texto corrido e no rodapé ficam sublinhados em repouso (1 px, deslocamento de 0,18 em, 2 px no hover). barras de navegação, trilhos de sumário, listas de links, botões com borda e linhas com chevron ficam isentos; a única ação de texto de uma faixa mantém o próprio sublinhado de 1 px em repouso.
 
 site.brand.w2.cmplinktitle = regra para links no texto
 
-site.brand.w2.cmpmotionbody = o movimento conquista o próprio lugar: retorno imediato a uma ação do titular ou movimento que representa um estado ao vivo (como o logo de conectando girando uma vez por segundo, ou o fundo do dia avançando uma vez por minuto). dispense fade-ups na rolagem, cartões que sobem no hover e repetições decorativas, e respeite sempre prefers-reduced-motion.
+site.brand.w2.cmpmotionbody = o movimento conquista o próprio lugar: resposta imediata a uma ação do titular ou movimento que representa um estado ao vivo (como o logo girando uma vez por segundo ao conectar, ou o fundo do dia avançando uma vez por minuto). dispense fade-ups na rolagem, cartões que sobem no hover e repetições decorativas, e respeite sempre prefers-reduced-motion.
 
 site.brand.w2.cmpmotionhead = movimento discreto
 
@@ -3038,7 +3038,7 @@ site.brand.w2.fndcoltier = nível
 
 site.brand.w2.fndintro = por que o { $slot-1 } tem a aparência e a sensação que tem, e como a marca se estende por diferentes superfícies sem perder a coerência.
 
-site.brand.w2.fndnamebody = o { $slot-1 } leva o nome da pedra solar medieval (em islandês: sólarsteinn), o cristal de navegação usado por navegadores para localizar o sol em dias nublados. a ideia é a mesma: encontrar um sinal claro em meio às nuvens.
+site.brand.w2.fndnamebody = o { $slot-1 } leva o nome da pedra solar medieval (em islandês: sólarsteinn), o cristal de navegação usado por marinheiros para localizar o sol em dias nublados. a ideia é a mesma: encontrar um sinal claro em meio às nuvens.
 
 site.brand.w2.fndnamehead = o nome
 
@@ -3050,7 +3050,7 @@ site.brand.w2.fndp2body = painéis opacos de papel separados, divisórias em fio
 
 site.brand.w2.fndp2title = contenção no layout
 
-site.brand.w2.fndp3body = o fundo do dia acompanha o sol na aparência do sistema do titular, nunca virando pelo relógio. o modo escuro mistura terra quente e tinta em vez de cinza frio.
+site.brand.w2.fndp3body = o fundo do dia acompanha o sol na aparência do sistema do titular, nunca alternando pelo relógio. o modo escuro mistura terra quente e tinta em vez de cinza frio.
 
 site.brand.w2.fndp3title = luz do dia e escuro quente
 
@@ -3062,7 +3062,7 @@ site.brand.w2.fndprinhead = quatro princípios de design
 
 site.brand.w2.fndt1ground = creme quente ou branco papel; preenchimentos laranja chapados e texto laranja acessível
 
-site.brand.w2.fndt1logo = fundo do dia ou logo de destaque; Comfortaa Bold para destaque, Inter para corpo do texto
+site.brand.w2.fndt1logo = fundo do dia ou logo de destaque; Comfortaa Bold display, Inter para corpo do texto
 
 site.brand.w2.fndt1name = nível 1 · foco na marca
 
@@ -3240,23 +3240,23 @@ site.brand.w2.studiosizesocial = cartão social (1200 x 630)
 
 site.brand.w2.studiosizesquare = quadrado (1080 x 1080)
 
-site.brand.w2.tdd1do = mantenha Comfortaa para títulos de destaque e composições da marca
+site.brand.w2.tdd1do = mantenha Comfortaa para títulos display e composições da marca
 
-site.brand.w2.tdd1dobody = deixe a Inter levar títulos de seção, parágrafos, botões e rótulos.
+site.brand.w2.tdd1dobody = deixe a Inter nos títulos, parágrafos, botões e rótulos.
 
 site.brand.w2.tdd1dont = não use Comfortaa em texto corrido nem em botões
 
-site.brand.w2.tdd1dontbody = fontes geométricas arredondadas de destaque perdem legibilidade em tamanhos de corpo de texto.
+site.brand.w2.tdd1dontbody = fontes display geométricas arredondadas perdem legibilidade em tamanhos de corpo de texto.
 
 site.brand.w2.tdd2do = use o eyebrow em minúsculas com traço laranja
 
 site.brand.w2.tdd2dobody = Inter Bold 13 px em laranja acessível depois de uma barra de 18 x 2 px, com espaçamento entre letras zero.
 
-site.brand.w2.tdd2dont = não use eyebrows em caixa alta com espaçamento nem em pílula decorativa
+site.brand.w2.tdd2dont = não use eyebrows em caixa alta com espaçamento entre letras nem em pílula decorativa
 
-site.brand.w2.tdd2dontbody = rótulos em caixa alta com espaçamento e eyebrows em pílula decorativa foram descontinuados.
+site.brand.w2.tdd2dontbody = rótulos em caixa alta com espaçamento entre letras e eyebrows em pílula decorativa foram descontinuados.
 
-site.brand.w2.typeappbody = corpo do app
+site.brand.w2.typeappbody = corpo no app
 
 site.brand.w2.typeappbodydesc = { $slot-1 }--text-body{ $slot-2 }, interface compacta nos apps nativos e no painel do diário
 
@@ -3274,7 +3274,7 @@ site.brand.w2.typemultihead = cuidado multilíngue
 
 site.brand.w2.typenamedhead = sete estilos web nomeados
 
-site.brand.w2.typepairact = leia como funciona →
+site.brand.w2.typepairact = ler como funciona →
 
 site.brand.w2.typepairbody = tudo fica em pastas organizadas por data num computador que é seu. você pode fazer backup, exportar ou conectar os agentes de IA que você já usa.
 
@@ -3294,7 +3294,7 @@ site.brand.w2.typescalehead = escala e piso
 
 site.brand.w2.typestack1face = Comfortaa Bold (700)
 
-site.brand.w2.typestack1role = destaque
+site.brand.w2.typestack1role = display
 
 site.brand.w2.typestack1use = obrigatória onde a marca fala: títulos de página, manchetes de destaque e composições da marca em contorno. nunca usada para parágrafos nem texto de interface.
 
@@ -3320,7 +3320,7 @@ site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }cores.{ $slot-2 } qu
 
 site.brandmerch.howthebrandsystemgoesontophysical.v2 = como { $slot-1 }o sistema da marca{ $slot-2 } vai para coisas físicas: camisetas, bolsas, cadernos, a capa de celular, a caneca, panos e etiquetas. é uma referência de trabalho, e vai continuar mudando.
 
-site.brandsystem.onanobjectthewordcomesfrom.v2 = num objeto, a palavra vem de uma das duas composições da marca, em contorno, nunca digitada numa fonte. ela fica sempre em minúsculas, nunca com um slogan nem uma segunda fonte tipográfica. qual composição vai onde, e os arquivos, estão em { $slot-1 }o logo{ $slot-2 }.
+site.brandsystem.onanobjectthewordcomesfrom.v2 = num objeto, a palavra vem de uma das duas composições da marca, em contorno, nunca digitada numa fonte. ela fica sempre em minúsculas, nunca com um slogan nem uma segunda fonte tipográfica. qual composição vai onde, e os arquivos, estão no { $slot-1 }logo{ $slot-2 }.
 
 site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = o fundo do dia recorta e esmaece o logo de propósito, e um objeto que carrega [um momento do fundo do dia]({ $slot-1 } também recorta o logo. em qualquer outro lugar, deixe o logo como está.
 

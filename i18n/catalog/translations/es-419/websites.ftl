@@ -4824,7 +4824,7 @@ site.brand.w1.animsvg = svg animado
 
 site.brand.w1.appiconheading = el ícono de la app de { $slot-1 }
 
-site.brand.w1.appiconintro = cada ícono de la app de { $slot-1 } usa el logo plano (rayos #FFCC33 y anillo #E8913A), sin degradados internos ni sombras paralelas integradas. prioriza el squircle para diapositivas y documentos; usa el cuadrado a sangre completa para ios y Google Play, donde el sistema operativo aplica su propia máscara; usa los originales oscuro, de reloj y transparente en sus superficies correspondientes.
+site.brand.w1.appiconintro = cada ícono de la app de { $slot-1 } usa el logo plano (rayos #FFCC33 y anillo #E8913A), sin degradados internos ni sombras paralelas integradas. prioriza el squircle para diapositivas y documentos; usa el cuadrado a sangre completa para ios y Google Play, donde el sistema operativo aplica su propia máscara; usa el original oscuro, el de reloj y el transparente en sus superficies correspondientes.
 
 site.brand.w1.auroraexc = la única excepción de la paleta de marca es el verde (#6CF0A8) y el violeta (#A27CFF) de la aurora boreal del dayground, que aparecen solo en oscuridad real.
 
@@ -4844,7 +4844,7 @@ site.brand.w1.ba3bad = no escribas: "Nuestra política de privacidad promete que
 
 site.brand.w1.ba3good = article 8 de los articles of incorporation (documento constitutivo societario en Colorado) de { $slot-1 } prohíbe vender tus datos; no se puede enmendar sin la firma personal del fundador, y después de él, el lenguaje solo puede volverse más fuerte, nunca más débil.
 
-site.brand.w1.ba3why = una regla vinculante de los documentos constitutivos en lugar de una promesa en la política de privacidad, que indica cómo puede y cómo no puede cambiar.
+site.brand.w1.ba3why = una regla vinculante de los documentos constitutivos, en lugar de una promesa de la política de privacidad, y esa regla indica cómo puede y cómo no puede cambiar.
 
 site.brand.w1.beforeafter = antes y después
 
@@ -4902,7 +4902,7 @@ site.brand.w1.chipwaiting = en espera / neutro
 
 site.brand.w1.chipwaitingdesc = chip neutro (--ink-soft sobre --cream-bright con borde --hairline-2; en líneas de tiempo donde el matiz ya comunica significado, un elemento en espera se dibuja solo con contorno)
 
-site.brand.w1.clearobject = en un objeto, las líneas se detienen a unos 3 mm de las puntas, una guía inicial que se ajusta en la pieza real. no se recorta ningún patrón para hacer espacio.
+site.brand.w1.clearobject = en un objeto, las líneas se detienen a unos 3 mm más allá de las puntas, una guía inicial que ajustas en la pieza real. no se recorta nada del patrón para hacer espacio.
 
 site.brand.w1.clearscreen = en pantalla, deja un radio de anillo libre más allá de las puntas del logo (aproximadamente 0.48 veces el radio de las puntas). dentro de ese espacio solo va el fondo. los logos de estado menores de 32 px en la interfaz de la plataforma usan un mínimo del 8% del tamaño mostrado.
 
@@ -4916,7 +4916,7 @@ site.brand.w1.coltoken = token
 
 site.brand.w1.copyanimsvg = copiar svg animado
 
-site.brand.w1.copycallout = copia estos archivos en lo que construyas. no los enlaces desde ahí. un enlace enviaría las solicitudes de la persona propietaria a nuestro servidor, y tu app nunca necesita red para usar nuestros tokens.
+site.brand.w1.copycallout = copia estos archivos en lo que construyas. no enlaces a ellos desde ahí. un enlace enviaría las solicitudes de la persona propietaria a nuestro servidor, y tu app nunca necesita red para usar nuestros tokens.
 
 site.brand.w1.copyhex1a1a1a = copiar hex #1A1A1A
 
@@ -4942,7 +4942,7 @@ site.brand.w1.darkappearance = apariencia oscura
 
 site.brand.w1.darkheading = tokens de apariencia clara y oscura
 
-site.brand.w1.darkintro = las superficies siguen la apariencia del sistema de la persona propietaria, nunca el reloj. cada valor oscuro es una mezcla OKLab de colores de marca: el texto pasa a crema de mosaico #FCF3E4, los contenedores se aclaran al elevarse (#221C19 a #2B231C a #332820) y el texto naranja en modo oscuro sube a #F2A451 para que los enlaces y el enfoque superen 7:1.
+site.brand.w1.darkintro = las superficies siguen la apariencia del sistema de la persona propietaria, nunca la hora. cada valor oscuro es una mezcla OKLab de colores de marca: el texto pasa a crema de mosaico #FCF3E4, los contenedores se aclaran al elevarse (#221C19 a #2B231C a #332820) y el texto naranja en modo oscuro sube a #F2A451 para que los enlaces y el enfoque superen 7:1.
 
 site.brand.w1.dd1do = mantén abierto el anillo central
 
@@ -4964,7 +4964,7 @@ site.brand.w1.dd3do = mantén el logo derecho y plano
 
 site.brand.w1.dd3dobody = usa el vector sin modificar, sin sombras, brillos ni degradados en el logo.
 
-site.brand.w1.dd3dont = no lo estires, gires ni agregues efectos
+site.brand.w1.dd3dont = no lo estires ni lo gires ni agregues efectos
 
 site.brand.w1.dd3dontbody = estirarlo, inclinarlo o ponerle sombras rompe la simetría de los diez rayos.
 
@@ -5010,7 +5010,7 @@ site.brand.w1.groundsheading = fondos, tonos y material
 
 site.brand.w1.groundsintro = las dos cremas son distintas y no son intercambiables. la crema de mosaico es más cálida para que un ícono o un mosaico QR se sienta como un objeto; la crema de superficie es casi blanca para páginas web y nunca es fondo de ícono. la tinta es un fondo completo, no un modo oscuro.
 
-site.brand.w1.herolede = el logo de { $slot-1 }, las composiciones, los logos de estado, los íconos de la app, los colores, el sistema y las palabras. toma lo que necesites: para prensa, para escribir sobre { $slot-2 } o para mostrar que tu proyecto funciona con ella. sin cuenta, sin formulario y sin correo electrónico de permiso.
+site.brand.w1.herolede = el logo de { $slot-1 }, las composiciones, los logos de estado, los íconos de la app, los colores, el sistema y las palabras. toma lo que necesites: para prensa, para escribir sobre { $slot-2 } o para mostrar que tu proyecto funciona con solstone. sin cuenta, sin formulario y sin correo electrónico de permiso.
 
 site.brand.w1.horizintro = el logo junto a { $slot-1 }, sin sufijo de dominio y escalado para igualar el logotipo tipográfico. úsalo en muros de patrocinadores, cuadrículas de socios y cualquier fila de logos donde la composición apilada se vea con poco peso junto a los nombres de otras marcas.
 
@@ -5070,9 +5070,9 @@ site.brand.w1.lightappearance = apariencia clara
 
 site.brand.w1.lineagent = { $slot-1 }lema para agentes{ $slot-2 }una memoria con la que tus agentes pueden trabajar. en tu dispositivo, de tu propiedad.
 
-site.brand.w1.linehomehead = { $slot-1 }titular principal{ $slot-2 }el diario que siempre quisiste, guardado para ti.
+site.brand.w1.linehomehead = { $slot-1 }titular de inicio{ $slot-2 }el diario que siempre quisiste, guardado para ti.
 
-site.brand.w1.linehomesub = { $slot-1 }subtítulo principal{ $slot-2 }siempre local · 100% código abierto · solo tuyo
+site.brand.w1.linehomesub = { $slot-1 }subtítulo de inicio{ $slot-2 }siempre local · 100% código abierto · solo tuyo
 
 site.brand.w1.linepress = { $slot-1 }texto estándar para prensa{ $slot-2 }{ $slot-3 } es una public benefit corporation (forma societaria de beneficio público en Colorado) que construye herramientas de código abierto respetuosas de la privacidad para la autodeterminación digital: permiten que cada persona recopile directamente sus datos personales y obtenga conocimiento a partir de ellos. el producto principal de la empresa es { $slot-4 }, una plataforma de diario personal de código abierto que funciona principalmente en tu dispositivo. la app de { $slot-4 } recibe lo que compartes con ella, y todo va a tu diario, una memoria con la que pueden trabajar los agentes de IA que usas, siempre privada, solo tuya. los pactos vinculantes en article 8 de los articles of incorporation (documento constitutivo societario en Colorado) de { $slot-3 } blindan sus compromisos de privacidad: cualquier sucesor debe asumir pactos no menos protectores, y tus datos nunca se venden. los pactos no se pueden enmendar sin la firma personal del fundador, y después de él, el lenguaje solo puede volverse más fuerte, nunca más débil. fundada por jeremie miller (creador de XMPP/Jabber) en 2026.
 
@@ -5086,7 +5086,7 @@ site.brand.w1.metadesc = el logo de { $slot-1 }, las composiciones, los logos de
 
 site.brand.w1.neutralbody = las tintas cálidas (#5B5246 suave, #6E6453 tenue) van sobre fondos crema cálidos, junto con líneas finas cálidas (#ECE3D0 y #E2D7BF). sobre fondos blancos puros, la tinta cálida se ve polvosa, así que usa tintas neutras (#555555 suave, #767676 tenue). la tinta principal #1A1A1A funciona en ambos.
 
-site.brand.w1.neutralheading = tintas neutras: cálidas vs. papel
+site.brand.w1.neutralheading = tintas cálidas vs. neutras de papel
 
 site.brand.w1.nobluerule = los estados informativos y en espera nunca llevan color, y no existe un azul informativo. el naranja de marca señala un solo estado: algo que espera tu acción.
 
@@ -5146,7 +5146,7 @@ site.brand.w1.rule1body = los encabezados, las etiquetas, los botones y los inic
 
 site.brand.w1.rule1title = minúsculas en todas partes
 
-site.brand.w1.rule2body = las personas que ejecutan { $slot-1 } son dueñas de su diario y de sus claves, por eso las llamamos personas propietarias. en los textos de producto y de prensa, decimos cliente solo para una relación de servicio pagado (los documentos legales formales usan el término definido más amplio de los articles of incorporation de { $slot-2 }, documento constitutivo societario en Colorado), y nunca afirmamos una cantidad de personas propietarias que diseñamos el software para no rastrear.
+site.brand.w1.rule2body = las personas que ejecutan { $slot-1 } son dueñas de su diario y de sus claves, por eso las llamamos personas propietarias. en los textos de producto y de prensa, decimos cliente solo para una relación de servicio pagado (los documentos legales formales usan el término definido más amplio de los articles of incorporation de { $slot-2 }, documento constitutivo societario en Colorado), y nunca afirmamos una cantidad de personas propietarias, porque construimos el software para no rastrearla.
 
 site.brand.w1.rule2title = personas propietarias, no usuarios
 
@@ -5200,11 +5200,11 @@ site.brand.w1.specsurfacesval = web, mac, windows, linux, iphone, ipad, android,
 
 site.brand.w1.stackedlockup = composición apilada
 
-site.brand.w1.stackedlockupnote = el logo sobre { $slot-1 }, para ropa, calcomanías e impresión. a todo color se sostiene tanto sobre crema cálida como sobre tinta.
+site.brand.w1.stackedlockupnote = el logo apilado sobre { $slot-1 }, para ropa, calcomanías e impresión. a todo color se sostiene tanto sobre crema cálida como sobre tinta.
 
 site.brand.w1.stackedlockupwhite = composición apilada, blanca
 
-site.brand.w1.stackedlockupwhitenote = todo en blanco, para fondos y prendas oscuras.
+site.brand.w1.stackedlockupwhitenote = todo en blanco, para fondos oscuros y prendas oscuras.
 
 site.brand.w1.staticsvg = svg estático
 
@@ -5212,7 +5212,7 @@ site.brand.w1.stattention = atención
 
 site.brand.w1.stattentionnote = sí, pero algo te necesita. un signo de exclamación ahusado reemplaza el anillo abierto.
 
-site.brand.w1.statusfloor = sin conexión es el piso honesto: una superficie nunca muestra "en buen estado" a menos que haya confirmado la ruta. por debajo de 22 px, sin conexión y error dejan de distinguirse por la forma, así que 22 px es el tamaño mínimo de la familia de estado.
+site.brand.w1.statusfloor = sin conexión es la base honesta: una superficie nunca muestra "en buen estado" a menos que haya confirmado la ruta. por debajo de 22 px, sin conexión y error dejan de distinguirse por la forma, así que 22 px es el tamaño mínimo de la familia de estado.
 
 site.brand.w1.statusintro = seis logos de estado, y ningún séptimo. cada uno responde una sola pregunta: ¿tu diario está recibiendo lo que compartes ahora mismo?
 
@@ -5230,7 +5230,7 @@ site.brand.w1.sthealthynote = sí. tu diario está recibiendo lo que compartes. 
 
 site.brand.w1.stoffline = sin conexión
 
-site.brand.w1.stofflinenote = no, y no porque tú lo elegiste. un rayo se sitúa entre dos fragmentos de anillo de 110°.
+site.brand.w1.stofflinenote = no, y no porque tú lo hayas elegido. un rayo se sitúa entre dos fragmentos de anillo de 110°.
 
 site.brand.w1.stpaused = en pausa
 
@@ -5270,7 +5270,7 @@ site.brand.w1.tokpanel = contenedor sobre el dayground
 
 site.brand.w1.tokpaper = tarjeta elevada, fila agrupada (tinta 13.0:1 oscuro)
 
-site.brand.w1.toksuccess = estado en buen estado / listo (6.0:1 sobre papel oscuro)
+site.brand.w1.toksuccess = estado "en buen estado / listo" (6.0:1 sobre papel oscuro)
 
 site.brand.w1.tokwarn = estado precaución / pendiente (6.1:1 sobre papel oscuro)
 
@@ -5280,7 +5280,7 @@ site.brand.w1.tone2 = tono 2
 
 site.brand.w1.tonesrole = derivado de crema de mosaico para bajorrelieve y texturas en tono; un tono cuenta como fondo
 
-site.brand.w1.tsaction = { $slot-1 }acción de texto{ $slot-2 } · Inter Bold, 16 px, texto naranja, subrayado de 1 px a 3 px por debajo
+site.brand.w1.tsaction = { $slot-1 }acción de texto{ $slot-2 } · Inter Bold, 16 px, texto naranja, subrayado de 1 px, 3 px por debajo
 
 site.brand.w1.tsbody = { $slot-1 }cuerpo{ $slot-2 } · Inter, 17 px en web (16 px en apps), tinta
 
@@ -5302,7 +5302,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sobre { $slot-1 }#E8913A{ $s
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto naranja en modo oscuro) · 7.0:1 / 7.5:1 / 8.2:1 · { $slot-3 }pasa (AA/AAA){ $slot-4 }
 
-site.brand.w1.wcagbody = el logo de { $slot-1 } es una sola receta en cada superficie: anillo #E8913A con rayos #FFCC33. como el logo es un gráfico y no texto, las reglas WCAG de contraste de texto no se le aplican, y el naranja sol funciona sobre crema y blanco. el texto naranja es distinto. sobre blanco, crema de superficie y crema de mosaico, el texto y los enlaces naranjas de tamaño normal usan #A15F17 (supera 4.5:1 sobre los tres; usa #1A1A1A sobre tinte naranja y tonos), mientras que los anillos de enfoque y el texto grande pueden usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fondo gráfico, #E8913A supera 7.08:1 para el logo y la decoración, mientras que ambos naranjas de texto claro no superan 4.5:1 (#B06A1A en 4.08:1, #A15F17 en 3.45:1), así que el texto sobre tinta pura usa blanco #FFFFFF. en modo oscuro de web y apps, el texto y el enfoque naranjas usan #F2A451 (7.0:1 sobre #332820, 7.5:1 sobre #2B231C, 8.2:1 sobre #221C19), y los botones principales siempre mantienen tinta oscura #1A1A1A sobre #E8913A plano (7.08:1).
+site.brand.w1.wcagbody = el logo de { $slot-1 } es una sola receta en cada superficie: anillo #E8913A con rayos #FFCC33. como el logo es un gráfico y no texto, las reglas WCAG de contraste de texto no se le aplican, y el naranja sol funciona sobre crema y blanco. el texto naranja es distinto. sobre blanco, crema de superficie y crema de mosaico, el texto y los enlaces naranjas de tamaño normal usan #A15F17 (supera 4.5:1 sobre los tres; usa #1A1A1A sobre tinte naranja y tonos), mientras que los anillos de enfoque y el texto grande pueden usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fondo gráfico, #E8913A da 7.08:1 para el logo y la decoración, mientras que ambos naranjas de texto en claro no superan 4.5:1 (#B06A1A en 4.08:1, #A15F17 en 3.45:1), así que el texto sobre tinta pura usa blanco #FFFFFF. en modo oscuro de web y apps, el texto y el enfoque naranjas usan #F2A451 (7.0:1 sobre #332820, 7.5:1 sobre #2B231C, 8.2:1 sobre #221C19), y los botones principales siempre mantienen tinta oscura #1A1A1A sobre #E8913A plano (7.08:1).
 
 site.brand.w1.wcagheading = naranja: logo vs. texto y contraste WCAG
 
@@ -5390,11 +5390,11 @@ site.brand.w2.dlsvg = descargar SVG
 
 site.brand.w2.doseconstruction = construcción (exterior)
 
-site.brand.w2.dosefull = completo (interior)
+site.brand.w2.dosefull = completa (interior)
 
-site.brand.w2.dosehalf = medio (interior)
+site.brand.w2.dosehalf = media (interior)
 
-site.brand.w2.dosesparse = disperso (interior)
+site.brand.w2.dosesparse = dispersa (interior)
 
 site.brand.w2.fielddosearia = dosis del campo
 
@@ -5414,7 +5414,7 @@ site.brand.w2.fndnamebody = { $slot-1 } toma su nombre de la piedra solar mediev
 
 site.brand.w2.fndnamehead = el nombre
 
-site.brand.w2.fndp1body = cada superficie refleja cómo está construida { $slot-1 }: cero rastreadores de terceros, fuentes autoalojadas o del sistema, archivos verificables y afirmaciones directas.
+site.brand.w2.fndp1body = cada superficie refleja cómo se construye { $slot-1 }: cero rastreadores de terceros, fuentes autoalojadas o del sistema, archivos verificables y afirmaciones directas.
 
 site.brand.w2.fndp1title = confianza estructural
 
@@ -5638,7 +5638,7 @@ site.brand.w2.typefloor = límite mínimo
 
 site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }; nada menor de 12 px en ningún sitio web ni app
 
-site.brand.w2.typeintro = dos tipografías de marca más monoespaciada del sistema. Comfortaa e Inter son de código abierto y se alojan desde { $slot-1 }, nunca se cargan desde un CDN de fuentes. todo va en minúsculas, así que el tamaño, el peso y el color llevan la jerarquía.
+site.brand.w2.typeintro = dos tipografías de marca, más la monoespaciada del sistema. Comfortaa e Inter son de código abierto y se alojan desde { $slot-1 }, nunca se cargan desde un CDN de fuentes. todo va en minúsculas, así que el tamaño, el peso y el color llevan la jerarquía.
 
 site.brand.w2.typemultibody = el sitio y las apps de { $slot-1 } se publican en varios sistemas de escritura con fuentes latinas autoalojadas, fuentes de respaldo del sistema y reglas tipográficas por escritura. el birmano aumenta la altura de línea de los encabezados a 1.65 para que los diacríticos apilados nunca choquen; el coreano define word-break: keep-all en la raíz para que las líneas corten en los espacios en lugar de partir sílabas; y las minúsculas de la casa se escriben directamente en lugar de forzarse con text-transform en CSS para que los nombres propios y los sistemas de escritura no latinos se muestren con naturalidad.
 
@@ -5688,7 +5688,7 @@ site.brand.w2.typewebbody = cuerpo web
 
 site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, line-height 1.6
 
-site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }colores.{ $slot-2 } cuántos colores puede usar un objeto está en { $slot-3 }colores{ $slot-4 }. para la impresión, convierte desde hex, como dice { $slot-5 }la página de marca{ $slot-6 }. donde un proveedor necesite colores directos, nuestras pruebas han igualado el naranja sol con PMS 144 C y el dorado sol con PMS 123 C. revísalos en una prueba contra el hex.
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }colores.{ $slot-2 } cuántos colores puede usar un objeto está en { $slot-3 }colores{ $slot-4 }. para la impresión, convierte desde hex, como dice { $slot-5 }la página de marca{ $slot-6 }. donde un proveedor necesite colores directos, nuestras pruebas igualaron el naranja sol con PMS 144 C y el dorado sol con PMS 123 C. revísalos en una prueba contra el hex.
 
 site.brandmerch.howthebrandsystemgoesontophysical.v2 = cómo se aplica { $slot-1 }el sistema de marca{ $slot-2 } a objetos físicos: camisetas, bolsas, cuadernos, la funda del teléfono, la taza, paños y etiquetas. es una referencia de trabajo que seguirá cambiando.
 

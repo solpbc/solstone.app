@@ -1162,7 +1162,7 @@ site.featurescustody.beforeanythinggoesthesolstoneappfor = sebelum apa pun dikir
 
 site.featurescustody.checkseachfileagainst = membuat sidik jari untuk setiap file yang diterima
 
-site.featurescustody.checksitsowncopyagain = membandingkan kedua sidik jari
+site.featurescustody.checksitsowncopyagain = membandingkan sidik jari
 
 site.featurescustody.eachfilegoestoyourjournalwith = perangkat mengirim file ke jurnal Anda.
 
@@ -1196,9 +1196,9 @@ site.featurescustody.ifyouunpairormovetoanother = jika Anda melepaskan pemasanga
 
 site.featurescustody.inyourjournal = di jurnal Anda
 
-site.featurescustody.itremovesonlywhatwaswrittenor = perangkat tetap menyimpan salinannya kecuali kedua sidik jari cocok dan jurnal Anda mengonfirmasi bahwa jurnal memiliki file tersebut.
+site.featurescustody.itremovesonlywhatwaswrittenor = perangkat tetap menyimpan salinannya kecuali sidik jarinya cocok dan jurnal Anda mengonfirmasi bahwa jurnal memiliki file tersebut.
 
-site.featurescustody.itreportsoneveryfilewrittenalready = jurnal mengirim balik setiap sidik jari dan menyatakan apakah file tersebut ditulis, sudah ada salinannya, atau diterima tanpa ditulis.
+site.featurescustody.itreportsoneveryfilewrittenalready = jurnal mengirim balik setiap sidik jari dan menyatakan apakah jurnal menulis file tersebut, sudah ada salinannya, atau menerimanya tanpa menulisnya.
 
 site.featurescustody.itsfingerprintthenwritesitifit = dan menulisnya jika dapat
 
@@ -1232,7 +1232,7 @@ site.featurescustody.stepthroughit = telusuri langkah demi langkah
 
 site.featurescustody.thedevice = perangkat
 
-site.featurescustody.thedeviceandyourjournalcompareeach = bagaimana perangkat Anda mengetahui bahwa file yang sama telah tiba? jurnal Anda mengirim balik sidik jari file yang diterima. perangkat Anda memeriksa apakah sidik jari tersebut cocok dengan sidik jari file yang dikirim.
+site.featurescustody.thedeviceandyourjournalcompareeach = bagaimana perangkat Anda mengetahui bahwa file yang sama telah tiba? jurnal Anda mengirim balik sidik jari file yang diterima jurnal. perangkat Anda memeriksa apakah sidik jari tersebut cocok dengan sidik jari file yang dikirim perangkat.
 
 site.featurescustody.thedevicechecksitsowncopyagain = { $slot-1 }perangkat{ $slot-2 } membandingkan kedua sidik jari untuk setiap file.
 
@@ -1246,7 +1246,7 @@ site.featurescustody.thesameoniphoneandipad = sama di { $slot-1 } dan { $slot-2 
 
 site.featurescustody.thewatchshandofftothe = transfer dari jam tangan ke ponsel
 
-site.featurescustody.twolanesthedeviceandyourjournal = perangkat membuat sidik jari untuk setiap file dan mengirim file tersebut ke jurnal Anda. jurnal Anda membuat sidik jari buatannya sendiri untuk setiap file dan melaporkan apakah file tersebut ditulis, sudah ada salinannya, atau diterima tanpa ditulis. perangkat membandingkan kedua sidik jari. jika cocok, perangkat dapat menghapus salinannya atas file yang telah ditulis atau sudah dimiliki jurnal Anda.
+site.featurescustody.twolanesthedeviceandyourjournal = perangkat membuat sidik jari untuk setiap file dan mengirim file tersebut ke jurnal Anda. jurnal Anda membuat sidik jari buatannya sendiri untuk setiap file dan melaporkan apakah jurnal menulis file tersebut, sudah ada salinannya, atau menerimanya tanpa menulisnya. perangkat membandingkan sidik jari. jika sidik jarinya cocok, perangkat dapat menghapus salinan di perangkat untuk file yang ditulis jurnal Anda atau yang sudah ada salinannya di jurnal.
 
 site.featurescustody.whatasolstoneapptakesinwaits = apa yang diterima aplikasi { $slot-1 } menunggu di perangkat itu sampai jurnal Anda mengonfirmasi telah menyimpan setiap file.
 

@@ -2168,7 +2168,7 @@ site.featurescustody.androidssenderandhowwaitingmaterial = { $slot-1 } 的发送
 
 site.featurescustody.anillustrationoffiveminutesona = 手机上五分钟的示意图，不是来自应用的屏幕
 
-site.featurescustody.anythingelsestaysandgoesagainlater = 指纹不相符时，副本保留
+site.featurescustody.anythingelsestaysandgoesagainlater = 不相符时，副本保留
 
 site.featurescustody.aquickcheckthatafilelooks = 设备会快速检查文件看起来有没有变化，以决定发送哪些文件。它不会用这项检查来证明 journal 已保存文件。就算连上了、上传也完成了，只要没收到 journal 确认，副本就会留在设备上。
 
@@ -4823,15 +4823,15 @@ site.brand.w1.animsvg = 动态 SVG
 
 site.brand.w1.appiconheading = { $slot-1 } 应用图标
 
-site.brand.w1.appiconintro = 每个 { $slot-1 } 应用图标都使用扁平标志（#FFCC33 光束和 #E8913A 圆环），内部不带渐变或投影。幻灯片和文档优先使用超椭圆版；在 ios 和 Google Play 等由系统自行裁剪蒙版的平台上使用满版方形；深色、手表和透明母版分别用于对应表面。
+site.brand.w1.appiconintro = 每个 { $slot-1 } 应用图标都使用扁平标志（#FFCC33 光束和 #E8913A 圆环），内部不带渐变或投影。幻灯片和文档优先使用超椭圆版；在 ios 和 Google Play 上使用满版方形，由系统自行加上蒙版；深色、手表和透明母版分别用于对应表面。
 
-site.brand.w1.auroraexc = 品牌调色板的唯一例外是 dayground 北极光的绿色（#6CF0A8）和紫色（#A27CFF），它们只在真正漆黑的夜间出现。
+site.brand.w1.auroraexc = 品牌调色板的唯一例外是 dayground 北极光的绿色（#6CF0A8）和紫色（#A27CFF），它们只在至暗时段出现。
 
 site.brand.w1.ba1bad = 不要写：“Solstone 整天盯着你的屏幕并监控你的活动。”
 
 site.brand.w1.ba1good = { $slot-1 } 应用收下你分享给它的内容，全部进入你的 journal。
 
-site.brand.w1.ba1why = 保持小写，两部分都点明，不使用监视类动词，并在同一句话里落到 journal。
+site.brand.w1.ba1why = 保持小写，两部分都点明，不使用监视类动词，而且 journal 出现在同一句话里。
 
 site.brand.w1.ba2bad = 不要写：“注册免费的 Solstone 账户以同步你的云数据库。”
 
@@ -4847,7 +4847,7 @@ site.brand.w1.ba3why = 这是具有约束力的设立文件规则，而非隐私
 
 site.brand.w1.beforeafter = 修改前后
 
-site.brand.w1.brassrole = 材料：仅用于硬件和雕刻，绝不用作油墨
+site.brand.w1.brassrole = 材料：仅用于硬件和雕刻，绝不用作墨色
 
 site.brand.w1.cardlogo = 标志
 
@@ -4911,11 +4911,11 @@ site.brand.w1.colorsintro = 品牌调色板是封闭的：两种标志色相、�
 
 site.brand.w1.colrole = 用途与深色对比度
 
-site.brand.w1.coltoken = 令牌
+site.brand.w1.coltoken = token
 
 site.brand.w1.copyanimsvg = 复制动态 SVG
 
-site.brand.w1.copycallout = 把这些文件复制进你构建的东西里，不要外链它们。外链会把拥有者的请求发到我们的服务器，而你的应用根本不需要联网就能使用这些令牌。
+site.brand.w1.copycallout = 把这些文件复制进你构建的东西里，不要外链它们。外链会把拥有者的请求发到我们的服务器，而你的应用根本不需要联网就能使用这些设计令牌。
 
 site.brand.w1.copyhex1a1a1a = 复制十六进制 #1A1A1A
 
@@ -4945,7 +4945,7 @@ site.brand.w1.darkintro = 表面跟随拥有者的系统外观，绝不跟随时
 
 site.brand.w1.dd1do = 保持中心圆环敞开
 
-site.brand.w1.dd1dobody = 敞开的中心就是标志本身，里面不需要字母、缩写或衬板。
+site.brand.w1.dd1dobody = 敞开的中心就是标志本身，它后面不需要字母、缩写或衬板。
 
 site.brand.w1.dd1dont = 不要在圆环里放任何东西
 
@@ -4957,7 +4957,7 @@ site.brand.w1.dd2dobody = 浅色底保持 #FFCC33 光束和 #E8913A 圆环；深
 
 site.brand.w1.dd2dont = 不要给标志重新着色
 
-site.brand.w1.dd2dontbody = 绝不要偏移色相、给光束染别的颜色，或把文字用橙色套到标志上。
+site.brand.w1.dd2dontbody = 绝不要偏移色相、给光束染别的颜色，或把橙色文字色用到标志上。
 
 site.brand.w1.dd3do = 保持标志端正且扁平
 
@@ -5001,7 +5001,7 @@ site.brand.w1.dontmodify = 不要改动标志：不要重新着色（直接用�
 
 site.brand.w1.downloadkit = { $slot-1 }下载全部 { $slot-2 }（.zip）{ $slot-3 }：包含所有标志、状态变体、标志与名称的锁定组合、应用图标、journal 应用图标、二维码、完整 PNG 尺寸阶梯（16 至 1024 px）、矢量 PDF 和 README.txt。
 
-site.brand.w1.fourrules = 四条语调规则
+site.brand.w1.fourrules = 四条语气规则
 
 site.brand.w1.goldrole = 标志光束；色相 45°；仅作装饰
 
@@ -5049,7 +5049,7 @@ site.brand.w1.journaliconcard = journal 应用图标
 
 site.brand.w1.journaliconheading = journal 应用图标
 
-site.brand.w1.journaliconintro = journal 应用不使用太阳标志。它的图标是拥有者的 journal 标记：卡片奶油色 #FCF3E4 底上的两个色块和两个小写单词。在安装时和首次设置前，journal 应用会显示通用的等待卡片（两个虚线空色块下面是 "your" 和 "journal"）。一旦你的 journal 有了自己的标记，journal 应用就会在本机合成你自己的两个色块和两个单词，让你一眼就能认出自己的 journal。
+site.brand.w1.journaliconintro = journal 应用不使用太阳标志。它的图标是拥有者的 journal 标记：在卡片奶油色 #FCF3E4 上，两个色块叠在两个小写单词上方。在安装时和首次设置前，journal 应用会显示通用的等待卡片（ "your" 叠在 "journal" 上，配两个虚线空色块）。一旦你的 journal 有了自己的标记，journal 应用就会在本机合成你自己的两个色块和两个单词，让你一眼就能认出自己的 journal。
 
 site.brand.w1.journaliconnote = 卡片奶油色 #FCF3E4 上的通用等待卡片：表面奶油色 #FEFCF8 底上配 #B06A1A 和 #A57F0E 虚线色块，以及 #3F3830 的 Comfortaa Bold 文字。
 
@@ -5067,9 +5067,9 @@ site.brand.w1.labelwrite = 这样写
 
 site.brand.w1.lightappearance = 浅色外观
 
-site.brand.w1.lineagent = { $slot-1 }智能体标语{ $slot-2 }一份你所用的智能体可以据此工作的记忆。就在你的设备上，归你所有。
+site.brand.w1.lineagent = { $slot-1 }智能体标语{ $slot-2 }你的智能体可以据此工作的记忆。在你的设备上，归你所有。
 
-site.brand.w1.linehomehead = { $slot-1 }首页标题{ $slot-2 }你一直想要的 journal，为你妥善留着。
+site.brand.w1.linehomehead = { $slot-1 }首页标题{ $slot-2 }你一直想要的 journal，为你留着。
 
 site.brand.w1.linehomesub = { $slot-1 }首页副标题{ $slot-2 }始终在本机 · 100% 开源 · 只属于你
 
@@ -5081,7 +5081,7 @@ site.brand.w1.lockupsintro = 两套标志与名称的锁定组合，均使用 Co
 
 site.brand.w1.logofiles = 标志文件
 
-site.brand.w1.metadesc = { $slot-1 } 的标志、标志与名称的锁定组合、状态标志、应用图标、颜色、系统、语调和设计令牌。可以自由使用，不需要账户，也不需要许可邮件。本页不会从任何别人的服务器加载任何内容。
+site.brand.w1.metadesc = { $slot-1 } 的标志、标志与名称的锁定组合、状态标志、应用图标、颜色、系统、语气和设计令牌。可以自由使用，不需要账户，也不需要许可邮件。本页不会从任何别人的服务器加载任何内容。
 
 site.brand.w1.neutralbody = 暖墨（次要文字 #5B5246，弱化文字 #6E6453）适合暖奶油底色，搭配暖细线（#ECE3D0 和 #E2D7BF）。在纯白纸张底色上，暖墨会显得发灰发旧，因此改用中性墨（次要文字 #555555，弱化文字 #767676）。主墨色 #1A1A1A 两种底色都适用。
 
@@ -5129,7 +5129,7 @@ site.brand.w1.ramp32 = 普通标志最小尺寸
 
 site.brand.w1.ramp48 = 界面与徽章
 
-site.brand.w1.ramp68 = 社论与头图
+site.brand.w1.ramp68 = 编辑设计与主视觉
 
 site.brand.w1.readylines = 可直接复制的文案
 
@@ -5153,7 +5153,7 @@ site.brand.w1.rule3body = { $slot-1 } 是平台，也是你安装在设备上的
 
 site.brand.w1.rule3title = 两部分：{ $slot-1 } 应用和你的 journal
 
-site.brand.w1.rule4body = { $slot-1 } 应用收下你分享给它的内容，你的 journal 留着、保存并保留这些内容。我们用直白的话说明托管归属与机制，绝不用“盯着”“监控”或隐藏遥测那套说法。
+site.brand.w1.rule4body = { $slot-1 } 应用收下你分享给它的内容，你的 journal 留着、保存并保留这些内容。我们用直白的话说明保管关系与机制，绝不用“盯着”“监控”或隐藏遥测那套说法。
 
 site.brand.w1.rule4title = 诚实的动词，不用监视视角
 
@@ -5163,13 +5163,13 @@ site.brand.w1.secstatus = 状态
 
 site.brand.w1.secthelogo = 标志
 
-site.brand.w1.sectokens = 令牌与智能体
+site.brand.w1.sectokens = 设计令牌与智能体
 
 site.brand.w1.sectokensheading = 设计令牌与面向智能体
 
 site.brand.w1.sectypography = 字体排印
 
-site.brand.w1.secvoice = 语调与用词
+site.brand.w1.secvoice = 语气与用词
 
 site.brand.w1.seelogobuilt = 看看标志是怎么构成的 →
 
@@ -5211,17 +5211,17 @@ site.brand.w1.stattention = 需要处理
 
 site.brand.w1.stattentionnote = 是，但有事情需要你处理。一个上宽下窄的感叹号取代了敞开的圆环。
 
-site.brand.w1.statusfloor = 离线是诚实的下限：除非已确认通路正常，否则界面绝不会显示运行正常。低于 22 px 时，离线和错误在形状上不再容易区分，因此 22 px 是状态标志家族的最小尺寸。
+site.brand.w1.statusfloor = 离线是诚实的下限：除非已确认路径，否则界面绝不会显示运行正常。低于 22 px 时，离线和错误不再靠形状区分，因此 22 px 是状态标志家族的最小尺寸。
 
 site.brand.w1.statusintro = 一共六个状态标志，没有第七个。每一个都回答同一个问题：你的 journal 此刻是否正在接收你分享的内容？
 
 site.brand.w1.stconnecting = 正在连接
 
-site.brand.w1.stconnectingnote = 即将确认。一道移动的缺口以每圈 1.0 秒沿半个圆环转动；在减弱动态效果下显示静态帧。
+site.brand.w1.stconnectingnote = 即将知道。一道移动的缺口占半个圆环，每圈 1.0 秒；在减弱动态效果下显示静态帧。
 
 site.brand.w1.sterror = 错误
 
-site.brand.w1.sterrornote = 否，因为出了故障。一个切面 X 取代了圆环。
+site.brand.w1.sterrornote = 否，因为出了故障。由分面构成的 X 取代了圆环。
 
 site.brand.w1.sthealthy = 运行正常
 
@@ -5247,7 +5247,7 @@ site.brand.w1.tokcreambright = 卡片、输入框、区块面板（深色模式�
 
 site.brand.w1.tokdanger = 错误文字与淡底（在深色纸面上 6.0:1）
 
-site.brand.w1.tokensintro = 正在为拥有者基于其 journal 构建卡片、配套应用或集成？直接取用对应的样式表和纯文本规范。
+site.brand.w1.tokensintro = 正在为拥有者基于其 journal 构建卡片、配套应用或集成？直接取用原样的样式表和纯文本规范。
 
 site.brand.w1.tokhairline = 分隔线与边框
 
@@ -5301,9 +5301,9 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } 配 { $slot-1 }#E8913A{ $slo
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } 配 { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 }（深色模式橙色文字）· 7.0:1 / 7.5:1 / 8.2:1 · { $slot-3 }通过（AA/AAA）{ $slot-4 }
 
-site.brand.w1.wcagbody = { $slot-1 } 标志在每个表面上都是同一套配方：#E8913A 圆环配 #FFCC33 光束。因为标志是图形而不是文字，WCAG 文本对比度规则并不适用于它，sol 橙在奶油色和白色上都能成立。橙色文字则不同：在白色、表面奶油色和卡片奶油色上，常规字号的橙色文字和链接使用 #A15F17（在三种底色上均达到 4.5:1；在橙色淡底和色调上则用 #1A1A1A），焦点环和大号文字可用 #B06A1A（达到 3:1）。以纯墨色 #1A1A1A 作图形底色时，#E8913A 用于标志和装饰达到 7.08:1，而两种浅底文字橙色都达不到 4.5:1（#B06A1A 为 4.08:1，#A15F17 为 3.45:1），因此纯墨底上的文字使用白色 #FFFFFF。在网页和应用深色模式下，橙色文字和焦点环使用 #F2A451（在 #332820 上为 7.0:1，在 #2B231C 上为 7.5:1，在 #221C19 上为 8.2:1），主按钮始终保持扁平 #E8913A 配深色墨 #1A1A1A（7.08:1）。
+site.brand.w1.wcagbody = { $slot-1 } 标志在每个表面上都是同一套配方：#E8913A 圆环配 #FFCC33 光束。因为标志是图形而不是文字，WCAG 文本对比度规则并不适用于它，sol 橙在奶油色和白色上都能成立。橙色文字则不同：在白色、表面奶油色和卡片奶油色上，常规字号的橙色文字和链接使用 #A15F17（在三种底色上均达到 4.5:1；在橙色淡底和色调上则用 #1A1A1A），焦点环和大号文字可用 #B06A1A（达到 3:1）。以纯墨色 #1A1A1A 作图形底色时，#E8913A 用于标志和装饰达到 7.08:1，而两种浅色文字橙都达不到 4.5:1（#B06A1A 为 4.08:1，#A15F17 为 3.45:1），因此纯墨底上的文字使用白色 #FFFFFF。在网页和应用深色模式下，橙色文字和焦点环使用 #F2A451（在 #332820 上为 7.0:1，在 #2B231C 上为 7.5:1，在 #221C19 上为 8.2:1），主按钮始终保持扁平 #E8913A 配深色墨 #1A1A1A（7.08:1）。
 
-site.brand.w1.wcagheading = 橙色：标志与文字及 WCAG 对比度
+site.brand.w1.wcagheading = 橙色：标志对文字，以及 WCAG 对比度
 
 site.brand.w1.white = 白色
 
@@ -5321,7 +5321,7 @@ site.brand.w2.cmpbtn2spec = 透明填充，1.5 px --hairline-2 边框，--ink �
 
 site.brand.w2.cmpbtn2text = 浏览文档
 
-site.brand.w2.cmpbtn3label = 危险操作按钮
+site.brand.w2.cmpbtn3label = 危险按钮
 
 site.brand.w2.cmpbtn3spec = 填充 --danger（浅色 #9F2D2D / 深色 #D7998C），配 --ink-on-danger（浅色 #FFFFFF 7.27:1 / 深色 #1A1A1A 7.31:1）
 
@@ -5329,7 +5329,7 @@ site.brand.w2.cmpbtn3text = 移除卡片
 
 site.brand.w2.cmpbtn4label = 文字操作
 
-site.brand.w2.cmpbtn4spec = 每个色带最多一个下一步箭头链接；绝不要在每张卡片上都放箭头
+site.brand.w2.cmpbtn4spec = 每个条带最多一个下一步箭头链接；绝不要在每张卡片上都放箭头
 
 site.brand.w2.cmpbtn4text = 阅读指南 →
 
@@ -5349,11 +5349,11 @@ site.brand.w2.cmperrtitle = 连不上你的 journal
 
 site.brand.w2.cmpintro = 面向拥有者卡片、配套视图和网页工具的精简组件。下面每个示例都使用从本页复制的同一套 tokens.css 和 tokens-dark.css。
 
-site.brand.w2.cmplinkbody = 绝不只靠颜色来标识链接。正文和页脚里的链接默认保留下划线（1 px，偏移 0.18 em，悬停时为 2 px）。导航栏、目录侧栏、链接列表、带边框按钮和尖角箭头行除外；每个色带中唯一的文字操作默认保留自己的 1 px 下划线。
+site.brand.w2.cmplinkbody = 绝不只靠颜色来标识链接。正文和页脚里的链接默认保留下划线（1 px，偏移 0.18 em，悬停时为 2 px）。导航栏、目录侧栏、链接列表、带边框按钮和尖角箭头行除外；每个条带中唯一的文字操作默认保留自己的 1 px 下划线。
 
 site.brand.w2.cmplinktitle = 行内链接规则
 
-site.brand.w2.cmpmotionbody = 动态效果要有存在的理由：给拥有者操作提供即时反馈，或传达实时状态（例如“正在连接”标志每秒转一圈，或 dayground 每分钟步进一次）。跳过滚动淡入、悬停上浮卡片和装饰性循环，并始终遵循 prefers-reduced-motion。
+site.brand.w2.cmpmotionbody = 动态效果要有存在的理由：给拥有者操作提供即时反馈，或传达实时状态（例如连接中的标志每秒转一圈，或 dayground 每分钟步进一次）。跳过滚动淡入、悬停上浮卡片和装饰性循环，并始终遵循 prefers-reduced-motion。
 
 site.brand.w2.cmpmotionhead = 克制的动态效果
 
@@ -5365,11 +5365,11 @@ site.brand.w2.cmpmotiontoggle = 预览减弱动态效果
 
 site.brand.w2.cmppanelhead = 不透明面板与分组行
 
-site.brand.w2.cmppanelnote = 每个色带只放一块不透明面板，内部用细线分隔各行，不再往里嵌套。
+site.brand.w2.cmppanelnote = 每个条带只放一块不透明面板，内部用细线分隔各行，不再往里嵌套。
 
 site.brand.w2.cmprow1k = journal 地址
 
-site.brand.w2.cmprow1v = 在这台电脑本机
+site.brand.w2.cmprow1v = 本机，在这台电脑上
 
 site.brand.w2.cmprow2k = 外观
 
@@ -5395,7 +5395,7 @@ site.brand.w2.dosehalf = 半着色版（内部）
 
 site.brand.w2.dosesparse = 稀疏版（内部）
 
-site.brand.w2.fielddosearia = 纹样着色程度
+site.brand.w2.fielddosearia = 纹样程度
 
 site.brand.w2.fieldguidance = 只有轮廓版（无填充，仅线条）适合用在物件外表面。稀疏版、半着色版和着色版用于内表面，如衬里、环衬和喷色书边。
 
@@ -5409,7 +5409,7 @@ site.brand.w2.fndcoltier = 层级
 
 site.brand.w2.fndintro = 为什么 { $slot-1 } 看起来和用起来是这样，以及品牌如何在不同表面上延伸而不走样。
 
-site.brand.w2.fndnamebody = { $slot-1 } 得名于中世纪的太阳石（冰岛语：sólarsteinn）——水手在阴天用来定位太阳的导航晶体。道理相同：在云层里找到清晰的信号。
+site.brand.w2.fndnamebody = { $slot-1 } 得名于中世纪的太阳石（冰岛语：sólarsteinn）——水手在阴天用来定位太阳的导航晶体。道理相同：透过云层找到清晰的信号。
 
 site.brand.w2.fndnamehead = 名称由来
 
@@ -5417,7 +5417,7 @@ site.brand.w2.fndp1body = 每个表面都体现 { $slot-1 } 的构建方式：�
 
 site.brand.w2.fndp1title = 结构性信任
 
-site.brand.w2.fndp2body = 独立的不透明纸面面板、细线分隔、扁平品牌填充，不叠嵌套卡片。动效只用来回应操作或传达真实状态。
+site.brand.w2.fndp2body = 独立的不透明纸面面板、细线分隔、扁平品牌填充，不用嵌套卡片堆叠。动效只用来回应操作或传达真实状态。
 
 site.brand.w2.fndp2title = 布局克制
 
@@ -5425,7 +5425,7 @@ site.brand.w2.fndp3body = dayground 在拥有者的系统外观里跟随太阳�
 
 site.brand.w2.fndp3title = 日光与暖深色
 
-site.brand.w2.fndp4body = 为拥有者而做，不为提高停留时长而做：没有倒计时、没有促销徽章、没有信息蓝，也没有诱导性设计陷阱。
+site.brand.w2.fndp4body = 为拥有者而做，不为追求参与度而做：没有倒计时、没有促销徽章、没有信息蓝，也没有诱导性设计陷阱。
 
 site.brand.w2.fndp4title = 静时安然
 
@@ -5441,7 +5441,7 @@ site.brand.w2.fndt1surf = { $slot-1 }、{ $slot-2 }
 
 site.brand.w2.fndt2ground = 暖奶油色或中性底色；journal 视图内允许按分面配色
 
-site.brand.w2.fndt2logo = 首次引导和入口视图完整呈现语调；工作视图里使用小而安静的锁定组合
+site.brand.w2.fndt2logo = 首次引导和入口视图完整呈现语调；工作视图里使用小而安静的标志与名称的锁定组合
 
 site.brand.w2.fndt2name = 第 2 层 · 产品界面
 
@@ -5457,7 +5457,7 @@ site.brand.w2.fndt3surf = { $slot-1 }、{ $slot-2 }、{ $slot-3 }
 
 site.brand.w2.fndt4ground = 纸白或表面奶油色；只用无障碍橙色文字，不新造强调色
 
-site.brand.w2.fndt4logo = 小号锁定组合或不用；可用系统正文无衬线字体栈
+site.brand.w2.fndt4logo = 小号标志与名称的锁定组合或不用；可用系统正文字体栈
 
 site.brand.w2.fndt4name = 第 4 层 · 工具与门户
 
@@ -5465,7 +5465,7 @@ site.brand.w2.fndt4surf = { $slot-1 }、{ $slot-2 }、{ $slot-3 }
 
 site.brand.w2.fndtiershead = 四个表面层级
 
-site.brand.w2.fndtiersintro = 统一不等于千篇一律。每个网页表面都共享小写正文和克制风格，每个 { $slot-1 } 表面都共享同一套令牌与对比度主干，并各自归入四个层级之一。
+site.brand.w2.fndtiersintro = 统一不等于千篇一律。每个网页表面都共享小写正文和克制风格，每个 { $slot-1 } 表面都共享同一套设计令牌与对比度主干，并各自归入四个层级之一。
 
 site.brand.w2.groundaria = 底色
 
@@ -5491,11 +5491,11 @@ site.brand.w2.layiconhead = 图标规范
 
 site.brand.w2.layintro = 一套八级间距阶梯、三个布局断点、清晰的目标尺寸下限，以及一组精简圆角。
 
-site.brand.w2.laypointer = 仅指针设备下限
+site.brand.w2.laypointer = 仅指针下限
 
 site.brand.w2.laypointerdesc = 桌面菜单栏、浏览器扩展弹出窗口和紧凑工具面板；拿不准时使用 44 px
 
-site.brand.w2.layrad1desc = dayground 上方的不透明纸面色带
+site.brand.w2.layrad1desc = dayground 上方的不透明纸面条带
 
 site.brand.w2.layrad1title = 区块面板
 
@@ -5503,7 +5503,7 @@ site.brand.w2.layrad2title = 卡片、分组与菜单
 
 site.brand.w2.layrad3title = 按钮与输入框
 
-site.brand.w2.layrad4desc = 圆角半径为边长的 0.225 倍，圆角平滑度 0.6；全站共用一条曲线，让每张卡片彼此统一
+site.brand.w2.layrad4desc = 圆角半径为边长的 0.225 倍，圆角平滑度 0.6；共用一条曲线，让每张卡片彼此统一
 
 site.brand.w2.layrad4title = 应用图标与二维码卡片
 
@@ -5525,7 +5525,7 @@ site.brand.w2.laysp6 = 区块子模块间距
 
 site.brand.w2.laysp7 = 主要内容间距
 
-site.brand.w2.laysp8 = 色带与头图留白
+site.brand.w2.laysp8 = 条带与头图留白
 
 site.brand.w2.layspacehead = 间距阶梯
 
@@ -5535,15 +5535,15 @@ site.brand.w2.laytouch = 触控目标下限
 
 site.brand.w2.laytouchdesc = 移动端主按钮和输入框为 46 px；适用于手指能触及的一切表面
 
-site.brand.w2.sdd1do = 在 dayground 上方放置彼此独立的不透明纸面面板
+site.brand.w2.sdd1do = dayground 上方彼此独立的不透明纸面面板
 
-site.brand.w2.sdd1dobody = 让太阳只出现在面板之间的间隙里，绝不透在文字背后。
+site.brand.w2.sdd1dobody = 让太阳出现在面板之间的间隙里，绝不渗到文字背后。
 
 site.brand.w2.sdd1dont = 不要使用毛玻璃或嵌套卡片堆叠
 
 site.brand.w2.sdd1dontbody = 避免使用 backdrop-filter 模糊面板，也避免在卡片里面再套卡片。
 
-site.brand.w2.sdd2do = 用克制的细线框起真实的界面与产物
+site.brand.w2.sdd2do = 用安静的细线框起真实产物
 
 site.brand.w2.sdd2dobody = 展示真实屏幕和真实输出，配上直白说明。
 
@@ -5611,7 +5611,7 @@ site.brand.w2.studiosizesocial = 社交卡片（1200 x 630）
 
 site.brand.w2.studiosizesquare = 方形（1080 x 1080）
 
-site.brand.w2.tdd1do = Comfortaa 只用于展示标题和锁定组合
+site.brand.w2.tdd1do = Comfortaa 只用于展示标题和标志与名称的锁定组合
 
 site.brand.w2.tdd1dobody = 标题、段落、按钮和文字标签都交给 Inter。
 
@@ -5639,7 +5639,7 @@ site.brand.w2.typefloordesc = { $slot-1 }--text-min{ $slot-2 }；网页或应用
 
 site.brand.w2.typeintro = 两款品牌字体外加系统等宽字体。Comfortaa 和 Inter 均为开源字体，从 { $slot-1 } 自行托管，绝不从字体 CDN 加载。文字一律小写，因此通过字号、字重和颜色来建立层级。
 
-site.brand.w2.typemultibody = { $slot-1 } 的网站和应用以多种文字发布，搭配自行托管的拉丁字体、系统文字回退字体和针对不同文字的排印规则。缅甸语将标题行高提高到 1.65，以免上下叠加的变音符号碰撞；韩语在根节点设置 word-break: keep-all，让换行落在空格处而不是拆开音节；全站小写则直接按小写撰写，而不靠 CSS text-transform 强制转换，这样专有名词和非拉丁文字就能自然呈现。
+site.brand.w2.typemultibody = { $slot-1 } 的网站和应用以多种文字发布，搭配自行托管的拉丁字体、系统文字回退字体和针对不同文字的排印规则。缅甸语将标题行高提高到 1.65，以免上下叠加的变音符号碰撞；韩语在根节点设置 word-break: keep-all，让换行落在空格处而不是拆开音节；品牌的小写是直接按小写撰写的，而不是靠 CSS text-transform 强制转换，这样专有名词和非拉丁文字就能自然呈现。
 
 site.brand.w2.typemultihead = 多语言工艺
 
@@ -5647,7 +5647,7 @@ site.brand.w2.typenamedhead = 七套具名网页样式
 
 site.brand.w2.typepairact = 了解工作原理 →
 
-site.brand.w2.typepairbody = 所有内容都保存在你自己电脑上的按日期命名的文件夹里。你可以备份、导出，或连接你已经在用的 AI 智能体。
+site.brand.w2.typepairbody = 所有内容都留在你自己电脑上的按日期命名的文件夹里。你可以备份、导出，或连接你已经在用的 AI 智能体。
 
 site.brand.w2.typepaircap = 各具名样式在一块不透明纸面面板内的组合效果：
 
@@ -5667,7 +5667,7 @@ site.brand.w2.typestack1face = Comfortaa Bold（700）
 
 site.brand.w2.typestack1role = 展示用字体
 
-site.brand.w2.typestack1use = 凡是品牌发声之处均须使用：页面标题、头图大标题和转曲后的锁定组合。绝不用于段落或界面正文。
+site.brand.w2.typestack1use = 凡是品牌发声之处均须使用：页面标题、头图大标题和转曲后的标志与名称的锁定组合。绝不用于段落或界面正文。
 
 site.brand.w2.typestack2face = Inter（400 / 600 / 700）
 
@@ -5695,4 +5695,4 @@ site.brandsystem.onanobjectthewordcomesfrom.v2 = 在物件上，这个词来自�
 
 site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = dayground 会有意裁切并淡出标志，承载 [dayground 的一个时刻]({ $slot-1 } 的物件也会裁切标志。在其他任何地方，保持标志原样。
 
-site.llmstxt.brandmd = [品牌（纯文本）]({ $slot-1 } 面向编程智能体的 { $slot-2 } 品牌指南纯文本 Markdown 文件：品牌资产文件 URL、状态标志、颜色、深色令牌、系统几何与语调。
+site.llmstxt.brandmd = [品牌（纯文本）]({ $slot-1 } 面向编程智能体的 { $slot-2 } 品牌指南纯文本 Markdown 文件：品牌资产文件 URL、状态标志、颜色、深色设计令牌、系统几何与语调。

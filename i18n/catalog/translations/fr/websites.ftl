@@ -4843,7 +4843,7 @@ site.brand.w1.ba3bad = n’écris pas : "Notre politique de confidentialité pr
 
 site.brand.w1.ba3good = l’article 8 des articles of incorporation de { $slot-1 } interdit de vendre tes données ; il ne peut pas être modifié sans la signature personnelle du fondateur, et après lui, le texte ne peut qu’être renforcé, jamais affaibli.
 
-site.brand.w1.ba3why = une règle contraignante inscrite dans les statuts plutôt qu’une promesse de politique de confidentialité, en précisant comment elle peut ou ne peut pas évoluer.
+site.brand.w1.ba3why = une règle contraignante de la charte plutôt qu’une promesse de politique de confidentialité, en précisant comment elle peut changer et comment elle ne le peut pas.
 
 site.brand.w1.beforeafter = avant et après
 
@@ -4875,13 +4875,13 @@ site.brand.w1.cdd2dobody = chaque lien orange de taille normale atteint le nivea
 
 site.brand.w1.cdd2dont = #E8913A pour le texte sur fond clair
 
-site.brand.w1.cdd2dontbody = l’orange sol mesure 2,40:1 sur le crème de fond et 2,23:1 sur le crème de l’icône.
+site.brand.w1.cdd2dontbody = l’orange sol mesure 2,40:1 sur le crème de surface et 2,23:1 sur le crème de tuile.
 
 site.brand.w1.chipaction = action requise
 
-site.brand.w1.chipactiondesc = orange de marque (--orange-wash #FBEFDD avec texte encre #1A1A1A en mode clair, car #A15F17 mesure 4,44:1 sur le lavis ; #F2A451 sur #493524 en mode sombre, dépassant 5,6:1)
+site.brand.w1.chipactiondesc = orange de marque (--orange-wash #FBEFDD avec le texte en encre #1A1A1A en mode clair, car #A15F17 mesure 4,44:1 sur le lavis ; #F2A451 sur #493524 en mode sombre, dépassant 5,6:1)
 
-site.brand.w1.chipcaution = attention / en attente
+site.brand.w1.chipcaution = prudence / en attente
 
 site.brand.w1.chipcautiondesc = or ambré (--warn #C99A2E, encre #7C4A0C sur #FBF1D6 en mode clair ; #CEA245 sur #443622 en mode sombre)
 
@@ -4941,7 +4941,7 @@ site.brand.w1.darkappearance = apparence sombre
 
 site.brand.w1.darkheading = jetons des apparences claire et sombre
 
-site.brand.w1.darkintro = les surfaces suivent l’apparence système du propriétaire, jamais l’horloge. chaque valeur sombre est un mélange OKLab de couleurs de la marque : le texte devient crème de l’icône #FCF3E4, les conteneurs s’éclaircissent à mesure qu’ils s’élèvent (#221C19 vers #2B231C vers #332820), et le texte orange en mode sombre s’éclaircit à #F2A451 pour que les liens et le focus dépassent 7:1.
+site.brand.w1.darkintro = les surfaces suivent l’apparence système du propriétaire, jamais l’horloge. chaque valeur sombre est un mélange OKLab de couleurs de la marque : le texte devient crème de tuile #FCF3E4, les conteneurs s’éclaircissent à mesure qu’ils s’élèvent (#221C19 vers #2B231C vers #332820), et le texte orange en mode sombre s’éclaircit à #F2A451 pour que les liens et le focus dépassent 7:1.
 
 site.brand.w1.dd1do = garde l’anneau central ouvert
 
@@ -5007,9 +5007,9 @@ site.brand.w1.goldrole = rayons du logo ; teinte 45° ; décoration uniqueme
 
 site.brand.w1.groundsheading = fonds, tons et matériau
 
-site.brand.w1.groundsintro = les deux crèmes sont distincts et non interchangeables. le crème de l’icône est plus chaud pour qu’une icône ou une tuile QR se lise comme un objet ; le crème de fond est presque blanc pour les pages web et ne sert jamais de fond d’icône. l’encre est un fond à part entière, pas un mode sombre.
+site.brand.w1.groundsintro = les deux crèmes sont distincts et non interchangeables. le crème de tuile est plus chaud pour qu’une icône ou une tuile QR se lise comme un objet ; le crème de surface est presque blanc pour les pages web et ne sert jamais de fond d’icône. l’encre est un fond à part entière, pas un mode sombre.
 
-site.brand.w1.herolede = le logo { $slot-1 }, les blocs-signatures, les logos d’état, les icônes d’app, les couleurs, le système et les mots. prends ce dont tu as besoin : pour la presse, pour écrire sur { $slot-2 } ou pour montrer que ton projet fonctionne avec. sans compte, sans formulaire, sans e-mail de demande d’autorisation.
+site.brand.w1.herolede = le logo { $slot-1 }, les blocs-signatures, les logos d’état, les icônes d’app, les couleurs, le système et les mots. prends ce dont tu as besoin : pour la presse, pour écrire sur { $slot-2 } ou pour montrer que ton projet fonctionne avec lui. sans compte, sans formulaire, sans e-mail de demande d’autorisation.
 
 site.brand.w1.horizintro = le logo à côté de { $slot-1 }, sans suffixe de domaine, agrandi pour s’aligner sur le logo typographique. utilise-le pour les murs de sponsors, les grilles de partenaires et toute rangée de logos où le bloc-signature vertical paraît trop léger à côté d’autres noms de marques.
 
@@ -5027,11 +5027,11 @@ site.brand.w1.icondarknote = carré #221C19 à fond perdu à 97 % d’échelle.
 
 site.brand.w1.iconlight = carré clair
 
-site.brand.w1.iconlightnote = carré crème de l’icône #FCF3E4 à fond perdu à 97 % d’échelle. pour ios, Google Play et apple-touch-icon (l’OS masque les coins).
+site.brand.w1.iconlightnote = carré crème de tuile #FCF3E4 à fond perdu à 97 % d’échelle. pour ios, Google Play et apple-touch-icon (l’OS masque les coins).
 
 site.brand.w1.iconsquircle = carré aux courbes continues
 
-site.brand.w1.iconsquirclenote = l’aspect de l’icône installée : carré aux courbes continues crème de l’icône #FCF3E4 à 97 % d’échelle, coins transparents. pour les présentations, documents et aperçus.
+site.brand.w1.iconsquirclenote = l’aspect de l’icône installée : carré aux courbes continues crème de tuile #FCF3E4 à 97 % d’échelle, coins transparents. pour les présentations, documents et aperçus.
 
 site.brand.w1.icontransparent = transparent
 
@@ -5049,9 +5049,9 @@ site.brand.w1.journaliconcard = icône d’app journal
 
 site.brand.w1.journaliconheading = l’icône d’app journal
 
-site.brand.w1.journaliconintro = l’app journal ne porte pas le logo solaire. son icône est la marque du journal du propriétaire : deux pastilles au-dessus de deux mots en minuscules sur crème de l’icône #FCF3E4. à l’installation et avant la configuration, l’app journal affiche la tuile d’attente générique ("ton" au-dessus de "journal", avec deux pastilles vides en pointillés). une fois que ton journal a sa marque, l’app journal compose localement tes deux pastilles et tes deux mots pour que tu reconnaisses ton journal d’un coup d’œil.
+site.brand.w1.journaliconintro = l’app journal ne porte pas le logo solaire. son icône est la marque du journal du propriétaire : deux pastilles au-dessus de deux mots en minuscules sur crème de tuile #FCF3E4. à l’installation et avant la configuration, l’app journal affiche la tuile d’attente générique ("ton" au-dessus de "journal", avec deux pastilles vides en pointillés). une fois que ton journal a sa marque, l’app journal compose localement tes deux pastilles et tes deux mots pour que tu reconnaisses ton journal d’un coup d’œil.
 
-site.brand.w1.journaliconnote = tuile d’attente générique sur crème de l’icône #FCF3E4 : pastilles en pointillés #B06A1A et #A57F0E sur crème de fond #FEFCF8, mots en Comfortaa Bold #3F3830.
+site.brand.w1.journaliconnote = tuile d’attente générique sur crème de tuile #FCF3E4 : pastilles en pointillés #B06A1A et #A57F0E sur crème de surface #FEFCF8, mots en Comfortaa Bold #3F3830.
 
 site.brand.w1.jumptosection = aller à la section
 
@@ -5067,7 +5067,7 @@ site.brand.w1.labelwrite = écris
 
 site.brand.w1.lightappearance = apparence claire
 
-site.brand.w1.lineagent = { $slot-1 }slogan agent{ $slot-2 }une mémoire sur laquelle tes agents peuvent s’appuyer. sur ton appareil, qui t’appartient.
+site.brand.w1.lineagent = { $slot-1 }slogan agent{ $slot-2 }une mémoire à partir de laquelle tes agents peuvent travailler. sur ton appareil, et elle t’appartient.
 
 site.brand.w1.linehomehead = { $slot-1 }titre d’accueil{ $slot-2 }le journal que tu as toujours voulu, gardé pour toi.
 
@@ -5081,11 +5081,11 @@ site.brand.w1.lockupsintro = deux blocs-signatures, tous deux composés en Comfo
 
 site.brand.w1.logofiles = fichiers du logo
 
-site.brand.w1.metadesc = le logo { $slot-1 }, les blocs-signatures, les logos d’état, les icônes d’app, les couleurs, le système, la voix et les jetons de design. en libre usage, sans compte ni e-mail de demande d’autorisation. cette page ne charge rien depuis le serveur de qui que ce soit.
+site.brand.w1.metadesc = le logo { $slot-1 }, les blocs-signatures, les logos d’état, les icônes d’app, les couleurs, le système, la voix et les jetons de design. en libre usage, sans compte ni e-mail de demande d’autorisation. cette page ne charge rien depuis le serveur de quelqu’un d’autre.
 
 site.brand.w1.neutralbody = les encres chaudes (#5B5246 atténuée, #6E6453 discrète) s’utilisent sur les fonds crème chauds, avec des filets chauds (#ECE3D0 et #E2D7BF). sur du papier blanc pur, une encre chaude paraît poussiéreuse : utilise plutôt des encres neutres (#555555 atténuée, #767676 discrète). l’encre principale #1A1A1A fonctionne sur les deux.
 
-site.brand.w1.neutralheading = encres neutres chaudes et papier
+site.brand.w1.neutralheading = encres chaudes contre encres neutres papier
 
 site.brand.w1.nobluerule = les états d’information et d’attente ne reçoivent jamais de couleur, et il n’y a aucun bleu d’information. l’orange de la marque ne signale qu’un seul état : quelque chose qui attend ton action.
 
@@ -5101,21 +5101,21 @@ site.brand.w1.orangerole = anneau du logo et remplissage plat du bouton principa
 
 site.brand.w1.orangetextaa = texte orange (AA)
 
-site.brand.w1.orangetextaarole = texte orange et liens de taille normale sur fond clair ; atteint 4,5:1 sur blanc, crème de fond et crème de l’icône
+site.brand.w1.orangetextaarole = texte orange et liens de taille normale sur fond clair ; atteint 4,5:1 sur blanc, crème de surface et crème de tuile
 
 site.brand.w1.orangewash = lavis orange
 
-site.brand.w1.orangewashrole = teinte douce pour bandeaux et pastilles chauds ; à associer à une encre #1A1A1A sur fond clair
+site.brand.w1.orangewashrole = teinte douce pour bandeaux et pastilles chauds ; à associer au texte en encre #1A1A1A sur fond clair
 
 site.brand.w1.printheading = impression et tons directs
 
-site.brand.w1.qrcreamnote = référence : encode { $slot-1 }, lecture vérifiée.
+site.brand.w1.qrcreamnote = canonique : encode { $slot-1 }, lecture vérifiée.
 
 site.brand.w1.qrcreamtitle = QR, crème
 
 site.brand.w1.qrheading = code QR
 
-site.brand.w1.qrintro = lecture vérifiée avec deux décodeurs, encode { $slot-1 }. garde-le à au moins 2 cm (0,8 pouce) en impression, préserve la zone de silence, et ne le recolore pas ni ne le rogne. la tuile crème est la référence pour les surfaces crème et neutres ; la tuile blanche est réservée aux surfaces blanc pur. ses motifs de repérage #B06A1A sont la seule exception fonctionnelle pour le contraste des lecteurs.
+site.brand.w1.qrintro = lecture vérifiée avec deux décodeurs, encode { $slot-1 }. garde-le à au moins 2 cm (0,8 pouce) en impression, préserve la zone de silence, et ne le recolore ni ne le rogne. la tuile crème est canonique pour les surfaces crème et neutres ; la tuile blanche est réservée aux surfaces blanc pur. ses motifs de repérage #B06A1A sont la seule exception fonctionnelle pour le contraste des lecteurs.
 
 site.brand.w1.qrwhitenote = secondaire : uniquement pour surfaces blanc pur.
 
@@ -5125,7 +5125,7 @@ site.brand.w1.ramp16 = favicon SVG uniquement
 
 site.brand.w1.ramp22 = seuil minimal du logo d’état
 
-site.brand.w1.ramp32 = logo simple minimal
+site.brand.w1.ramp32 = minimum du logo simple
 
 site.brand.w1.ramp48 = interface et badges
 
@@ -5139,13 +5139,13 @@ site.brand.w1.resdayground = spécification du fond de jour, moteur de référen
 
 site.brand.w1.restokenscss = palette claire, typographie, espacements, rayons et cibles tactiles
 
-site.brand.w1.restokensdark = jetons d’apparence sombre optionnels suivant prefers-color-scheme
+site.brand.w1.restokensdark = jetons d’apparence sombre en opt-in, qui suivent prefers-color-scheme
 
 site.brand.w1.rule1body = titres, libellés, boutons et débuts de phrase restent en minuscules. seuls les documents juridiques formels prennent une majuscule en début de phrase. { $slot-1 }, { $slot-2 } et { $slot-3 } restent en minuscules ; les noms tiers, les lieux et les acronymes courants gardent leur casse habituelle.
 
 site.brand.w1.rule1title = tout en minuscules
 
-site.brand.w1.rule2body = les personnes qui utilisent { $slot-1 } possèdent leur journal et leurs clés, donc nous les appelons propriétaires. dans les textes produit et presse, nous disons client uniquement pour une relation de service payante (les documents juridiques formels utilisent le terme défini plus large issu des articles of incorporation de { $slot-2 }), et nous n’annonçons jamais un nombre de propriétaires que le logiciel est conçu pour ne pas suivre.
+site.brand.w1.rule2body = les personnes qui utilisent { $slot-1 } possèdent leur journal et leurs clés, donc nous les appelons propriétaires. dans les textes produit et presse, nous disons client uniquement pour une relation de service payante (les documents juridiques formels utilisent le terme défini plus large issu des articles of incorporation de { $slot-2 }), et nous n’affirmons jamais un nombre de propriétaires, car nous avons conçu le logiciel pour ne pas en suivre.
 
 site.brand.w1.rule2title = propriétaires, pas utilisateurs
 
@@ -5165,7 +5165,7 @@ site.brand.w1.secthelogo = le logo
 
 site.brand.w1.sectokens = jetons et agents
 
-site.brand.w1.sectokensheading = jetons de design et ressources pour agents
+site.brand.w1.sectokensheading = jetons de design et pour les agents
 
 site.brand.w1.sectypography = typographie
 
@@ -5271,15 +5271,15 @@ site.brand.w1.tokpaper = carte surélevée, ligne groupée (encre 13,0:1 sombre)
 
 site.brand.w1.toksuccess = état normal / terminé (6,0:1 sur papier sombre)
 
-site.brand.w1.tokwarn = état attention / en attente (6,1:1 sur papier sombre)
+site.brand.w1.tokwarn = état prudence / en attente (6,1:1 sur papier sombre)
 
 site.brand.w1.tone1 = ton 1
 
 site.brand.w1.tone2 = ton 2
 
-site.brand.w1.tonesrole = dérivés du crème de l’icône pour le gaufrage en creux et les textures tonales ; un ton compte comme un fond
+site.brand.w1.tonesrole = dérivés du crème de l’icône pour le marquage en creux et les textures tonales ; un ton compte comme un fond
 
-site.brand.w1.tsaction = { $slot-1 }texte d’action{ $slot-2 } · Inter Bold, 16 px, texte orange, soulignement de 1 px à 3 px dessous
+site.brand.w1.tsaction = { $slot-1 }texte d’action{ $slot-2 } · Inter Bold, 16 px, texte orange, soulignement de 1 px, 3 px en dessous
 
 site.brand.w1.tsbody = { $slot-1 }corps{ $slot-2 } · Inter, 17 px sur le web (16 px dans les apps), encre
 
@@ -5303,7 +5303,7 @@ site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sur { $slot-1 }#332820{ $slo
 
 site.brand.w1.wcagbody = le logo { $slot-1 } suit une seule recette sur chaque surface : anneau #E8913A et rayons #FFCC33. comme le logo est un élément graphique plutôt que du texte, les règles de contraste WCAG pour le texte ne s’y appliquent pas, et l’orange sol tient sur le crème comme sur le blanc. pour le texte orange, c’est différent. sur blanc, crème de fond et crème de l’icône, le texte orange et les liens de taille normale utilisent #A15F17 (dépasse 4,5:1 sur les trois ; utilise #1A1A1A sur le lavis orange et les tons), tandis que les contours de focus et le texte de grande taille peuvent utiliser #B06A1A (dépasse 3:1). sur l’encre pure #1A1A1A en tant que fond graphique, #E8913A atteint 7,08:1 pour le logo et la décoration, mais les deux oranges clairs pour texte échouent à 4,5:1 (#B06A1A à 4,08:1, #A15F17 à 3,45:1) : le texte sur encre pure utilise donc du blanc #FFFFFF. en mode sombre web et app, le texte orange et le focus utilisent #F2A451 (7,0:1 sur #332820, 7,5:1 sur #2B231C, 8,2:1 sur #221C19), et les boutons principaux gardent toujours une encre sombre #1A1A1A sur aplat #E8913A (7,08:1).
 
-site.brand.w1.wcagheading = orange : logo et texte, contraste WCAG
+site.brand.w1.wcagheading = orange : logo contre texte, contraste WCAG
 
 site.brand.w1.white = blanc
 
@@ -5343,11 +5343,11 @@ site.brand.w2.cmperrbody = vérifie que ton journal est en cours d’exécution 
 
 site.brand.w2.cmperrhead = encadré d’erreur
 
-site.brand.w2.cmperrnote = utilise le remplissage --danger-wash et le texte --danger (dépassant 4,5:1 dans les deux apparences). indique simplement ce qui a échoué et l’action suivante.
+site.brand.w2.cmperrnote = remplissage --danger-wash et le texte --danger (dépassant 4,5:1 dans les deux apparences). indique simplement ce qui a échoué et l’action suivante.
 
 site.brand.w2.cmperrtitle = impossible de joindre ton journal
 
-site.brand.w2.cmpintro = des briques sobres pour les tuiles des propriétaires, vues compagnons et outils web. chaque exemple ci-dessous utilise les mêmes fichiers tokens.css et tokens-dark.css copiés depuis cette page.
+site.brand.w2.cmpintro = des briques sobres pour les tuiles du propriétaire, les vues compagnons et les outils web. chaque exemple ci-dessous utilise les mêmes fichiers tokens.css et tokens-dark.css copiés depuis cette page.
 
 site.brand.w2.cmplinkbody = la couleur ne signale jamais un lien à elle seule. les liens dans le texte courant et le pied de page restent soulignés au repos (1 px, décalage de 0,18 em, 2 px au survol). les barres de navigation, sommaires latéraux, listes de liens, boutons encadrés et lignes à chevron sont exemptés ; l’unique texte d’action d’un bandeau garde son soulignement de 1 px au repos.
 
@@ -5413,7 +5413,7 @@ site.brand.w2.fndnamebody = { $slot-1 } tire son nom de la pierre solaire médi�
 
 site.brand.w2.fndnamehead = le nom
 
-site.brand.w2.fndp1body = chaque surface reflète la façon dont { $slot-1 } est construit : aucun traqueur tiers, polices auto-hébergées ou système, fichiers vérifiables et formulations simples.
+site.brand.w2.fndp1body = chaque surface reflète la façon dont { $slot-1 } est construit : aucun traqueur tiers, polices auto-hébergées ou du système, fichiers vérifiables et formulations directes.
 
 site.brand.w2.fndp1title = confiance structurelle
 
@@ -5449,7 +5449,7 @@ site.brand.w2.fndt2surf = tableau de bord du journal, { $slot-1 }
 
 site.brand.w2.fndt3ground = palette propre ; le soleil { $slot-1 } reste absent à dessein
 
-site.brand.w2.fndt3logo = logo ou logo typographique propre, et typographie propre ; partage la voix en minuscules et la retenue
+site.brand.w2.fndt3logo = logo propre ou logo typographique propre, et typographie propre ; voix en minuscules et retenue partagées
 
 site.brand.w2.fndt3name = niveau 3 · marques sœurs
 
@@ -5457,7 +5457,7 @@ site.brand.w2.fndt3surf = { $slot-1 }, { $slot-2 }, { $slot-3 }
 
 site.brand.w2.fndt4ground = papier ou crème de fond ; texte orange accessible uniquement, aucun accent inventé
 
-site.brand.w2.fndt4logo = petit bloc-signature ou aucun ; police sans-serif système acceptable
+site.brand.w2.fndt4logo = petit bloc-signature ou aucun ; pile de polices de corps du système, acceptable
 
 site.brand.w2.fndt4name = niveau 4 · utilitaires et portails
 
@@ -5473,7 +5473,7 @@ site.brand.w2.laybpdesktop = bureau
 
 site.brand.w2.laybpdesktopdesc = testé en 1280 × 800 ; zone de contenu de 1120 px, colonne de lecture de 640 px
 
-site.brand.w2.laybphead = points de rupture et seuils minimaux
+site.brand.w2.laybphead = points de rupture et seuils minimaux de cible
 
 site.brand.w2.laybpmobile = mobile
 
@@ -5491,7 +5491,7 @@ site.brand.w2.layiconhead = iconographie
 
 site.brand.w2.layintro = une échelle d’espacement en huit niveaux, trois points de rupture, des seuils minimaux de cible clairs et un petit jeu de rayons.
 
-site.brand.w2.laypointer = seuil pointeur seul
+site.brand.w2.laypointer = seuil minimal pour pointeur seul
 
 site.brand.w2.laypointerdesc = barres de menus sur ordinateur, fenêtres contextuelles d’extension de navigateur et panneaux utilitaires compacts ; en cas de doute, utilise 44 px
 
@@ -5525,7 +5525,7 @@ site.brand.w2.laysp6 = sous-blocs de section
 
 site.brand.w2.laysp7 = espacement de contenu principal
 
-site.brand.w2.laysp8 = respiration des bandeaux et titres
+site.brand.w2.laysp8 = respiration des bandeaux et du hero
 
 site.brand.w2.layspacehead = échelle d’espacement
 
@@ -5569,7 +5569,7 @@ site.brand.w2.studiogtile = crème de l’icône (#FCF3E4)
 
 site.brand.w2.studiohead = créer un arrière-plan { $slot-1 }
 
-site.brand.w2.studiointro = compose un arrière-plan prêt à exporter pour tes cartes sociales, présentations ou carrés directement dans ton navigateur. tout est dessiné localement, sans aucune requête réseau.
+site.brand.w2.studiointro = compose un arrière-plan prêt à exporter pour des cartes sociales, des diapositives ou des carrés directement dans ton navigateur. tout est dessiné localement, sans aucune requête réseau.
 
 site.brand.w2.studiolblground = fond
 
@@ -5617,13 +5617,13 @@ site.brand.w2.tdd1dobody = laisse Inter porter les titres de section, paragraphe
 
 site.brand.w2.tdd1dont = ne compose pas le texte courant ni les boutons en Comfortaa
 
-site.brand.w2.tdd1dontbody = les polices géométriques arrondies de titrage perdent en lisibilité en petite taille.
+site.brand.w2.tdd1dontbody = les polices géométriques arrondies de titrage perdent en lisibilité à la taille du corps.
 
 site.brand.w2.tdd2do = utilise le surtitre en minuscules à trait orange
 
 site.brand.w2.tdd2dobody = Inter Bold 13 px en orange accessible après une barre de 18 × 2 px, sans interlettrage.
 
-site.brand.w2.tdd2dont = n’utilise pas de surtitres tout en majuscules ni de badges décoratifs
+site.brand.w2.tdd2dont = n’utilise pas de surtitres en capitales espacées ni de surtitres en pastille décorative
 
 site.brand.w2.tdd2dontbody = les libellés en majuscules espacées et les surtitres en pastille décorative ne sont plus utilisés.
 
@@ -5655,7 +5655,7 @@ site.brand.w2.typepaireye = ton journal
 
 site.brand.w2.typepairh = recherche parmi toutes les personnes, notes et transcriptions
 
-site.brand.w2.typepairhead = associations en pratique
+site.brand.w2.typepairhead = appariement en pratique
 
 site.brand.w2.typepairlede = l’app { $slot-1 } reçoit ce que tu partages avec elle, et tout va dans ton journal.
 
@@ -5667,13 +5667,13 @@ site.brand.w2.typestack1face = Comfortaa Bold (700)
 
 site.brand.w2.typestack1role = titrage
 
-site.brand.w2.typestack1use = requise partout où la marque s’exprime : titres de page, grands titres principaux et blocs-signatures vectorisés. jamais utilisée pour les paragraphes ni l’interface courante.
+site.brand.w2.typestack1use = requise partout où la marque s’exprime : titres de page, grands titres principaux et blocs-signatures en tracés. jamais utilisée pour les paragraphes ni l’interface courante.
 
 site.brand.w2.typestack2face = Inter (400 / 600 / 700)
 
 site.brand.w2.typestack2role = corps et interface
 
-site.brand.w2.typestack2use = privilégiée pour les titres de section, le texte courant et les commandes ; bascule proprement vers la police sans-serif du système sur les surfaces utilitaires qui n’embarquent pas Inter.
+site.brand.w2.typestack2use = privilégiée pour les titres de section, le texte courant et les commandes ; bascule proprement vers la pile sans-serif du système sur les surfaces utilitaires qui n’embarquent pas Inter.
 
 site.brand.w2.typestack3face = chasse fixe système
 
@@ -5681,13 +5681,13 @@ site.brand.w2.typestack3role = code et données
 
 site.brand.w2.typestack3use = valeurs hex, noms de fichiers, commandes de terminal, empreintes SHA-256 et propriétés personnalisées CSS.
 
-site.brand.w2.typestackshead = les trois familles de polices
+site.brand.w2.typestackshead = les trois piles de polices
 
 site.brand.w2.typewebbody = corps web
 
 site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, line-height 1,6
 
-site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }couleurs.{ $slot-2 } le nombre de couleurs par objet est indiqué dans { $slot-3 }couleurs{ $slot-4 }. pour l’impression, convertis depuis l’hex, comme l’indique { $slot-5 }la page de marque{ $slot-6 }. lorsqu’un prestataire demande des tons directs, nos épreuves ont associé l’orange sol à PMS 144 C et l’or sol à PMS 123 C. vérifie sur une épreuve par rapport aux valeurs hex.
+site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }couleurs.{ $slot-2 } le nombre de couleurs par objet est indiqué dans { $slot-3 }couleurs{ $slot-4 }. pour l’impression, convertis depuis l’hex, comme l’indique { $slot-5 }la page de marque{ $slot-6 }. lorsqu’un prestataire demande des tons directs, nos épreuves ont fait correspondre l’orange sol à PMS 144 C et l’or sol à PMS 123 C. vérifie sur une épreuve par rapport aux valeurs hex.
 
 site.brandmerch.howthebrandsystemgoesontophysical.v2 = comment { $slot-1 }le système de marque{ $slot-2 } se décline sur des objets : t-shirts, sacs, carnets, coque de téléphone, tasse, tissus et étiquettes. c’est une référence de travail qui continuera d’évoluer.
 
