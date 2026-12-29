@@ -36,9 +36,9 @@ account.backuperase.confirmheading = xóa bản sao lưu được mã hóa
 
 account.backuperase.emptystate = { $slot-1 } hiện không giữ bản sao lưu được mã hóa nào.
 
-account.backuperase.erasingbody = các lượt sao lưu và khôi phục mới cho nhật ký đó đã dừng. { $slot-1 } đang dọn sạch các khối dữ liệu được mã hóa và sẽ đánh dấu bản sao lưu đã xóa sau khi xác minh bộ lưu trữ đã trống.
+account.backuperase.erasingbody = các lượt sao lưu và khôi phục mới cho nhật ký đó đã dừng. { $slot-1 } đang dọn sạch các khối dữ liệu được mã hóa và sẽ đánh dấu bản sao lưu là đã xóa sau khi xác minh bộ lưu trữ đã trống.
 
-account.backuperase.erasingdetailsbody = nếu nhật ký đó vừa trực tuyến gần đây, quyền truy cập bộ lưu trữ đã cấp cho nhật ký có thể vẫn còn hiệu lực tối đa 72 giờ. { $slot-1 } dọn sạch các khối dữ liệu được mã hóa và tệp tải lên chưa xong, chờ hết mọi khoảng thời gian truy cập đang mở, rồi chạy bước kiểm tra trống lần cuối trước khi đánh dấu việc dọn dẹp đã xác minh.
+account.backuperase.erasingdetailsbody = nếu nhật ký đó vừa trực tuyến gần đây, quyền truy cập bộ lưu trữ đã cấp cho nhật ký có thể vẫn còn hiệu lực tối đa 72 giờ. { $slot-1 } dọn sạch các khối dữ liệu được mã hóa và tệp tải lên chưa xong, chờ hết mọi khoảng thời gian truy cập đang mở, rồi chạy bước kiểm tra trống lần cuối trước khi đánh dấu việc dọn dẹp là đã được xác minh.
 
 account.backuperase.erasingdetailssummary = vì sao việc xác minh có thể mất tối đa 72 giờ
 
@@ -46,19 +46,19 @@ account.backuperase.erasingheading = đang xóa bản sao lưu được mã hóa
 
 account.backuperase.erasingheadline = đã bắt đầu xóa bản sao lưu được mã hóa cho nhật ký { $instanceId }
 
-account.backuperase.erraccountdeletionactive = hồ sơ đăng nhập của bạn đã được lên lịch đóng, thao tác đó sẽ xóa các bản sao lưu được mã hóa nằm dưới hồ sơ đó. hãy kiểm tra trạng thái đóng hồ sơ đăng nhập.
+account.backuperase.erraccountdeletionactive = hồ sơ đăng nhập của bạn đã được lên lịch đóng, thao tác đó sẽ xóa các bản sao lưu được mã hóa nằm dưới hồ sơ đó. thay vào đó, hãy kiểm tra trạng thái đóng hồ sơ đăng nhập.
 
-account.backuperase.errackrequired = xác nhận bạn hiểu các bản gốc cũ hơn chỉ còn giữ trong bản sao lưu đã chọn sẽ bị xóa vĩnh viễn trước khi tiếp tục.
+account.backuperase.errackrequired = trước khi tiếp tục, hãy xác nhận bạn hiểu rằng các bản gốc cũ hơn chỉ còn giữ trong bản sao lưu đã chọn sẽ bị xóa vĩnh viễn.
 
 account.backuperase.errerasureunavailable = hiện không dùng được tính năng xóa bản sao lưu. chưa có gì bị xóa. thử lại sau.
 
 account.backuperase.errpasskeycancelled = bước kiểm tra passkey đã bị hủy. chưa có gì bị xóa. thử lại khi bạn sẵn sàng.
 
-account.backuperase.errpasskeytoonewboth = hồ sơ đăng nhập của bạn không còn passkey nào đã đăng ký trước khi bắt đầu sao lưu lúc { $startedTime }. chưa có gì bị xóa. hãy dùng khóa khôi phục của bản sao lưu đó thay thế.
+account.backuperase.errpasskeytoonewboth = hồ sơ đăng nhập của bạn không còn passkey nào đã đăng ký trước khi bắt đầu sao lưu lúc { $startedTime }. chưa có gì bị xóa. thay vào đó, hãy dùng khóa khôi phục của bản sao lưu đó.
 
 account.backuperase.errpasskeytoonewonly = hồ sơ đăng nhập của bạn không còn passkey nào đã đăng ký trước khi bắt đầu sao lưu lúc { $startedTime }. chưa có gì bị xóa. tải lại trang để xem các tùy chọn khác.
 
-account.backuperase.errpasskeyunavailableboth = trình duyệt không hoàn tất được bước kiểm tra passkey. chưa có gì bị xóa. thử thiết bị khác có passkey trước đó, hoặc dùng khóa khôi phục thay thế.
+account.backuperase.errpasskeyunavailableboth = trình duyệt không hoàn tất được bước kiểm tra passkey. chưa có gì bị xóa. thử thiết bị khác có passkey trước đó, hoặc thay vào đó dùng khóa khôi phục.
 
 account.backuperase.errpasskeyunavailableonly = trình duyệt không hoàn tất được bước kiểm tra passkey. chưa có gì bị xóa. thử thiết bị khác có passkey trước đó.
 
@@ -76,7 +76,7 @@ account.backuperase.finishcheckstatus = không xác nhận được yêu cầu �
 
 account.backuperase.ineligibleclosedistinction = việc đóng toàn bộ hồ sơ đăng nhập và các dịch vụ chạy theo lịch riêng, kết thúc mọi dịch vụ và xóa mọi bản sao lưu được mã hóa mà { $slot-1 } giữ dưới hồ sơ đăng nhập của bạn. đây không phải cách chỉ gỡ bản sao lưu của một nhật ký.
 
-account.backuperase.ineligiblecomputerbody = khi gói vẫn còn trong thời gian được gồm, hãy mở trang sao lưu của nhật ký đó để tắt và xóa bản sao lưu. trang đó sẽ kiểm tra các bản gốc cũ hơn chỉ còn giữ trong bản sao lưu trước khi xóa bất cứ thứ gì.
+account.backuperase.ineligiblecomputerbody = khi gói vẫn còn trong thời gian được gồm, hãy mở trang sao lưu của nhật ký đó để tắt và xóa bản sao lưu. trước khi xóa bất cứ thứ gì, trang đó sẽ kiểm tra xem có bản gốc cũ hơn nào chỉ còn giữ trong bản sao lưu hay không.
 
 account.backuperase.ineligiblecomputertitle = nếu bạn vẫn còn máy tính đang chạy nhật ký đó
 
@@ -92,7 +92,7 @@ account.backuperase.ineligiblelapsesecondaryscout = sao lưu được mã hóa v
 
 account.backuperase.ineligiblelapsetitle = tự động xóa sau 30 ngày kể từ khi kết thúc thời gian được gồm
 
-account.backuperase.ineligibleoptionsheading = những gì bạn có thể làm thay thế
+account.backuperase.ineligibleoptionsheading = bạn có thể làm gì thay vào đó
 
 account.backuperase.ineligiblereason = để xóa ngay một bản sao lưu, cần có passkey đã đăng ký trước khi bắt đầu sao lưu hoặc tính năng xóa bằng khóa khôi phục đã thiết lập cho bản sao lưu đó. { $slot-1 } không xác nhận được điều nào trong hai điều này cho nhật ký { $instanceId }.
 
@@ -122,7 +122,7 @@ account.backuperase.keyonlyemailonly = hồ sơ đăng nhập của bạn không
 
 account.backuperase.keyonlynewerpasskey = không có passkey nào của bạn đã đăng ký trước khi bắt đầu sao lưu lúc { $startedTime }. muốn xóa ngay phải dùng khóa khôi phục.
 
-account.backuperase.keyonlyunknownstart = { $slot-1 } không xác nhận được thời điểm bắt đầu sao lưu lần đầu cho nhật ký đó, nên không thể xóa bằng passkey. hãy dùng khóa khôi phục thay thế.
+account.backuperase.keyonlyunknownstart = { $slot-1 } không xác nhận được thời điểm bắt đầu sao lưu lần đầu cho nhật ký đó, nên không thể xóa bằng passkey. thay vào đó, hãy dùng khóa khôi phục.
 
 account.backuperase.keyprogresscount = { $count } trong 64 ký tự
 
@@ -132,7 +132,7 @@ account.backuperase.keytitle = khóa khôi phục
 
 account.backuperase.keytrustbody = trình duyệt của bạn chỉ dùng khóa khôi phục để ký một yêu cầu một lần, rồi xóa khỏi ô nhập. bản thân khóa đó không bao giờ được gửi qua mạng. trang web chạy mã do { $slot-1 } cung cấp từ { $slot-2 }, nên chỉ nhập khóa khôi phục nếu bạn tin cậy mã đó ký trên thiết bị của bạn.
 
-account.backuperase.keytrustsummary = cách khóa khôi phục vẫn ở trên thiết bị của bạn
+account.backuperase.keytrustsummary = khóa khôi phục được giữ trên thiết bị của bạn như thế nào
 
 account.backuperase.lapsedrowmeta = đã lên lịch tự động xóa sau { $erasesOn }
 
@@ -154,7 +154,7 @@ account.backuperase.metacleanupinprogress = đang thực hiện
 
 account.backuperase.metaconfirmedwith = cách xác nhận
 
-account.backuperase.metaprooflapse = hết hiệu lực 30 ngày
+account.backuperase.metaprooflapse = 30 ngày sau khi hết thời gian được gồm
 
 account.backuperase.metaproofpasskey = passkey trước đó
 
@@ -204,7 +204,7 @@ account.backuperase.rowviewreceiptcta = xác nhận
 
 account.backuperase.rowviewstatuscta = trạng thái
 
-account.backuperase.stillhavecomputer = khi gói vẫn còn trong thời gian được gồm, nếu bạn vẫn còn máy tính đang chạy nhật ký đó, hãy mở trang sao lưu của nhật ký để tắt và xóa bản sao lưu thay thế. nhật ký của bạn có thể kiểm tra xem còn bản gốc cũ hơn nào chỉ tồn tại trong bản sao lưu trước khi xóa bất cứ thứ gì.
+account.backuperase.stillhavecomputer = khi gói vẫn còn trong thời gian được gồm, nếu bạn vẫn còn máy tính đang chạy nhật ký đó, thay vào đó, hãy mở trang sao lưu của nhật ký để tắt và xóa bản sao lưu. nhật ký của bạn có thể kiểm tra xem còn bản gốc cũ hơn nào chỉ tồn tại trong bản sao lưu trước khi xóa bất cứ thứ gì.
 
 account.backuperase.timingdisclosurebody = sau khi bạn xác nhận, quyền truy cập sao lưu mới dừng ngay lập tức. nếu nhật ký đó vừa trực tuyến gần đây, quyền truy cập bộ lưu trữ đã cấp cho nhật ký có thể vẫn còn hiệu lực tối đa 72 giờ, nên { $slot-1 } sẽ dọn sạch các khối dữ liệu được mã hóa và tệp tải lên chưa xong rồi xác minh bộ lưu trữ của bản sao lưu đó đã trống sau khi hết khoảng thời gian này.
 
