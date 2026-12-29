@@ -9,8 +9,9 @@
 //
 // `make stamp` rewrites; `make deploy` runs the check first, so a deploy can't
 // ship a page that points at an old copy. Commit the stamped pages like the
-// regenerated sitemap. Files a stylesheet loads by relative url() (the fonts)
-// carry no stamp: give a changed font a new filename.
+// regenerated sitemap. The fonts a stylesheet loads by relative url() are
+// stamped the same way, so a page's font preload and its stylesheet ask for one
+// file, and a changed font reaches a visitor who has the old one cached.
 
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -26,6 +27,8 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 // are never matched.
 export const REF =
   /(^|["'(=\s,])(https:\/\/solstone\.app)?\/static\/([A-Za-z0-9._/-]+\.(?:css|js|webp|svg|png|woff2|mp3))(?:\?v=[0-9a-f]*)?/g;
+
+const FONT_REF = /url\('([A-Za-z0-9._-]+\.woff2)(?:\?v=[0-9a-f]*)?'\)/g;
 
 function excludedBlogSpans(html) {
   const spans = [];
@@ -56,7 +59,9 @@ function excludedBlogSpans(html) {
 
 export function stampContent(content, { isBlog = false, stampFor }) {
   const replaceChunk = (chunk) =>
-    chunk.replace(REF, (_, lead, origin, path) => `${lead}${origin ?? ""}/static/${path}?v=${stampFor(path)}`);
+    chunk
+      .replace(REF, (_, lead, origin, path) => `${lead}${origin ?? ""}/static/${path}?v=${stampFor(path)}`)
+      .replace(FONT_REF, (_, path) => `url('${path}?v=${stampFor(path)}')`);
 
   if (!isBlog) return replaceChunk(content);
 
@@ -76,6 +81,10 @@ export function stampContent(content, { isBlog = false, stampFor }) {
 
 export function listSourceFiles(repoRoot = root) {
   const files = [
+    // First, so the pages are stamped with the stylesheets' final content.
+    ...readdirSync(resolve(repoRoot, "public/static"))
+      .filter((f) => f.endsWith(".css"))
+      .map((f) => ({ path: `public/static/${f}`, isBlog: false })),
     ...readdirSync(resolve(repoRoot, "i18n/pages"))
       .filter((f) => f.endsWith(".html"))
       .map((f) => ({ path: `i18n/pages/${f}`, isBlog: false })),

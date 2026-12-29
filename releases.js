@@ -52,12 +52,12 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#FEFCF8" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#392E26" media="(prefers-color-scheme: dark)">
-    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=6c73b639fb" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/static/inter-latin.woff2?v=4bfb027b31" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="/static/inter-latin-bold.woff2?v=6f56409fd3" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="/static/tokens.css?v=12a9b3e7b2">
+    <link rel="preload" href="/static/Comfortaa-Variable.woff2?v=8d0378a152" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin.woff2?v=33918eef2f" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/static/inter-latin-bold.woff2?v=e03fb08473" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/static/tokens.css?v=cf6e8e4fad">
     <link rel="stylesheet" href="/static/tokens-dark.css?v=ee44a38d33">
-    <link rel="stylesheet" href="/static/site.css?v=4ad167358f">
+    <link rel="stylesheet" href="/static/site.css?v=8962f4b071">
     <style>
         @media (max-width: 520px) { html:lang(de) #page-title { font-size: clamp(21px, 7vw, 30px); } }
     .page-intro, .stream-switch, .releases { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }

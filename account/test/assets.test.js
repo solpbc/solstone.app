@@ -68,7 +68,7 @@ describe('public portal assets', () => {
     expect(interBlocks.some((b) => /\/fonts\/inter-latin-bold\.woff2/.test(b) && /font-weight:\s*600 700\s*;/.test(b))).toBe(true);
     expect(interBlocks.some((b) => /\/fonts\/inter-latin\.woff2/.test(b) && /font-weight:\s*400 700\s*;/.test(b))).toBe(false);
 
-    const referencedFonts = [...new Set([...css.matchAll(/url\("\/fonts\/([^"]+)"\)/g)].map((m) => m[1]))];
+    const referencedFonts = [...new Set([...css.matchAll(/url\("\/fonts\/([^"?]+)(?:\?v=\d+)?"\)/g)].map((m) => m[1]))];
     expect(referencedFonts.length).toBeGreaterThan(0);
     for (const name of referencedFonts) {
       expect(Object.hasOwn(FONT_FILES, name)).toBe(true);
