@@ -1164,7 +1164,7 @@ site.featurescustody.checksitsowncopyagain = 지문 비교
 
 site.featurescustody.eachfilegoestoyourjournalwith = 기기가 파일을 내 저널로 보내요.
 
-site.featurescustody.eachfileisfingerprintedwithsha256 = 이 예에서 기기와 내 저널은 { $slot-1 }으로 각 파일의 지문을 따로 만들어요. 내 저널은 자신이 만든 지문, 파일 크기, 세 가지 답 중 하나를 돌려보내요. { $slot-2 }은 파일을 저장했다는 뜻이에요. { $slot-3 }는 그 파일이 이미 있었다는 뜻이에요. { $slot-4 }은 파일을 받았지만 저장하지 않았다는 뜻이에요. 크기와 지문이 일치하고 내 저널이 앞의 두 가지 답 중 하나를 보냈을 때만 기기는 파일이 전달된 것으로 여겨요. 여러 파일을 함께 보낼 때는 묶음 전체가 이 확인을 통과해야 해요.
+site.featurescustody.eachfileisfingerprintedwithsha256 = 이 예에서 기기와 내 저널은 { $slot-1 }으로 각 파일의 지문을 따로 만들어요. 내 저널은 직접 만든 지문, 파일 크기, 세 가지 답 중 하나를 돌려보내요. { $slot-2 }은 파일을 저장했다는 뜻이에요. { $slot-3 }는 그 파일이 이미 있었다는 뜻이에요. { $slot-4 }은 파일을 받았지만 저장하지 않았다는 뜻이에요. 크기와 지문이 일치하고 내 저널이 앞의 두 가지 답 중 하나를 보냈을 때만 기기는 파일이 전달된 것으로 여겨요. 여러 파일을 함께 보낼 때는 묶음 전체가 이 확인을 통과해야 해요.
 
 site.featurescustody.eachfiletheapptakesinwaits = 앱이 받은 각 파일은 내 저널이 확인해 줄 때까지 컴퓨터에서 기다려요.
 
