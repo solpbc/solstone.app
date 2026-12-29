@@ -1,24 +1,6 @@
 site.brand.afewthingstoprotectthepeople = ఈ పేర్లను నమ్మే వ్యక్తులను కాపాడటానికి కొన్ని విషయాలు:
 
-site.brand.appicon = యాప్ ఐకాన్
-
-site.brand.appiconcream = app-icon-cream
-
-site.brand.appiconcreamsquircle = app-icon-cream-squircle
-
-site.brand.appiconqrtilegroundtheonly = యాప్ ఐకాన్, QR టైల్ నేపథ్యం — ఐకాన్‌కు వాడే ఏకైక క్రీమ్ రంగు
-
-site.brand.appicontransparent = app-icon-transparent
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = చట్రంలో
-
 site.brand.brandsolstone = బ్రాండ్ · { $slot-1 }
-
-site.brand.canonicalencodessolstoneappscanverified = ప్రామాణిక రూపం — { $slot-1 }ను ఎన్‌కోడ్ చేస్తుంది, స్కాన్ చేసి నిర్ధారించారు
-
-site.brand.contentonlyonlightnormalsizetext = లేత నేపథ్యంపై కంటెంట్‌కే — సాధారణ పరిమాణంలో ఉన్న టెక్స్ట్, లింక్‌లకు #A15F17 వాడాలి; ఫోకస్ రింగ్‌లు { $slot-1 } పెద్ద టెక్స్ట్‌కు ఈ రంగును వాడవచ్చు (3:1). లోగోకు లేదా ముదురు నేపథ్యంపై టెక్స్ట్‌కు ఈ రంగు వాడకూడదు
 
 site.brand.copy = కాపీ చేయండి
 
@@ -34,91 +16,25 @@ site.brand.copyhexffcc33 = hex #FFCC33 కాపీ చేయండి
 
 site.brand.copysvg = { $slot-1 } కాపీ చేయండి
 
-site.brand.daygroundthelogoasatimeof = dayground: రోజు వేళను బట్టి మారే నేపథ్యంగా లోగో, పూర్తి స్పెసిఫికేషన్‌తో, ప్రయోగించడానికి ఒక చోటుతో
-
 site.brand.dodont = చేయాల్సినవి { $slot-1 } చేయకూడనివి
-
-site.brand.dontboxed = వద్దు: చట్రంలో పెట్టడం
-
-site.brand.dontmodifythelogosnorecoloring = లోగోలను మార్చవద్దు — రంగు మార్చడం వద్దు (పై యాక్సెసిబిలిటీ నియమం తప్ప), సాగదీయడం, తిప్పడం, లేదా ఎఫెక్ట్‌లు చేర్చడం వద్దు
-
-site.brand.dontrecolored = వద్దు: రంగు మార్చడం
-
-site.brand.dontrotated = వద్దు: తిప్పడం
-
-site.brand.dontshadowed = వద్దు: నీడ వేయడం
-
-site.brand.dontstretched = వద్దు: సాగదీయడం
 
 site.brand.dontuseourlogosornames = మేము నిర్మించని, లేదా మేము భాగం కాని, దాన్ని { $slot-1 } నిర్మించిందని, మద్దతు ఇచ్చిందని, లేదా దానికి అనుబంధమని సూచించేలా మా లోగోలను లేదా పేర్లను వాడవద్దు
 
 site.brand.dontusethemasyourown = వాటిని మీ సొంత ఉత్పత్తిగా, యాప్‌గా, లేదా సోషల్ గుర్తింపుగా వాడవద్దు, లేదా సాధారణ వ్యక్తి "ఇది { $slot-1 }" అని చదివే విధంగా వాడవద్దు
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }{ $slot-2 } అంతటినీ డౌన్‌లోడ్ చేయండి{ $slot-3 } — ప్రతి వేరియంట్, పూర్తి పరిమాణ శ్రేణి, { $slot-4 } + { $slot-5 } + { $slot-6 }.
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } అనేది { $slot-3 }#1A1A1A{ $slot-4 } పై { $slot-5 } 7.08:1 — { $slot-6 }పాస్{ $slot-7 } — టెక్స్ట్‌గా లేదా లోగోగా సరిపోతుంది
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } అనేది { $slot-3 }#FCF3E4{ $slot-4 } (tile క్రీమ్) పై { $slot-5 } 2.23:1 — { $slot-6 }టెక్స్ట్‌{ $slot-7 }గా ఫెయిల్ → నారింజ టెక్స్ట్ { $slot-8 }#A15F17{ $slot-9 } వాడుతుంది (4.58:1), లేదా ఫోకస్ రింగ్‌లకు మరియు పెద్ద టెక్స్ట్‌కు { $slot-10 }#B06A1A{ $slot-11 } (3.88:1); { $slot-12 }లోగో{ $slot-13 }గా సరిపోతుంది
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } అనేది { $slot-3 }#FEFCF8{ $slot-4 } (సర్ఫేస్ క్రీమ్) పై { $slot-5 } 2.40:1 — { $slot-6 }టెక్స్ట్‌{ $slot-7 }గా ఫెయిల్ → నారింజ టెక్స్ట్ { $slot-8 }#A15F17{ $slot-9 } వాడుతుంది (4.92:1), లేదా ఫోకస్ రింగ్‌లకు మరియు పెద్ద టెక్స్ట్‌కు { $slot-10 }#B06A1A{ $slot-11 } (4.16:1); { $slot-12 }లోగో{ $slot-13 }గా సరిపోతుంది (గ్రాఫిక్, టెక్స్ట్ కాదు)
-
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } అనేది { $slot-3 }#FFFFFF{ $slot-4 } పై { $slot-5 } 2.46:1 — { $slot-6 }టెక్స్ట్‌{ $slot-7 }గా ఫెయిల్ → నారింజ టెక్స్ట్ { $slot-8 }#A15F17{ $slot-9 } వాడుతుంది (5.04:1), లేదా ఫోకస్ రింగ్‌లకు మరియు పెద్ద టెక్స్ట్‌కు { $slot-10 }#B06A1A{ $slot-11 } (4.27:1); { $slot-12 }లోగో{ $slot-13 }గా సరిపోతుంది
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = ముదురు నేపథ్యాలకు
-
-site.brand.foundations = పునాదులు
-
-site.brand.fullcolorforlightbackgrounds = పూర్తి రంగు, లేత నేపథ్యాలకు
-
-site.brand.fullcolorondarkhighcontrastsurfaces = పూర్తి రంగు { $slot-1 } ముదురు / హై-కాంట్రాస్ట్ ఉపరితలాలపై
-
 site.brand.hex = hex
 
-site.brand.horizontallockup = అడ్డంగా అమర్చిన లాకప్
-
 site.brand.howthelogoisbuilt = లోగోను ఎలా రూపొందించాం
-
-site.brand.iossourcefullbleedcreamsquareios = iOS మూల రూపం { $slot-1 } అంచు వరకు క్రీమ్ రంగు ఉన్న చతురస్రం; iOS మాస్క్‌తో మూలలను గుండ్రం చేసి squircle ఆకారం ఇస్తుంది. { $slot-2 } { $slot-3 } { $slot-4 } ఈ మూల రూపం నుంచే వస్తాయి.
-
-site.brand.lockup = లాకప్
-
-site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
-
-site.brand.lockupsolstoneappwhite = lockup-{ $slot-1 }-app-white
-
-site.brand.lockupsolstonehorizontal = lockup-{ $slot-1 }-horizontal
-
-site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
-
-site.brand.logoswordmarks = లోగోలు { $slot-1 } వర్డ్‌మార్క్‌లు
-
-site.brand.mark = చిహ్నం
-
-site.brand.markblack = చిహ్నం, నలుపు
-
-site.brand.markwhite = చిహ్నం, తెలుపు
 
 site.brand.name = పేరు
 
 site.brand.notsurejustasktheresa = సందేహమా? అడగండి. సంప్రదింపు ఫారం { $slot-1 }solpbc.org/contact{ $slot-2 } వద్ద ఉంది.
 
-site.brand.onelogoacrosstheecosystemthesolstone = ఎకోసిస్టమ్ అంతటా ఒకే లోగో — { $slot-1 } లోగో పూర్తి పరిమాణంలో, అంతటా sol నారింజ { $slot-2 }#E8913A{ $slot-3 }. ముందుగా మూలలు గుండ్రంగా ఉన్న squircle రూపాన్ని వాడండి (ఇన్‌స్టాల్ అయిన యాప్ ఐకాన్‌లా). అంచు వరకు నిండిన చతురస్రం iOS మూల రూపం. మధ్యభాగం తెరిచి ఉన్న పారదర్శక రూపం { $slot-4 } { $slot-5 } { $slot-6 } కోసం.
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ఒక పేరా{ $slot-2 }{ $slot-3 } ఒక వ్యక్తిగత జర్నల్ ప్లాట్‌ఫాం. { $slot-4 } యాప్ మీరు దానితో పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది. దాని నుండి, ఎవరికీ ఒంటరిగా లేని సామర్థ్యాలు వస్తాయి: మీ జీవితంలోని ప్రతి వ్యక్తి మరియు ప్రాజెక్ట్ యొక్క నాలెడ్జ్ గ్రాఫ్, మరియు అంతటా వెతకడం. మీరు ఆ క్షణంలో పూర్తిగా లీనమై ఉండేలా, నేపథ్యంలో దానంతట అదే ఏర్పడే జ్ఞాపకం. మీ జర్నల్ ఎప్పుడూ ప్రైవేట్, మీదే. { $slot-5 } దీని వెనుక ఉన్న కంపెనీ, డేటా గోప్యతను మరియు మీ నియంత్రణను అమలు చేసే చట్టపరమైన ఒడంబడికలున్న public benefit corporation (Colorado లోని కార్పొరేట్ సంస్థ రూపం). ఓపెన్ సోర్స్, స్వయంగా హోస్ట్ చేసినవి, మరియు మీరు నమ్మగల ఐచ్ఛిక సేవలు.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }ఒక వాక్యం{ $slot-2 }జ్ఞాపకాలు వాటంతటవే నేపథ్యంలో నిలుస్తాయి, మీరు ఆ క్షణంలో పూర్తిగా ఉండగలుగుతారు.
 
-site.brand.orangeink = నారింజ ఇంక్
-
-site.brand.orangelogovstext = నారింజ — లోగో vs టెక్స్ట్
-
 site.brand.ourpaletteisdefinedinhexfor = మా పాలెట్ hexలో నిర్వచించబడింది. ప్రింట్ కోసం, మీ కలర్-మేనేజ్డ్ వర్క్‌ఫ్లోలో hex నుండి మార్చండి. రిఫరెన్స్ hexే: ప్రింటర్‌కు స్పాట్ రంగు కావాలంటే, hexతో పోల్చి ప్రూఫ్‌పై దాన్ని ఎంచుకోండి, ఎందుకంటే స్థిర Pantone ఏదీ స్క్రీన్ రంగులా ఖచ్చితంగా రాదు.
-
-site.brand.pagewebsurfacebackgroundneveranicon = వెబ్ పేజీలు, వాటిలోని భాగాలకు నేపథ్యం; ఐకాన్‌కు వాడకూడదు
 
 site.brand.pdf = { $slot-1 }
 
@@ -128,31 +44,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = qr కోడ్
-
-site.brand.qrcream = qr — క్రీమ్
-
-site.brand.qrwhite = qr — తెలుపు
-
-site.brand.recolored = రంగు మార్చిన
-
 site.brand.rgb = rgb
-
-site.brand.rotated = తిప్పిన
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = రెండు డీకోడర్‌లతో స్కాన్ చేసి నిర్ధారించారు. ఇది { $slot-1 }{ $slot-2 }{ $slot-3 }ను ఎన్‌కోడ్ చేస్తుంది. ముద్రణలో కనీస పరిమాణం దాదాపు 2{ $slot-4 }cm / 0.8{ $slot-5 }in. చుట్టూ ఖాళీ అంచును ఉంచండి. రంగు మార్చవద్దు, కత్తిరించవద్దు. క్రీమ్ రంగులోని ప్రామాణిక రూపాన్ని క్రీమ్ లేదా తటస్థ రంగు ఉపరితలాలపై వాడండి. పూర్తిగా తెల్లని ఉపరితలాల కోసం మరో తెలుపు రూపం ఉంది.
-
-site.brand.secondaryonlyforpurewhitesurfaces = ప్రత్యామ్నాయ రూపం — పూర్తిగా తెల్లని ఉపరితలాలకే
-
-site.brand.seethefulldesignstoryofthe = లోగో డిజైన్ కథ మొత్తం చూడండి
-
-site.brand.shadowed = నీడ వేసిన
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }క్లుప్తంగా{ $slot-2 }మీ ఏజెంట్‌లు తమ పనికి ఆధారంగా వాడుకోగల జ్ఞాపకం. మీ పరికరంలో ఉంటుంది, అది మీ సొంతం.
-
-site.brand.singlecolorblackprintlimitedcolor = ఒకే రంగు నలుపు { $slot-1 } ప్రింట్ / పరిమిత రంగు
-
-site.brand.slogans = స్లోగన్‌లు
 
 site.brand.solgold = sol బంగారం
 
@@ -180,47 +72,13 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } QR కోడ్, 
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } QR కోడ్, తెలుపు నేపథ్యం — { $slot-2 }ను ఎన్‌కోడ్ చేస్తుంది
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = సాగదీసిన
-
 site.brand.surfacecream = సర్ఫేస్ క్రీమ్
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = ఇదే మా వైఖరి, మా ఉత్పత్తికీ ఇదే వర్తిస్తుంది: డెవలపర్ టూల్స్ తెరిచి చూస్తే ఏమీ కనిపించని బ్రాండ్ పేజీ. ఖాతా లేదు, ట్రాకింగ్ లేదు, కుకీలు లేవు, అనలిటిక్స్ లేదు, మూడో పక్షం నుంచి ఏదీ లేదు. మీ నమ్మకాన్ని కొలవడం కంటే సంపాదించుకోవడమే మాకు ముఖ్యం.
 
-site.brand.thebrandsystemthenumbersthecolors = బ్రాండ్ సిస్టమ్: సంఖ్యలు, రంగులు, సూర్యుడి రూపకల్పన, ఫీల్డ్, అక్షర శైలులు
-
-site.brand.thecreams = క్రీమ్ రంగులు
-
-site.brand.theinstallediconlookcreamsquirclebaked = ఇన్‌స్టాల్ అయిన యాప్ ఐకాన్‌లా { $slot-1 } గుండ్రని మూలలతో క్రీమ్ squircle (బయటి మూలలు పారదర్శకం); స్లైడ్‌లు, డాక్యుమెంట్‌లు { $slot-2 } సాధారణ వాడకానికి
-
-site.brand.thelogobesidesolstonewithnodomain = { $slot-1 }{ $slot-2 }{ $slot-3 } పక్కన లోగో ఉంటుంది. డొమైన్ చివరి భాగం ఉండదు. వర్డ్‌మార్క్‌కు తగినంత పెద్దగా లోగో ఉంటుంది. స్పాన్సర్‌ల లోగోలు, భాగస్వాముల గ్రిడ్‌లు, ఇతర బ్రాండ్‌ల ఐకాన్–వర్డ్‌మార్క్‌ల పక్కన పైన చూపిన నిలువు లాకప్ చిన్నగా కనిపించే ఏ లోగో వరుసకైనా ఇది సరిపోతుంది. నిలువు లాకప్‌లో { $slot-4 }.app{ $slot-5 } ఉంటుంది. ఈ రూపం ఇతర బ్రాండ్‌ల పేర్ల పక్కన ఉంటుంది, వాటి డొమైన్‌ల పక్కన కాదు.
-
-site.brand.thelogofullcoloronlight = లోగో, పూర్తి రంగు { $slot-1 } లేతపై
-
-site.brand.thelogosbeams.v2 = లోగో కిరణాలు
-
 site.brand.theseassetsarefreetousefor = ఈ అసెట్‌లను స్వేచ్ఛగా వాడుకోవచ్చు: ప్రెస్‌కు, { $slot-1 } గురించి రాయడానికి, ఇంటిగ్రేషన్‌లకు, ఒక ప్రాజెక్ట్ { $slot-2 }తో పని చేస్తుందని చూపడానికి. ఖాతా లేదు, ఫారం లేదు, అనుమతి ఈమెయిల్ లేదు. కావలసింది తీసుకోండి.
-
-site.brand.thesolstonelogoisonerecipeon = { $slot-1 } లోగో ప్రతి ఉపరితలంపై ఒకే పద్ధతి: { $slot-2 }#E8913A{ $slot-3 } రింగ్, { $slot-4 }#FFCC33{ $slot-5 } కిరణాలతో. లోగో గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం (WCAG SC 1.4.3) దానికి వర్తించదు, sol నారింజ క్రీమ్‌పైనా తెలుపుపైనా నిలుస్తుంది. నారింజ { $slot-6 }టెక్స్ట్{ $slot-7 } వేరు, లేతపై అది పరిమాణాన్ని బట్టి విడిపోతుంది. సాధారణ పరిమాణపు నారింజ టెక్స్ట్, లింక్‌లతో సహా, { $slot-8 }#A15F17{ $slot-9 } వాడుతుంది. అది తెలుపుపై, సర్ఫేస్ క్రీమ్‌పై, tile క్రీమ్‌పై 4.5:1 దాటుతుంది. ఫోకస్ రింగ్‌లు మరియు పెద్ద టెక్స్ట్ నారింజ ఇంక్ { $slot-10 }#B06A1A{ $slot-11 } వాడవచ్చు. అది 3:1 దాటుతుంది. ముదురుపై నియమం తిరగబడుతుంది, sol నారింజ { $slot-12 }#E8913A{ $slot-13 } 4.5:1 దాటేది, 7.08:1 వద్ద.
-
-site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } లోగో సూర్యుడే: లోపల ఏమీ లేని రింగ్ చుట్టూ పది కిరణాలు. { $slot-2 }కంపెనీ వర్డ్‌మార్క్{ $slot-3 }‌లోనూ అవే కిరణాలు, అదే రింగ్ ఉంటాయి. లోపల "pbc" పట్టేలా దాన్ని వెడల్పుగా గీశారు. { $slot-4 } రింగ్‌ను ఉద్దేశపూర్వకంగా ఖాళీగా ఉంచారు. దాని వెనుక చట్రం గానీ, పలక గానీ అవసరం లేదు.
-
-site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } లోగో, లాకప్‌లు, యాప్ ఐకాన్, రంగులు, పదాలు. స్వేచ్ఛగా వాడుకోవచ్చు, ఖాతా అవసరం లేదు, ఇమెయిల్ ద్వారా అనుమతి తీసుకోనక్కర్లేదు. ఈ పేజీ మరెవరి సర్వర్ నుంచీ ఏదీ లోడ్ చేయదు.
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } లోగో, లాకప్‌లు, యాప్ ఐకాన్, రంగులు మరియు పదాలు. కావలసింది తీసుకోండి: ప్రెస్‌కు, { $slot-2 } గురించి రాయడానికి, మీ ప్రాజెక్ట్ దానితో పని చేస్తుందని చూపడానికి. ఖాతా లేదు, ఫారం లేదు, అనుమతి ఈమెయిల్ లేదు.
-
-site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } లోగో రింగ్ (ఇది గ్రాఫిక్, టెక్స్ట్ కాదు, కాబట్టి టెక్స్ట్ కాంట్రాస్ట్ నియమం దీనికి వర్తించదు); అలంకారానికి మాత్రమే
-
-site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } పాలెట్. { $slot-2 } వర్డ్‌మార్క్ అదే బంగారం మరియు నారింజ వాడుతుంది.
-
-site.brand.thesolsystem = sol సిస్టమ్
-
-site.brand.thetwocreamsaredistinctfromthe = రెండు క్రీమ్‌లు లోగో రంగులకు వేరు, ఒకదాని స్థానంలో మరొకటి పెట్టలేం. tile క్రీమ్ వెచ్చగా ఉంటుంది, ఐకాన్ లేదా QR tile వస్తువులా కనిపించేలా; సర్ఫేస్ క్రీమ్ పేజీ నేపథ్యాలకు దాదాపు తెలుపు. నాలుగు గ్రౌండ్‌లూ, వాటిలో తెలుపు మరియు ఇంక్, { $slot-1 }బ్రాండ్ సిస్టమ్{ $slot-2 } పేజీలో ఉన్నాయి.
-
-site.brand.thetypefacescomfortaaandinterareopen = టైప్‌ఫేస్‌లు, { $slot-1 }Comfortaa{ $slot-2 } మరియు { $slot-3 }Inter{ $slot-4 }, ఓపెన్ సోర్స్ మరియు స్వయంగా హోస్ట్ చేసినవి. ఈ పేజీ వాటిని { $slot-5 } నుండి అందిస్తుంది, ఫాంట్ CDN నుండి కాదు. ఏది ఏమి చేస్తుందో, పేరున్న టెక్స్ట్ స్టైల్‌లతో, { $slot-6 }బ్రాండ్ సిస్టమ్{ $slot-7 } పేజీలో ఉంది.
 
 site.brand.thewhy = ఎందుకు ఇలా
 
@@ -228,15 +86,7 @@ site.brand.thispageloadsnothingfromanyoneelse = ఈ పేజీ మరెవర
 
 site.brand.tilecream = tile క్రీమ్
 
-site.brand.using = వాడటం
-
 site.brand.usingthese = వీటిని వాడటం
-
-site.brand.whitefordarkbackgrounds = తెలుపు, ముదురు నేపథ్యాలకు
-
-site.brand.whitefordarkbackgroundsgarments = తెలుపు { $slot-1 } ముదురు నేపథ్యాలకు { $slot-2 } దుస్తులు
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } పారదర్శకం, తెరిచిన మధ్యభాగం
 
 site.branddayground.abrowserdrawsthemidnightshoweras = బ్రౌజర్ అర్ధరాత్రి నక్షత్రాల జల్లును కదలని కాంతి రేఖలుగా చూపిస్తుంది. ఈ బటన్ నొక్కితే apple పరికరాల్లోని { $slot-1 } యాప్‌లలోలాగే ఆ రేఖలు కదులుతాయి.
 
@@ -648,8 +498,6 @@ site.brandmerch.asquareinkclothwiththestacked = కుడి వైపు కి
 
 site.brandmerch.cloths = క్లాత్‌లు
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }రంగులు.{ $slot-2 } ఒక వస్తువు ఎన్ని వాడవచ్చో అనేది { $slot-3 }రంగులు మరియు గ్రౌండ్‌లు{ $slot-4 } కింద ఉంది. ప్రింట్ కోసం hex నుండి మార్చండి, { $slot-5 }బ్రాండ్ పేజీ{ $slot-6 } చెప్పినట్లు. వెండర్‌కు స్పాట్ రంగులు కావాలంటే, మా ప్రూఫ్‌లు sol ఆరెంజ్‌ను PMS 144 C కి మరియు sol గోల్డ్‌ను PMS 123 C కి సరిపోల్చాయి. వాటిని ప్రూఫ్‌పై hex తో సరిచూడండి.
-
 site.brandmerch.coversunrise = కవర్, సూర్యోదయం
 
 site.brandmerch.coversunset = కవర్, సూర్యాస్తమయం
@@ -665,8 +513,6 @@ site.brandmerch.eveningcream = సాయంత్రం, క్రీమ్
 site.brandmerch.eveningink = సాయంత్రం, ఇంక్
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }ఈ పేజీలోని ప్రతి పరిమాణం, దూరం మరియు స్థానం ఒక ప్రారంభ గైడ్.{ $slot-2 } చివరి నిర్ణయం కంటితో, నిజమైన వస్తువుపై, డిజైన్ మరియు ప్రూఫ్ సమయంలో తీసుకోబడుతుంది.
-
-site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }బ్రాండ్ వ్యవస్థ{ $slot-2 } భౌతిక వస్తువులపై ఎలా వెళ్తుంది: షర్ట్‌లు, బ్యాగ్‌లు, నోట్‌బుక్‌లు, ఫోన్ కేస్, మగ్, క్లాత్‌లు మరియు ట్యాగ్‌లు. ఇది పని రిఫరెన్స్, మరియు ఇది మారుతూ ఉంటుంది.
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = { $slot-1 } బ్రాండ్ వ్యవస్థ షర్ట్‌లు, బ్యాగ్‌లు, నోట్‌బుక్‌లు, ఫోన్ కేస్, మగ్, క్లాత్‌లు మరియు ట్యాగ్‌లపై ఎలా వెళ్తుంది. పని రిఫరెన్స్.
 
@@ -775,8 +621,6 @@ site.brandstickers.borderbody = మీరు పూర్తి బ్లీడ�
 site.brandstickers.branddownload = స్టిక్కర్‌లు ఆర్డర్ చేస్తున్నారా? ప్రింట్ ఫైల్‌లు, ప్రింట్ షాప్ కోసం నోట్ { $slot-1 }స్టిక్కర్ల పేజీ{ $slot-2 } లో ఉన్నాయి.
 
 site.brandstickers.brandnav = స్టిక్కర్‌లు
-
-site.brandstickers.brandstory = స్టిక్కర్‌లు: ప్రింట్ షాప్ కోసం నోట్‌తో ప్రతి స్టిక్కర్ ఫైల్
 
 site.brandstickers.clear = పారదర్శక వినైల్‌కు తెలుపు ఇంక్ కావాలి.
 
@@ -924,57 +768,27 @@ site.brandsystem.anobject = ఒక వస్తువు
 
 site.brandsystem.anobjectisagroundonelogo = ఒక వస్తువుపై ఒక నేపథ్యం, ఒక లోగో ఉంటాయి. ఒక గ్రాఫిక్, తయారీలోనే చేరే ఒక అలంకరణ వరకు వాడవచ్చు. రెండు రంగులకు మించకూడదు.
 
-site.brandsystem.anobjectusesoneortwocolors = నేపథ్యానికి అదనంగా వస్తువుపై ఒకటి లేదా రెండు రంగులు వాడవచ్చు. లోగోలోని బంగారు, నారింజ రంగులు దానిలో భాగమే కాబట్టి ఆ రెండు రంగుల లెక్కలోకి రావు. లోగో ఒకే రంగులో ఉంటే, అది ఇంక్, టోన్ లేదా foil అయినా, ఆ రెండింటిలో ఒకటిగా లెక్కించండి.
-
 site.brandsystem.asyoulookattheobjectthe = వస్తువును ఎదురుగా చూస్తే, సూర్యోదయానికి లోగో పై ఎడమ మూల నుంచి కనిపిస్తుంది. సూర్యాస్తమయానికి అది కింది కుడి మూలకు దిగుతుంది. లోగో పెద్దగా ఉంటుంది, అంచు దాటిన భాగం కనిపించదు. అదే ఆ వస్తువుపై ఉన్న ఏకైక లోగో, ఏకైక గ్రాఫిక్.
 
 site.brandsystem.atimeofday = రోజులో ఒక సమయం
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }body{ $slot-2 } · Inter, 17 px, ఇంక్
-
 site.brandsystem.brass = ఇత్తడి
-
-site.brandsystem.clearspace = ఖాళీ చోటు
 
 site.brandsystem.colors = రంగులు
 
-site.brandsystem.colorsandgrounds = రంగులు మరియు గ్రౌండ్‌లు
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }display{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = సాయంత్రం: లోగో కింది కుడి మూలకు దిగుతుంది
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = లోగోకు మించి { $slot-1 }ను గీయడానికి వాడేవన్నీ: కొన్ని సంఖ్యలు, ఒక స్థిర ప్యాలెట్, ఒక లైన్ వెయిట్, ఒక డ్రాయింగ్, ఒక ఫీల్డ్ మరియు ప్రతి వస్తువుకు ఒక నియమం. దానిలో ఎక్కువ భాగం లోగో సొంత జ్యామితి నుండి వస్తుంది; డ్రాయింగ్ denver‌పై ఆకాశం నుండి వస్తుంది.
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }చిన్న పై శీర్షిక{ $slot-2 } · Inter Bold, 13 px, నారింజ ఇంక్, చిన్న నారింజ గీత తర్వాత. అక్షరాల మధ్య అదనపు అంతరం లేదు.
-
-site.brandsystem.fromtilecreamforadebossor = tile క్రీమ్ నుండి, టోన్‌లో డీబాస్ లేదా టెక్స్‌చర్ కోసం. ఒక టోన్ గ్రౌండ్‌గా లెక్కించబడుతుంది.
-
-site.brandsystem.grounds = గ్రౌండ్‌లు
-
-site.brandsystem.hardwareandengravingneveranink = లోహపు భాగాలకు, చెక్కడానికి. ఇంక్‌గా ఎప్పుడూ వాడకూడదు.
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }హెడ్డింగ్{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
 site.brandsystem.howitworks = ఎలా పని చేస్తుంది
 
-site.brandsystem.howthelogoitselfisbuilt = లోగో ఎలా నిర్మించబడింది
-
-site.brandsystem.inks = ఇంక్‌లు
-
 site.brandsystem.insidefulldose = లోపల: పూర్తి డోస్
 
 site.brandsystem.inthelogoandthefieldangles = లోగోలో మరియు ఫీల్డ్‌లో కోణాలు 36° లేదా దాని సగాలు, 18°, 9° మరియు 4.5°, ప్రతి సరళ రేఖ ఐదు దిశల్లో ఒకదానిపై నడుస్తుంది, 18°, 54°, 90°, 126° లేదా 162°, మరియు 30°, 45° లేదా 60° వద్ద ఏదీ ఉండదు.
 
-site.brandsystem.kind = రకం
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }పరిచయ పేరా{ $slot-2 } · Inter, 19 px, లేత ఇంక్
 
 site.brandsystem.liketherestofthebrandpages = మిగతా బ్రాండ్ పేజీల లాగా, ఈ పేజీ మరొకరి సర్వర్ నుండి ఏదీ లోడ్ చేయదు, కుకీలు పెట్టదు.
-
-site.brandsystem.material = మెటీరియల్
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }మెటా{ $slot-2 } · Inter, 13.5 px, మసక ఇంక్
 
@@ -984,15 +798,7 @@ site.brandsystem.middaythelogoatthetopof = మధ్యాహ్నం: లో�
 
 site.brandsystem.morningthelogocomesinatthe = ఉదయం: పై ఎడమ మూల నుంచి లోగో కనిపిస్తుంది
 
-site.brandsystem.numbers = సంఖ్యలు
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }వస్తువుపై,{ $slot-2 } గీతలు కొనలు దాటాక దాదాపు 3 mm వద్ద ఆగుతాయి. మొదట ఈ దూరం తీసుకుని నిజమైన వస్తువుపై సరిచూడండి, అవసరమైతే మార్చండి. చోటు చేయడానికి నమూనాలో ఏ భాగాన్నీ కత్తిరించకూడదు.
-
 site.brandsystem.onanobjectthesolarinstrumentclose = ఒక వస్తువుపై: సోలార్ ఇన్‌స్ట్రుమెంట్ దగ్గరగా, దాని లైన్‌లు లోగో కొనలను కొంచెం దాటి ఆగుతాయి
-
-site.brandsystem.onanobjectthewordcomesfrom = ఒక వస్తువుపై పదం రెండు లాకప్‌లలో ఒకదాని నుండి ఔట్‌లైన్‌లుగా వస్తుంది; ఫాంట్‌లో ఎప్పుడూ టైప్ చేయకూడదు. అది ఎప్పుడూ లోయర్‌కేస్‌లోనే ఉండాలి; దానితో ట్యాగ్‌లైన్ గానీ, రెండో టైప్‌ఫేస్ గానీ ఎప్పుడూ ఉండకూడదు. ఏ లాకప్ ఎక్కడ వాడాలనే వివరాలు, ఫైళ్లు { $slot-1 }బ్రాండ్ పేజీ{ $slot-2 }లో ఉన్నాయి.
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }స్క్రీన్‌పై,{ $slot-2 } లోగో కొనలు దాటి ఒక రింగ్ వ్యాసార్ధం ఖాళీగా ఉంచండి. దాని లోపలికి గ్రౌండ్ మాత్రమే వెళ్తుంది.
 
 site.brandsystem.onascreenthelogocrossesthe = స్క్రీన్‌పై లోగో రోజంతా స్క్రీన్‌ను దాటుతుంది. అది { $slot-1 }dayground{ $slot-2 }. ముద్రించిన లేదా చేసిన వస్తువు దానిలో ఒక క్షణాన్ని ఎంచుకుంటుంది.
 
@@ -1006,21 +812,11 @@ site.brandsystem.ontheoutsideofanobjectthe = వస్తువు బయట ఫ
 
 site.brandsystem.outsideconstructiondose = బయట: నిర్మాణ డోస్
 
-site.brandsystem.physicalthingsstartonalightground = వస్తువులకు ముందుగా లేత నేపథ్యం వాడండి. మెటీరియల్‌కు సరిపోతే ఇంక్ రంగు వాడవచ్చు. కాపీ చేయాల్సిన hex విలువలు { $slot-1 }బ్రాండ్ పేజీ{ $slot-2 }లో ఉన్నాయి.
-
 site.brandsystem.retiredandnotusedonanythingnew = రిటైర్ అయింది, కొత్త దేనిపైనా వాడబడదు: లాటిస్, టైల్‌లు, రోజెట్, ఫ్యాన్, ఏకకేంద్ర రింగ్‌లు మరియు ప్రతి కటౌట్.
 
 site.brandsystem.seehowagentsreadit = ఏజెంట్‌లు దీన్ని ఎలా చదువుతాయో చూడండి
 
 site.brandsystem.sixdatepathsfromthelongestday = అతి పొడవైన రోజు నుంచి అతి చిన్న రోజు వరకు ఆరు తేదీల మార్గాలు 6:00 నుంచి 18:00 వరకు గంటలను దాటుతాయి. క్షితిజానికి పైన 20°, 40°, 60° వద్ద చాపలు ఉంటాయి. క్షితిజం చుట్టూ ప్రతి 10°కు ఒక గుర్తు ఉంటుంది. గీతలు లోగో కొనలను కొద్దిగా దాటిన తర్వాత ఆగుతాయి. ఈ చిత్రం నిజమైన ఆకాశాన్ని అనుసరిస్తుంది, ఐదు దిశలను కాదు.
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol గోల్డ్ #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol ఆరెంజ్ #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }టెక్స్ట్ చర్య{ $slot-2 } · Inter Bold, 16 px, ఆరెంజ్ ఇంక్, 3 px కింద 1 px అండర్‌లైన్
-
-site.brandsystem.thebrandsystemsolstone = బ్రాండ్ వ్యవస్థ · { $slot-1 }
-
-site.brandsystem.thedrawing = డ్రాయింగ్
 
 site.brandsystem.thedrawingthesolarinstrument = డ్రాయింగ్: సోలార్ ఇన్‌స్ట్రుమెంట్
 
@@ -1036,13 +832,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }గ్రాఫ�
 
 site.brandsystem.theline = లైన్
 
-site.brandsystem.thelogoscolorsandthecolors = లోగో రంగులు, గ్రాఫిక్ రంగులు. బ్రాండ్ పేజీలో ఆరెంజ్ టెక్స్ట్‌కు మరింత ముదురు ఆరెంజ్ ఇంక్ వాడతాం.
-
 site.brandsystem.thelogowiththesevenradiias = ఏడు వ్యాసార్థాలను వృత్తాలుగా, ఐదు దిశలను కేంద్రం గుండా వెళ్లే లైన్‌లుగా చూపే లోగో
 
 site.brandsystem.thenumbers = సంఖ్యలు
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = ప్యాలెట్ స్థిరం: నాలుగు గ్రౌండ్‌లు, రెండు ఇంక్‌లు, రెండు టోన్‌లు, ఒక మెటీరియల్. ఒకే మినహాయింపు { $slot-1 }dayground ఉత్తర దీపాల్లోని{ $slot-2 } ఆకుపచ్చ, ఊదా రంగులు. అవి అతి చీకటి గంటల్లో మాత్రమే కనిపిస్తాయి.
 
 site.brandsystem.thereisonelineweightthehairline = లైన్ మందం ఒక్కటే: హెయిర్‌లైన్. పక్కనున్న లోగో రింగ్ స్ట్రోక్ మందంలో అది పదో వంతు. అందువల్ల లైన్ సూర్యుడికి తగిన నిష్పత్తిలో ఉంటుంది. ప్రత్యేకంగా చూపాలంటే రంగుతోనే చూపాలి, లైన్ మందం మార్చి కాదు.
 
@@ -1058,29 +850,15 @@ site.brandsystem.thesolarinstrumentisachartof = సోలార్ ఇన్‌�
 
 site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } యాప్ మీరు దానితో పంచుకున్నదాన్ని స్వీకరిస్తుంది, అదంతా మీ జర్నల్‌లోకి వెళ్తుంది.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } బ్రాండ్ వ్యవస్థ: సంఖ్యలు, రంగులు మరియు గ్రౌండ్‌లు, ఒక లైన్, సోలార్ ఇన్‌స్ట్రుమెంట్, ఫీల్డ్, రోజులో ఒక సమయంలో లోగో, పదం మరియు టైప్. ఈ పేజీ మరొకరి సర్వర్ నుండి ఏదీ లోడ్ చేయదు.
-
 site.brandsystem.thesystemisbuiltfromsevenradii = ఈ వ్యవస్థకు ఆధారం ఏడు వ్యాసార్థాలు, ఒక కోణం. మొదటి ఐదూ లోగోలోనివే: 5.632, 6.5, 7.368, 9.118, 13.5. ఈ కొలతల్లో బీమ్‌లు 13.5 వరకు వెళ్తాయి. మరో రెండు కొలతలు ఈ వ్యవస్థను పేజీ, ఉత్పత్తి పరిమాణాలకు విస్తరిస్తాయి: 13.5 × φ, 13.5 × φ².
 
 site.brandsystem.theword = పదం
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }tile క్రీమ్ #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }సర్ఫేస్ క్రీమ్ #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }తెలుపు #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }ఇంక్ #1A1A1A
-
-site.brandsystem.tones = టోన్‌లు
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = రెండు టైప్‌ఫేస్‌లు: display కోసం Comfortaa, టెక్స్ట్ కోసం Inter. అంతా లోయర్‌కేస్‌లో ఉంటుంది. దేనికి ఎంత ప్రాధాన్యమో పేరు ఉన్న కొద్ది శైలుల పరిమాణం, మందం, రంగు చూపిస్తాయి.
-
-site.brandsystem.type = టైప్
 
 site.brandsystem.updatednovember15 = నవంబర్ 15న అప్‌డేట్ అయింది
 
 site.brandsystem.use = వాడకం
 
 site.brandsystem.useitlightwithinklineson = దీన్ని లేతగా వాడండి, క్రీమ్‌పై ఇంక్ లైన్‌లతో, లేదా ముదురుగా, ఇంక్‌పై క్రీమ్ లైన్‌లతో. లోగో తన సొంత గోల్డ్‌ను మరియు ఆరెంజ్‌ను ఉంచుకుంటుంది. అది వస్తువు యొక్క ఒకే గ్రాఫిక్, కాబట్టి మరేమీ దానితో చేరదు.
-
-site.brandsystem.usingthis = దీన్ని వాడడం
-
-site.brandsystem.whatanobjectorapageis = ఒక వస్తువు లేదా పేజీ దేనితో తయారవుతుందో ఇది చెబుతుంది. ఇంక్ ఒక పూర్తి గ్రౌండ్, డార్క్ మోడ్ కాదు.
 
 site.brandsystem.whatgoesintoyourjournal = మీ జర్నల్‌లోకి వెళ్లేవి
 
@@ -4802,8 +4580,6 @@ site.pagegallery.sleepchart = నిద్ర, శక్తి
 site.pagegallery.day = రోజు
 site.pagegallery.month = నెల
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-2 }{ $slot-3 }{ $slot-4 } పైన { $slot-1 } లోగో, Comfortaa Bold లో: దుస్తులు, స్టిక్కర్‌లు, ప్రింట్ కోసం సిస్టమ్‌లోని మొదటి లాకప్. ప్రతి ఉపరితలంపై పూర్తి రంగులో (క్రీమ్ { $slot-5 } లేతపై బ్రాండ్ నారింజ నిలుస్తుంది), ముదురు దుస్తులపై తెలుపు రంగులో వాడండి. కిరణాలు, URL కలిసి ఉండాలి. కత్తిరించవద్దు.
-
 site.brand.w1.altattention = { $slot-1 } స్థితి లోగో: శ్రద్ధ అవసరం
 
 site.brand.w1.altconnecting = { $slot-1 } స్థితి లోగో: కనెక్ట్ అవుతోంది
@@ -5287,8 +5063,6 @@ site.brand.w1.tsbody = { $slot-1 }body{ $slot-2 } · Inter, వెబ్‌ల�
 site.brand.w1.tsdisplay = { $slot-1 }display{ $slot-2 } · Comfortaa Bold, చిన్న అక్షరాలు
 
 site.brand.w1.tseyebrow = { $slot-1 }చిన్న పై శీర్షిక{ $slot-2 } · Inter Bold, 13 px, నారింజ వచనం (లేతలో #A15F17 / ముదురులో #F2A451), చిన్న నారింజ గీత తర్వాత. అక్షరాల మధ్య అదనపు అంతరం లేదు, పెద్ద అక్షరాలు లేవు.
-
-site.brand.w1.typeintro = రెండు టైప్‌ఫేస్‌లు: display కోసం Comfortaa, వచనం కోసం Inter. రెండూ ఓపెన్ సోర్స్, ఫాంట్ CDN నుండి కాకుండా { $slot-1 } నుండి స్వయంగా హోస్ట్ చేసినవి. అంతా చిన్న అక్షరాల్లోనే ఉంటుంది, కాబట్టి ఏడు పేరున్న శైలుల ద్వారా పరిమాణం, బరువు, రంగు క్రమాన్ని చూపిస్తాయి.
 
 site.brand.w1.voiceintro = కాపీ చేసుకోవడానికి సిద్ధంగా ఉన్న వివరణలు, { $slot-1 } గురించి రాయడానికి నాలుగు నియమాలు.
 

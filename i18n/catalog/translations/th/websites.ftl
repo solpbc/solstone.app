@@ -1,24 +1,6 @@
 site.brand.afewthingstoprotectthepeople = ข้อปฏิบัติบางอย่างเพื่อปกป้องคนที่เชื่อถือชื่อเหล่านี้
 
-site.brand.appicon = ไอคอนแอป
-
-site.brand.appiconcream = app-icon-cream
-
-site.brand.appiconcreamsquircle = app-icon-cream-squircle
-
-site.brand.appiconqrtilegroundtheonly = พื้นไอคอนแอปและไทล์ QR เป็นสีครีมเฉดเดียวที่ใช้กับไอคอน
-
-site.brand.appicontransparent = app-icon-transparent
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = ใส่กรอบ
-
 site.brand.brandsolstone = แบรนด์ · { $slot-1 }
-
-site.brand.canonicalencodessolstoneappscanverified = แบบมาตรฐาน เข้ารหัส { $slot-1 } ผ่านการทดสอบสแกนแล้ว
-
-site.brand.contentonlyonlightnormalsizetext = ใช้กับเนื้อหาบนพื้นสว่างเท่านั้น ข้อความขนาดปกติและลิงก์ใช้ #A15F17 ส่วนเส้นกรอบโฟกัส { $slot-1 } ข้อความขนาดใหญ่ใช้สีนี้ได้ (3:1) ไม่ใช้กับโลโก้หรือข้อความบนพื้นเข้ม
 
 site.brand.copy = คัดลอก
 
@@ -34,91 +16,25 @@ site.brand.copyhexffcc33 = คัดลอกรหัส hex #FFCC33
 
 site.brand.copysvg = คัดลอก { $slot-1 }
 
-site.brand.daygroundthelogoasatimeof = dayground ใช้โลโก้เป็นพื้นหลังที่เปลี่ยนตามช่วงเวลา พร้อมข้อกำหนดฉบับเต็มและพื้นที่ให้ลองเล่น
-
 site.brand.dodont = ควรทำ { $slot-1 } ไม่ควรทำ
-
-site.brand.dontboxed = ไม่ควรใส่กรอบ
-
-site.brand.dontmodifythelogosnorecoloring = ห้ามดัดแปลงโลโก้ ทั้งการเปลี่ยนสี (ยกเว้นตามกฎการเข้าถึงข้างต้น) การยืด การหมุน และการใส่เอฟเฟกต์
-
-site.brand.dontrecolored = ไม่ควรเปลี่ยนสี
-
-site.brand.dontrotated = ไม่ควรหมุน
-
-site.brand.dontshadowed = ไม่ควรใส่เงา
-
-site.brand.dontstretched = ไม่ควรยืด
 
 site.brand.dontuseourlogosornames = อย่าใช้โลโก้หรือชื่อของเราให้เข้าใจว่า { $slot-1 } สร้าง รับรอง หรือเกี่ยวข้องกับสิ่งที่เราไม่ได้สร้างหรือไม่มีส่วนร่วม
 
 site.brand.dontusethemasyourown = อย่าใช้เป็นอัตลักษณ์ของผลิตภัณฑ์ แอป หรือบัญชีโซเชียลของคุณ หรือในลักษณะที่คนทั่วไปจะเข้าใจว่า "นี่คือ { $slot-1 }"
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }ดาวน์โหลดชุด { $slot-2 } ทั้งหมด{ $slot-3 } ครบทุกแบบและทุกขนาด เป็น { $slot-4 } + { $slot-5 } + { $slot-6 }
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } บนพื้น { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7.08:1 { $slot-6 }ผ่าน{ $slot-7 } ทั้งข้อความและโลโก้
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } บนพื้น { $slot-3 }#FCF3E4{ $slot-4 } (ครีมสำหรับไทล์) { $slot-5 } 2.23:1 ไม่ผ่านสำหรับ{ $slot-6 }ข้อความ{ $slot-7 } → ใช้ { $slot-8 }#A15F17{ $slot-9 } (4.58:1) สำหรับข้อความสีส้ม หรือ { $slot-10 }#B06A1A{ $slot-11 } สำหรับเส้นกรอบโฟกัสและข้อความขนาดใหญ่ (3.88:1) ใช้กับ{ $slot-12 }โลโก้{ $slot-13 }ได้
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } บนพื้น { $slot-3 }#FEFCF8{ $slot-4 } (ครีมสำหรับพื้นหน้าเว็บ) { $slot-5 } 2.40:1 ไม่ผ่านสำหรับ{ $slot-6 }ข้อความ{ $slot-7 } → ใช้ { $slot-8 }#A15F17{ $slot-9 } (4.92:1) สำหรับข้อความสีส้ม หรือ { $slot-10 }#B06A1A{ $slot-11 } สำหรับเส้นกรอบโฟกัสและข้อความขนาดใหญ่ (4.16:1) ใช้กับ{ $slot-12 }โลโก้{ $slot-13 }ได้ (เป็นภาพกราฟิก)
-
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } บนพื้น { $slot-3 }#FFFFFF{ $slot-4 } { $slot-5 } 2.46:1 ไม่ผ่านสำหรับ{ $slot-6 }ข้อความ{ $slot-7 } → ใช้ { $slot-8 }#A15F17{ $slot-9 } (5.04:1) สำหรับข้อความสีส้ม หรือ { $slot-10 }#B06A1A{ $slot-11 } สำหรับเส้นกรอบโฟกัสและข้อความขนาดใหญ่ (4.27:1) ใช้กับ{ $slot-12 }โลโก้{ $slot-13 }ได้
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = สำหรับพื้นหลังสีเข้ม
-
-site.brand.foundations = พื้นฐาน
-
-site.brand.fullcolorforlightbackgrounds = แบบสีเต็มสำหรับพื้นหลังสีสว่าง
-
-site.brand.fullcolorondarkhighcontrastsurfaces = แบบสีเต็ม { $slot-1 } บนพื้นเข้มหรือพื้นคอนทราสต์สูง
-
 site.brand.hex = hex
 
-site.brand.horizontallockup = ชุดจัดวางตราและชื่อแนวนอน
-
 site.brand.howthelogoisbuilt = โลโก้สร้างขึ้นอย่างไร
-
-site.brand.iossourcefullbleedcreamsquareios = ต้นฉบับ iOS { $slot-1 } สี่เหลี่ยมสีครีมเต็มขอบ iOS ตัดให้เป็นทรงสี่เหลี่ยมมุมโค้งแบบ squircle ไอคอน { $slot-2 } { $slot-3 } { $slot-4 } ใช้ต้นฉบับเดียวกัน
-
-site.brand.lockup = ชุดจัดวางตราและชื่อ
-
-site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
-
-site.brand.lockupsolstoneappwhite = lockup-{ $slot-1 }-app-white
-
-site.brand.lockupsolstonehorizontal = lockup-{ $slot-1 }-horizontal
-
-site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
-
-site.brand.logoswordmarks = โลโก้ { $slot-1 } เวิร์ดมาร์ก
-
-site.brand.mark = เครื่องหมาย
-
-site.brand.markblack = เครื่องหมายสีดำ
-
-site.brand.markwhite = เครื่องหมายสีขาว
 
 site.brand.name = ชื่อ
 
 site.brand.notsurejustasktheresa = ไม่แน่ใจ? ถามได้ทางแบบฟอร์มติดต่อที่ { $slot-1 }solpbc.org/contact{ $slot-2 }
 
-site.brand.onelogoacrosstheecosystemthesolstone = ใช้โลโก้เดียวกันทุกที่ คือโลโก้ { $slot-1 } ขนาดเต็ม ใช้สีส้ม sol { $slot-2 }#E8913A{ $slot-3 } ทั้งหมด ใช้แบบสี่เหลี่ยมมุมโค้งแบบ squircle สำเร็จรูปเป็นหลัก (เหมือนไอคอนแอปที่ติดตั้งแล้ว) แบบสี่เหลี่ยมเต็มขอบเป็นต้นฉบับของ iOS ส่วนแบบโปร่งใสตรงกลางโล่งใช้กับ { $slot-4 } { $slot-5 } { $slot-6 }
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }ย่อหน้าเดียว{ $slot-2 }{ $slot-3 } คือแพลตฟอร์ม journal ส่วนตัว แอป { $slot-4 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ จากข้อมูลนั้นเกิดความสามารถที่ไม่มีใครทำได้ด้วยตัวเอง ทั้งกราฟความรู้ของทุกคนและทุกโครงการในชีวิตคุณ และการค้นหาได้ทั่วทั้ง journal ความจำอัตโนมัติที่ทำงานอยู่เบื้องหลัง คุณจึงอยู่กับสิ่งตรงหน้าได้เต็มที่ journal ของคุณเป็นส่วนตัวเสมอและเป็นของคุณคนเดียว บริษัทที่สร้างคือ { $slot-5 } ซึ่งเป็น public benefit corporation ที่มีข้อผูกพันตามเอกสารจัดตั้งบริษัทซึ่งมีผลตามกฎหมาย และบังคับให้รักษาความเป็นส่วนตัวของข้อมูลและอำนาจควบคุมของเจ้าของ journal เป็นโอเพนซอร์ส โฮสต์เองได้ และมีบริการเสริมที่คุณไว้วางใจได้
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }ประโยคเดียว{ $slot-2 }ความจำอัตโนมัติที่ทำงานอยู่เบื้องหลัง คุณจึงอยู่กับสิ่งตรงหน้าได้เต็มที่
 
-site.brand.orangeink = สีส้มสำหรับตัวอักษร
-
-site.brand.orangelogovstext = สีส้มสำหรับโลโก้และข้อความ
-
 site.brand.ourpaletteisdefinedinhexfor = ชุดสีของเรากำหนดเป็นรหัส hex สำหรับงานพิมพ์ ให้แปลงจาก hex ในขั้นตอนที่มีการจัดการสี ใช้ hex เป็นค่าอ้างอิงเสมอ หากโรงพิมพ์ต้องใช้สีพิเศษ ให้เลือกจากปรู๊ฟเทียบกับรหัส hex เพราะไม่มีสี Pantone ตายตัวที่ให้สีตรงกับหน้าจอทุกประการ
-
-site.brand.pagewebsurfacebackgroundneveranicon = พื้นหลังหน้าเว็บ / พื้นผิวเว็บ ห้ามใช้เป็นพื้นไอคอน
 
 site.brand.pdf = { $slot-1 }
 
@@ -128,31 +44,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = คิวอาร์โค้ด
-
-site.brand.qrcream = คิวอาร์โค้ดสีครีม
-
-site.brand.qrwhite = คิวอาร์โค้ดสีขาว
-
-site.brand.recolored = เปลี่ยนสี
-
 site.brand.rgb = rgb
-
-site.brand.rotated = หมุน
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = ทดสอบสแกนด้วยตัวถอดรหัสสองตัวแล้ว เข้ารหัส { $slot-1 }{ $slot-2 }{ $slot-3 } ขนาดพิมพ์ขั้นต่ำประมาณ 2{ $slot-4 }ซม. / 0.8{ $slot-5 }นิ้ว เว้นขอบว่างไว้ ห้ามเปลี่ยนสีหรือตัดขอบ แบบมาตรฐานสีครีมใช้กับพื้นครีมหรือสีกลาง ส่วนแบบรองสีขาวใช้กับพื้นขาวล้วน
-
-site.brand.secondaryonlyforpurewhitesurfaces = แบบรอง สำหรับพื้นขาวล้วนเท่านั้น
-
-site.brand.seethefulldesignstoryofthe = อ่านเรื่องการออกแบบโลโก้ฉบับเต็ม
-
-site.brand.shadowed = ใส่เงา
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }แบบสั้น{ $slot-2 }ความจำที่เอเจนต์ของคุณใช้ทำงานได้ อยู่บนอุปกรณ์ของคุณ และเป็นของคุณเอง
-
-site.brand.singlecolorblackprintlimitedcolor = สีดำสีเดียว { $slot-1 } สำหรับงานพิมพ์หรืองานที่จำกัดสี
-
-site.brand.slogans = คำขวัญ
 
 site.brand.solgold = สีทอง sol
 
@@ -180,47 +72,13 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = คิวอาร์โค�
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = คิวอาร์โค้ด { $slot-1 } พื้นขาว เข้ารหัส { $slot-2 }
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = ยืด
-
 site.brand.surfacecream = สีครีมสำหรับพื้นหน้าเว็บ
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = นี่คือหลักเดียวกับที่เราใช้กับผลิตภัณฑ์ เปิดเครื่องมือสำหรับนักพัฒนาบนหน้าแบรนด์นี้แล้วจะไม่พบอะไร ไม่มีบัญชี ไม่มีการติดตาม ไม่มีคุกกี้ ไม่มีการวิเคราะห์ และไม่มีอะไรจากบุคคลที่สาม เราขอสร้างความไว้วางใจแทนการวัดผล
 
-site.brand.thebrandsystemthenumbersthecolors = ระบบแบรนด์ ตัวเลข สี เครื่องบอกเวลาจากดวงอาทิตย์ พื้นหลัง และแบบอักษร
-
-site.brand.thecreams = สีครีม
-
-site.brand.theinstallediconlookcreamsquirclebaked = เหมือนไอคอนแอปที่ติดตั้งแล้ว { $slot-1 } มีพื้นครีมทรงสี่เหลี่ยมมุมโค้งแบบ squircle ในตัว (มุมโปร่งใส) ใช้กับสไลด์ เอกสาร { $slot-2 } งานทั่วไป
-
-site.brand.thelogobesidesolstonewithnodomain = โลโก้อยู่ข้าง { $slot-1 }{ $slot-2 }{ $slot-3 } ไม่มีส่วนท้ายของโดเมน และขยายโลโก้ให้สมดุลกับเวิร์ดมาร์ก ใช้กับผนังรายชื่อผู้สนับสนุน ตารางรายชื่อพาร์ตเนอร์ หรือแถวโลโก้ที่แบบซ้อนด้านบนจะดูเบาเกินไปข้างชุดไอคอนและเวิร์ดมาร์กของแบรนด์อื่น แบบซ้อนใช้ { $slot-4 }.app{ $slot-5 } ส่วนแบบนี้ใช้วางข้างชื่อแบรนด์อื่นโดยไม่แสดงโดเมน
-
-site.brand.thelogofullcoloronlight = โลโก้แบบสีเต็ม { $slot-1 } บนพื้นสว่าง
-
-site.brand.thelogosbeams.v2 = ลำแสงของโลโก้
-
 site.brand.theseassetsarefreetousefor = ใช้ไฟล์เหล่านี้ได้ฟรี ทั้งสำหรับสื่อ เขียนถึง { $slot-1 } เชื่อมระบบ หรือแสดงว่าโครงการใช้กับ { $slot-2 } ได้ โดยไม่ต้องมีบัญชี กรอกแบบฟอร์ม หรือส่งอีเมลขออนุญาต เลือกใช้ตามต้องการ
-
-site.brand.thesolstonelogoisonerecipeon = โลโก้ { $slot-1 } ใช้สูตรเดียวกันทุกที่ วงแหวนสี { $slot-2 }#E8913A{ $slot-3 } กับลำแสงสี { $slot-4 }#FFCC33{ $slot-5 } โลโก้เป็นกราฟิก จึงไม่อยู่ภายใต้กฎคอนทราสต์ข้อความ (WCAG SC 1.4.3) และใช้สีส้ม sol บนพื้นครีมหรือขาวได้ ส่วน{ $slot-6 }ข้อความ{ $slot-7 }สีส้มบนพื้นสว่างต้องเลือกตามขนาด ข้อความขนาดปกติและลิงก์ใช้ { $slot-8 }#A15F17{ $slot-9 } ซึ่งผ่าน 4.5:1 บนพื้นขาว พื้นครีมสำหรับหน้าเว็บ และพื้นครีมสำหรับไทล์ เส้นกรอบโฟกัสและข้อความขนาดใหญ่ใช้สีส้มสำหรับตัวอักษร { $slot-10 }#B06A1A{ $slot-11 } ได้เพราะผ่าน 3:1 บนพื้นเข้มให้สลับไปใช้สีส้ม sol { $slot-12 }#E8913A{ $slot-13 } ซึ่งผ่าน 4.5:1 ด้วยอัตราส่วน 7.08:1
-
-site.brand.thesolstonelogoisthesunitself.v2 = โลโก้ { $slot-1 } คือดวงอาทิตย์ มีลำแสงสิบแฉกรอบวงแหวนเปิด และไม่มีอะไรอยู่ข้างใน { $slot-2 }เวิร์ดมาร์กบริษัท{ $slot-3 } ใช้ลำแสงและวงแหวนแบบเดียวกัน แต่ขยายวงให้กว้างพอใส่ "pbc" เราตั้งใจให้วงแหวนของ { $slot-4 } เปิดไว้ จึงไม่ต้องมีกรอบหรือแผ่นรองด้านหลัง
-
-site.brand.thesolstonelogolockupsappiconcolors = โลโก้ ชุดจัดวางตราและชื่อ ไอคอนแอป สี และถ้อยคำของ { $slot-1 } ใช้ได้ฟรีโดยไม่ต้องมีบัญชีหรือส่งอีเมลขออนุญาต หน้านี้ไม่โหลดอะไรจากเซิร์ฟเวอร์ของผู้อื่น
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = โลโก้ ชุดจัดวางตราและชื่อ ไอคอนแอป สี และถ้อยคำของ { $slot-1 } เลือกใช้ตามต้องการ สำหรับสื่อ เขียนถึง { $slot-2 } หรือแสดงว่าโครงการของคุณใช้กับแพลตฟอร์มนี้ได้ โดยไม่ต้องมีบัญชี กรอกแบบฟอร์ม หรือส่งอีเมลขออนุญาต
-
-site.brand.thesolstonelogosringagraphic.v2 = วงแหวนของโลโก้ { $slot-1 } (เป็นกราฟิก ไม่ใช่ข้อความ จึงอยู่นอกกฎคอนทราสต์ข้อความ) ใช้ตกแต่งเท่านั้น
-
-site.brand.thesolstonepalettethesolpbcwordmark = ชุดสีของ { $slot-1 } เวิร์ดมาร์ก { $slot-2 } ใช้สีทองและสีส้มเดียวกัน
-
-site.brand.thesolsystem = ระบบ sol
-
-site.brand.thetwocreamsaredistinctfromthe = สีครีมสองเฉดแยกจากสีโลโก้และใช้แทนกันไม่ได้ สีครีมสำหรับไทล์อุ่นกว่า ช่วยให้ไอคอนหรือไทล์ QR ดูเป็นชิ้นชัดเจน ส่วนสีครีมสำหรับพื้นหน้าเว็บเกือบขาว ดูพื้นหลังทั้งสี่แบบ รวมถึงสีขาวและสีหมึก ที่หน้า{ $slot-1 }ระบบแบรนด์{ $slot-2 }
-
-site.brand.thetypefacescomfortaaandinterareopen = แบบอักษร { $slot-1 }Comfortaa{ $slot-2 } และ { $slot-3 }Inter{ $slot-4 } เป็นโอเพนซอร์สและเราโฮสต์เอง หน้านี้โหลดฟอนต์จาก { $slot-5 } โดยตรง ไม่ผ่าน CDN ฟอนต์ ดูหน้าที่และสไตล์ข้อความของแต่ละแบบได้ที่หน้า{ $slot-6 }ระบบแบรนด์{ $slot-7 }
 
 site.brand.thewhy = เหตุผล
 
@@ -228,15 +86,7 @@ site.brand.thispageloadsnothingfromanyoneelse = หน้านี้ไม่�
 
 site.brand.tilecream = สีครีมสำหรับไทล์
 
-site.brand.using = การใช้
-
 site.brand.usingthese = การใช้ไฟล์อัตลักษณ์แบรนด์
-
-site.brand.whitefordarkbackgrounds = แบบสีขาวสำหรับพื้นหลังสีเข้ม
-
-site.brand.whitefordarkbackgroundsgarments = แบบสีขาว { $slot-1 } สำหรับพื้นหลังสีเข้ม { $slot-2 } เสื้อผ้า
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } แบบโปร่งใส ตรงกลางโล่ง
 
 site.branddayground.abrowserdrawsthemidnightshoweras = เบราว์เซอร์วาดฝนดาวตกช่วงเที่ยงคืนเป็นเส้นนิ่ง ปุ่มนี้จะเล่นภาพเส้นดาวตกแบบเดียวกับแอป { $slot-1 } บนอุปกรณ์ apple
 
@@ -648,8 +498,6 @@ site.brandmerch.asquareinkclothwiththestacked = ผ้าสี่เหลี�
 
 site.brandmerch.cloths = ผ้า
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }สี{ $slot-2 } ดูจำนวนสีที่ใช้ได้ต่อชิ้นใน{ $slot-3 }สีและพื้นหลัง{ $slot-4 } สำหรับงานพิมพ์ ให้แปลงจาก hex ตามที่ระบุใน{ $slot-5 }หน้าแบรนด์{ $slot-6 } หากผู้ผลิตต้องใช้สีพิเศษ ปรู๊ฟของเราจับคู่สีส้ม sol กับ PMS 144 C และสีทอง sol กับ PMS 123 C ตรวจปรู๊ฟเทียบกับค่า hex
-
 site.brandmerch.coversunrise = ปกยามพระอาทิตย์ขึ้น
 
 site.brandmerch.coversunset = ปกยามพระอาทิตย์ตก
@@ -665,8 +513,6 @@ site.brandmerch.eveningcream = ตอนเย็น สีครีม
 site.brandmerch.eveningink = ตอนเย็น สีหมึก
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }ทุกขนาด ระยะ และตำแหน่งในหน้านี้เป็นจุดเริ่มต้น{ $slot-2 } ตัดสินด้วยสายตาจากชิ้นงานจริงในขั้นออกแบบและตรวจปรู๊ฟ
-
-site.brandmerch.howthebrandsystemgoesontophysical = วิธีนำ{ $slot-1 }ระบบแบรนด์{ $slot-2 }มาใช้กับเสื้อ กระเป๋า สมุด เคสโทรศัพท์ แก้ว ผ้า และป้ายห้อย ใช้อ้างอิงระหว่างทำงานได้และจะปรับต่อไป
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = วิธีใช้ระบบแบรนด์ { $slot-1 } กับเสื้อ กระเป๋า สมุด เคสโทรศัพท์ แก้ว ผ้า และป้ายห้อย สำหรับอ้างอิงระหว่างทำงาน
 
@@ -775,8 +621,6 @@ site.brandstickers.borderbody = ร้านส่วนใหญ่จะเพ
 site.brandstickers.branddownload = กำลังจะสั่งทำสติกเกอร์? ไฟล์งานพิมพ์และข้อความสำหรับร้านพิมพ์อยู่ที่{ $slot-1 }หน้าสติกเกอร์{ $slot-2 }
 
 site.brandstickers.brandnav = สติกเกอร์
-
-site.brandstickers.brandstory = สติกเกอร์: ไฟล์สติกเกอร์ทุกแบบ พร้อมข้อความสำหรับร้านพิมพ์
 
 site.brandstickers.clear = ไวนิลใสต้องใช้หมึกขาว
 
@@ -924,57 +768,27 @@ site.brandsystem.anobject = ชิ้นงาน
 
 site.brandsystem.anobjectisagroundonelogo = แต่ละชิ้นมีพื้นหลังหนึ่งสี โลโก้หนึ่งแบบ ภาพกราฟิกอย่างมากหนึ่งภาพ และจุดเน้นจากโครงสร้างอย่างมากหนึ่งจุด ใช้สีได้ไม่เกินสองสี
 
-site.brandsystem.anobjectusesoneortwocolors = ชิ้นงานใช้สีหนึ่งหรือสองสีนอกเหนือจากพื้น สีทองและส้มของโลโก้นับรวมเป็นตัวโลโก้ ไม่นับในโควตาสองสี โลโก้สีเดียว ไม่ว่าจะเป็นสีหมึก สีโทน หรือฟอยล์ นับเป็นหนึ่งในสองสี
-
 site.brandsystem.asyoulookattheobjectthe = เมื่อมองชิ้นงานตรง ๆ โลโก้ขึ้นจากซ้ายบนยามพระอาทิตย์ขึ้น และลงไปขวาล่างยามพระอาทิตย์ตก ใช้ขนาดใหญ่และตัดตามขอบชิ้นงาน นับเป็นทั้งโลโก้หนึ่งแบบและกราฟิกหนึ่งภาพของชิ้นงาน
 
 site.brandsystem.atimeofday = ช่วงเวลา
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }ข้อความเนื้อหา{ $slot-2 } · Inter, 17 px, สีหมึก
-
 site.brandsystem.brass = ทองเหลือง
-
-site.brandsystem.clearspace = ระยะเว้นรอบ
 
 site.brandsystem.colors = สี
 
-site.brandsystem.colorsandgrounds = สีและพื้นหลัง
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }ข้อความแสดงผลขนาดใหญ่{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = ยามเย็น โลโก้ทอดลงไปทางมุมขวาล่าง
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = ทุกอย่างที่ใช้สร้างภาพ { $slot-1 } นอกเหนือจากโลโก้ ได้แก่ ตัวเลขไม่กี่ค่า ชุดสีที่กำหนดตายตัว ความหนาเส้นหนึ่งค่า ภาพวาดหนึ่งภาพ ลายพื้นหนึ่งแบบ และกฎเดียวสำหรับทุกชิ้นงาน ส่วนใหญ่มาจากเรขาคณิตของโลโก้เอง ส่วนภาพวาดมาจากท้องฟ้าเหนือ denver
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }ป้ายเหนือหัวเรื่อง{ $slot-2 } · Inter Bold, 13 px, สีส้มสำหรับตัวอักษร วางหลังเส้นส้มสั้น ๆ ไม่เพิ่มระยะห่างตัวอักษร
-
-site.brandsystem.fromtilecreamforadebossor = สีที่ต่อยอดจากครีมสำหรับไทล์ ใช้กับรอยกดจมหรือพื้นผิวในโทนสีเดียวกัน สีโทนนับเป็นพื้นหลัง
-
-site.brandsystem.grounds = พื้นหลัง
-
-site.brandsystem.hardwareandengravingneveranink = ใช้กับชิ้นส่วนโลหะและงานแกะสลัก ไม่นับเป็นหมึกพิมพ์
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }หัวเรื่อง{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
 site.brandsystem.howitworks = วิธีทำงาน
 
-site.brandsystem.howthelogoitselfisbuilt = ตัวโลโก้สร้างขึ้นอย่างไร
-
-site.brandsystem.inks = หมึกพิมพ์
-
 site.brandsystem.insidefulldose = ด้านใน ใช้ลายเต็มที่
 
 site.brandsystem.inthelogoandthefieldangles = มุมในโลโก้และลายพื้นมีค่า 36° หรือค่าที่หารครึ่งต่อกัน คือ 18°, 9° และ 4.5° เส้นตรงทุกเส้นอยู่ในหนึ่งในห้าทิศทาง คือ 18°, 54°, 90°, 126° หรือ 162° และไม่มีเส้นที่มุม 30°, 45° หรือ 60°
 
-site.brandsystem.kind = ประเภท
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }บทนำ{ $slot-2 } · Inter, 19 px, สีหมึกอ่อน
 
 site.brandsystem.liketherestofthebrandpages = เช่นเดียวกับหน้าแบรนด์อื่น หน้านี้ไม่โหลดอะไรจากเซิร์ฟเวอร์ของผู้อื่นและไม่ตั้งคุกกี้
-
-site.brandsystem.material = วัสดุ
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }ข้อมูลประกอบ{ $slot-2 } · Inter, 13.5 px, สีหมึกจาง
 
@@ -984,15 +798,7 @@ site.brandsystem.middaythelogoatthetopof = ช่วงกลางวัน โ
 
 site.brandsystem.morningthelogocomesinatthe = ยามเช้า โลโก้เข้ามาจากมุมซ้ายบน
 
-site.brandsystem.numbers = ตัวเลข
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }บนชิ้นงาน{ $slot-2 } ให้เส้นสิ้นสุดเลยปลายลำแสงประมาณ 3 มม. แล้วปรับระยะตามของจริง โดยไม่ตัดลายเพื่อเว้นที่
-
 site.brandsystem.onanobjectthesolarinstrumentclose = ภาพระยะใกล้ของเครื่องบอกเวลาจากดวงอาทิตย์บนชิ้นงาน เส้นสิ้นสุดเลยปลายลำแสงของโลโก้เล็กน้อย
-
-site.brandsystem.onanobjectthewordcomesfrom = บนชิ้นงาน ตัวอักษรมาจากชุดจัดวางตราและชื่อแบบใดแบบหนึ่งในสองแบบและใช้เป็นเส้นขอบ ห้ามพิมพ์ด้วยฟอนต์ ใช้ตัวพิมพ์เล็กเสมอ โดยไม่มีคำโปรยหรือฟอนต์ที่สอง ดูว่าใช้แต่ละแบบที่ไหนและดาวน์โหลดไฟล์ได้ที่{ $slot-1 }หน้าแบรนด์{ $slot-2 }
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }บนหน้าจอ{ $slot-2 } เว้นที่จากปลายลำแสงออกไปเท่ารัศมีวงแหวนหนึ่งช่วง ภายในระยะนั้นมีได้แค่พื้นหลัง
 
 site.brandsystem.onascreenthelogocrossesthe = บนหน้าจอโลโก้เคลื่อนผ่านหน้าจอตลอดวัน นั่นคือ { $slot-1 }dayground{ $slot-2 } ส่วนชิ้นงานที่ผลิตหรือพิมพ์จะใช้เพียงช่วงเวลาเดียว
 
@@ -1006,21 +812,11 @@ site.brandsystem.ontheoutsideofanobjectthe = ด้านนอกชิ้น�
 
 site.brandsystem.outsideconstructiondose = ด้านนอก ใช้ลายโครง
 
-site.brandsystem.physicalthingsstartonalightground = เริ่มจากพื้นหลังสีอ่อนสำหรับชิ้นงานจริง และใช้สีหมึกได้หากเหมาะกับวัสดุ ดูรหัส hex ที่คัดลอกได้จาก{ $slot-1 }หน้าแบรนด์{ $slot-2 }
-
 site.brandsystem.retiredandnotusedonanythingnew = เลิกใช้กับงานใหม่แล้ว ได้แก่ ลายตาข่าย ลายไทล์ ลายดอกกุหลาบ ลายพัด วงแหวนร่วมศูนย์ และช่องตัดทุกรูปแบบ
 
 site.brandsystem.seehowagentsreadit = ดูว่าเอเจนต์อ่านอย่างไร
 
 site.brandsystem.sixdatepathsfromthelongestday = เส้นทางหกเส้นตามวันที่ จากวันที่กลางวันยาวที่สุดถึงสั้นที่สุด ตัดผ่านเวลาตั้งแต่ 6:00 ถึง 18:00 ส่วนโค้งแสดงมุม 20°, 40° และ 60° เหนือขอบฟ้า มีขีดทุก 10° รอบขอบฟ้า เส้นหยุดเลยปลายลำแสงของโลโก้เล็กน้อย ภาพอิงท้องฟ้าจริงโดยไม่ยึดทิศทางห้าทิศ
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }สีทอง sol #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }สีส้ม sol #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }ข้อความสำหรับกด{ $slot-2 } · Inter Bold, 16 px, สีส้มสำหรับตัวอักษร ขีดเส้นใต้หนา 1 px ต่ำกว่าข้อความ 3 px
-
-site.brandsystem.thebrandsystemsolstone = ระบบแบรนด์ · { $slot-1 }
-
-site.brandsystem.thedrawing = ภาพวาด
 
 site.brandsystem.thedrawingthesolarinstrument = ภาพวาดเครื่องบอกเวลาจากดวงอาทิตย์
 
@@ -1036,13 +832,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }ภาพกร�
 
 site.brandsystem.theline = เส้น
 
-site.brandsystem.thelogoscolorsandthecolors = สีของโลโก้และสีของกราฟิก ข้อความสีส้มใช้สีส้มเข้มขึ้นตามที่ระบุในหน้าแบรนด์
-
 site.brandsystem.thelogowiththesevenradiias = โลโก้พร้อมรัศมีเจ็ดค่าแสดงเป็นวงกลม และทิศทางห้าทิศแสดงเป็นเส้นผ่านจุดศูนย์กลาง
 
 site.brandsystem.thenumbers = ตัวเลข
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = กำหนดชุดสีตายตัว มีพื้นหลังสี่สี หมึกสองสี สีโทนสองสี และวัสดุหนึ่งชนิด ยกเว้นสีเขียวและสีม่วงของ{ $slot-1 }แสงเหนือใน dayground{ $slot-2 } ซึ่งปรากฏเฉพาะช่วงที่มืดที่สุด
 
 site.brandsystem.thereisonelineweightthehairline = ใช้เส้นบางความหนาเดียว คือหนึ่งในสิบของความหนาเส้นวงแหวน วัดจากโลโก้ที่อยู่ข้างกัน เพื่อให้เส้นได้สัดส่วนกับดวงอาทิตย์ ใช้สีเพื่อเน้น โดยไม่เพิ่มความหนาอีกค่า
 
@@ -1058,29 +850,15 @@ site.brandsystem.thesolarinstrumentisachartof = เครื่องบอก�
 
 site.brandsystem.thesolstoneapptakesinwhatyou = แอป { $slot-1 } รับสิ่งที่คุณแชร์กับแอป แล้วส่งทั้งหมดไปยัง journal ของคุณ
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = ระบบแบรนด์ { $slot-1 } ครอบคลุมตัวเลข สีและพื้นหลัง เส้นแบบเดียว เครื่องบอกเวลาจากดวงอาทิตย์ ลายพื้น โลโก้ตามช่วงเวลา ตัวอักษรของแบรนด์ และแบบอักษร หน้านี้ไม่โหลดอะไรจากเซิร์ฟเวอร์ของผู้อื่น
-
 site.brandsystem.thesystemisbuiltfromsevenradii = ระบบนี้สร้างจากรัศมีเจ็ดค่าและมุมหนึ่งค่า ห้าค่าแรกมาจากโลโก้ คือ 5.632, 6.5, 7.368, 9.118 และ 13.5 ในหน่วยที่ปลายลำแสงอยู่ที่ 13.5 อีกสองค่าใช้ขยายไปสู่ขนาดหน้าและผลิตภัณฑ์ คือ 13.5 × φ และ 13.5 × φ²
 
 site.brandsystem.theword = ตัวอักษรของแบรนด์
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }สีครีมสำหรับไทล์ #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }สีครีมสำหรับพื้นหน้าเว็บ #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }สีขาว #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }สีหมึก #1A1A1A
-
-site.brandsystem.tones = สีโทน
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = ใช้สองแบบอักษร Comfortaa สำหรับหัวเรื่องขนาดใหญ่ และ Inter สำหรับข้อความ ทุกอย่างใช้ตัวพิมพ์เล็ก จึงใช้ขนาด น้ำหนัก และสีแสดงลำดับผ่านสไตล์ที่กำหนดชื่อไว้
-
-site.brandsystem.type = แบบอักษร
 
 site.brandsystem.updatednovember15 = อัปเดต 15 พฤศจิกายน
 
 site.brandsystem.use = การใช้
 
 site.brandsystem.useitlightwithinklineson = แบบสว่างใช้เส้นสีหมึกบนพื้นครีม แบบมืดใช้เส้นสีครีมบนพื้นหมึก โลโก้ยังใช้สีทองและสีส้มเดิม นับเป็นภาพกราฟิกเดียวของชิ้นงาน จึงไม่ใช้คู่กับภาพอื่น
-
-site.brandsystem.usingthis = การใช้งาน
-
-site.brandsystem.whatanobjectorapageis = พื้นของชิ้นงานหรือหน้าเว็บ สีหมึกใช้เป็นพื้นเต็มได้ ไม่ได้หมายถึงโหมดมืด
 
 site.brandsystem.whatgoesintoyourjournal = อะไรบ้างที่เข้าไปใน journal ของคุณ
 
@@ -4801,8 +4579,6 @@ site.pagegallery.sleepchart = การนอนและพลังงาน
 site.pagegallery.day = วัน
 site.pagegallery.month = เดือน
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = โลโก้ { $slot-1 } วางซ้อนเหนือ { $slot-2 }{ $slot-3 }{ $slot-4 } ซึ่งใช้แบบอักษร Comfortaa Bold นี่คือชุดจัดวางตราและชื่อชุดแรกในระบบ สำหรับเสื้อผ้า สติกเกอร์ และงานพิมพ์ ใช้สีเต็มรูปแบบบนทุกพื้นผิว (สีส้มแบรนด์ใช้บนพื้นครีม { $slot-5 } พื้นสว่างได้) และใช้สีขาวบนเสื้อผ้าสีเข้ม เก็บลำแสงและ URL ให้อยู่ด้วยกัน ห้ามตัดขอบ
-
 site.brand.w1.altattention = โลโก้สถานะ { $slot-1 }: ต้องตรวจสอบ
 
 site.brand.w1.altconnecting = โลโก้สถานะ { $slot-1 }: กำลังเชื่อมต่อ
@@ -5286,8 +5062,6 @@ site.brand.w1.tsbody = { $slot-1 }ข้อความเนื้อหา{ $s
 site.brand.w1.tsdisplay = { $slot-1 }ข้อความแสดงผลขนาดใหญ่{ $slot-2 } · Comfortaa Bold · ตัวพิมพ์เล็ก
 
 site.brand.w1.tseyebrow = { $slot-1 }ป้ายเหนือหัวเรื่อง{ $slot-2 } · Inter Bold 13 px · ข้อความสีส้ม (#A15F17 สว่าง / #F2A451 มืด) · วางหลังเส้นส้มสั้น ๆ ไม่เพิ่มระยะห่างตัวอักษร ไม่ใช้ตัวพิมพ์ใหญ่
-
-site.brand.w1.typeintro = แบบอักษร 2 ชุด: Comfortaa สำหรับข้อความแสดงผลขนาดใหญ่ และ Inter สำหรับเนื้อหา ทั้งคู่เป็นโอเพนซอร์สและโฮสต์เองจาก { $slot-1 } ไม่เคยโหลดจาก CDN ฟอนต์ ทุกอย่างเป็นตัวพิมพ์เล็ก ขนาด น้ำหนัก และสีจึงทำหน้าที่สร้างลำดับชั้นผ่านสไตล์ที่มีชื่อ 7 แบบ
 
 site.brand.w1.voiceintro = คำอธิบายพร้อมคัดลอกและกฎ 4 ข้อสำหรับการเขียนถึง { $slot-1 }
 

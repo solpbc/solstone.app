@@ -2,25 +2,7 @@ site.blog.current = 현재 안내를 찾고 있나요?
 
 site.brand.afewthingstoprotectthepeople = 이 이름을 신뢰하는 사람들을 보호하기 위한 몇 가지:
 
-site.brand.appicon = 앱 아이콘
-
-site.brand.appiconcream = app-icon-cream
-
-site.brand.appiconcreamsquircle = app-icon-cream-squircle
-
-site.brand.appiconqrtilegroundtheonly = 앱 아이콘 / QR 타일 바탕, 유일한 아이콘용 크림색
-
-site.brand.appicontransparent = app-icon-transparent
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = 상자 안에 넣음
-
 site.brand.brandsolstone = 브랜드 · { $slot-1 }
-
-site.brand.canonicalencodessolstoneappscanverified = 표준, { $slot-1 } 주소를 담음, 스캔 검증됨
-
-site.brand.contentonlyonlightnormalsizetext = 콘텐츠 전용, 밝은 배경용. 보통 크기의 텍스트와 링크에는 #A15F17 색을 쓰고, 포커스 링 { $slot-1 } 큰 텍스트에는 이 색을 쓸 수 있어요(3:1). 로고 색이 아니고, 어두운 배경의 텍스트용도 아니에요
 
 site.brand.copy = 복사
 
@@ -36,91 +18,25 @@ site.brand.copyhexffcc33 = 16진수 #FFCC33 복사
 
 site.brand.copysvg = { $slot-1 } 복사
 
-site.brand.daygroundthelogoasatimeof = dayground: 시간대에 따라 달라지는 배경이 된 로고, 전체 명세와 체험 화면 포함
-
 site.brand.dodont = 올바른 예 { $slot-1 } 잘못된 예
-
-site.brand.dontboxed = 잘못된 예: 상자 안에 넣음
-
-site.brand.dontmodifythelogosnorecoloring = 로고를 변형하지 마세요. 색을 바꾸거나(위의 접근성 규칙은 예외) 늘이거나 회전시키거나 효과를 넣지 마세요
-
-site.brand.dontrecolored = 잘못된 예: 색을 바꿈
-
-site.brand.dontrotated = 잘못된 예: 회전시킴
-
-site.brand.dontshadowed = 잘못된 예: 그림자를 넣음
-
-site.brand.dontstretched = 잘못된 예: 잡아 늘임
 
 site.brand.dontuseourlogosornames = 저희가 만들지 않았거나 참여하지 않는 것을 { $slot-1 }가 만들었거나 추천했거나 제휴한 것처럼 보이게 하려고 저희 로고나 이름을 쓰지 마세요
 
 site.brand.dontusethemasyourown = 자신의 제품, 앱, 소셜 계정의 정체성으로 쓰거나, 상식적인 사람이 "이것은 { $slot-1 }이다"라고 읽을 만한 방식으로 쓰지 마세요
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }{ $slot-2 } 자료 모두 다운로드{ $slot-3 }: 모든 변형, 전체 크기 단계, { $slot-4 } + { $slot-5 } + { $slot-6 }.
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } / 배경 { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7.08:1, { $slot-6 }통과{ $slot-7 }: 텍스트나 로고로 쓸 수 있어요
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } / 배경 { $slot-3 }#FCF3E4{ $slot-4 }(tile cream) { $slot-5 } 2.23:1, { $slot-6 }텍스트{ $slot-7 }로는 통과하지 못해요 → 주황색 텍스트에는 { $slot-8 }#A15F17{ $slot-9 } 색(4.58:1)을 쓰고, 포커스 링과 큰 텍스트에는 { $slot-10 }#B06A1A{ $slot-11 } 색(3.88:1)을 쓸 수 있어요. { $slot-12 }로고{ $slot-13 }로는 괜찮아요
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } / 배경 { $slot-3 }#FEFCF8{ $slot-4 }(surface cream) { $slot-5 } 2.40:1, { $slot-6 }텍스트{ $slot-7 }로는 통과하지 못해요 → 주황색 텍스트에는 { $slot-8 }#A15F17{ $slot-9 } 색(4.92:1)을 쓰고, 포커스 링과 큰 텍스트에는 { $slot-10 }#B06A1A{ $slot-11 } 색(4.16:1)을 쓸 수 있어요. { $slot-12 }로고{ $slot-13 }로는 괜찮아요(텍스트가 아니라 그래픽이에요)
-
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } / 배경 { $slot-3 }#FFFFFF{ $slot-4 } { $slot-5 } 2.46:1, { $slot-6 }텍스트{ $slot-7 }로는 통과하지 못해요 → 주황색 텍스트에는 { $slot-8 }#A15F17{ $slot-9 } 색(5.04:1)을 쓰고, 포커스 링과 큰 텍스트에는 { $slot-10 }#B06A1A{ $slot-11 } 색(4.27:1)을 쓸 수 있어요. { $slot-12 }로고{ $slot-13 }로는 괜찮아요
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = 어두운 배경용
-
-site.brand.foundations = 기본 요소
-
-site.brand.fullcolorforlightbackgrounds = 풀 컬러, 밝은 배경용
-
-site.brand.fullcolorondarkhighcontrastsurfaces = 풀 컬러 { $slot-1 } 어두운 배경 / 고대비 표면용
-
 site.brand.hex = 16진수
 
-site.brand.horizontallockup = 가로 로고 조합
-
 site.brand.howthelogoisbuilt = 로고를 그리는 방법
-
-site.brand.iossourcefullbleedcreamsquareios = iOS 원본 { $slot-1 } 가장자리까지 꽉 찬 크림색 정사각형이며, iOS가 squircle 모양으로 마스킹해요. { $slot-2 } { $slot-3 } { $slot-4 } 버전은 이 원본에서 만들어요.
-
-site.brand.lockup = 로고 조합
-
-site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
-
-site.brand.lockupsolstoneappwhite = lockup-{ $slot-1 }-app-white
-
-site.brand.lockupsolstonehorizontal = lockup-{ $slot-1 }-horizontal
-
-site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
-
-site.brand.logoswordmarks = 로고 { $slot-1 } wordmark
-
-site.brand.mark = 로고
-
-site.brand.markblack = 로고, 검은색
-
-site.brand.markwhite = 로고, 흰색
 
 site.brand.name = 이름
 
 site.brand.notsurejustasktheresa = 잘 모르겠나요? 그냥 물어보세요. 문의 양식은 { $slot-1 }solpbc.org/contact{ $slot-2 }에 있어요.
 
-site.brand.onelogoacrosstheecosystemthesolstone = 생태계 전체에 로고는 하나예요. 전체 크기의 { $slot-1 } 로고이고, 어디서나 sol orange { $slot-2 }#E8913A{ $slot-3 } 색을 써요. squircle이 미리 적용된 버전(설치된 아이콘 모양)을 먼저 쓰세요. 가장자리까지 꽉 찬 정사각형은 iOS 원본이고, 가운데가 열린 투명 버전은 { $slot-4 } { $slot-5 } { $slot-6 }용이에요.
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }한 문단{ $slot-2 }{ $slot-3 }은 개인 저널 플랫폼이에요. { $slot-4 } 앱은 공유한 것을 받고, 그 모두가 내 저널에 들어가요. 거기에서 누구도 혼자서는 가질 수 없는 능력이 생겨나요. 삶 속의 모든 사람과 프로젝트를 담은 지식 그래프, 그리고 모든 것을 아우르는 검색이에요. 주변에서 자동으로 쌓이는 기억이 있어, 지금 이 순간에 온전히 집중할 수 있어요. 내 저널은 언제나 비공개이며, 오직 나만의 것이에요. 그 뒤에 있는 회사 { $slot-5 }는 데이터 프라이버시와 소유자의 통제권을 지키도록 구속하는 법적 확약을 둔 public benefit corporation(콜로라도주법상 공익 목적 영리회사)이에요. 오픈 소스이고, 자체 호스팅이며, 신뢰할 수 있는 선택 서비스가 있어요.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }한 문장{ $slot-2 }지금 이 순간에 온전히 집중할 수 있도록, 주변에서 자동으로 쌓이는 기억.
 
-site.brand.orangeink = orange ink
-
-site.brand.orangelogovstext = 주황색, 로고용과 텍스트용
-
 site.brand.ourpaletteisdefinedinhexfor = 저희 팔레트는 16진수로 정의해요. 인쇄할 때는 색상 관리가 되는 작업 흐름에서 16진수 값을 변환하세요. 기준은 언제나 16진수 값이에요. 인쇄소에 별색이 필요하면 시안을 16진수 값과 비교해 고르세요. 화면 색과 똑같이 나오는 고정된 Pantone 색은 없어요.
-
-site.brand.pagewebsurfacebackgroundneveranicon = 페이지 / 웹 표면의 배경, 아이콘 바탕으로는 절대 쓰지 않음
 
 site.brand.pdf = { $slot-1 }
 
@@ -130,31 +46,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = QR 코드
-
-site.brand.qrcream = QR, 크림색
-
-site.brand.qrwhite = QR, 흰색
-
-site.brand.recolored = 색을 바꿈
-
 site.brand.rgb = RGB
-
-site.brand.rotated = 회전시킴
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = 디코더 두 개로 스캔을 검증했고, { $slot-1 }{ $slot-2 }{ $slot-3 } 주소를 담고 있어요. 인쇄할 때 최소 크기는 약 2{ $slot-4 }cm / 0.8{ $slot-5 }in이에요. 여백 영역을 유지하고, 색을 바꾸거나 자르지 마세요. 크림색 표준 버전은 크림색이나 중간색 표면용이고, 순백색 표면에는 흰색 보조 버전이 있어요.
-
-site.brand.secondaryonlyforpurewhitesurfaces = 보조, 순백색 표면에만
-
-site.brand.seethefulldesignstoryofthe = 로고 디자인 이야기 전체 보기
-
-site.brand.shadowed = 그림자를 넣음
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }짧게{ $slot-2 }내 에이전트가 바탕으로 삼아 일할 수 있는 기억. 내 기기에 있고, 내가 소유해요.
-
-site.brand.singlecolorblackprintlimitedcolor = 한 가지 색(검은색) { $slot-1 } 인쇄용 / 색상 수가 제한된 매체용
-
-site.brand.slogans = 슬로건
 
 site.brand.solgold = sol gold
 
@@ -182,57 +74,19 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } QR 코드, 크림
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } QR 코드, 흰색 바탕, { $slot-2 } 주소를 담음
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = 잡아 늘임
-
 site.brand.surfacecream = surface cream
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = 이게 저희 입장의 전부이고, 제품의 입장과도 같아요. 개발자 도구를 열어 봐도 아무것도 나오지 않는 브랜드 페이지예요. 계정도, 추적도, 쿠키도, 분석(analytics)도, 제3자의 그 무엇도 없어요. 저희는 신뢰를 측정하기보다 얻고 싶어요.
 
-site.brand.thebrandsystemthenumbersthecolors = 브랜드 시스템: 숫자, 색상, 태양 계기, 배경 면, 글꼴
-
-site.brand.thecreams = 크림색 두 가지
-
-site.brand.theinstallediconlookcreamsquirclebaked = 설치된 아이콘 모양 { $slot-1 } 크림색 squircle이 미리 적용됨(모서리는 투명), 슬라이드, 문서 { $slot-2 } 일반 용도
-
-site.brand.thelogobesidesolstonewithnodomain = { $slot-1 }{ $slot-2 }{ $slot-3 } 이름 옆에 로고를 놓은 조합이에요. 도메인 부분은 없고, wordmark에 맞게 로고를 키웠어요. 후원사 벽, 파트너 목록, 그리고 다른 브랜드의 아이콘+wordmark 조합 옆에서 위의 세로 로고 조합이 너무 가벼워 보일 만한 모든 로고 줄에 쓰세요. 세로 로고 조합은 { $slot-4 }.app{ $slot-5 } 부분을 유지해요. 이 조합은 다른 브랜드의 도메인이 아니라 이름 옆에 놓여요.
-
-site.brand.thelogofullcoloronlight = 로고, 풀 컬러 { $slot-1 } 밝은 배경
-
-site.brand.thelogosbeams.v2 = 로고의 빛살
-
 site.brand.theseassetsarefreetousefor = 이 자료는 무료로 쓸 수 있어요. 언론 보도, { $slot-1 }에 대한 글, 연동, 그리고 프로젝트가 { $slot-2 }과 함께 작동한다는 것을 보여 줄 때 쓰세요. 계정도, 양식도, 허락을 구하는 이메일도 필요 없어요. 필요한 만큼 가져가세요.
-
-site.brand.thesolstonelogoisonerecipeon = { $slot-1 } 로고는 모든 표면에서 조합이 하나예요. { $slot-2 }#E8913A{ $slot-3 } 고리에 { $slot-4 }#FFCC33{ $slot-5 } 빛살이에요. 로고는 텍스트가 아니라 그래픽이므로 텍스트 대비 규칙(WCAG SC 1.4.3)이 적용되지 않고, sol orange는 크림색과 흰색 위에서도 그대로 써요. 주황색 { $slot-6 }텍스트{ $slot-7 }는 다르고, 밝은 배경에서는 크기에 따라 나뉘어요. 링크를 포함한 보통 크기의 주황색 텍스트에는 { $slot-8 }#A15F17{ $slot-9 } 색을 쓰며, 흰색, surface cream, tile cream 위에서 4.5:1을 넘어요. 포커스 링과 큰 텍스트에는 orange ink { $slot-10 }#B06A1A{ $slot-11 } 색을 쓸 수 있고, 3:1을 넘어요. 어두운 배경에서는 규칙이 반대가 되어, sol orange { $slot-12 }#E8913A{ $slot-13 } 색이 7.08:1로 4.5:1을 넘어요.
-
-site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } 로고는 태양 그 자체예요. 열린 고리 둘레에 빛살 열 개가 있고, 안에는 아무것도 넣지 않아요. { $slot-2 }회사 wordmark{ $slot-3 }는 같은 빛살과 고리를, 안에 "pbc"를 담을 수 있도록 더 넓게 그린 것이에요. { $slot-4 }의 고리는 일부러 열어 두었어요. 뒤에 상자나 판이 필요 없어요.
-
-site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } 로고, 로고 조합, 앱 아이콘, 색상, 단어. 무료로 쓸 수 있고, 계정도 허락을 구하는 이메일도 필요 없어요. 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요.
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 로고, 로고 조합, 앱 아이콘, 색상, 단어. 필요한 만큼 가져가세요. 언론 보도, { $slot-2 }에 대한 글, 프로젝트가 함께 작동한다는 것을 보여 줄 때 쓰세요. 계정도, 양식도, 허락을 구하는 이메일도 필요 없어요.
-
-site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } 로고의 고리(텍스트가 아니라 그래픽이므로 텍스트 대비 규칙이 적용되지 않음), 장식 전용
-
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = Comfortaa Bold로 쓴 { $slot-2 }{ $slot-3 }{ $slot-4 } 위에 { $slot-1 } 로고를 세로로 배치한 조합이에요. 시스템의 첫 번째 로고 조합이며 의류, 스티커, 인쇄에 써요. 모든 표면에서 풀 컬러를 쓰세요. 크림색 { $slot-5 } 밝은 배경에서도 브랜드 주황색을 그대로 써요. 어두운 의류에는 흰색을 쓰세요. 빛살과 URL은 함께 두세요. 자르지 마세요.
-
-site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } 팔레트예요. { $slot-2 } wordmark도 같은 금색과 주황색을 써요.
-
-site.brand.thesolsystem = sol 시스템
-
-site.brand.thetwocreamsaredistinctfromthe = 두 가지 크림색은 로고 색과 다르고 서로 바꿔 쓸 수 없어요. tile cream은 더 따뜻해서 아이콘이나 QR 타일이 하나의 물건으로 보이고, surface cream은 흰색에 가까워 페이지 배경에 써요. 흰색과 잉크색을 포함한 네 가지 바탕은 모두 { $slot-1 }브랜드 시스템{ $slot-2 } 페이지에 있어요.
-
-site.brand.thetypefacescomfortaaandinterareopen = 글꼴은 { $slot-1 }Comfortaa{ $slot-2 }와 { $slot-3 }Inter{ $slot-4 }이며, 오픈 소스이고 자체 호스팅해요. 이 페이지는 글꼴 CDN이 아니라 { $slot-5 }에서 글꼴을 제공해요. 어떤 글꼴이 무엇을 하는지는 이름을 붙인 텍스트 스타일과 함께 { $slot-6 }브랜드 시스템{ $slot-7 } 페이지에 있어요.
 
 site.brand.thewhy = 이렇게 만든 이유
 
 site.brand.thispageloadsnothingfromanyoneelse = 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요. 제3자 글꼴도, 분석(analytics)도, 추적도, 쿠키도 없어요. 개발자 도구를 열어 확인해 보세요. 그게 핵심이에요.
 
 site.brand.tilecream = tile cream
-
-site.brand.using = 사용 방법
 
 site.brand.usingthese = 자료 사용하기
 
@@ -720,8 +574,6 @@ site.brand.w1.tsdisplay = { $slot-1 }디스플레이{ $slot-2 } · Comfortaa Bol
 
 site.brand.w1.tseyebrow = { $slot-1 }작은 머리글{ $slot-2 } · Inter Bold, 13 px, 주황색 텍스트(라이트 #A15F17 / 다크 #F2A451), 짧은 주황 선 뒤에. 자간 없음, 대문자 없음.
 
-site.brand.w1.typeintro = 글꼴은 두 가지예요. 디스플레이에는 Comfortaa, 본문에는 Inter를 써요. 둘 다 오픈 소스이고 { $slot-1 }에서 자체 호스팅하며, 글꼴 CDN에서는 절대 불러오지 않아요. 모든 글자가 소문자라서, 이름을 붙인 일곱 가지 스타일로 크기와 굵기와 색이 위계를 만들어요.
-
 site.brand.w1.voiceintro = 바로 복사해 쓸 수 있는 소개 문구와 { $slot-1 }에 대해 쓸 때의 네 가지 규칙이에요.
 
 site.brand.w1.wcag1 = { $slot-1 }#E8913A{ $slot-2 } / 배경 { $slot-1 }#FFFFFF{ $slot-2 } · 2.46:1 · { $slot-3 }텍스트로는 통과하지 못해요{ $slot-4 }. 로고와 어두운 잉크를 올린 채움에만 쓰세요
@@ -1120,12 +972,6 @@ site.brand.w2.typewebbody = 웹 본문
 
 site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }, 줄 높이 1.6
 
-site.brand.whitefordarkbackgrounds = 흰색, 어두운 배경용
-
-site.brand.whitefordarkbackgroundsgarments = 흰색 { $slot-1 } 어두운 배경 { $slot-2 } 의류용
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } 투명, 가운데가 열림
-
 site.brandmerch.acreamhangtagaplainstring = 크림색 행택: 위쪽에 끈을 끼우는 구멍, 그 아래에 세로 로고 조합
 
 site.brandmerch.acreamnotebookcoverthelogocomes = 크림색 노트 표지: 왼쪽 위에서 로고가 떠오름
@@ -1170,8 +1016,6 @@ site.brandmerch.asquareinkclothwiththestacked = 정사각형 잉크색 천, 오�
 
 site.brandmerch.cloths = 천
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }색상.{ $slot-2 } 물건 하나에 몇 가지 색을 쓸 수 있는지는 { $slot-3 }색상과 바탕{ $slot-4 }에 있어요. 인쇄할 때는 { $slot-5 }브랜드 페이지{ $slot-6 }에 나온 대로 16진수 값을 변환하세요. 업체에 별색이 필요한 경우, 저희 시안에서는 sol orange가 PMS 144 C와, sol gold가 PMS 123 C와 맞았어요. 시안에서 16진수 값과 비교해 확인하세요.
-
 site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }색상.{ $slot-2 } 물건 하나에 몇 가지 색을 쓸 수 있는지는 { $slot-3 }색상{ $slot-4 }에 있어요. 인쇄할 때는 { $slot-5 }브랜드 페이지{ $slot-6 }에 나온 대로 16진수 값을 변환하세요. 업체에 별색이 필요한 경우, 저희 시안에서는 sol orange가 PMS 144 C와, sol gold가 PMS 123 C와 맞았어요. 시안에서 16진수 값과 비교해 확인하세요.
 
 site.brandmerch.coversunrise = 표지, 일출
@@ -1189,8 +1033,6 @@ site.brandmerch.eveningcream = 저녁, 크림색
 site.brandmerch.eveningink = 저녁, 잉크색
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }이 페이지의 모든 크기, 거리, 위치는 시작점으로 삼는 안내예요.{ $slot-2 } 최종 결정은 디자인하고 시안을 볼 때 실제 물건 위에서 눈으로 보고 해요.
-
-site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }브랜드 시스템{ $slot-2 }을 실제 물건에 적용하는 방법이에요. 셔츠, 가방, 노트, 휴대전화 케이스, 머그잔, 천, 태그를 다뤄요. 지금 쓰고 있는 참고 자료이고, 계속 바뀔 거예요.
 
 site.brandmerch.howthebrandsystemgoesontophysical.v2 = { $slot-1 }브랜드 시스템{ $slot-2 }을 실제 물건에 적용하는 방법이에요. 셔츠, 가방, 노트, 휴대전화 케이스, 머그잔, 천, 태그를 다뤄요. 지금 쓰고 있는 참고 자료이고, 계속 바뀔 거예요.
 
@@ -1301,8 +1143,6 @@ site.brandstickers.borderbody = 가장자리까지 꽉 차게 해 달라고 하�
 site.brandstickers.branddownload = 스티커를 주문하나요? 인쇄용 파일과 인쇄소에 보낼 메모는 { $slot-1 }스티커 페이지{ $slot-2 }에 있어요.
 
 site.brandstickers.brandnav = 스티커
-
-site.brandstickers.brandstory = 스티커: 모든 스티커 파일과 인쇄소에 보낼 메모
 
 site.brandstickers.clear = 투명 비닐에는 흰색 잉크가 필요해요.
 

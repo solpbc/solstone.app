@@ -2,25 +2,7 @@ site.blog.current = 最新の手順を探していますか？
 
 site.brand.afewthingstoprotectthepeople = これらの名前を信頼する人たちを守るために、いくつか決まりがあります:
 
-site.brand.appicon = アプリアイコン
-
-site.brand.appiconcream = app-icon-cream
-
-site.brand.appiconcreamsquircle = app-icon-cream-squircle
-
-site.brand.appiconqrtilegroundtheonly = アプリアイコン / QRタイルの地色。アイコンに使うクリーム色はこれだけ
-
-site.brand.appicontransparent = app-icon-transparent
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = 枠で囲む
-
 site.brand.brandsolstone = ブランド · { $slot-1 }
-
-site.brand.canonicalencodessolstoneappscanverified = 基本の版。内容は{ $slot-1 }、読み取り確認済み
-
-site.brand.contentonlyonlightnormalsizetext = コンテンツ専用、明るい背景用。通常サイズのテキストとリンクには#A15F17を使います。フォーカスリング { $slot-1 } 大きなテキストにはこの色を使えます（3:1）。ロゴの色ではなく、暗い背景のテキストにも使いません
 
 site.brand.copy = コピー
 
@@ -36,91 +18,25 @@ site.brand.copyhexffcc33 = HEX値#FFCC33をコピー
 
 site.brand.copysvg = { $slot-1 }をコピー
 
-site.brand.daygroundthelogoasatimeof = dayground: 1日の時刻を表す背景としてのロゴ。仕様の全文と体験用デモ付き
-
 site.brand.dodont = 良い例 { $slot-1 } 悪い例
-
-site.brand.dontboxed = 悪い例: 枠で囲む
-
-site.brand.dontmodifythelogosnorecoloring = ロゴに手を加えないでください: 色の変更（上のアクセシビリティの規則を除く）、引き伸ばし、回転、効果の追加はできません
-
-site.brand.dontrecolored = 悪い例: 色を変える
-
-site.brand.dontrotated = 悪い例: 回転させる
-
-site.brand.dontshadowed = 悪い例: 影を付ける
-
-site.brand.dontstretched = 悪い例: 引き伸ばす
 
 site.brand.dontuseourlogosornames = 私たちが作ったのではないもの、関わっていないものを、{ $slot-1 }が作った、推薦している、または提携していると思わせる形で、私たちのロゴや名前を使わないでください
 
 site.brand.dontusethemasyourown = 自分の製品、アプリ、SNSのアカウントとして使わないでください。ふつうに見た人が「これは{ $slot-1 }だ」と受け取るような使い方もしないでください
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }{ $slot-2 }をすべてダウンロード{ $slot-3 }: すべての版、すべてのサイズ、{ $slot-4 } + { $slot-5 } + { $slot-6 }。
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-3 }#1A1A1A{ $slot-4 }の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 7.08:1、{ $slot-6 }合格{ $slot-7 }。テキストにもロゴにも使えます
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-3 }#FCF3E4{ $slot-4 }（タイルのクリーム色）の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.23:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }（4.58:1）を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 }（3.88:1）を使います。{ $slot-12 }ロゴ{ $slot-13 }には使えます
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-3 }#FEFCF8{ $slot-4 }（サーフェスのクリーム色）の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.40:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }（4.92:1）を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 }（4.16:1）を使います。{ $slot-12 }ロゴ{ $slot-13 }（テキストではなく図形）には使えます
-
-site.brand.e8913aonffffff2461fails = { $slot-3 }#FFFFFF{ $slot-4 }の上の{ $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.46:1、{ $slot-6 }テキスト{ $slot-7 }としては不合格 → オレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }（5.04:1）を、フォーカスリングと大きなテキストには{ $slot-10 }#B06A1A{ $slot-11 }（4.27:1）を使います。{ $slot-12 }ロゴ{ $slot-13 }には使えます
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = 暗い背景用
-
-site.brand.foundations = 基本
-
-site.brand.fullcolorforlightbackgrounds = フルカラー、明るい背景用
-
-site.brand.fullcolorondarkhighcontrastsurfaces = フルカラー { $slot-1 } 暗い面、コントラストの高い面用
-
 site.brand.hex = HEX
 
-site.brand.horizontallockup = 横並びのロゴの組み合わせ
-
 site.brand.howthelogoisbuilt = ロゴの作り方
-
-site.brand.iossourcefullbleedcreamsquareios = iOS用の元データ { $slot-1 } 余白のないクリーム色の正方形。iOSがスクワークルに切り抜きます。{ $slot-2 } { $slot-3 } { $slot-4 }用は、この原版から作ります。
-
-site.brand.lockup = ロゴの組み合わせ
-
-site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
-
-site.brand.lockupsolstoneappwhite = lockup-{ $slot-1 }-app-white
-
-site.brand.lockupsolstonehorizontal = lockup-{ $slot-1 }-horizontal
-
-site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
-
-site.brand.logoswordmarks = ロゴ { $slot-1 } ワードマーク
-
-site.brand.mark = ロゴ
-
-site.brand.markblack = ロゴ、黒
-
-site.brand.markwhite = ロゴ、白
 
 site.brand.name = 名前
 
 site.brand.notsurejustasktheresa = 迷ったら、聞いてください。お問い合わせフォームは{ $slot-1 }solpbc.org/contact{ $slot-2 }にあります。
 
-site.brand.onelogoacrosstheecosystemthesolstone = すべての製品で1つのロゴを使います。{ $slot-1 }のロゴを枠いっぱいに置き、全体にsol orange { $slot-2 }#E8913A{ $slot-3 }を使います。まず使うのは、角丸を焼き込んだスクワークル（インストール後のアイコンの見た目）です。余白のない正方形はiOS用の元データで、中央が開いた透明の版は{ $slot-4 } { $slot-5 } { $slot-6 }用です。
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }1段落{ $slot-2 }{ $slot-3 }は、個人のためのジャーナルプラットフォームです。共有したものを{ $slot-4 }アプリが受け取り、そのすべてがジャーナルに入ります。そこから、誰も一人では持てない力が生まれます。人生に登場するすべての人とプロジェクトのナレッジグラフと、すべてをまたぐ検索です。意識せずに自動で残る記憶があるから、今このときに集中できます。ジャーナルはいつも非公開で、あなただけのものです。運営する会社は{ $slot-5 }で、public benefit corporation（公益の実現を目的に定めた、米国コロラド州の会社形態）です。法的拘束力のある誓約により、同社はデータのプライバシーと所有者による管理を守る義務を負います。オープンソースで、セルフホストでき、信頼できるサービスを必要に応じて選べます。
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }1文{ $slot-2 }意識せずに自動で残る記憶があるから、今このときに集中できます。
 
-site.brand.orangeink = orange ink
-
-site.brand.orangelogovstext = オレンジ: ロゴとテキスト
-
 site.brand.ourpaletteisdefinedinhexfor = 私たちのパレットはHEXで定義しています。印刷では、カラーマネジメントされた環境でHEXから変換してください。基準はHEXのままです。画面の色とまったく同じに見えるPantoneの色はないので、印刷会社に特色を求められたら、HEXと見比べながら校正刷りで選んでください。
-
-site.brand.pagewebsurfacebackgroundneveranicon = ページ / ウェブの面の背景。アイコンの地色には決して使いません
 
 site.brand.pdf = { $slot-1 }
 
@@ -130,31 +46,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = QRコード
-
-site.brand.qrcream = QR、クリーム色
-
-site.brand.qrwhite = QR、白
-
-site.brand.recolored = 色を変える
-
 site.brand.rgb = RGB
-
-site.brand.rotated = 回転させる
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = 2つのデコーダーで読み取りを確認済みで、{ $slot-1 }{ $slot-2 }{ $slot-3 }が入っています。印刷では約2{ $slot-4 }cm / 0.8{ $slot-5 }in以上にしてください。まわりの余白を残し、色を変えたり切り落としたりしないでください。基本となるクリーム色は、クリーム色や中間色の面に使います。真っ白な面には、予備の白い版があります。
-
-site.brand.secondaryonlyforpurewhitesurfaces = 予備の版。真っ白な面にのみ
-
-site.brand.seethefulldesignstoryofthe = ロゴのデザインの物語をすべて見る
-
-site.brand.shadowed = 影を付ける
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }短いもの{ $slot-2 }エージェントが作業に生かせる記憶。自分のデバイスにあり、所有するのは自分です。
-
-site.brand.singlecolorblackprintlimitedcolor = 黒1色 { $slot-1 } 印刷用、色数が限られる場合用
-
-site.brand.slogans = スローガン
 
 site.brand.solgold = sol gold
 
@@ -182,56 +74,19 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 }のQRコード、�
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 }のQRコード、白地。内容は{ $slot-2 }
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = 引き伸ばす
-
 site.brand.surfacecream = サーフェスのクリーム色
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = 姿勢はこれがすべてで、製品に対する姿勢と同じです。開発者ツールを開いても、何も見つからないブランドページです。アカウントも、トラッキングも、Cookieも、アナリティクスも、第三者のものも、一切ありません。信頼は、測るよりも、得ていくほうを選びます。
 
-site.brand.thebrandsystemthenumbersthecolors = ブランドシステム: 数値、色、太陽の計器、パターンの面、書体
-
-site.brand.thecreams = クリーム色
-
-site.brand.theinstallediconlookcreamsquirclebaked = インストール後のアイコンの見た目 { $slot-1 } クリーム色のスクワークルを焼き込み済み（角は透明）。スライド、文書 { $slot-2 } 一般的な用途に
-
-site.brand.thelogobesidesolstonewithnodomain = { $slot-1 }{ $slot-2 }{ $slot-3 }の横にロゴを置いたものです。ドメインの部分は付けず、ロゴはワードマークに合う大きさに拡大しています。スポンサーの壁面、パートナーの一覧、ロゴが並ぶ列など、ほかのブランドのアイコンとワードマークの組み合わせの隣で、上の縦に重ねた組み合わせが弱く見える場所に使います。縦に重ねた組み合わせには{ $slot-4 }.app{ $slot-5 }が付きます。こちらは、ほかのブランドのドメインではなく名前の隣に置くものです。
-
-site.brand.thelogofullcoloronlight = ロゴ、フルカラー { $slot-1 } 明るい背景用
-
-site.brand.thelogosbeams.v2 = ロゴの光線
-
 site.brand.theseassetsarefreetousefor = これらの素材は自由に使えます。報道に、{ $slot-1 }について書くときに、連携に、プロジェクトが{ $slot-2 }に対応していることを示すために、必要なものを使ってください。アカウントもフォームも、許可を求めるメールも要りません。
-
-site.brand.thesolstonelogoisonerecipeon = { $slot-1 }のロゴは、どの面でも同じ作りです。{ $slot-2 }#E8913A{ $slot-3 }の輪に、{ $slot-4 }#FFCC33{ $slot-5 }の光線です。ロゴはテキストではなく図形なので、テキストのコントラスト規則（WCAG SC 1.4.3）の対象にならず、sol orangeはクリーム色や白の上でもそのまま使えます。オレンジの{ $slot-6 }テキスト{ $slot-7 }は別で、明るい背景では大きさによって分かれます。リンクも含め、通常サイズのオレンジのテキストには{ $slot-8 }#A15F17{ $slot-9 }を使います。白、サーフェスのクリーム色、タイルのクリーム色の上で4.5:1を満たします。フォーカスリングと大きなテキストには、3:1を満たすorange ink { $slot-10 }#B06A1A{ $slot-11 }を使えます。暗い背景では逆になり、4.5:1を満たすのはsol orange { $slot-12 }#E8913A{ $slot-13 }で、7.08:1です。
-
-site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 }のロゴは、太陽そのものです。開いた輪のまわりに10本の光線があり、輪の中には何も置いていません。{ $slot-2 }会社のワードマーク{ $slot-3 }も同じ光線と輪で、中に「pbc」が入るように幅を広げています。{ $slot-4 }の輪は、あえて開いたままにしています。後ろに枠も台も要りません。
-
-site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 }のロゴ、ロゴの組み合わせ、アプリアイコン、色、言葉。無料で使え、アカウントも許可を求めるメールも要りません。このページは、ほかの誰のサーバーからも何も読み込みません。
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 }のロゴ、ロゴの組み合わせ、アプリアイコン、色、言葉です。報道に、{ $slot-2 }について書くときに、自分のプロジェクトが対応していることを示すために、必要なものを使ってください。アカウントもフォームも、許可を求めるメールも要りません。
-
-site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 }のロゴの輪（テキストではなく図形なので、テキストのコントラスト規則の対象外）。装飾のみ
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 }のロゴを{ $slot-2 }{ $slot-3 }{ $slot-4 }の上に重ね、Comfortaa Boldで組んだものです。このシステムで最初のロゴの組み合わせで、衣類、ステッカー、印刷物に使います。どの面でもフルカラーを使い（クリーム色 { $slot-5 } 明るい色の上でも、ブランドのオレンジがそのまま使えます）、暗い色の衣類では白を使います。光線とURLは離さないでください。切り落とさないでください。
-
-site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 }のパレットです。{ $slot-2 }のワードマークも、同じゴールドとオレンジを使っています。
-
-site.brand.thesolsystem = solの色
-
-site.brand.thetwocreamsaredistinctfromthe = 2つのクリーム色はロゴの色とは別のもので、互いに置き換えることもできません。タイルのクリーム色は、アイコンやQRのタイルが1つの物として見えるように、少し暖かい色です。サーフェスのクリーム色は、ページの背景に使う白に近い色です。白とインク色も含めた4つの地色は、{ $slot-1 }ブランドシステム{ $slot-2 }のページにあります。
-
-site.brand.thetypefacescomfortaaandinterareopen = フォントの{ $slot-1 }Comfortaa{ $slot-2 }と{ $slot-3 }Inter{ $slot-4 }はオープンソースで、セルフホストしています。このページは、フォントのCDNではなく{ $slot-5 }から配信しています。それぞれの役割と、名前を付けたテキストスタイルは、{ $slot-6 }ブランドシステム{ $slot-7 }のページにあります。
 
 site.brand.thewhy = 理由
 
 site.brand.thispageloadsnothingfromanyoneelse = このページは、他者のサーバーからは何も読み込みません。第三者のフォントも、アナリティクスも、トラッキングも、Cookieもありません。開発者ツールを開いて確かめてください。大事なのは、まさにそこです。
 
 site.brand.tilecream = タイルのクリーム色
-
-site.brand.using = 使い方
 
 site.brand.usingthese = 使い方
 
@@ -719,8 +574,6 @@ site.brand.w1.tsdisplay = { $slot-1 }ディスプレイ{ $slot-2 } · Comfortaa 
 
 site.brand.w1.tseyebrow = { $slot-1 }見出しの上の語句{ $slot-2 } · Inter Bold、13 px、オレンジのテキスト（ライトは#A15F17、ダークは#F2A451）、短いオレンジの線のあと。字間は広げず、大文字は使いません。
 
-site.brand.w1.typeintro = 書体は2つです。ディスプレイにはComfortaa、テキストにはInterを使います。どちらもオープンソースで、{ $slot-1 }からセルフホストしており、フォントのCDNから読み込むことは決してありません。すべて小文字なので、大きさ、太さ、色で階層を表し、名前を付けた7つのスタイルにまとめています。
-
 site.brand.w1.voiceintro = そのままコピーできる説明文と、{ $slot-1 }について書くときの4つの規則です。
 
 site.brand.w1.wcag1 = { $slot-1 }#FFFFFF{ $slot-2 }の上の{ $slot-1 }#E8913A{ $slot-2 } · 2.46:1 · { $slot-3 }テキストとしては不合格{ $slot-4 }。ロゴと、暗いインク色を載せる塗りにだけ使います
@@ -1119,12 +972,6 @@ site.brand.w2.typewebbody = ウェブの本文
 
 site.brand.w2.typewebbodydesc = { $slot-1 }.ts-body{ $slot-2 } / { $slot-1 }body{ $slot-2 }、行の高さ1.6
 
-site.brand.whitefordarkbackgrounds = 白、暗い背景用
-
-site.brand.whitefordarkbackgroundsgarments = 白 { $slot-1 } 暗い背景 { $slot-2 } 衣類用
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } 透明、中央は開いたまま
-
 site.brandmerch.acreamhangtagaplainstring = クリーム色の下げ札: 上にシンプルなひも穴、その下に縦に重ねたロゴの組み合わせ
 
 site.brandmerch.acreamnotebookcoverthelogocomes = クリーム色のノートの表紙: 左上からロゴが入ってきます
@@ -1169,8 +1016,6 @@ site.brandmerch.asquareinkclothwiththestacked = インク色の四角いクロ�
 
 site.brandmerch.cloths = クロス
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }色。{ $slot-2 }1つの物に使える色数は、{ $slot-3 }色と地色{ $slot-4 }にあります。印刷では、{ $slot-5 }ブランドページ{ $slot-6 }のとおりHEXから変換します。業者に特色が必要な場合、私たちの校正では、sol orangeはPMS 144 C、sol goldはPMS 123 Cに合いました。校正刷りで、HEXと見比べて確認してください。
-
 site.brandmerch.colorshowmanyanobjectmayuse.v2 = { $slot-1 }色。{ $slot-2 }1つの物に使える色数は、{ $slot-3 }色{ $slot-4 }にあります。印刷では、{ $slot-5 }ブランドページ{ $slot-6 }のとおりHEXから変換します。業者に特色が必要な場合、私たちの校正では、sol orangeはPMS 144 C、sol goldはPMS 123 Cに合いました。校正刷りで、HEXと見比べて確認してください。
 
 site.brandmerch.coversunrise = 表紙、日の出
@@ -1188,8 +1033,6 @@ site.brandmerch.eveningcream = 夕方、クリーム色
 site.brandmerch.eveningink = 夕方、インク色
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }このページのサイズ、距離、位置は、すべて出発点の目安です。{ $slot-2 }最終的には、デザインと校正の段階で、実物を目で見て決めます。
-
-site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }ブランドシステム{ $slot-2 }を実際の物にどう載せるかをまとめました。シャツ、バッグ、ノート、スマートフォンケース、マグカップ、クロス、タグです。作業用の参考資料なので、これからも変わっていきます。
 
 site.brandmerch.howthebrandsystemgoesontophysical.v2 = { $slot-1 }ブランドシステム{ $slot-2 }を実際の物にどう載せるかをまとめました。シャツ、バッグ、ノート、スマートフォンケース、マグカップ、クロス、タグです。作業用の参考資料なので、これからも変わっていきます。
 
@@ -1300,8 +1143,6 @@ site.brandstickers.borderbody = ほとんどの印刷会社は、ふちまで印
 site.brandstickers.branddownload = ステッカーを注文しますか？ 印刷用のファイルと印刷会社へのメモは、{ $slot-1 }ステッカーのページ{ $slot-2 }にあります。
 
 site.brandstickers.brandnav = ステッカー
-
-site.brandstickers.brandstory = ステッカー: すべてのステッカーのファイルと、印刷会社へのメモ
 
 site.brandstickers.clear = 透明ビニールには白インクが必要です。
 

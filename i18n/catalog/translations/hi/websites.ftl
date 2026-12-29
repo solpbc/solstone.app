@@ -1,24 +1,6 @@
 site.brand.afewthingstoprotectthepeople = इन नामों पर भरोसा करने वाले लोगों की सुरक्षा के लिए कुछ बातें:
 
-site.brand.appicon = ऐप आइकन
-
-site.brand.appiconcream = क्रीम रंग का ऐप आइकन
-
-site.brand.appiconcreamsquircle = क्रीम रंग का स्क्वर्कल ऐप आइकन
-
-site.brand.appiconqrtilegroundtheonly = ऐप आइकन और QR टाइल की पृष्ठभूमि। आइकन के लिए यही एक क्रीम रंग है
-
-site.brand.appicontransparent = पारदर्शी ऐप आइकन
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = बॉक्स में
-
 site.brand.brandsolstone = ब्रांड · { $slot-1 }
-
-site.brand.canonicalencodessolstoneappscanverified = मानक रूप। इसमें { $slot-1 } का पता है, जिसकी स्कैन करके पुष्टि हुई है।
-
-site.brand.contentonlyonlightnormalsizetext = सिर्फ़ हल्की पृष्ठभूमि पर सामग्री के लिए। सामान्य आकार के टेक्स्ट और लिंक का रंग #A15F17 है। फ़ोकस रिंग { $slot-1 } बड़े टेक्स्ट में यह रंग चल सकता है (3:1)। लोगो के लिए या गहरी पृष्ठभूमि पर टेक्स्ट के लिए इसका इस्तेमाल न करें।
 
 site.brand.copy = कॉपी करें
 
@@ -34,91 +16,25 @@ site.brand.copyhexffcc33 = hex #FFCC33 कॉपी करें
 
 site.brand.copysvg = { $slot-1 } कॉपी करें
 
-site.brand.daygroundthelogoasatimeof = दिन के समय के अनुसार पृष्ठभूमि में लोगो। पूरा विनिर्देश और आज़माने की जगह
-
 site.brand.dodont = क्या करें { $slot-1 } क्या न करें
-
-site.brand.dontboxed = गलत: बॉक्स में
-
-site.brand.dontmodifythelogosnorecoloring = लोगो में बदलाव न करें। ऊपर दिए सुलभता के नियम को छोड़कर रंग न बदलें, और लोगो को खींचें, घुमाएँ या उस पर इफ़ेक्ट न लगाएँ।
-
-site.brand.dontrecolored = गलत: रंग बदला है
-
-site.brand.dontrotated = गलत: घुमाया है
-
-site.brand.dontshadowed = गलत: परछाई लगाई है
-
-site.brand.dontstretched = गलत: खींचा है
 
 site.brand.dontuseourlogosornames = हमारे लोगो या नामों से ऐसा संकेत न दें कि { $slot-1 } ने कोई ऐसी चीज़ बनाई है, उसका समर्थन करता है या उससे जुड़ा है जिसे हमने बनाया नहीं या जिसका हम हिस्सा नहीं हैं।
 
 site.brand.dontusethemasyourown = इन्हें अपने उत्पाद, ऐप या सोशल पहचान के रूप में इस्तेमाल न करें। ऐसे किसी और ढंग से भी इस्तेमाल न करें जिससे देखने वाले को लगे कि यह { $slot-1 } है।
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }{ $slot-2 } की सारी सामग्री डाउनलोड करें{ $slot-3 }। हर रूप, सभी आकार और { $slot-4 } + { $slot-5 } + { $slot-6 } फ़ॉर्मैट शामिल हैं।
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-3 }#1A1A1A{ $slot-4 } पर { $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 7.08:1। { $slot-6 }मानक पूरा{ $slot-7 }। टेक्स्ट या लोगो, दोनों के लिए ठीक है।
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-3 }#FCF3E4{ $slot-4 } (टाइल का क्रीम रंग) पर { $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.23:1। { $slot-6 }टेक्स्ट{ $slot-7 } का मानक पूरा नहीं होता → नारंगी टेक्स्ट के लिए { $slot-8 }#A15F17{ $slot-9 } (4.58:1), या फ़ोकस रिंग और बड़े टेक्स्ट के लिए { $slot-10 }#B06A1A{ $slot-11 } (3.88:1) इस्तेमाल करें। { $slot-12 }लोगो{ $slot-13 } के लिए ठीक है।
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-3 }#FEFCF8{ $slot-4 } (पेज का क्रीम रंग) पर { $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.40:1। { $slot-6 }टेक्स्ट{ $slot-7 } का मानक पूरा नहीं होता → नारंगी टेक्स्ट के लिए { $slot-8 }#A15F17{ $slot-9 } (4.92:1), या फ़ोकस रिंग और बड़े टेक्स्ट के लिए { $slot-10 }#B06A1A{ $slot-11 } (4.16:1) इस्तेमाल करें। { $slot-12 }लोगो{ $slot-13 } के लिए ठीक है, क्योंकि वह एक ग्राफ़िक है।
-
-site.brand.e8913aonffffff2461fails = { $slot-3 }#FFFFFF{ $slot-4 } पर { $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.46:1। { $slot-6 }टेक्स्ट{ $slot-7 } का मानक पूरा नहीं होता → नारंगी टेक्स्ट के लिए { $slot-8 }#A15F17{ $slot-9 } (5.04:1), या फ़ोकस रिंग और बड़े टेक्स्ट के लिए { $slot-10 }#B06A1A{ $slot-11 } (4.27:1) इस्तेमाल करें। { $slot-12 }लोगो{ $slot-13 } के लिए ठीक है।
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = गहरी पृष्ठभूमि के लिए
-
-site.brand.foundations = बुनियाद
-
-site.brand.fullcolorforlightbackgrounds = हल्की पृष्ठभूमि के लिए, पूरे रंग में
-
-site.brand.fullcolorondarkhighcontrastsurfaces = पूरे रंग में { $slot-1 } गहरी या ज़्यादा कंट्रास्ट वाली पृष्ठभूमि पर
-
 site.brand.hex = hex
 
-site.brand.horizontallockup = लोगो और नाम का आड़ा संयोजन
-
 site.brand.howthelogoisbuilt = लोगो कैसे बनता है
-
-site.brand.iossourcefullbleedcreamsquareios = iOS की मूल डिज़ाइन { $slot-1 } किनारों तक क्रीम रंग का चौकोर। iOS उसे स्क्वर्कल में काटकर दिखाता है। { $slot-2 } { $slot-3 } { $slot-4 } के रूप इसी मूल डिज़ाइन से बनते हैं।
-
-site.brand.lockup = लोगो और नाम का तय संयोजन
-
-site.brand.lockupsolstoneapp = { $slot-1 } ऐप के लिए लोगो और नाम का संयोजन
-
-site.brand.lockupsolstoneappwhite = { $slot-1 } ऐप के लिए लोगो और नाम का सफ़ेद संयोजन
-
-site.brand.lockupsolstonehorizontal = { $slot-1 } के लिए लोगो और नाम का आड़ा संयोजन
-
-site.brand.lockupsolstonehorizontalwhite = { $slot-1 } के लिए लोगो और नाम का सफ़ेद आड़ा संयोजन
-
-site.brand.logoswordmarks = लोगो { $slot-1 } वर्डमार्क
-
-site.brand.mark = चिह्न
-
-site.brand.markblack = चिह्न, काला
-
-site.brand.markwhite = चिह्न, सफ़ेद
 
 site.brand.name = नाम
 
 site.brand.notsurejustasktheresa = कोई सवाल है? { $slot-1 }solpbc.org/contact{ $slot-2 } पर संपर्क फ़ॉर्म में पूछें।
 
-site.brand.onelogoacrosstheecosystemthesolstone = पूरे परिवार में एक ही लोगो है। { $slot-1 } लोगो अपने पूरे आकार में और हर जगह sol का नारंगी रंग { $slot-2 }#E8913A{ $slot-3 }। पहले स्क्वर्कल वाला रूप रखें, जैसा इंस्टॉल किए गए आइकन में दिखता है। किनारों तक भरा चौकोर iOS के लिए मूल रूप है, और खुले केंद्र वाला पारदर्शी रूप { $slot-4 } { $slot-5 } { $slot-6 } के लिए है।
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }एक अनुच्छेद{ $slot-2 }{ $slot-3 } एक व्यक्तिगत जर्नल प्लेटफ़ॉर्म है। आप { $slot-4 } ऐप के साथ जो साझा करते हैं, ऐप उसे लेता है और वह सब आपके जर्नल में जाता है। इससे ऐसी क्षमताएँ मिलती हैं जो अकेले किसी के पास नहीं हैं। आपके जीवन के हर व्यक्ति और प्रोजेक्ट का नॉलेज ग्राफ़, और सभी चीज़ों में खोज। स्मृति अपने आप सँजोई जाती है, ताकि आप उस पल पर पूरा ध्यान दे सकें। आपका जर्नल हमेशा निजी है, सिर्फ़ आपका। इसके पीछे की कंपनी { $slot-5 } एक public benefit corporation है। उसके कानूनी रूप से बाध्यकारी वचन डेटा की निजता और जर्नल के मालिक का नियंत्रण सुनिश्चित करते हैं। ओपन सोर्स, आपके अपने सिस्टम पर होस्ट किया गया और भरोसेमंद वैकल्पिक सेवाओं के साथ।
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }एक वाक्य{ $slot-2 }स्मृति अपने आप सँजोई जाती है, ताकि आप उस पल पर पूरा ध्यान दे सकें।
 
-site.brand.orangeink = टेक्स्ट वाला नारंगी
-
-site.brand.orangelogovstext = नारंगी रंग, लोगो और टेक्स्ट में
-
 site.brand.ourpaletteisdefinedinhexfor = हमारे रंग hex में तय हैं। प्रिंट के लिए अपने रंग-प्रबंधन वाले वर्कफ़्लो में hex से बदलें। संदर्भ hex ही रहेगा। प्रिंटर को अलग स्याही का रंग चाहिए तो प्रूफ़ पर hex से मिलाकर चुनें, क्योंकि कोई तय Pantone स्क्रीन के रंग से ठीक-ठीक मेल नहीं खाता।
-
-site.brand.pagewebsurfacebackgroundneveranicon = पेज या वेब पृष्ठभूमि के लिए। आइकन की पृष्ठभूमि के लिए कभी नहीं।
 
 site.brand.pdf = { $slot-1 }
 
@@ -128,31 +44,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = QR कोड
-
-site.brand.qrcream = QR · क्रीम
-
-site.brand.qrwhite = QR · सफ़ेद
-
-site.brand.recolored = रंग बदला है
-
 site.brand.rgb = rgb
-
-site.brand.rotated = घुमाया है
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = दो डिकोडर से स्कैन की पुष्टि हुई है। इसमें { $slot-1 }{ $slot-2 }{ $slot-3 } का पता है। प्रिंट में कम से कम करीब 2{ $slot-4 }cm / 0.8{ $slot-5 }in रखें। कोड के चारों ओर की खाली जगह बनाए रखें। रंग बदलना या काटना मना है। क्रीम रंग वाला मानक रूप क्रीम या तटस्थ पृष्ठभूमियों के लिए है। एक अतिरिक्त सफ़ेद रूप सिर्फ़ शुद्ध सफ़ेद पृष्ठभूमि के लिए है।
-
-site.brand.secondaryonlyforpurewhitesurfaces = अतिरिक्त रूप, सिर्फ़ शुद्ध सफ़ेद पृष्ठभूमि के लिए
-
-site.brand.seethefulldesignstoryofthe = देखें कि लोगो की पूरी डिज़ाइन कैसे बनी
-
-site.brand.shadowed = परछाई लगाई है
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }संक्षेप में{ $slot-2 }एक स्मृति जिससे आपके एजेंट काम कर सकते हैं। आपके डिवाइस पर, आपके अपने नियंत्रण में।
-
-site.brand.singlecolorblackprintlimitedcolor = एक ही रंग, काला { $slot-1 } प्रिंट या सीमित रंगों के लिए
-
-site.brand.slogans = नारे
 
 site.brand.solgold = sol का सुनहरा रंग
 
@@ -180,47 +72,13 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = क्रीम रंग क
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = सफ़ेद पृष्ठभूमि पर { $slot-1 } QR कोड, जिसमें { $slot-2 } का पता है
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = खींचा है
-
 site.brand.surfacecream = पेज का क्रीम रंग
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = हमारे उत्पाद की तरह इस ब्रांड पेज का भी यही उसूल है। डेवलपर टूल खोलें और देखें कि वहाँ क्या मिलता है। कोई खाता, ट्रैकिंग, कुकी, ऐनालिटिक्स या तीसरे पक्ष की कोई चीज़ नहीं। हम भरोसा मापने के बजाय उसे कमाना चाहते हैं।
 
-site.brand.thebrandsystemthenumbersthecolors = ब्रांड प्रणाली: आँकड़े, रंग, सौर उपकरण, पृष्ठभूमि और टाइपफ़ेस
-
-site.brand.thecreams = क्रीम रंग
-
-site.brand.theinstallediconlookcreamsquirclebaked = इंस्टॉल किए गए आइकन जैसा रूप { $slot-1 } क्रीम रंग का स्क्वर्कल डिज़ाइन का हिस्सा है (कोने पारदर्शी हैं)। स्लाइड, दस्तावेज़ { $slot-2 } आम इस्तेमाल के लिए।
-
-site.brand.thelogobesidesolstonewithnodomain = लोगो { $slot-1 }{ $slot-2 }{ $slot-3 } के बगल में है। नाम के साथ डोमेन नहीं लगा है और लोगो का आकार वर्डमार्क से मेल खाने के लिए बढ़ाया गया है। प्रायोजकों की दीवारों, साझेदारों की ग्रिड और लोगो की ऐसी कतारों में इसका इस्तेमाल करें जहाँ ऊपर-नीचे रखा संयोजन किसी दूसरे ब्रांड के आइकन और वर्डमार्क के सामने छोटा लगे। ऊपर-नीचे वाले संयोजन में { $slot-4 }.app{ $slot-5 } रहता है। आड़ा रूप दूसरे ब्रांड के नामों के बगल में रखा जाता है, उनके डोमेन के बगल में नहीं।
-
-site.brand.thelogofullcoloronlight = लोगो, पूरे रंग में { $slot-1 } हल्की पृष्ठभूमि पर
-
-site.brand.thelogosbeams.v2 = लोगो की किरणें
-
 site.brand.theseassetsarefreetousefor = यह सामग्री मुफ़्त है। इसे प्रेस में, { $slot-1 } के बारे में लिखने के लिए, इंटीग्रेशन में या यह दिखाने के लिए इस्तेमाल करें कि कोई प्रोजेक्ट { $slot-2 } के साथ काम करता है। खाते, फ़ॉर्म या अनुमति के लिए ईमेल की ज़रूरत नहीं है। जो चाहिए ले लें।
-
-site.brand.thesolstonelogoisonerecipeon = हर पृष्ठभूमि पर { $slot-1 } के लोगो की बनावट एक ही है। { $slot-2 }#E8913A{ $slot-3 } रंग की रिंग और { $slot-4 }#FFCC33{ $slot-5 } रंग की किरणें। लोगो एक ग्राफ़िक है, इसलिए उस पर टेक्स्ट के कंट्रास्ट का नियम (WCAG SC 1.4.3) लागू नहीं होता और क्रीम व सफ़ेद पर sol का नारंगी रंग इस्तेमाल होता है। नारंगी { $slot-6 }टेक्स्ट{ $slot-7 } के नियम अलग हैं। हल्की पृष्ठभूमि पर रंग आकार के हिसाब से चुनें। लिंक समेत सामान्य आकार के नारंगी टेक्स्ट के लिए { $slot-8 }#A15F17{ $slot-9 } इस्तेमाल करें। यह सफ़ेद, पेज के क्रीम और टाइल के क्रीम रंग पर 4.5:1 का मानक पूरा करता है। फ़ोकस रिंग और बड़े टेक्स्ट के लिए { $slot-10 }#B06A1A{ $slot-11 } इस्तेमाल कर सकते हैं, जो 3:1 का मानक पूरा करता है। गहरी पृष्ठभूमि पर नियम उलट जाता है। वहाँ sol का नारंगी { $slot-12 }#E8913A{ $slot-13 } 7.08:1 के साथ 4.5:1 का मानक पूरा करता है।
-
-site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } का लोगो सूरज ही है। खुली रिंग के चारों ओर दस किरणें हैं और रिंग के अंदर कुछ नहीं है। { $slot-2 }कंपनी के वर्डमार्क{ $slot-3 } में वही किरणें और रिंग हैं। उसमें "pbc" के लिए रिंग चौड़ी की गई है। { $slot-4 } की रिंग जानबूझकर खुली है। उसके पीछे बॉक्स या प्लेट की ज़रूरत नहीं है।
-
-site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } का लोगो, लोगो और नाम के तय संयोजन, ऐप आइकन, रंग और शब्द। मुफ़्त इस्तेमाल करें। खाते या अनुमति के लिए ईमेल की ज़रूरत नहीं है। यह पेज किसी और के सर्वर से कुछ भी लोड नहीं करता।
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } का लोगो, लोगो और नाम के तय संयोजन, ऐप आइकन, रंग और शब्द। प्रेस में, { $slot-2 } के बारे में लिखने के लिए या यह दिखाने के लिए कि आपका प्रोजेक्ट इसके साथ काम करता है, जो चाहिए ले लें। खाते, फ़ॉर्म या अनुमति के लिए ईमेल की ज़रूरत नहीं है।
-
-site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } लोगो की रिंग (एक ग्राफ़िक, टेक्स्ट नहीं, इसलिए उस पर टेक्स्ट के कंट्रास्ट का नियम लागू नहीं होता)। सिर्फ़ सजावट के लिए।
-
-site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } के रंग। { $slot-2 } के वर्डमार्क में वही सुनहरा और नारंगी इस्तेमाल होता है।
-
-site.brand.thesolsystem = sol प्रणाली
-
-site.brand.thetwocreamsaredistinctfromthe = दोनों क्रीम रंग लोगो के रंगों से अलग हैं। एक की जगह दूसरा नहीं चलता। टाइल का क्रीम रंग ज़्यादा गर्म है, ताकि आइकन या QR टाइल अलग चीज़ की तरह दिखे। पेज की पृष्ठभूमि का क्रीम रंग लगभग सफ़ेद है। सफ़ेद और स्याही जैसे गहरे रंग समेत चारों पृष्ठभूमियाँ { $slot-1 }ब्रांड प्रणाली{ $slot-2 } के पेज पर हैं।
-
-site.brand.thetypefacescomfortaaandinterareopen = { $slot-1 }Comfortaa{ $slot-2 } और { $slot-3 }Inter{ $slot-4 } ओपन सोर्स टाइपफ़ेस हैं और अपने सिस्टम पर होस्ट किए गए हैं। इस पेज को फ़ॉन्ट CDN की ज़रूरत नहीं, दोनों टाइपफ़ेस { $slot-5 } से आते हैं। किसका क्या काम है और टेक्स्ट की कौन सी शैलियाँ हैं, यह { $slot-6 }ब्रांड प्रणाली{ $slot-7 } के पेज पर है।
 
 site.brand.thewhy = इसकी वजह
 
@@ -228,15 +86,7 @@ site.brand.thispageloadsnothingfromanyoneelse = यह पेज किसी �
 
 site.brand.tilecream = टाइल का क्रीम रंग
 
-site.brand.using = इस्तेमाल
-
 site.brand.usingthese = इनका इस्तेमाल
-
-site.brand.whitefordarkbackgrounds = सफ़ेद, गहरी पृष्ठभूमि के लिए
-
-site.brand.whitefordarkbackgroundsgarments = सफ़ेद { $slot-1 } गहरी पृष्ठभूमि { $slot-2 } कपड़ों के लिए
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } पारदर्शी, खुला केंद्र
 
 site.branddayground.abrowserdrawsthemidnightshoweras = ब्राउज़र आधी रात की बौछार को ठहरी हुई लकीरों की तरह दिखाता है। यह बटन लकीरों को वैसे चलाकर दिखाता है जैसे Apple डिवाइस पर { $slot-1 } ऐप में दिखती हैं।
 
@@ -648,8 +498,6 @@ site.brandmerch.asquareinkclothwiththestacked = स्याही जैसे 
 
 site.brandmerch.cloths = कपड़े
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }रंग।{ $slot-2 } किसी चीज़ पर कितने रंग लग सकते हैं, यह { $slot-3 }रंग और पृष्ठभूमियाँ{ $slot-4 } में है। प्रिंट के लिए hex से बदलें, जैसा { $slot-5 }ब्रांड पेज{ $slot-6 } पर बताया है। जहाँ प्रिंटर को अलग स्याही चाहिए, हमारे प्रूफ़ में sol का नारंगी PMS 144 C और sol का सुनहरा PMS 123 C से मेल खाता है। प्रूफ़ पर hex से मिलाकर देखें।
-
 site.brandmerch.coversunrise = कवर, सूर्योदय
 
 site.brandmerch.coversunset = कवर, सूर्यास्त
@@ -665,8 +513,6 @@ site.brandmerch.eveningcream = शाम, क्रीम
 site.brandmerch.eveningink = शाम, गहरा रंग
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }इस पेज पर दिए आकार, फ़ासले और जगहें शुरुआत के लिए हैं।{ $slot-2 } डिज़ाइन और प्रूफ़ बनाते समय असली चीज़ पर देखकर अंतिम फ़ैसला लें।
-
-site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }ब्रांड प्रणाली{ $slot-2 } को असली चीज़ों पर कैसे लगाएँ: शर्ट, बैग, नोटबुक, फ़ोन केस, मग, कपड़े और टैग। यह काम के लिए बना संदर्भ है और बदलता रहेगा।
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = { $slot-1 } की ब्रांड प्रणाली शर्ट, बैग, नोटबुक, फ़ोन केस, मग, कपड़े और टैग पर कैसे लगती है। काम के लिए संदर्भ।
 
@@ -775,8 +621,6 @@ site.brandstickers.borderbody = ज़्यादातर प्रिंट �
 site.brandstickers.branddownload = स्टिकर ऑर्डर कर रहे हैं? प्रिंट फ़ाइलें और प्रिंट शॉप के लिए नोट { $slot-1 }स्टिकर पेज{ $slot-2 } पर हैं।
 
 site.brandstickers.brandnav = स्टिकर
-
-site.brandstickers.brandstory = स्टिकर: हर स्टिकर फ़ाइल, प्रिंट शॉप के लिए नोट के साथ
 
 site.brandstickers.clear = पारदर्शी विनाइल पर सफ़ेद स्याही की ज़रूरत होती है।
 
@@ -924,57 +768,27 @@ site.brandsystem.anobject = एक चीज़
 
 site.brandsystem.anobjectisagroundonelogo = एक चीज़ में एक पृष्ठभूमि और एक लोगो होता है। उसमें ज़्यादा से ज़्यादा एक ग्राफ़िक और बनावट का एक खास हिस्सा, अधिकतम दो रंगों में हो सकता है।
 
-site.brandsystem.anobjectusesoneortwocolors = एक चीज़ पर उसकी पृष्ठभूमि के अलावा एक या दो रंग इस्तेमाल होते हैं। लोगो के अपने सुनहरे और नारंगी रंग लोगो का हिस्सा हैं, इसलिए उन्हें इन दो में नहीं गिना जाता। गहरे रंग, छटा या फ़ॉइल जैसे किसी एक रंग में बना लोगो दो में से एक रंग लेता है।
-
 site.brandsystem.asyoulookattheobjectthe = चीज़ की ओर देखें तो सूर्योदय पर लोगो ऊपर बाईं ओर आता है और सूर्यास्त पर नीचे दाईं ओर जाता है। वह बड़ा है और किनारे से कटता है। वही उस चीज़ का एकमात्र लोगो और एकमात्र ग्राफ़िक है।
 
 site.brandsystem.atimeofday = दिन का एक समय
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }मुख्य टेक्स्ट{ $slot-2 } · Inter, 17 px, गहरा रंग
-
 site.brandsystem.brass = पीतल
-
-site.brandsystem.clearspace = चारों ओर खाली जगह
 
 site.brandsystem.colors = रंग
 
-site.brandsystem.colorsandgrounds = रंग और पृष्ठभूमियाँ
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }डिस्प्ले शैली{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = शाम: लोगो नीचे दाईं ओर जाता है
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = लोगो के अलावा { $slot-1 } की पूरी डिज़ाइन इन चीज़ों से बनती है। कुछ संख्याएँ, तय रंग, रेखा की एक मोटाई, एक चित्र, एक पैटर्न और हर चीज़ के लिए एक नियम। ज़्यादातर हिस्सा लोगो की अपनी ज्यामिति से आता है। चित्र Denver के आसमान से आता है।
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }ऊपरी छोटा लेबल{ $slot-2 } · Inter Bold, 13 px, टेक्स्ट वाला नारंगी, छोटी नारंगी रेखा के बाद। अक्षरों के बीच अतिरिक्त जगह नहीं।
-
-site.brandsystem.fromtilecreamforadebossor = टाइल के क्रीम रंग से बना। उसी छटा की दबी हुई छाप या बनावट के लिए। छटा पृष्ठभूमि में गिनी जाती है।
-
-site.brandsystem.grounds = पृष्ठभूमियाँ
-
-site.brandsystem.hardwareandengravingneveranink = धातु के पुर्ज़ों और उत्कीर्णन के लिए। स्याही के तौर पर कभी नहीं।
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }शीर्षक{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
 site.brandsystem.howitworks = यह कैसे काम करता है
 
-site.brandsystem.howthelogoitselfisbuilt = लोगो कैसे बनता है
-
-site.brandsystem.inks = स्याही के रंग
-
 site.brandsystem.insidefulldose = अंदर: पूरा रंग
 
 site.brandsystem.inthelogoandthefieldangles = लोगो और पैटर्न में कोण 36° या उसके क्रमिक आधे, 18°, 9° और 4.5° हैं। हर सीधी रेखा पाँच दिशाओं में से एक में जाती है, 18°, 54°, 90°, 126° या 162°। कोई भी रेखा 30°, 45° या 60° पर नहीं है।
 
-site.brandsystem.kind = प्रकार
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }शुरुआती अनुच्छेद{ $slot-2 } · Inter, 19 px, हल्का गहरा रंग
 
 site.brandsystem.liketherestofthebrandpages = बाकी ब्रांड पेजों की तरह, यह पेज किसी और के सर्वर से कुछ लोड नहीं करता और कोई कुकी नहीं रखता।
-
-site.brandsystem.material = सामग्री
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }अतिरिक्त जानकारी{ $slot-2 } · Inter, 13.5 px, फीका गहरा रंग
 
@@ -984,15 +798,7 @@ site.brandsystem.middaythelogoatthetopof = दोपहर: लोगो अप�
 
 site.brandsystem.morningthelogocomesinatthe = सुबह: लोगो ऊपर बाईं ओर आता है
 
-site.brandsystem.numbers = संख्याएँ
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }किसी चीज़ पर{ $slot-2 } रेखाएँ सिरों से करीब 3 mm आगे रुकती हैं। यह शुरुआती दूरी है, जिसे असली चीज़ पर देखकर बदलें। जगह बनाने के लिए किसी पैटर्न को काटा नहीं जाता।
-
 site.brandsystem.onanobjectthesolarinstrumentclose = किसी चीज़ पर सौर उपकरण को पास से देखने पर उसकी रेखाएँ लोगो के सिरों से थोड़ा आगे रुकती दिखती हैं।
-
-site.brandsystem.onanobjectthewordcomesfrom = किसी चीज़ पर नाम दो लोगो-नाम संयोजनों में से किसी एक की आउटलाइन से आता है। उसे फ़ॉन्ट में टाइप न करें। वह हमेशा छोटे Latin अक्षरों में रहता है। उसके साथ टैगलाइन या दूसरा टाइपफ़ेस नहीं लगता। कौन-सा संयोजन कहाँ जाता है और उसकी फ़ाइलें, दोनों { $slot-1 }ब्रांड पेज{ $slot-2 } पर हैं।
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }स्क्रीन पर{ $slot-2 } लोगो के सिरों से आगे रिंग की एक त्रिज्या जितनी जगह खाली रखें। उसके भीतर सिर्फ़ पृष्ठभूमि रहे।
 
 site.brandsystem.onascreenthelogocrossesthe = स्क्रीन पर लोगो दिन भर एक ओर से दूसरी ओर जाता है। यही { $slot-1 }दिन के समय के अनुसार पृष्ठभूमि{ $slot-2 } है। किसी छपी या बनाई हुई चीज़ के लिए उसका एक पल चुनें।
 
@@ -1006,21 +812,11 @@ site.brandsystem.ontheoutsideofanobjectthe = किसी चीज़ के �
 
 site.brandsystem.outsideconstructiondose = बाहर: सिर्फ़ रेखाएँ
 
-site.brandsystem.physicalthingsstartonalightground = असली चीज़ों के लिए पहले हल्की पृष्ठभूमि चुनें। सामग्री के अनुकूल हो तो गहरा रंग भी इस्तेमाल हो सकता है। कॉपी करने के लिए hex मान { $slot-1 }ब्रांड पेज{ $slot-2 } पर हैं।
-
 site.brandsystem.retiredandnotusedonanythingnew = जाली, टाइलें, रोसेट, पंखेनुमा आकृति, एक ही केंद्र वाली रिंगें और सभी कटआउट चलन से बाहर हैं। इन्हें किसी नई चीज़ पर इस्तेमाल न करें।
 
 site.brandsystem.seehowagentsreadit = देखें एजेंट इसे कैसे पढ़ते हैं
 
 site.brandsystem.sixdatepathsfromthelongestday = सबसे लंबे दिन से सबसे छोटे दिन तक तारीखों के छह पथ 6:00 से 18:00 तक के घंटों को पार करते हैं। चाप क्षितिज से 20°, 40° और 60° की ऊँचाई दिखाते हैं। क्षितिज के चारों ओर हर 10° पर निशान हैं। रेखाएँ लोगो के सिरों से थोड़ा आगे रुकती हैं। यह पाँच तय दिशाओं के बजाय असली आसमान का अनुसरण करता है।
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol का सुनहरा रंग #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol का नारंगी रंग #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }टेक्स्ट वाला कार्रवाई लिंक{ $slot-2 } · Inter Bold, 16 px, टेक्स्ट वाला नारंगी, 3 px नीचे 1 px की रेखा
-
-site.brandsystem.thebrandsystemsolstone = ब्रांड प्रणाली · { $slot-1 }
-
-site.brandsystem.thedrawing = चित्र
 
 site.brandsystem.thedrawingthesolarinstrument = चित्र: सौर उपकरण
 
@@ -1036,13 +832,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }ग्राफ�
 
 site.brandsystem.theline = रेखा
 
-site.brandsystem.thelogoscolorsandthecolors = लोगो के रंग और ग्राफ़िक के रंग। नारंगी टेक्स्ट के लिए गहरा नारंगी इस्तेमाल करें, जैसा ब्रांड पेज पर है।
-
 site.brandsystem.thelogowiththesevenradiias = लोगो में सात त्रिज्याएँ वृत्तों की तरह और पाँच दिशाएँ उसके केंद्र से गुज़रती रेखाओं की तरह दिखाई गई हैं
 
 site.brandsystem.thenumbers = संख्याएँ
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = रंग तय हैं। चार पृष्ठभूमियाँ, स्याही के दो रंग, दो छटाएँ और एक सामग्री। इकलौता अपवाद { $slot-1 }दिन के समय के अनुसार पृष्ठभूमि में दिखने वाली उत्तरी रोशनी{ $slot-2 } का हरा और बैंगनी है, जो सबसे अँधेरे घंटों में ही दिखता है।
 
 site.brandsystem.thereisonelineweightthehairline = रेखा की मोटाई एक है, बारीक रेखा। साथ वाले लोगो की रिंग की मोटाई का दसवाँ हिस्सा लें, ताकि रेखा सूरज के अनुपात में रहे। किसी हिस्से को उभारने के लिए रंग बदलें, मोटाई कभी नहीं।
 
@@ -1058,29 +850,15 @@ site.brandsystem.thesolarinstrumentisachartof = सौर उपकरण उस
 
 site.brandsystem.thesolstoneapptakesinwhatyou = आप { $slot-1 } ऐप के साथ जो साझा करते हैं, ऐप उसे लेता है और वह सब आपके जर्नल में जाता है।
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } की ब्रांड प्रणाली: संख्याएँ, रंग और पृष्ठभूमियाँ, एक रेखा, सौर उपकरण, पैटर्न, दिन के समय का लोगो, नाम और टाइपफ़ेस। यह पेज किसी और के सर्वर से कुछ भी लोड नहीं करता।
-
 site.brandsystem.thesystemisbuiltfromsevenradii = प्रणाली सात त्रिज्याओं और एक कोण से बनी है। पहली पाँच लोगो की हैं: 5.632, 6.5, 7.368, 9.118 और 13.5, जहाँ किरणें 13.5 इकाइयों तक जाती हैं। बाकी दो इसे पेज और उत्पाद के आकार तक ले जाती हैं: 13.5 × φ और 13.5 × φ²।
 
 site.brandsystem.theword = नाम
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }टाइल का क्रीम रंग #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }पेज का क्रीम रंग #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }सफ़ेद #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }स्याही जैसा गहरा रंग #1A1A1A
-
-site.brandsystem.tones = छटाएँ
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = दो टाइपफ़ेस हैं। डिस्प्ले शैली के लिए Comfortaa और बाकी टेक्स्ट के लिए Inter। सभी Latin अक्षर छोटे हैं, इसलिए कुछ तय शैलियों में आकार, मोटाई और रंग से दर्जे का फ़र्क दिखता है।
-
-site.brandsystem.type = टाइपफ़ेस
 
 site.brandsystem.updatednovember15 = 15 नवंबर को अपडेट किया गया
 
 site.brandsystem.use = इस्तेमाल
 
 site.brandsystem.useitlightwithinklineson = हल्का रूप इस्तेमाल करें, क्रीम पर गहरे रंग की रेखाओं के साथ, या गहरा रूप, गहरे रंग पर क्रीम रेखाओं के साथ। लोगो के अपने सुनहरे और नारंगी रंग बने रहते हैं। यह उस चीज़ का एकमात्र ग्राफ़िक है, इसलिए इसके साथ दूसरा ग्राफ़िक न लगाएँ।
-
-site.brandsystem.usingthis = इसका इस्तेमाल
-
-site.brandsystem.whatanobjectorapageis = वह आधार जिससे कोई चीज़ या पेज बनता है। गहरा स्याही रंग पूरी पृष्ठभूमि है, डार्क मोड नहीं।
 
 site.brandsystem.whatgoesintoyourjournal = आपके जर्नल में क्या जाता है
 
@@ -4801,8 +4579,6 @@ site.pagegallery.sleepchart = नींद और ऊर्जा
 site.pagegallery.day = दिन
 site.pagegallery.month = महीना
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 } लोगो { $slot-2 }{ $slot-3 }{ $slot-4 } के ऊपर रखा गया, Comfortaa Bold में सेट: यह सिस्टम में लोगो और नाम का पहला तय संयोजन है, कपड़ों, स्टिकर और प्रिंट के लिए। हर सतह पर पूरे रंगों में इस्तेमाल करें (ब्रांड का नारंगी रंग क्रीम { $slot-5 } हल्की सतहों पर बना रहता है) और गहरे रंग के कपड़ों पर सफ़ेद रंग में। किरणें और URL साथ रखें। काटें नहीं।
-
 site.brand.w1.altattention = { $slot-1 } स्थिति लोगो: ध्यान देने की ज़रूरत
 
 site.brand.w1.altconnecting = { $slot-1 } स्थिति लोगो: कनेक्शन बन रहा है
@@ -5286,8 +5062,6 @@ site.brand.w1.tsbody = { $slot-1 }मुख्य टेक्स्ट{ $slot-2
 site.brand.w1.tsdisplay = { $slot-1 }डिस्प्ले शैली{ $slot-2 } · Comfortaa Bold, छोटे Latin अक्षर
 
 site.brand.w1.tseyebrow = { $slot-1 }ऊपरी छोटा लेबल{ $slot-2 } · Inter Bold, 13 px, नारंगी टेक्स्ट (लाइट #A15F17 / डार्क #F2A451), छोटी नारंगी रेखा के बाद। अक्षरों के बीच अतिरिक्त जगह नहीं, बड़े अक्षर नहीं।
-
-site.brand.w1.typeintro = दो टाइपफ़ेस: डिस्प्ले शैली के लिए Comfortaa और टेक्स्ट के लिए Inter। दोनों ओपन सोर्स हैं और { $slot-1 } से खुद होस्ट किए जाते हैं, किसी फ़ॉन्ट CDN से कभी नहीं। सब कुछ छोटे Latin अक्षरों में है, इसलिए नाम वाली सात शैलियों में आकार, मोटाई और रंग से क्रम तय होता है।
 
 site.brand.w1.voiceintro = { $slot-1 } के बारे में लिखने के लिए कॉपी-तैयार विवरण और चार नियम।
 

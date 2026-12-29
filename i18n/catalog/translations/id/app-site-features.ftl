@@ -374,57 +374,27 @@ site.brandsystem.anobject = benda
 
 site.brandsystem.anobjectisagroundonelogo = benda terdiri atas dasar, satu logo, maksimal satu grafis, dan maksimal satu aksen bawaan, dalam maksimal dua warna.
 
-site.brandsystem.anobjectusesoneortwocolors = benda menggunakan satu atau dua warna, ditambah dasarnya. emas dan oranye milik logo sendiri adalah bagian dari logo, jadi tidak dihitung dalam dua warna tersebut. logo dalam satu warna, baik tinta, nada sewarna, maupun foil, memakai salah satu dari dua warna itu.
-
 site.brandsystem.asyoulookattheobjectthe = saat Anda melihat benda itu, logo muncul di kiri atas saat matahari terbit dan turun di kanan bawah saat matahari terbenam. ukurannya besar dan terpotong oleh tepi, dan merupakan satu-satunya logo sekaligus satu-satunya grafis pada benda itu.
 
 site.brandsystem.atimeofday = waktu dalam sehari
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }teks isi{ $slot-2 } · Inter, 17 px, tinta
-
 site.brandsystem.brass = kuningan
-
-site.brandsystem.clearspace = ruang bebas
 
 site.brandsystem.colors = warna
 
-site.brandsystem.colorsandgrounds = warna dan dasar
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }display{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = sore: logo turun di kanan bawah
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = semua hal yang digunakan untuk menggambar { $slot-1 } selain logonya sendiri: beberapa angka, palet terbatas, satu ketebalan garis, satu gambar, satu bidang pola, dan satu aturan untuk setiap benda. sebagian besar berasal dari geometri logo itu sendiri; gambarnya berasal dari langit di atas Denver.
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }eyebrow{ $slot-2 } · Inter Bold, 13 px, tinta oranye, setelah garis oranye pendek. tanpa spasi huruf.
-
-site.brandsystem.fromtilecreamforadebossor = dari krem petak, untuk embos dalam atau tekstur nada sewarna. nada sewarna dihitung sebagai dasar.
-
-site.brandsystem.grounds = dasar
-
-site.brandsystem.hardwareandengravingneveranink = perangkat keras dan ukiran. tidak pernah menjadi tinta.
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }judul{ $slot-2 } · Inter Bold, 28 px, −0,01 em
 
 site.brandsystem.howitworks = cara kerjanya
 
-site.brandsystem.howthelogoitselfisbuilt = cara logo itu sendiri dibangun
-
-site.brandsystem.inks = tinta
-
 site.brandsystem.insidefulldose = bagian dalam: isian
 
 site.brandsystem.inthelogoandthefieldangles = dalam logo dan bidang pola, sudutnya adalah 36° atau separuhnya, yaitu 18°, 9°, dan 4,5°, setiap garis lurus berjalan pada salah satu dari lima arah, yaitu 18°, 54°, 90°, 126°, atau 162°, dan tidak ada yang berada di 30°, 45°, atau 60°.
 
-site.brandsystem.kind = jenis
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }pengantar{ $slot-2 } · Inter, 19 px, tinta lembut
 
 site.brandsystem.liketherestofthebrandpages = seperti halaman merek lainnya, halaman ini tidak memuat apa pun dari server pihak lain dan tidak memasang cookie.
-
-site.brandsystem.material = bahan
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }meta{ $slot-2 } · Inter, 13,5 px, tinta samar
 
@@ -434,15 +404,7 @@ site.brandsystem.middaythelogoatthetopof = tengah hari: logo di puncak busurnya
 
 site.brandsystem.morningthelogocomesinatthe = pagi: logo muncul di kiri atas
 
-site.brandsystem.numbers = angka
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }pada benda,{ $slot-2 } garis berhenti sekitar 3 mm di luar ujung sinar, sebagai titik awal yang disesuaikan pada benda aslinya. tidak ada yang dipotong dari pola untuk memberi ruang.
-
 site.brandsystem.onanobjectthesolarinstrumentclose = pada benda: instrumen surya dari dekat, garis-garisnya berhenti tepat di luar ujung sinar logo
-
-site.brandsystem.onanobjectthewordcomesfrom = pada benda, kata diambil dari salah satu dari dua susunan logo, sebagai kontur vektor, tidak pernah diketik dengan font. kata selalu huruf kecil, tidak pernah disertai tagline atau font kedua. susunan logo mana yang digunakan, dan file-file yang tersedia, ada di { $slot-1 }halaman merek{ $slot-2 }.
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }pada layar,{ $slot-2 } sisakan ruang bebas selebar satu jari-jari cincin di luar ujung sinar logo. hanya dasar yang boleh ada di dalamnya.
 
 site.brandsystem.onascreenthelogocrossesthe = pada layar, logo melintasi layar sepanjang hari. itulah { $slot-1 }latar hari{ $slot-2 }. benda cetak atau buatan memilih satu momennya.
 
@@ -456,21 +418,11 @@ site.brandsystem.ontheoutsideofanobjectthe = pada bagian luar benda, bidang pola
 
 site.brandsystem.outsideconstructiondose = bagian luar: goresan
 
-site.brandsystem.physicalthingsstartonalightground = benda fisik dimulai dari dasar terang, dan tinta digunakan jika bahannya sesuai. nilai heksadesimal untuk disalin ada di { $slot-1 }halaman merek{ $slot-2 }.
-
 site.brandsystem.retiredandnotusedonanythingnew = sudah dihentikan, dan tidak digunakan pada hal baru apa pun: kisi, petak, roset, kipas, cincin konsentris, dan semua potongan tembus.
 
 site.brandsystem.seehowagentsreadit = lihat cara agen membacanya
 
 site.brandsystem.sixdatepathsfromthelongestday = enam jalur tanggal, dari hari terpanjang hingga terpendek, melintasi jam 6.00 hingga 18.00. busur menandai 20°, 40°, dan 60° di atas cakrawala, dan tanda garis mengitarinya setiap 10°. garis-garis berhenti tepat di luar ujung sinar logo. gambar ini mengikuti langit yang sesungguhnya, bukan kelima arah tersebut.
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }tindakan teks{ $slot-2 } · Inter Bold, 16 px, tinta oranye, garis bawah 1 px, 3 px di bawah
-
-site.brandsystem.thebrandsystemsolstone = sistem merek · { $slot-1 }
-
-site.brandsystem.thedrawing = gambar
 
 site.brandsystem.thedrawingthesolarinstrument = gambar: instrumen surya
 
@@ -486,13 +438,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }grafisnya{ $slot-
 
 site.brandsystem.theline = garis
 
-site.brandsystem.thelogoscolorsandthecolors = warna logo, dan warna sebuah grafis. teks oranye menggunakan tinta oranye yang lebih gelap, seperti di halaman merek.
-
 site.brandsystem.thelogowiththesevenradiias = logo dengan tujuh jari-jari sebagai lingkaran dan lima arah sebagai garis melalui pusatnya
 
 site.brandsystem.thenumbers = angka
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = paletnya terbatas: empat dasar, dua tinta, dua nada sewarna, dan satu bahan. satu-satunya pengecualian adalah hijau dan ungu pada { $slot-1 }cahaya utara latar hari{ $slot-2 }, yang hanya muncul pada jam-jam tergelapnya.
 
 site.brandsystem.thereisonelineweightthehairline = hanya ada satu ketebalan garis, yaitu garis rambut: sepersepuluh dari tebal garis cincin, diukur pada logo di sebelahnya, sehingga garis tetap sebanding dengan matahari. penekanan datang dari warna, bukan dari ketebalan garis kedua.
 
@@ -508,29 +456,15 @@ site.brandsystem.thesolarinstrumentisachartof = instrumen surya adalah bagan per
 
 site.brandsystem.thesolstoneapptakesinwhatyou = aplikasi { $slot-1 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = sistem merek { $slot-1 }: angka, warna dan dasar, satu garis, instrumen surya, bidang pola, logo pada waktu dalam sehari, kata, dan tipografi. halaman ini tidak memuat apa pun dari server pihak lain.
-
 site.brandsystem.thesystemisbuiltfromsevenradii = sistem ini dibangun dari tujuh jari-jari dan satu sudut. lima yang pertama adalah milik logo sendiri: 5,632, 6,5, 7,368, 9,118, dan 13,5, dalam satuan tempat ujung sinar mencapai 13,5. dua lainnya membawanya ke skala halaman dan produk: 13,5 × φ dan 13,5 × φ².
 
 site.brandsystem.theword = kata
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }krem petak #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }krem permukaan #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }putih #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }tinta #1A1A1A
-
-site.brandsystem.tones = nada sewarna
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = dua font: Comfortaa untuk display dan Inter untuk teks. semuanya huruf kecil, sehingga ukuran, ketebalan, dan warna membawa hierarki, melalui beberapa gaya bernama.
-
-site.brandsystem.type = tipografi
 
 site.brandsystem.updatednovember15 = diperbarui 15 November
 
 site.brandsystem.use = penggunaan
 
 site.brandsystem.useitlightwithinklineson = gunakan dalam versi terang, dengan garis tinta di atas krem, atau gelap, dengan garis krem di atas tinta. logo tetap mempertahankan emas dan oranyenya sendiri. ini adalah satu-satunya grafis pada benda, jadi tidak ada elemen lain yang menyertainya.
-
-site.brandsystem.usingthis = menggunakan ini
-
-site.brandsystem.whatanobjectorapageis = bahan pembentuk sebuah benda atau halaman. tinta adalah dasar penuh, bukan mode gelap.
 
 site.brandsystem.whatgoesintoyourjournal = apa yang masuk ke jurnal Anda
 

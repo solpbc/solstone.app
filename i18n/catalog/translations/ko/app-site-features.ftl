@@ -372,57 +372,27 @@ site.brandsystem.anobject = 물건
 
 site.brandsystem.anobjectisagroundonelogo = 물건 하나는 바탕, 로고 하나, 많아야 하나의 그래픽과 많아야 하나의 제작 장식으로 이루어지고, 색은 많아야 두 가지예요.
 
-site.brandsystem.anobjectusesoneortwocolors = 물건에는 바탕 말고 색을 한두 가지 써요. 로고 자체의 금색과 주황색은 로고이므로 그 두 가지에 들어가지 않아요. 잉크, 톤, 포일로 된 한 가지 색의 로고는 두 가지 중 하나를 차지해요.
-
 site.brandsystem.asyoulookattheobjectthe = 물건을 바라볼 때, 로고는 해 뜰 때 왼쪽 위에서 들어오고 해 질 때 오른쪽 아래로 내려가요. 크게 놓여 가장자리에서 잘리고, 그 물건의 유일한 로고이자 유일한 그래픽이에요.
 
 site.brandsystem.atimeofday = 하루 중 시간대
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }본문{ $slot-2 } · Inter, 17 px, 잉크
-
 site.brandsystem.brass = 황동
-
-site.brandsystem.clearspace = 여백
 
 site.brandsystem.colors = 색상
 
-site.brandsystem.colorsandgrounds = 색상과 바탕
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }디스플레이{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = 저녁: 로고가 오른쪽 아래로 내려감
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = 로고 말고 { $slot-1 }을 그릴 때 쓰는 모든 것이에요. 몇 가지 숫자, 정해진 팔레트, 한 가지 선 굵기, 그림 하나, 배경 면 하나, 그리고 모든 물건에 적용되는 규칙 하나예요. 대부분은 로고 자체의 도형에서 나오고, 그림은 덴버의 하늘에서 나와요.
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }작은 머리글{ $slot-2 } · Inter Bold, 13 px, 주황 잉크, 짧은 주황 선 뒤에. 자간 없음.
-
-site.brandsystem.fromtilecreamforadebossor = tile cream에서 만든 색으로, 디보스나 같은 톤의 질감에 써요. 톤은 바탕으로 쳐요.
-
-site.brandsystem.grounds = 바탕
-
-site.brandsystem.hardwareandengravingneveranink = 금속 부품과 각인에 써요. 결코 잉크로는 쓰지 않아요.
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }제목{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
 site.brandsystem.howitworks = 작동 방식
 
-site.brandsystem.howthelogoitselfisbuilt = 로고 자체가 만들어진 방식
-
-site.brandsystem.inks = 잉크
-
 site.brandsystem.insidefulldose = 안쪽: 면으로 채워
 
 site.brandsystem.inthelogoandthefieldangles = 로고와 배경 면에서 각도는 36°이거나 그것을 반씩 나눈 18°, 9°, 4.5°이고, 모든 직선은 18°, 54°, 90°, 126°, 162°의 다섯 방향 중 하나를 따라가요. 30°, 45°, 60°에는 아무것도 놓이지 않아요.
 
-site.brandsystem.kind = 종류
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }리드문{ $slot-2 } · Inter, 19 px, 옅은 잉크
 
 site.brandsystem.liketherestofthebrandpages = 다른 브랜드 페이지와 마찬가지로, 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않고 쿠키도 설정하지 않아요.
-
-site.brandsystem.material = 소재
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }부가 정보{ $slot-2 } · Inter, 13.5 px, 흐린 잉크
 
@@ -432,15 +402,7 @@ site.brandsystem.middaythelogoatthetopof = 한낮: 로고가 지나는 호의 �
 
 site.brandsystem.morningthelogocomesinatthe = 아침: 로고가 왼쪽 위에서 들어옴
 
-site.brandsystem.numbers = 숫자
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }물건에서는{ $slot-2 } 선이 빛살 끝에서 약 3 mm 지난 곳에서 멈춰요. 이 값은 출발점이고, 실물에 맞춰 조절해요. 자리를 만들려고 무늬에 구멍을 내지는 않아요.
-
 site.brandsystem.onanobjectthesolarinstrumentclose = 물건에서: 가까이서 본 태양 계기. 선이 로고의 빛살 끝을 막 지난 곳에서 멈춤
-
-site.brandsystem.onanobjectthewordcomesfrom = 물건에서 단어는 두 가지 로고 조합 중 하나를 윤곽선으로 가져와요. 글꼴로 입력하지 않아요. 언제나 소문자이고, 태그라인이나 다른 글꼴을 함께 쓰지 않아요. 어느 로고 조합을 어디에 쓰는지와 파일은 { $slot-1 }브랜드 페이지{ $slot-2 }에 있어요.
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }화면에서는{ $slot-2 } 로고의 빛살 끝 바깥으로 고리 반지름 하나만큼을 비워 두세요. 그 안에는 바탕만 들어가요.
 
 site.brandsystem.onascreenthelogocrossesthe = 화면에서는 로고가 하루 종일 화면을 가로질러요. 그것이 { $slot-1 }dayground{ $slot-2 }예요. 인쇄하거나 만든 물건은 그중 한 순간을 골라요.
 
@@ -454,21 +416,11 @@ site.brandsystem.ontheoutsideofanobjectthe = 물건의 바깥쪽에서 배경 �
 
 site.brandsystem.outsideconstructiondose = 바깥쪽: 선으로만
 
-site.brandsystem.physicalthingsstartonalightground = 실물은 밝은 바탕에서 시작하고, 소재에 어울릴 때는 잉크 바탕도 쓸 수 있어요. 복사할 16진수 색상 값은 { $slot-1 }브랜드 페이지{ $slot-2 }에 있어요.
-
 site.brandsystem.retiredandnotusedonanythingnew = 더는 쓰지 않으며 새로 만드는 어떤 것에도 넣지 않는 것: 격자, 타일, 로제트, 부채, 동심원, 그리고 모든 오려 낸 형태.
 
 site.brandsystem.seehowagentsreadit = 에이전트가 저널을 읽는 방법 보기
 
 site.brandsystem.sixdatepathsfromthelongestday = 낮이 가장 긴 날부터 가장 짧은 날까지, 날짜별 경로 여섯 개가 6:00부터 18:00까지의 시각을 가로질러요. 호는 지평선 위 20°, 40°, 60°를 나타내고, 둘레에는 10°마다 눈금이 있어요. 선은 로고의 빛살 끝을 막 지난 곳에서 멈춰요. 다섯 방향이 아니라 실제 하늘을 따라요.
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }텍스트 동작{ $slot-2 } · Inter Bold, 16 px, 주황 잉크, 3 px 아래에 1 px 밑줄
-
-site.brandsystem.thebrandsystemsolstone = 브랜드 시스템 · { $slot-1 }
-
-site.brandsystem.thedrawing = 그림
 
 site.brandsystem.thedrawingthesolarinstrument = 그림: 태양 계기
 
@@ -484,13 +436,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }그래픽{ $slot-
 
 site.brandsystem.theline = 선
 
-site.brandsystem.thelogoscolorsandthecolors = 로고의 색상과 그래픽의 색상이에요. 주황색 글자에는 더 어두운 주황 잉크를 쓰고, 그 값은 브랜드 페이지에 있어요.
-
 site.brandsystem.thelogowiththesevenradiias = 일곱 반지름은 원으로, 다섯 방향은 중심을 지나는 선으로 나타낸 로고
 
 site.brandsystem.thenumbers = 숫자들
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = 팔레트는 정해져 있어요. 바탕 넷, 잉크 둘, 톤 둘, 소재 하나예요. 한 가지 예외는 { $slot-1 }dayground의 오로라{ $slot-2 }에 쓰는 초록색과 보라색이고, 가장 어두운 시간에만 나와요.
 
 site.brandsystem.thereisonelineweightthehairline = 선 굵기는 가는 선 하나뿐이에요. 옆에 놓인 로고를 기준으로 고리 선 굵기의 10분의 1이라서, 선은 태양과 비례를 유지해요. 강조는 색으로 하고, 결코 두 번째 굵기로 하지 않아요.
 
@@ -506,29 +454,15 @@ site.brandsystem.thesolarinstrumentisachartof = 태양 계기는 한 해 동안 
 
 site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } 앱은 앱에 공유한 것을 받고, 그 모두가 내 저널에 들어가요.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } 브랜드 시스템: 숫자, 색상과 바탕, 선 하나, 태양 계기, 배경 면, 하루 중 시간대별 로고, 단어와 글꼴. 이 페이지는 다른 누구의 서버에서도 아무것도 불러오지 않아요.
-
 site.brandsystem.thesystemisbuiltfromsevenradii = 이 시스템은 일곱 반지름과 각도 하나로 만들어져요. 앞의 다섯은 로고 자체의 반지름으로, 빛살이 13.5까지 닿는 단위에서 5.632, 6.5, 7.368, 9.118, 13.5예요. 나머지 둘인 13.5 × φ와 13.5 × φ²는 이를 페이지와 제품의 크기로 넓혀요.
 
 site.brandsystem.theword = 단어
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }tile cream #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }surface cream #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }white #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }ink #1A1A1A
-
-site.brandsystem.tones = 톤
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = 글꼴은 두 가지예요. 디스플레이에는 Comfortaa, 본문에는 Inter를 써요. 모든 글자가 소문자라서, 이름을 붙인 몇 가지 스타일로 크기와 굵기와 색이 위계를 만들어요.
-
-site.brandsystem.type = 글꼴
 
 site.brandsystem.updatednovember15 = 11월 15일 업데이트
 
 site.brandsystem.use = 용도
 
 site.brandsystem.useitlightwithinklineson = 크림 위에 잉크색 선으로 밝게 쓰거나, 잉크 위에 크림색 선으로 어둡게 쓰세요. 로고는 자체의 금색과 주황색을 유지해요. 물건의 유일한 그래픽이므로 다른 것을 함께 놓지 않아요.
-
-site.brandsystem.usingthis = 이 시스템 사용하기
-
-site.brandsystem.whatanobjectorapageis = 물건이나 페이지를 이루는 바탕이에요. ink는 온전한 바탕이지, 다크 모드가 아니에요.
 
 site.brandsystem.whatgoesintoyourjournal = 내 저널에 들어가는 것
 

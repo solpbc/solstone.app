@@ -372,57 +372,27 @@ site.brandsystem.anobject = um objeto
 
 site.brandsystem.anobjectisagroundonelogo = um objeto é um fundo, um logotipo, no máximo um gráfico e no máximo um acabamento construído, em no máximo duas cores.
 
-site.brandsystem.anobjectusesoneortwocolors = um objeto usa uma ou duas cores, além do fundo. o ouro e o laranja do próprio logotipo são o logotipo, então não entram na conta das duas. um logotipo numa só cor, tinta, tom ou foil ocupa uma das duas.
-
 site.brandsystem.asyoulookattheobjectthe = ao olhar o objeto, o logotipo entra no alto à esquerda ao nascer do sol e desce embaixo à direita ao pôr do sol. ele é grande, cortado pela borda, e é o único logotipo do objeto e o único gráfico dele.
 
 site.brandsystem.atimeofday = uma hora do dia
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }corpo{ $slot-2 } · Inter, 17 px, tinta
-
 site.brandsystem.brass = latão
-
-site.brandsystem.clearspace = área de respiro
 
 site.brandsystem.colors = cores
 
-site.brandsystem.colorsandgrounds = cores e fundos
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }destaque{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = entardecer: o logotipo desce embaixo à direita
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = tudo com que o { $slot-1 } é desenhado, além do próprio logotipo: alguns números, uma paleta fechada, uma espessura de linha, um desenho, um padrão do desenho e uma regra para cada objeto. a maior parte vem da própria geometria do logotipo; o desenho vem do céu sobre denver.
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }antetítulo{ $slot-2 } · Inter Bold, 13 px, tinta laranja, depois de um filete laranja curto. sem espaçamento extra entre as letras.
-
-site.brandsystem.fromtilecreamforadebossor = a partir do creme do tile, para um baixo-relevo ou uma textura em tom. um tom conta como fundo.
-
-site.brandsystem.grounds = fundos
-
-site.brandsystem.hardwareandengravingneveranink = ferragens e gravação. nunca uma tinta.
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }título{ $slot-2 } · Inter Bold, 28 px, −0,01 em
 
 site.brandsystem.howitworks = como funciona
 
-site.brandsystem.howthelogoitselfisbuilt = como o próprio logotipo é construído
-
-site.brandsystem.inks = tintas
-
 site.brandsystem.insidefulldose = por dentro: dose preenchida
 
 site.brandsystem.inthelogoandthefieldangles = no logotipo e no padrão do desenho, os ângulos são 36° ou as metades, 18°, 9° e 4,5°, toda linha reta corre numa de cinco direções, 18°, 54°, 90°, 126° ou 162°, e nada fica em 30°, 45° ou 60°.
 
-site.brandsystem.kind = tipo
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }lide{ $slot-2 } · Inter, 19 px, tinta suave
 
 site.brandsystem.liketherestofthebrandpages = como o resto das páginas da marca, esta página não carrega nada do servidor de mais ninguém e não grava cookies.
-
-site.brandsystem.material = material
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }apoio{ $slot-2 } · Inter, 13,5 px, tinta tênue
 
@@ -432,15 +402,7 @@ site.brandsystem.middaythelogoatthetopof = meio-dia: o logotipo no alto do arco
 
 site.brandsystem.morningthelogocomesinatthe = manhã: o logotipo entra no alto à esquerda
 
-site.brandsystem.numbers = números
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }num objeto,{ $slot-2 } as linhas param cerca de 3 mm depois das pontas, um ponto de partida para ajustar na peça de verdade. nada é recortado de um padrão para abrir espaço.
-
 site.brandsystem.onanobjectthesolarinstrumentclose = num objeto: o instrumento solar de perto, as linhas parando logo depois das pontas do logotipo
-
-site.brandsystem.onanobjectthewordcomesfrom = num objeto, a palavra vem de uma das duas composições da marca, em contorno, nunca digitada numa fonte. ela fica sempre em minúsculas, nunca com um slogan nem uma segunda família tipográfica. qual composição vai onde, e os arquivos, estão na { $slot-1 }página da marca{ $slot-2 }.
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }numa tela,{ $slot-2 } deixe livre um raio de anel depois das pontas do logotipo. só o fundo entra ali.
 
 site.brandsystem.onascreenthelogocrossesthe = numa tela, o logotipo atravessa a tela o dia todo. isso é { $slot-1 }o fundo do dia{ $slot-2 }. um objeto impresso ou fabricado escolhe um momento dele.
 
@@ -454,21 +416,11 @@ site.brandsystem.ontheoutsideofanobjectthe = do lado de fora de um objeto, o pad
 
 site.brandsystem.outsideconstructiondose = por fora: dose de traço
 
-site.brandsystem.physicalthingsstartonalightground = as coisas físicas começam num fundo claro, e a tinta entra quando o suporte combina com ela. os valores hex para copiar estão na { $slot-1 }página da marca{ $slot-2 }.
-
 site.brandsystem.retiredandnotusedonanythingnew = aposentados, e sem uso em nada novo: a retícula, os tiles, a roseta, o leque, os anéis concêntricos e todo recorte.
 
 site.brandsystem.seehowagentsreadit = ver como os agentes leem isto
 
 site.brandsystem.sixdatepathsfromthelongestday = seis caminhos de data, do dia mais longo ao mais curto, cruzam as horas das 6:00 às 18:00. arcos marcam 20°, 40° e 60° acima do horizonte, e marcas de escala dão a volta nele a cada 10°. as linhas param logo depois das pontas do logotipo. ele segue o céu de verdade, não as cinco direções.
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }ação de texto{ $slot-2 } · Inter Bold, 16 px, tinta laranja, um sublinhado de 1 px, 3 px abaixo
-
-site.brandsystem.thebrandsystemsolstone = o sistema da marca · { $slot-1 }
-
-site.brandsystem.thedrawing = o desenho
 
 site.brandsystem.thedrawingthesolarinstrument = o desenho: o instrumento solar
 
@@ -484,13 +436,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }o gráfico{ $slot
 
 site.brandsystem.theline = a linha
 
-site.brandsystem.thelogoscolorsandthecolors = as cores do logotipo, e as cores de um gráfico. texto laranja usa uma tinta laranja mais escura, na página da marca.
-
 site.brandsystem.thelogowiththesevenradiias = o logotipo com os sete raios em círculos e as cinco direções em linhas que passam pelo centro
 
 site.brandsystem.thenumbers = os números
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = a paleta é fechada: quatro fundos, duas tintas, dois tons e um material. a única exceção é o verde e o violeta { $slot-1 }da aurora boreal do fundo do dia{ $slot-2 }, que ficam nas horas mais escuras.
 
 site.brandsystem.thereisonelineweightthehairline = há uma só espessura de linha, o fio: um décimo do traço do anel, medido no logotipo ao lado, para a linha ficar em proporção ao sol. a ênfase vem da cor, nunca de uma segunda espessura.
 
@@ -506,29 +454,15 @@ site.brandsystem.thesolarinstrumentisachartof = o instrumento solar é um gráfi
 
 site.brandsystem.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que você compartilha com ele, e tudo isso vai para o seu diário.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = o sistema da marca do { $slot-1 } reúne os números, as cores e os fundos, uma linha, o instrumento solar, o padrão do desenho, o logotipo numa hora do dia, a palavra e a tipografia. esta página não carrega nada do servidor de mais ninguém.
-
 site.brandsystem.thesystemisbuiltfromsevenradii = o sistema é construído a partir de sete raios e um ângulo. os cinco primeiros são os do próprio logotipo: 5,632, 6,5, 7,368, 9,118 e 13,5, em unidades em que os feixes chegam a 13,5. mais dois levam isso à escala da página e do produto: 13,5 × φ e 13,5 × φ².
 
 site.brandsystem.theword = a palavra
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }creme do tile #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }creme de superfície #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }branco #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }tinta #1A1A1A
-
-site.brandsystem.tones = tons
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = duas famílias tipográficas: Comfortaa para destaque e Inter para texto. tudo fica em minúsculas, então tamanho, peso e cor carregam a hierarquia, por meio de alguns estilos nomeados.
-
-site.brandsystem.type = tipografia
 
 site.brandsystem.updatednovember15 = atualizado em 15 de novembro
 
 site.brandsystem.use = uso
 
 site.brandsystem.useitlightwithinklineson = use na versão clara, com linhas em tinta sobre creme, ou na escura, com linhas em creme sobre tinta. o logotipo mantém o próprio ouro e o próprio laranja. ele é o único gráfico de um objeto, então nada mais entra junto.
-
-site.brandsystem.usingthis = como usar isto
-
-site.brandsystem.whatanobjectorapageis = do que um objeto ou uma página é feito. tinta é um fundo pleno, não um modo escuro.
 
 site.brandsystem.whatgoesintoyourjournal = o que vai para o seu diário
 

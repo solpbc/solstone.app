@@ -1,24 +1,6 @@
 site.brand.afewthingstoprotectthepeople = ဤအမည်များကို ယုံကြည်သူများအား ကာကွယ်ရန် အချက်အချို့
 
-site.brand.appicon = အက်ပ်အိုင်ကွန်
-
-site.brand.appiconcream = app-icon-cream
-
-site.brand.appiconcreamsquircle = app-icon-cream-squircle
-
-site.brand.appiconqrtilegroundtheonly = အက်ပ်အိုင်ကွန် / QR ပြား နောက်ခံ။ အိုင်ကွန်အတွက် နို့နှစ်ရောင် တစ်မျိုးတည်း
-
-site.brand.appicontransparent = app-icon-transparent
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = ဘောင်ခတ်ထား
-
 site.brand.brandsolstone = { $slot-1 } အမှတ်တံဆိပ်
-
-site.brand.canonicalencodessolstoneappscanverified = မူလစံပုံစံ။ { $slot-1 } ကို ကုဒ်သွင်းထားပြီး စကင်ဖတ်၍ စစ်ဆေးပြီး
-
-site.brand.contentonlyonlightnormalsizetext = နောက်ခံအလင်းပေါ်ရှိ အကြောင်းအရာအတွက်သာ။ သာမန်အရွယ် စာသားနှင့် လင့်ခ်များတွင် #A15F17 ကို သုံးပါ။ ရွေးထားကြောင်းပြသော ဘောင်များ { $slot-1 } စာလုံးကြီးများတွင် ဤအရောင်ကို သုံးနိုင်သည် (3:1)။ လိုဂိုအရောင်အဖြစ် သို့မဟုတ် နောက်ခံအမှောင်ပေါ်ရှိ စာသားအတွက် မသုံးပါနှင့်။
 
 site.brand.copy = ကူးယူ
 
@@ -34,91 +16,25 @@ site.brand.copyhexffcc33 = hex #FFCC33 ကို ကူးယူ
 
 site.brand.copysvg = { $slot-1 } ကူးယူ
 
-site.brand.daygroundthelogoasatimeof = dayground ဆိုသည်မှာ လိုဂိုကို နေ့အချိန်အလိုက် ပြောင်းသည့် နောက်ခံအဖြစ် သုံးထားခြင်း ဖြစ်သည်။ သတ်မှတ်ချက် အပြည့်အစုံနှင့် စမ်းကြည့်နိုင်သည့် နေရာ ပါဝင်သည်။
-
 site.brand.dodont = သုံးရန် { $slot-1 } ရှောင်ရန်
-
-site.brand.dontboxed = ဘောင်မခတ်ပါနှင့်
-
-site.brand.dontmodifythelogosnorecoloring = လိုဂိုများကို မပြင်ပါနှင့်။ အထက်ပါ သုံးစွဲရလွယ်ကူရေး စည်းမျဉ်းမှလွဲ၍ အရောင်မပြောင်းပါနှင့်။ ဆွဲချဲ့ခြင်း၊ လှည့်ခြင်း၊ အလှဆင်အထူးပြုချက် ထည့်ခြင်းမပြုပါနှင့်။
-
-site.brand.dontrecolored = အရောင်မပြောင်းပါနှင့်
-
-site.brand.dontrotated = မလှည့်ပါနှင့်
-
-site.brand.dontshadowed = အရိပ်မထည့်ပါနှင့်
-
-site.brand.dontstretched = ဆွဲမချဲ့ပါနှင့်
 
 site.brand.dontuseourlogosornames = { $slot-1 } က မပြုလုပ်၊ မထောက်ခံ သို့မဟုတ် မပါဝင်သည့်အရာကို ပြုလုပ်၊ ထောက်ခံ သို့မဟုတ် ဆက်နွှယ်ကြောင်း ထင်စေရန် လိုဂိုနှင့် အမည်များကို မသုံးပါနှင့်။
 
 site.brand.dontusethemasyourown = ကိုယ်ပိုင်ထုတ်ကုန်၊ အက်ပ် သို့မဟုတ် လူမှုကွန်ရက် အမှတ်အသားအဖြစ် မသုံးပါနှင့်။ "ဤသည်မှာ { $slot-1 } ဖြစ်သည်" ဟု လူတစ်ဦးက ကျိုးကြောင်းဆီလျော်စွာ ထင်နိုင်မည့် ပုံစံမျိုးဖြင့်လည်း မသုံးပါနှင့်။
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }{ $slot-2 } ဖိုင်အားလုံး ဒေါင်းလုဒ်လုပ်ပါ{ $slot-3 }။ ပုံစံအားလုံး၊ အရွယ်အစားအားလုံး၊ { $slot-4 } + { $slot-5 } + { $slot-6 } ပါဝင်သည်။
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-3 }#1A1A1A{ $slot-4 } ပေါ်ရှိ { $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 7.08:1၊ { $slot-6 }စံမီ{ $slot-7 }။ စာသားဖြစ်စေ၊ လိုဂိုဖြစ်စေ သုံးနိုင်သည်။
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-3 }#FCF3E4{ $slot-4 } (ပြားအတွက် နို့နှစ်ရောင်) ပေါ်ရှိ { $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.23:1။ { $slot-6 }စာသား{ $slot-7 } အတွက် စံမမီပါ → လိမ္မော်ရောင် စာသားအတွက် { $slot-8 }#A15F17{ $slot-9 } (4.58:1)၊ ရွေးထားကြောင်းပြသော ဘောင်နှင့် စာလုံးကြီးများအတွက် { $slot-10 }#B06A1A{ $slot-11 } (3.88:1) သုံးပါ။ { $slot-12 }လိုဂို{ $slot-13 } အဖြစ် သုံးနိုင်သည်။
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-3 }#FEFCF8{ $slot-4 } (မျက်နှာပြင်အတွက် နို့နှစ်ရောင်) ပေါ်ရှိ { $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.40:1။ { $slot-6 }စာသား{ $slot-7 } အတွက် စံမမီပါ → လိမ္မော်ရောင် စာသားအတွက် { $slot-8 }#A15F17{ $slot-9 } (4.92:1)၊ ရွေးထားကြောင်းပြသော ဘောင်နှင့် စာလုံးကြီးများအတွက် { $slot-10 }#B06A1A{ $slot-11 } (4.16:1) သုံးပါ။ { $slot-12 }လိုဂို{ $slot-13 } (ရုပ်ပုံဖြစ်ပြီး စာသားမဟုတ်) အဖြစ် သုံးနိုင်သည်။
-
-site.brand.e8913aonffffff2461fails = { $slot-3 }#FFFFFF{ $slot-4 } ပေါ်ရှိ { $slot-1 }#E8913A{ $slot-2 } { $slot-5 } 2.46:1။ { $slot-6 }စာသား{ $slot-7 } အတွက် စံမမီပါ → လိမ္မော်ရောင် စာသားအတွက် { $slot-8 }#A15F17{ $slot-9 } (5.04:1)၊ ရွေးထားကြောင်းပြသော ဘောင်နှင့် စာလုံးကြီးများအတွက် { $slot-10 }#B06A1A{ $slot-11 } (4.27:1) သုံးပါ။ { $slot-12 }လိုဂို{ $slot-13 } အဖြစ် သုံးနိုင်သည်။
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = နောက်ခံအမှောင်အတွက်
-
-site.brand.foundations = အခြေခံများ
-
-site.brand.fullcolorforlightbackgrounds = အရောင်စုံ၊ နောက်ခံအလင်းအတွက်
-
-site.brand.fullcolorondarkhighcontrastsurfaces = အရောင်စုံ { $slot-1 } နောက်ခံအမှောင် / အရောင်ကွာခြားမှုမြင့်သော မျက်နှာပြင်များပေါ်တွင်
-
 site.brand.hex = hex
 
-site.brand.horizontallockup = အလျားလိုက် အမှတ်အသားတွဲ
-
 site.brand.howthelogoisbuilt = လိုဂို ဖန်တီးပုံ
-
-site.brand.iossourcefullbleedcreamsquareios = iOS မူရင်း { $slot-1 } နို့နှစ်ရောင် အစွန်းအထိ ဖြည့်ထားသည့် စတုရန်း။ iOS က ထောင့်ဝိုင်းစတုရန်း ပုံစံအတိုင်း ဖြတ်ပြသည်။ { $slot-2 } { $slot-3 } { $slot-4 } အတွက် ပုံစံများကို ဤမူရင်းမှ ဆင့်ပွားထားသည်။
-
-site.brand.lockup = အမှတ်အသားတွဲ
-
-site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
-
-site.brand.lockupsolstoneappwhite = lockup-{ $slot-1 }-app-white
-
-site.brand.lockupsolstonehorizontal = lockup-{ $slot-1 }-horizontal
-
-site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
-
-site.brand.logoswordmarks = လိုဂိုများ { $slot-1 } စာလုံးအမှတ်အသားများ
-
-site.brand.mark = အမှတ်အသား
-
-site.brand.markblack = အမှတ်အသား၊ အနက်
-
-site.brand.markwhite = အမှတ်အသား၊ အဖြူ
 
 site.brand.name = အမည်
 
 site.brand.notsurejustasktheresa = မသေချာပါသလား။ မေးမြန်းနိုင်ပါသည်။ { $slot-1 }solpbc.org/contact{ $slot-2 } တွင် ဆက်သွယ်ရေးဖောင် ရှိသည်။
 
-site.brand.onelogoacrosstheecosystemthesolstone = ထုတ်ကုန်အားလုံးတွင် လိုဂိုတစ်မျိုးတည်း သုံးသည်။ { $slot-1 } လိုဂိုကို အပြည့်၊ sol လိမ္မော်ရောင် { $slot-2 }#E8913A{ $slot-3 } ကို တစ်လျှောက်လုံး သုံးသည်။ အက်ပ်ထည့်ပြီး ပေါ်လာမည့် အိုင်ကွန်နှင့်တူသော ထောင့်ဝိုင်းစတုရန်းကို ဦးစားပေးပါ။ iOS မူရင်းသည် အစွန်းအထိ ဖြည့်ထားသည့် စတုရန်းဖြစ်သည်။ { $slot-4 } { $slot-5 } { $slot-6 } အတွက် အလယ်ဖွင့်၍ ဖောက်မြင်ရသည့် ပုံစံကို သုံးသည်။
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }စာတစ်ပိုဒ်{ $slot-2 }{ $slot-3 } သည် ကိုယ်ပိုင်ဂျာနယ် ပလက်ဖောင်းဖြစ်သည်။ { $slot-4 } အက်ပ်သည် ၎င်းနှင့် သင်မျှဝေသမျှကို လက်ခံ၍ အားလုံးကို သင့်ဂျာနယ်ထဲသို့ ထည့်သွင်းပေးသည်။ ထိုမှတစ်ဆင့် မည်သူမျှ တစ်ဦးတည်း မစွမ်းဆောင်နိုင်သည့် စွမ်းရည်များ ထွက်ပေါ်လာသည် — သင့်ဘဝထဲမှ လူတိုင်းနှင့် ပရောဂျက်တိုင်း၏ ချိတ်ဆက်မှု အသိပညာမြေပုံနှင့် အရာအားလုံးကို ရှာဖွေနိုင်စွမ်းတို့ ဖြစ်သည်။ ပတ်ဝန်းကျင်အခြေအနေအလိုက် အလိုအလျောက် မှတ်ဉာဏ်ထိန်းသိမ်းပေးသဖြင့် သင်သည် လက်ရှိအချိန်တွင် အပြည့်အဝ ရှိနေနိုင်သည်။ သင့်ဂျာနယ်သည် အမြဲတမ်း သီးသန့်ဖြစ်ပြီး သင့်တစ်ဦးတည်း ပိုင်ဆိုင်သည်။ ၎င်းနောက်ကွယ်မှ ကုမ္ပဏီဖြစ်သော { $slot-5 } သည် အချက်အလက် ကိုယ်ရေးကိုယ်တာ လျှို့ဝှက်မှုနှင့် ပိုင်ရှင်၏ ထိန်းချုပ်ခွင့်ကို မဖြစ်မနေ လိုက်နာစေသည့် ဥပဒေကြောင်းအရ စည်းနှောင်ချက်များ ပါရှိသော public benefit corporation (Colorado ကုမ္ပဏီဖွဲ့စည်းမှုပုံစံ) တစ်ခု ဖြစ်သည်။ အရင်းကုဒ်ဖွင့်ထားပြီး ကိုယ်တိုင်ဟို့စ်လုပ်၍ သုံးနိုင်သည့်အပြင် သင်ယုံကြည်စိတ်ချနိုင်သော ရွေးချယ်အသုံးပြုနိုင်သည့် ဝန်ဆောင်မှုများလည်း ရှိသည်။
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }စာတစ်ကြောင်း{ $slot-2 }မှတ်ဉာဏ်သည် နောက်ကွယ်တွင် အလိုအလျောက် ပြည့်လာသောကြောင့် လက်ရှိအခိုက်အတန့်ကို အပြည့်အဝ အာရုံစိုက်နိုင်သည်။
 
-site.brand.orangeink = လိမ္မော်ရောင် မင်
-
-site.brand.orangelogovstext = လိုဂိုနှင့် စာသားအတွက် လိမ္မော်ရောင်
-
 site.brand.ourpaletteisdefinedinhexfor = အရောင်များကို hex ဖြင့် သတ်မှတ်ထားသည်။ ပုံနှိပ်ရန် အရောင်ထိန်းညှိသည့် လုပ်ငန်းစဉ်ထဲတွင် hex မှ ပြောင်းပါ။ မူရင်းစံသည် hex သာ ဖြစ်သည်။ ပုံနှိပ်သူက သီးသန့်မင်ရောင်တစ်ခု လိုပါက စမ်းပုံနှိပ်ထားသည့် နမူနာပေါ်တွင် hex နှင့် တိုက်ကြည့်ပြီး ရွေးပါ။ သတ်မှတ်ပြီးသား Pantone အရောင် တစ်ခုမျှ မျက်နှာပြင်ပေါ်ရှိ အရောင်နှင့် ထပ်တူမကျပါ။
-
-site.brand.pagewebsurfacebackgroundneveranicon = စာမျက်နှာ / ဝဘ် နောက်ခံ။ အိုင်ကွန်နောက်ခံအဖြစ် လုံးဝ မသုံးရ
 
 site.brand.pdf = { $slot-1 }
 
@@ -128,31 +44,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = qr ကုဒ်
-
-site.brand.qrcream = qr · နို့နှစ်ရောင်
-
-site.brand.qrwhite = qr · အဖြူ
-
-site.brand.recolored = အရောင်ပြောင်းထား
-
 site.brand.rgb = rgb
-
-site.brand.rotated = လှည့်ထား
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = ကုဒ်ဖော်စနစ် နှစ်မျိုးဖြင့် စကင်ဖတ် စစ်ဆေးထားသည်။ { $slot-1 }{ $slot-2 }{ $slot-3 } ကို ကုဒ်သွင်းထားသည်။ ပုံနှိပ်လျှင် အနည်းဆုံး ~2{ $slot-4 }cm / 0.8{ $slot-5 }in ရှိရမည်။ ဘေးပတ်လည် အလွတ်ဘောင်ကို ချန်ထားပါ။ အရောင်မပြောင်းပါနှင့်၊ ပုံမဖြတ်ပါနှင့်။ မူလ နို့နှစ်ရောင်ပုံစံက နို့နှစ်ရောင် သို့မဟုတ် အရောင်ငြိမ်သည့် မျက်နှာပြင်အတွက် ဖြစ်သည်။ ဖြူစင်သည့် မျက်နှာပြင်အတွက် ဒုတိယ အဖြူပုံစံ ရှိသည်။
-
-site.brand.secondaryonlyforpurewhitesurfaces = ဒုတိယပုံစံ၊ ဖြူစင်သော မျက်နှာပြင်များအတွက်သာ
-
-site.brand.seethefulldesignstoryofthe = လိုဂို ဖန်တီးခဲ့ပုံ အပြည့်အစုံကို ကြည့်ပါ
-
-site.brand.shadowed = အရိပ်ထည့်ထား
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }အတို{ $slot-2 }အေးဂျင့်များ အလုပ်လုပ်ရာတွင် အခြေခံနိုင်သည့် မှတ်ဉာဏ်။ သင့်စက်ပေါ်တွင်၊ သင်ကိုယ်တိုင်ပိုင်။
-
-site.brand.singlecolorblackprintlimitedcolor = အနက်တစ်ရောင်တည်း { $slot-1 } ပုံနှိပ်ရန် သို့မဟုတ် အရောင်ကန့်သတ်သည့်နေရာအတွက်
-
-site.brand.slogans = ဆောင်ပုဒ်များ
 
 site.brand.solgold = sol ရွှေရောင်
 
@@ -180,47 +72,13 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } QR ကုဒ်�
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } QR ကုဒ်၊ အဖြူနောက်ခံ။ { $slot-2 } ကို ကုဒ်သွင်းထားသည်။
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = ဆွဲချဲ့ထား
-
 site.brand.surfacecream = မျက်နှာပြင်သုံး နို့နှစ်ရောင်
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = ဤသည်မှာ ရပ်တည်ချက် အပြည့်အစုံ ဖြစ်ပြီး ထုတ်ကုန်၏ ရပ်တည်ချက်နှင့် တူညီသည်။ ဘရောက်ဇာ၏ ဆော့ဖ်ဝဲရေးသူသုံး ကိရိယာများကို ဖွင့်ကြည့်လျှင် မည်သည့်အရာမျှ မတွေ့ရသည့် အမှတ်တံဆိပ်စာမျက်နှာ ဖြစ်သည်။ အကောင့်၊ ခြေရာခံမှု၊ ကွတ်ကီး၊ အသုံးပြုမှုစာရင်းအင်းနှင့် ပြင်ပအဖွဲ့အစည်းမှ မည်သည့်အရာမျှ မရှိပါ။ ယုံကြည်မှုကို တိုင်းတာနေမည့်အစား ရယူလိုပါသည်။
 
-site.brand.thebrandsystemthenumbersthecolors = အမှတ်တံဆိပ်စနစ်။ အတိုင်းအတာ၊ အရောင်၊ နေကို အခြေခံသည့် ကိရိယာ၊ နောက်ခံကွင်းနှင့် စာလုံးပုံစံ
-
-site.brand.thecreams = နို့နှစ်ရောင်များ
-
-site.brand.theinstallediconlookcreamsquirclebaked = အက်ပ်ထည့်ပြီး ပေါ်လာမည့် အိုင်ကွန်ပုံစံ { $slot-1 } နို့နှစ်ရောင် ထောင့်ဝိုင်းစတုရန်းကို အထဲတွင် ထည့်ထားပြီး ထောင့်များ ဖောက်မြင်ရသည်။ တင်ပြချက်၊ စာရွက်စာတမ်း { $slot-2 } အထွေထွေသုံးရန်
-
-site.brand.thelogobesidesolstonewithnodomain = လိုဂိုကို { $slot-1 }{ $slot-2 }{ $slot-3 } ၏ ဘေးတွင် ထားသည်။ ဒိုမိန်းနောက်ဆက် မပါဘဲ လိုဂိုကို စာလုံးအမှတ်အသားနှင့် လိုက်ဖက်အောင် ချဲ့ထားသည်။ ပံ့ပိုးသူ လိုဂိုနံရံ၊ မိတ်ဖက် လိုဂိုအကွက်များနှင့် အထက်တွင် ပြထားသည့် ဒေါင်လိုက် အမှတ်အသားတွဲက အခြားအမှတ်တံဆိပ်၏ အိုင်ကွန်နှင့် စာလုံးအမှတ်အသားတွဲဘေးတွင် သေးလွန်းနေမည့် လိုဂိုတန်းများအတွက် ဖြစ်သည်။ ဒေါင်လိုက်တွဲတွင် { $slot-4 }.app{ $slot-5 } ပါရှိသည်။ ဤပုံစံကို အခြားအမှတ်တံဆိပ်များ၏ ဒိုမိန်းများအစား အမည်များနှင့် ယှဉ်ထားသည်။
-
-site.brand.thelogofullcoloronlight = လိုဂို အရောင်စုံ { $slot-1 } နောက်ခံအလင်းပေါ်တွင်
-
-site.brand.thelogosbeams.v2 = လိုဂိုရှိ ရောင်ခြည်များ
-
 site.brand.theseassetsarefreetousefor = ဤဖိုင်များကို သတင်းအတွက်၊ { $slot-1 } အကြောင်း ရေးရန်၊ အခြားစနစ်နှင့် ချိတ်ဆက်ရန်၊ ပရောဂျက်တစ်ခုက { $slot-2 } နှင့် အလုပ်လုပ်ကြောင်း ပြရန် အခမဲ့သုံးနိုင်သည်။ အကောင့်၊ ဖောင်၊ အီးမေးလ်ဖြင့် ခွင့်တောင်းခြင်း မလိုပါ။ လိုသလောက် ယူသုံးပါ။
-
-site.brand.thesolstonelogoisonerecipeon = { $slot-1 } လိုဂိုကို မျက်နှာပြင်တိုင်းတွင် တစ်ပုံစံတည်း သုံးသည်။ { $slot-2 }#E8913A{ $slot-3 } အဝိုင်းနှင့် { $slot-4 }#FFCC33{ $slot-5 } ရောင်ခြည်များ ပါသည်။ လိုဂိုက ရုပ်ပုံဖြစ်သဖြင့် စာသားအရောင်ကွာခြားမှု စည်းမျဉ်း (WCAG SC 1.4.3) မသက်ရောက်ပါ။ နို့နှစ်ရောင်နှင့် အဖြူပေါ်တွင် sol လိမ္မော်ရောင်ကို သုံးနိုင်သည်။ လိမ္မော်ရောင် { $slot-6 }စာသား{ $slot-7 } မူ ကွာခြားသည်။ နောက်ခံအလင်းပေါ်တွင် စာလုံးအရွယ်အလိုက် ရွေးရသည်။ လင့်ခ်များအပါအဝင် သာမန်အရွယ် လိမ္မော်ရောင် စာသားအတွက် { $slot-8 }#A15F17{ $slot-9 } ကို သုံးသည်။ အဖြူ၊ မျက်နှာပြင်သုံး နို့နှစ်ရောင်နှင့် ပြားသုံး နို့နှစ်ရောင်ပေါ်တွင် 4.5:1 ကျော်သည်။ ရွေးထားကြောင်းပြသော ဘောင်နှင့် စာလုံးကြီးများအတွက် 3:1 ကျော်သည့် လိမ္မော်ရောင်မင် { $slot-10 }#B06A1A{ $slot-11 } ကို သုံးနိုင်သည်။ နောက်ခံအမှောင်ပေါ်တွင် စည်းမျဉ်း ပြောင်းသွားသည်။ sol လိမ္မော်ရောင် { $slot-12 }#E8913A{ $slot-13 } က 7.08:1 ရှိပြီး 4.5:1 ကို ကျော်သည်။
-
-site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } လိုဂိုသည် နေကိုယ်တိုင်ကို ပုံဖော်ထားခြင်း ဖြစ်သည်။ အတွင်း၌ မည်သည့်အရာမျှ မထည့်ထားသည့် အဖွင့်အဝိုင်းပတ်လည်တွင် ရောင်ခြည် ဆယ်ချောင်း ရှိသည်။ { $slot-2 }ကုမ္ပဏီ စာလုံးအမှတ်အသား{ $slot-3 } တွင် ရောင်ခြည်နှင့် အဝိုင်း အတူတူပါပြီး "pbc" ထည့်ရန် ပိုကျယ်သည်။ { $slot-4 } ရှိ အဝိုင်းကို ရည်ရွယ်ချက်ရှိရှိ ဖွင့်ထားခြင်း ဖြစ်သည်။ နောက်တွင် ဘောင် သို့မဟုတ် ခံပြား မလိုပါ။
-
-site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } ၏ လိုဂို၊ အမှတ်အသားတွဲ၊ အက်ပ်အိုင်ကွန်၊ အရောင်နှင့် စာသားများ။ အခမဲ့သုံးနိုင်သည်။ အကောင့်ဖွင့်ရန်၊ အီးမေးလ်ဖြင့် ခွင့်တောင်းရန် မလိုပါ။ ဤစာမျက်နှာသည် အခြားသူ၏ ဆာဗာမှ မည်သည့်အရာမျှ မရယူပါ။
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } ၏ လိုဂို၊ အမှတ်အသားတွဲ၊ အက်ပ်အိုင်ကွန်၊ အရောင်နှင့် စာသားများ။ သတင်းအတွက်၊ { $slot-2 } အကြောင်း ရေးရန်၊ သင့်ပရောဂျက်က ၎င်းနှင့် အလုပ်လုပ်ကြောင်း ပြရန် လိုသလောက် ယူသုံးပါ။ အကောင့်၊ ဖောင်၊ အီးမေးလ်ဖြင့် ခွင့်တောင်းခြင်း မလိုပါ။
-
-site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } လိုဂိုရှိ အဝိုင်း (စာသားမဟုတ်ဘဲ ရုပ်ပုံဖြစ်သောကြောင့် စာသားအရောင်ကွာခြားမှု စည်းမျဉ်း မသက်ရောက်ပါ)။ အလှဆင်ရန်သာ
-
-site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } အရောင်စု။ { $slot-2 } စာလုံးအမှတ်အသားတွင်လည်း တူညီသည့် ရွှေရောင်နှင့် လိမ္မော်ရောင် သုံးသည်။
-
-site.brand.thesolsystem = sol စနစ်
-
-site.brand.thetwocreamsaredistinctfromthe = နို့နှစ်ရောင်နှစ်မျိုးသည် လိုဂိုအရောင်များနှင့် ကွာခြားပြီး အချင်းချင်း အစားထိုး၍ မရပါ။ ပြားသုံး နို့နှစ်ရောင်က ပိုနွေးပြီး အိုင်ကွန် သို့မဟုတ် QR ပြားကို သီးခြားအရာတစ်ခုလို မြင်သာစေသည်။ မျက်နှာပြင်သုံး နို့နှစ်ရောင်သည် အဖြူနီးပါးဖြစ်ပြီး စာမျက်နှာနောက်ခံအတွက် ဖြစ်သည်။ အဖြူနှင့် မင်ရောင်အပါအဝင် နောက်ခံလေးမျိုးလုံးကို { $slot-1 }အမှတ်တံဆိပ်စနစ်{ $slot-2 } စာမျက်နှာတွင် ကြည့်နိုင်သည်။
-
-site.brand.thetypefacescomfortaaandinterareopen = { $slot-1 }Comfortaa{ $slot-2 } နှင့် { $slot-3 }Inter{ $slot-4 } ဖောင့်များသည် အရင်းကုဒ်ဖွင့်ထားပြီး ကိုယ်ပိုင်ဆာဗာတွင် တင်ထားသည်။ ဤစာမျက်နှာက ဖောင့် CDN မှ မရယူဘဲ { $slot-5 } မှ ပေးသည်။ ဖောင့်တစ်မျိုးစီ၏ အသုံးနှင့် အမည်ပေးထားသည့် စာသားပုံစံများကို { $slot-6 }အမှတ်တံဆိပ်စနစ်{ $slot-7 } စာမျက်နှာတွင် ကြည့်နိုင်သည်။
 
 site.brand.thewhy = အကြောင်းရင်း
 
@@ -228,15 +86,7 @@ site.brand.thispageloadsnothingfromanyoneelse = ဤစာမျက်နှာ�
 
 site.brand.tilecream = ပြားသုံး နို့နှစ်ရောင်
 
-site.brand.using = အသုံးပြုပုံ
-
 site.brand.usingthese = ဤဖိုင်များ အသုံးပြုပုံ
-
-site.brand.whitefordarkbackgrounds = အဖြူ၊ နောက်ခံအမှောင်အတွက်
-
-site.brand.whitefordarkbackgroundsgarments = အဖြူ { $slot-1 } နောက်ခံအမှောင် { $slot-2 } အဝတ်အစားများအတွက်
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } ဖောက်မြင်ရပြီး အလယ်ဖွင့်ထားသည့်ပုံစံ
 
 site.branddayground.abrowserdrawsthemidnightshoweras = ဘရောက်ဇာတွင် သန်းခေါင်ယံ ကြယ်ကြွေမှုကို ငြိမ်နေသည့် အလင်းကြောင်းများဖြင့် ပြသည်။ ဤခလုတ်သည် apple စက်များပေါ်ရှိ { $slot-1 } အက်ပ်များအတိုင်း အလင်းကြောင်းများကို လှုပ်ရှားပြသည်။
 
@@ -648,8 +498,6 @@ site.brandmerch.asquareinkclothwiththestacked = အောက် ညာဘက်�
 
 site.brandmerch.cloths = အဝတ်စများ
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }အရောင်များ။{ $slot-2 } ပစ္စည်းတစ်ခုတွင် အရောင် မည်မျှ သုံးနိုင်သည်ကို { $slot-3 }အရောင်များနှင့် နောက်ခံများ{ $slot-4 } တွင် ကြည့်ပါ။ ပုံနှိပ်ရန် { $slot-5 }အမှတ်တံဆိပ်စာမျက်နှာ{ $slot-6 } တွင် ပြထားသလို hex မှ ပြောင်းပါ။ ပုံနှိပ်သူက သီးသန့်မင်ရောင် လိုပါက စမ်းပုံနှိပ်ထားသည့် နမူနာတွင် sol လိမ္မော်ရောင်နှင့် PMS 144 C၊ sol ရွှေရောင်နှင့် PMS 123 C တို့ ကိုက်ညီခဲ့သည်။ နမူနာတွင် hex နှင့် တိုက်စစ်ပါ။
-
 site.brandmerch.coversunrise = အဖုံး၊ နေထွက်
 
 site.brandmerch.coversunset = အဖုံး၊ နေဝင်
@@ -665,8 +513,6 @@ site.brandmerch.eveningcream = ညနေ၊ နို့နှစ်ရောင
 site.brandmerch.eveningink = ညနေ၊ မင်ရောင်
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }ဤစာမျက်နှာပါ အရွယ်အစား၊ အကွာအဝေးနှင့် နေရာအားလုံးသည် အစပြု လမ်းညွှန်သာ ဖြစ်သည်။{ $slot-2 } ဒီဇိုင်းပြုလုပ်ချိန်နှင့် စမ်းပုံနှိပ် နမူနာ စစ်ဆေးချိန်တွင် ပစ္စည်းအစစ်ကို မျက်မြင်ကြည့်ပြီး နောက်ဆုံး ဆုံးဖြတ်ပါ။
-
-site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }အမှတ်တံဆိပ်စနစ်{ $slot-2 } ကို အင်္ကျီ၊ အိတ်၊ မှတ်စုစာအုပ်၊ ဖုန်းအိတ်၊ ခွက်၊ အဝတ်စနှင့် တွဲဆွဲတံဆိပ်များပေါ်တွင် အသုံးချပုံ။ အလုပ်လုပ်ရာတွင် သုံးသည့် ကိုးကားချက်ဖြစ်ပြီး ဆက်ပြောင်းနိုင်သည်။
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = { $slot-1 } အမှတ်တံဆိပ်စနစ်ကို အင်္ကျီ၊ အိတ်၊ မှတ်စုစာအုပ်၊ ဖုန်းအိတ်၊ ခွက်၊ အဝတ်စနှင့် တွဲဆွဲတံဆိပ်များပေါ်တွင် အသုံးချပုံ။ အလုပ်လုပ်ရာတွင် သုံးသည့် ကိုးကားချက်။
 
@@ -775,8 +621,6 @@ site.brandstickers.borderbody = ဆိုင်အများစုသည် �
 site.brandstickers.branddownload = စတစ်ကာ မှာယူမည်လား။ ပုံနှိပ်ဖိုင်များနှင့် ပုံနှိပ်ဆိုင်အတွက် မှတ်ချက်ကို { $slot-1 }စတစ်ကာ စာမျက်နှာ{ $slot-2 }တွင် ရယူနိုင်သည်။
 
 site.brandstickers.brandnav = စတစ်ကာများ
-
-site.brandstickers.brandstory = စတစ်ကာများ: ပုံနှိပ်ဆိုင်အတွက် မှတ်ချက်နှင့်တကွ စတစ်ကာဖိုင်တိုင်း
 
 site.brandstickers.clear = အကြည် ဗီနိုင်းတွင် အဖြူမင် လိုသည်။
 
@@ -924,57 +768,27 @@ site.brandsystem.anobject = ပစ္စည်းတစ်ခု
 
 site.brandsystem.anobjectisagroundonelogo = ပစ္စည်းတစ်ခုတွင် နောက်ခံတစ်ခု၊ လိုဂိုတစ်ခု၊ ရုပ်ပုံ အများဆုံးတစ်ခု၊ ပစ္စည်းနှင့် တွဲဖန်တီးသည့် အလှဆင်အပိုင်း အများဆုံးတစ်ခု ပါသည်။ အရောင် နှစ်မျိုးထက် မပိုပါ။
 
-site.brandsystem.anobjectusesoneortwocolors = ပစ္စည်းတစ်ခုတွင် နောက်ခံအပြင် အရောင် တစ်မျိုး သို့မဟုတ် နှစ်မျိုး သုံးသည်။ လိုဂို၏ ရွှေရောင်နှင့် လိမ္မော်ရောင်က လိုဂိုထဲတွင် ပါပြီးသားဖြစ်သောကြောင့် နှစ်မျိုးထဲ မရေတွက်ပါ။ မင်၊ နောက်ခံနှင့် ရောင်တူ သို့မဟုတ် သတ္တုပြားသုံး တစ်ရောင်တည်း လိုဂိုမူ နှစ်မျိုးထဲမှ တစ်မျိုးအဖြစ် ရေတွက်သည်။
-
 site.brandsystem.asyoulookattheobjectthe = ပစ္စည်းကို မျက်နှာမူကြည့်လျှင် နေထွက်ချိန်တွင် လိုဂိုက အပေါ် ဘယ်ဘက်မှ ဝင်လာပြီး နေဝင်ချိန်တွင် အောက် ညာဘက်သို့ ဆင်းသွားသည်။ လိုဂိုက ကြီးပြီး အစွန်းတွင် ဖြတ်ထားသည်။ ထိုလိုဂိုသည်ပင် ပစ္စည်း၏ တစ်ခုတည်းသော လိုဂိုနှင့် တစ်ခုတည်းသော ရုပ်ပုံ ဖြစ်သည်။
 
 site.brandsystem.atimeofday = နေ့အချိန်တစ်ခု
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }ကိုယ်ထည်စာသား{ $slot-2 } · Inter၊ 17 px၊ မင်ရောင်
-
 site.brandsystem.brass = ကြေးဝါ
-
-site.brandsystem.clearspace = ဘေးပတ်လည် အလွတ်နေရာ
 
 site.brandsystem.colors = အရောင်များ
 
-site.brandsystem.colorsandgrounds = အရောင်များနှင့် နောက်ခံများ
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }အထင်ကရစာသား{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = ညနေ။ လိုဂိုက အောက် ညာဘက်သို့ ဆင်းသွားသည်။
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = လိုဂိုအပြင် { $slot-1 } ကို ပုံဖော်ရာတွင် သုံးသမျှ။ ကိန်းဂဏန်းအနည်းငယ်၊ သတ်မှတ်အရောင်စု၊ မျဉ်းထုတစ်မျိုး၊ ပုံတစ်ပုံ၊ နောက်ခံကွင်းတစ်ခုနှင့် ပစ္စည်းတိုင်းအတွက် စည်းမျဉ်းတစ်ခု။ အများစုကို လိုဂို၏ ဂျီဩမေတြီပုံမှ ရယူသည်။ ပုံကိုမူ denver ပေါ်ရှိ ကောင်းကင်မှ ရယူထားသည်။
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }ခေါင်းစဉ်အပေါ် စာတန်း{ $slot-2 } · Inter Bold၊ 13 px၊ လိမ္မော်ရောင်မင်၊ လိမ္မော်ရောင် မျဉ်းတိုနောက်တွင်။ စာလုံးကြား အပိုမခြားပါ။
-
-site.brandsystem.fromtilecreamforadebossor = ပြားသုံး နို့နှစ်ရောင်မှ ရွေးပါ။ ဖိချိုင့်ပုံ သို့မဟုတ် နောက်ခံနှင့် ရောင်တူ မျက်နှာပြင်ပုံအတွက်။ ရောင်တူအပိုင်းကို နောက်ခံအဖြစ် ရေတွက်သည်။
-
-site.brandsystem.grounds = နောက်ခံများ
-
-site.brandsystem.hardwareandengravingneveranink = ပစ္စည်းအစိတ်အပိုင်းနှင့် ထွင်းထုမှုအတွက်။ မင်အဖြစ် လုံးဝ မသုံးပါ။
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }ခေါင်းစဉ်{ $slot-2 } · Inter Bold၊ 28 px၊ −0.01 em
 
 site.brandsystem.howitworks = လုပ်ဆောင်ပုံ
 
-site.brandsystem.howthelogoitselfisbuilt = လိုဂိုကိုယ်တိုင် ဖန်တီးထားပုံ
-
-site.brandsystem.inks = မင်ရောင်များ
-
 site.brandsystem.insidefulldose = အတွင်းဘက် · အရောင်အပြည့်
 
 site.brandsystem.inthelogoandthefieldangles = လိုဂိုနှင့် နောက်ခံကွင်းတွင် 36° သို့မဟုတ် တစ်ဆင့်စီ ထက်ဝက်ခွဲထားသည့် 18°၊ 9° နှင့် 4.5° ကို သုံးသည်။ ဖြောင့်မျဉ်းတိုင်းသည် 18°၊ 54°၊ 90°၊ 126°၊ 162° ဟူသော ဦးတည်ချက်ငါးခုအနက် တစ်ခုကို လိုက်သည်။ 30°၊ 45° သို့မဟုတ် 60° တွင် မည်သည့်အရာမျှ မရှိပါ။
 
-site.brandsystem.kind = အမျိုးအစား
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }အဖွင့်စာသား{ $slot-2 } · Inter၊ 19 px၊ မင်ရောင်ပျော့
 
 site.brandsystem.liketherestofthebrandpages = အခြား အမှတ်တံဆိပ်စာမျက်နှာများကဲ့သို့ပင် ဤစာမျက်နှာသည် အခြားသူ၏ ဆာဗာမှ မည်သည့်အရာမျှ မရယူပါ။ ကွတ်ကီးလည်း မသတ်မှတ်ပါ။
-
-site.brandsystem.material = ပစ္စည်းအမျိုးအစား
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }ဖြည့်စွက် အချက်အလက်{ $slot-2 } · Inter၊ 13.5 px၊ မှိန်သော မင်ရောင်
 
@@ -984,15 +798,7 @@ site.brandsystem.middaythelogoatthetopof = နေ့လယ်။ လိုဂိ
 
 site.brandsystem.morningthelogocomesinatthe = မနက်။ လိုဂိုက အပေါ် ဘယ်ဘက်မှ ဝင်လာသည်။
 
-site.brandsystem.numbers = ကိန်းဂဏန်းများ
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }ပစ္စည်းပေါ်တွင်{ $slot-2 } လိုဂို ထိပ်ဖျားများကို 3 mm ခန့်ကျော်ပြီး မျဉ်းများ ရပ်သည်။ ဤတန်ဖိုးသည် အစပြုရန်သာ ဖြစ်သည်။ ပစ္စည်းအစစ်ပေါ်တွင် ပြန်ညှိပါ။ နေရာရရန် ပုံစံထဲမှ မည်သည့်အရာမျှ ဖြတ်မထုတ်ပါ။
-
 site.brandsystem.onanobjectthesolarinstrumentclose = ပစ္စည်းပေါ်ရှိ နေကို အခြေခံသည့် ကိရိယာပုံ အနီးကပ်မြင်ကွင်း။ မျဉ်းများသည် လိုဂို ထိပ်ဖျားများကို အနည်းငယ် ကျော်၍ ရပ်သည်။
-
-site.brandsystem.onanobjectthewordcomesfrom = ပစ္စည်းပေါ်တွင် အမည်ကို အမှတ်အသားတွဲ နှစ်မျိုးအနက် တစ်မျိုးမှ ကောက်ကြောင်းအဖြစ် ယူပါ။ ဖောင့်ဖြင့် စာရိုက်မထည့်ပါနှင့်။ အမြဲ စာလုံးအသေး ဖြစ်ရမည်။ ဆောင်ပုဒ် သို့မဟုတ် ဒုတိယဖောင့် မပါပါ။ မည်သည့် အမှတ်အသားတွဲကို မည်သည့်နေရာတွင် သုံးရမည်နှင့် ဖိုင်များကို { $slot-1 }အမှတ်တံဆိပ်စာမျက်နှာ{ $slot-2 } ပေါ်တွင် ကြည့်ပါ။
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }မျက်နှာပြင်ပေါ်တွင်{ $slot-2 } လိုဂိုထိပ်ဖျားများမှ အဝိုင်းအချင်းဝက် တစ်ဆစာ လွတ်အောင်ထားပါ။ အတွင်းတွင် နောက်ခံသာ ထားပါ။
 
 site.brandsystem.onascreenthelogocrossesthe = မျက်နှာပြင်ပေါ်တွင် လိုဂိုသည် တစ်နေ့လုံး မျက်နှာပြင်ကို ဖြတ်သွားသည်။ ယင်းကို { $slot-1 }dayground{ $slot-2 } ဟုခေါ်သည်။ ရိုက်နှိပ်ထားသော သို့မဟုတ် ပြုလုပ်ထားသော ပစ္စည်းတစ်ခုသည် ထိုအထဲမှ အချိန်တစ်ခုကို သုံးသည်။
 
@@ -1006,21 +812,11 @@ site.brandsystem.ontheoutsideofanobjectthe = ပစ္စည်းအပြင�
 
 site.brandsystem.outsideconstructiondose = အပြင်ဘက် · ကောက်ကြောင်းအဆင့်
 
-site.brandsystem.physicalthingsstartonalightground = ပစ္စည်းများတွင် နောက်ခံအလင်းမှ စပါ။ အောက်ခံပစ္စည်းနှင့် လိုက်ဖက်လျှင် မင်ရောင်လည်း သုံးနိုင်သည်။ ကူးယူရန် hex တန်ဖိုးများကို { $slot-1 }အမှတ်တံဆိပ်စာမျက်နှာ{ $slot-2 } တွင် ရနိုင်သည်။
-
 site.brandsystem.retiredandnotusedonanythingnew = အသုံးပြုမှု ရပ်ထားပြီး ပစ္စည်းအသစ်တွင် မသုံးတော့သည့် ပုံများ။ ကွန်ရက်ပုံ၊ အကွက်ပြားများ၊ ပန်းဝိုင်းပုံ၊ ယပ်တောင်ပုံ၊ ဗဟိုတူ အဝိုင်းများနှင့် ဖြတ်ထုတ်ထားသည့် ပုံအားလုံး။
 
 site.brandsystem.seehowagentsreadit = အေးဂျင့်များ ဖတ်ပုံကို ကြည့်ပါ
 
 site.brandsystem.sixdatepathsfromthelongestday = အရှည်ဆုံးနေ့မှ အတိုဆုံးနေ့အထိ ရက်စွဲလမ်းကြောင်း ခြောက်ခုသည် 6:00 မှ 18:00 အထိ နာရီများကို ဖြတ်သွားသည်။ မိုးကုပ်စက်ဝိုင်းအထက် 20°၊ 40° နှင့် 60° ကို အဝိုင်းပိုင်းမျဉ်းများဖြင့် ပြသည်။ ပတ်လည်တွင် 10° စီ အမှတ်အသားများ ရှိသည်။ လိုဂို ထိပ်ဖျားများကို အနည်းငယ်ကျော်၍ မျဉ်းများ ရပ်သည်။ ဦးတည်ချက်ငါးခုအစား ကောင်းကင်အစစ်ကို လိုက်သည်။
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol ရွှေရောင် #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol လိမ္မော်ရောင် #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }နှိပ်နိုင်သော စာသား{ $slot-2 } · Inter Bold၊ 16 px၊ လိမ္မော်ရောင်မင်၊ အောက် 3 px အကွာတွင် 1 px မျဉ်း
-
-site.brandsystem.thebrandsystemsolstone = အမှတ်တံဆိပ်စနစ် · { $slot-1 }
-
-site.brandsystem.thedrawing = ပုံဆွဲချက်
 
 site.brandsystem.thedrawingthesolarinstrument = ပုံဆွဲချက် · နေကို အခြေခံသည့် ကိရိယာပုံ
 
@@ -1036,13 +832,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }ရုပ်ပ�
 
 site.brandsystem.theline = မျဉ်း
 
-site.brandsystem.thelogoscolorsandthecolors = လိုဂိုနှင့် ရုပ်ပုံတို့အတွက် အရောင်များ။ လိမ္မော်ရောင် စာသားအတွက် အမှတ်တံဆိပ်စာမျက်နှာတွင် ဖော်ပြသည့် ပိုရင့်သော လိမ္မော်မင်ကို သုံးသည်။
-
 site.brandsystem.thelogowiththesevenradiias = လိုဂိုနှင့်အတူ အချင်းဝက် ခုနစ်ခုကို စက်ဝိုင်းများအဖြစ်၊ ဦးတည်ချက်ငါးခုကို အလယ်မှတ်ဖြတ် မျဉ်းများအဖြစ် ပြထားသည်
 
 site.brandsystem.thenumbers = ကိန်းဂဏန်းများ
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = အရောင်စုကို သတ်မှတ်ထားသည်။ နောက်ခံ လေးမျိုး၊ မင် နှစ်မျိုး၊ ရောင်တူအဆင့် နှစ်မျိုး၊ ပစ္စည်းအမျိုးအစား တစ်မျိုး။ တစ်ခုတည်းသော ခြွင်းချက်မှာ { $slot-1 }dayground ၏ မြောက်ဝင်ရိုးစွန်း အလင်းတန်းများ{ $slot-2 } တွင် သုံးသည့် အစိမ်းနှင့် ခရမ်းရောင်တို့ ဖြစ်သည်။ အမှောင်ဆုံး အချိန်များတွင်သာ သုံးသည်။
 
 site.brandsystem.thereisonelineweightthehairline = မျဉ်းထုတစ်မျိုးတည်း ရှိသည်။ မျဉ်းမျှင်ဖြစ်ပြီး ဘေးရှိ လိုဂိုအဝိုင်း၏ မျဉ်းထု ဆယ်ပုံတစ်ပုံ ဖြစ်သည်။ ထို့ကြောင့် နေပုံနှင့် အချိုးညီနေသည်။ အထူးဖော်ပြရန် အရောင်ကို သုံးပြီး ဒုတိယ မျဉ်းထု မသုံးပါ။
 
@@ -1058,29 +850,15 @@ site.brandsystem.thesolarinstrumentisachartof = နေကို အခြေခ�
 
 site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } အက်ပ်က ၎င်းနှင့် မျှဝေသမျှကို လက်ခံသည်။ အားလုံး သင့်ဂျာနယ်ထဲ ရောက်သည်။
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } အမှတ်တံဆိပ်စနစ်။ ကိန်းဂဏန်း၊ အရောင်နှင့် နောက်ခံများ၊ မျဉ်းတစ်မျိုး၊ နေကို အခြေခံသည့် ကိရိယာပုံ၊ နောက်ခံကွင်း၊ နေ့အချိန်တစ်ခုရှိ လိုဂို၊ အမည်နှင့် စာလုံးပုံစံ။ ဤစာမျက်နှာသည် အခြားသူ၏ ဆာဗာမှ မည်သည့်အရာမျှ မရယူပါ။
-
 site.brandsystem.thesystemisbuiltfromsevenradii = ဤစနစ်ကို အချင်းဝက် ခုနစ်ခုနှင့် ထောင့်တစ်ခုဖြင့် ဖွဲ့ထားသည်။ ပထမငါးခုသည် လိုဂိုအတွက် ဖြစ်သည်။ ရောင်ခြည်များ 13.5 အထိ ရောက်သည့် ယူနစ်ဖြင့် 5.632၊ 6.5၊ 7.368၊ 9.118 နှင့် 13.5 ဖြစ်သည်။ နောက်နှစ်ခုသည် စာမျက်နှာနှင့် ထုတ်ကုန် အရွယ်အစားအထိ ချဲ့ပေးသည့် 13.5 × φ နှင့် 13.5 × φ² တို့ ဖြစ်သည်။
 
 site.brandsystem.theword = အမည်
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }ပြားသုံး နို့နှစ်ရောင် #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }မျက်နှာပြင်သုံး နို့နှစ်ရောင် #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }အဖြူ #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }မင်ရောင် #1A1A1A
-
-site.brandsystem.tones = ရောင်တူအဆင့်များ
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = ဖောင့်နှစ်မျိုး။ အထင်ကရစာသားအတွက် Comfortaa၊ ကိုယ်ထည်စာသားအတွက် Inter။ အားလုံးကို စာလုံးအသေးဖြင့် ရေးသဖြင့် အမည်ပေးထားသည့် စာသားပုံစံ အနည်းငယ်တွင် အရွယ်အစား၊ မျဉ်းထုနှင့် အရောင်တို့က အဆင့်ကွာခြားချက် ပြသည်။
-
-site.brandsystem.type = စာလုံးပုံစံ
 
 site.brandsystem.updatednovember15 = နိုဝင်ဘာ 15 ရက်တွင် အပ်ဒိတ်လုပ်ထားသည်
 
 site.brandsystem.use = အသုံး
 
 site.brandsystem.useitlightwithinklineson = အလင်းပုံစံအတွက် နို့နှစ်ရောင်ပေါ် မင်ရောင်မျဉ်းများ၊ အမှောင်ပုံစံအတွက် မင်ရောင်ပေါ် နို့နှစ်ရောင်မျဉ်းများ သုံးပါ။ လိုဂိုတွင် မူလ ရွှေရောင်နှင့် လိမ္မော်ရောင် ရှိနေသည်။ ပစ္စည်းတစ်ခု၏ တစ်ခုတည်းသော ရုပ်ပုံဖြစ်သဖြင့် အခြားပုံ မထည့်ပါနှင့်။
-
-site.brandsystem.usingthis = အသုံးပြုပုံ
-
-site.brandsystem.whatanobjectorapageis = ပစ္စည်း သို့မဟုတ် စာမျက်နှာကို ဖွဲ့ထားသည့် အစိတ်အပိုင်းများ။ မင်ရောင်က နောက်ခံတစ်မျိုး အပြည့်ဖြစ်သည်။ အမှောင်မုဒ် မဟုတ်ပါ။
 
 site.brandsystem.whatgoesintoyourjournal = သင့်ဂျာနယ်ထဲ ရောက်သည့်အရာများ
 
@@ -4801,8 +4579,6 @@ site.pagegallery.sleepchart = အိပ်စက်မှုနှင့် စ�
 site.pagegallery.day = ရက်
 site.pagegallery.month = လ
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 } လိုဂိုကို { $slot-2 }{ $slot-3 }{ $slot-4 } အပေါ်တွင် ဆင့်ထားသည့် အမှတ်အသားတွဲကို Comfortaa Bold စာလုံးပုံစံဖြင့် ရေးထားသည်: အဝတ်အထည်၊ စတစ်ကာနှင့် ပုံနှိပ်ရန်အတွက် စနစ်၏ ပထမဆုံး အမှတ်အသားတွဲ ဖြစ်သည်။ မျက်နှာပြင်တိုင်းတွင် အရောင်အပြည့် သုံးပါ (အမှတ်တံဆိပ် လိမ္မော်ရောင်သည် နို့နှစ်ရောင် { $slot-5 } အလင်း မျက်နှာပြင်ပေါ်တွင် တည်မြဲသည်)၊ အရောင်ရင့် အဝတ်အထည်များပေါ်တွင် အဖြူရောင် သုံးပါ။ ရောင်ခြည်များနှင့် URL ကို အတူတကွ ထားပါ။ ပုံမဖြတ်ပါနှင့်။
-
 site.brand.w1.altattention = { $slot-1 } အခြေအနေပြ လိုဂို: စစ်ဆေးရန်လိုသည်
 
 site.brand.w1.altconnecting = { $slot-1 } အခြေအနေပြ လိုဂို: ချိတ်ဆက်နေသည်
@@ -5286,8 +5062,6 @@ site.brand.w1.tsbody = { $slot-1 }အဓိကစာသား{ $slot-2 } · Inte
 site.brand.w1.tsdisplay = { $slot-1 }ခေါင်းစဉ်ကြီးစာလုံးပုံစံ{ $slot-2 } · Comfortaa Bold၊ စာလုံးအသေး
 
 site.brand.w1.tseyebrow = { $slot-1 }ခေါင်းစဉ်အပေါ် စာတန်း{ $slot-2 } · Inter Bold၊ 13 px၊ လိမ္မော်ရောင် စာသား (အလင်း #A15F17 / အမှောင် #F2A451)၊ လိမ္မော်ရောင် မျဉ်းတိုနောက်တွင်။ စာလုံးကြား အပိုမခြား၊ စာလုံးအကြီး မသုံးပါ။
-
-site.brand.w1.typeintro = စာလုံးပုံစံ 2 မျိုး: ခေါင်းစဉ်ကြီးစာလုံးပုံစံအတွက် Comfortaa နှင့် စာသားအတွက် Inter။ နှစ်မျိုးလုံးသည် အရင်းကုဒ်ဖွင့်ထားပြီး ဖောင့် CDN မှ မည်သည့်အခါမျှ မယူဘဲ { $slot-1 } မှ ကိုယ်တိုင်ထားရှိသုံးသည်။ အရာအားလုံး စာလုံးအသေးဖြစ်သဖြင့် အမည်ပေးထားသည့် စတိုင် 7 မျိုးမှတစ်ဆင့် အရွယ်အစား၊ အထူနှင့် အရောင်တို့ဖြင့် အဆင့်အတန်းကို ဖော်ပြသည်။
 
 site.brand.w1.voiceintro = ကူးယူသုံးနိုင်သည့် ဖော်ပြချက်များနှင့် { $slot-1 } အကြောင်း ရေးသားရန် စည်းမျဉ်း 4 ချက်။
 

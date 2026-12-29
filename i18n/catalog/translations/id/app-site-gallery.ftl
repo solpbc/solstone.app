@@ -1,24 +1,6 @@
 site.brand.afewthingstoprotectthepeople = beberapa hal, untuk melindungi orang-orang yang memercayai nama-nama ini:
 
-site.brand.appicon = ikon aplikasi
-
-site.brand.appiconcream = app-icon-cream
-
-site.brand.appiconcreamsquircle = app-icon-cream-squircle
-
-site.brand.appiconqrtilegroundtheonly = latar ikon aplikasi / petak QR — satu-satunya krem untuk ikon
-
-site.brand.appicontransparent = app-icon-transparent
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = dalam kotak
-
 site.brand.brandsolstone = merek · { $slot-1 }
-
-site.brand.canonicalencodessolstoneappscanverified = kanonis — menyandikan { $slot-1 }, terverifikasi dengan pemindaian
-
-site.brand.contentonlyonlightnormalsizetext = hanya untuk konten pada latar terang — teks ukuran normal dan tautan menggunakan #A15F17; cincin fokus { $slot-1 } teks besar boleh menggunakan warna ini (3:1). bukan warna logo, dan bukan untuk teks pada latar gelap
 
 site.brand.copy = salin
 
@@ -34,91 +16,25 @@ site.brand.copyhexffcc33 = salin hex #FFCC33
 
 site.brand.copysvg = salin { $slot-1 }
 
-site.brand.daygroundthelogoasatimeof = latar hari: logo sebagai latar yang mengikuti waktu, lengkap dengan spesifikasi dan demo interaktif
-
 site.brand.dodont = lakukan { $slot-1 } jangan
-
-site.brand.dontboxed = jangan: dalam kotak
-
-site.brand.dontmodifythelogosnorecoloring = jangan ubah logo — tanpa perubahan warna (kecuali aturan aksesibilitas di atas), peregangan, pemutaran, atau penambahan efek
-
-site.brand.dontrecolored = jangan: diwarnai ulang
-
-site.brand.dontrotated = jangan: diputar
-
-site.brand.dontshadowed = jangan: diberi bayangan
-
-site.brand.dontstretched = jangan: diregangkan
 
 site.brand.dontuseourlogosornames = jangan gunakan logo atau nama kami untuk menyiratkan bahwa { $slot-1 } membuat, mendukung, atau berafiliasi dengan sesuatu yang tidak kami buat atau tidak melibatkan kami
 
 site.brand.dontusethemasyourown = jangan gunakan aset tersebut sebagai identitas produk, aplikasi, atau media sosial Anda sendiri, atau dengan cara apa pun yang, bagi orang berpikiran wajar, terbaca sebagai "ini adalah { $slot-1 }"
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }unduh semua { $slot-2 }{ $slot-3 } — setiap varian, semua tingkatan ukuran, { $slot-4 } + { $slot-5 } + { $slot-6 }.
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } pada { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7,08:1 — { $slot-6 }lolos{ $slot-7 } — sesuai untuk teks atau logo
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } pada { $slot-3 }#FCF3E4{ $slot-4 } (krem petak) { $slot-5 } 2,23:1 — gagal sebagai { $slot-6 }teks{ $slot-7 } → teks oranye menggunakan { $slot-8 }#A15F17{ $slot-9 } (4,58:1), atau { $slot-10 }#B06A1A{ $slot-11 } untuk cincin fokus dan teks besar (3,88:1); sesuai sebagai { $slot-12 }logo{ $slot-13 }
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } pada { $slot-3 }#FEFCF8{ $slot-4 } (krem permukaan) { $slot-5 } 2,40:1 — gagal sebagai { $slot-6 }teks{ $slot-7 } → teks oranye menggunakan { $slot-8 }#A15F17{ $slot-9 } (4,92:1), atau { $slot-10 }#B06A1A{ $slot-11 } untuk cincin fokus dan teks besar (4,16:1); sesuai sebagai { $slot-12 }logo{ $slot-13 } (elemen grafis, bukan teks)
-
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } pada { $slot-3 }#FFFFFF{ $slot-4 } { $slot-5 } 2,46:1 — gagal sebagai { $slot-6 }teks{ $slot-7 } → teks oranye menggunakan { $slot-8 }#A15F17{ $slot-9 } (5,04:1), atau { $slot-10 }#B06A1A{ $slot-11 } untuk cincin fokus dan teks besar (4,27:1); sesuai sebagai { $slot-12 }logo{ $slot-13 }
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = untuk latar belakang gelap
-
-site.brand.foundations = fondasi
-
-site.brand.fullcolorforlightbackgrounds = warna penuh, untuk latar belakang terang
-
-site.brand.fullcolorondarkhighcontrastsurfaces = warna penuh { $slot-1 } pada permukaan gelap / kontras tinggi
-
 site.brand.hex = hex
 
-site.brand.horizontallockup = susunan logo horizontal
-
 site.brand.howthelogoisbuilt = cara logo ini dibuat
-
-site.brand.iossourcefullbleedcreamsquareios = sumber iOS { $slot-1 } persegi krem penuh sampai tepi; iOS memotongnya menjadi squircle. { $slot-2 } { $slot-3 } { $slot-4 } diturunkan dari master ini.
-
-site.brand.lockup = susunan logo
-
-site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
-
-site.brand.lockupsolstoneappwhite = lockup-{ $slot-1 }-app-white
-
-site.brand.lockupsolstonehorizontal = lockup-{ $slot-1 }-horizontal
-
-site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
-
-site.brand.logoswordmarks = logo { $slot-1 } wordmark
-
-site.brand.mark = logo
-
-site.brand.markblack = logo, hitam
-
-site.brand.markwhite = logo, putih
 
 site.brand.name = nama
 
 site.brand.notsurejustasktheresa = belum yakin? tanyakan saja. ada formulir kontak di { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = satu logo di seluruh ekosistem — logo { $slot-1 } dalam ukuran penuh, dengan sol orange { $slot-2 }#E8913A{ $slot-3 } di seluruh bagiannya. utamakan squircle siap pakai (tampilan ikon terinstal); persegi penuh sampai tepi adalah sumber iOS, dan varian transparan dengan bagian tengah terbuka adalah untuk { $slot-4 } { $slot-5 } { $slot-6 }.
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }satu paragraf{ $slot-2 }{ $slot-3 } adalah platform jurnal pribadi. aplikasi { $slot-4 } menerima apa yang Anda bagikan dengan aplikasi tersebut, dan semuanya masuk ke jurnal Anda. dari situ muncul kemampuan yang tidak dimiliki siapa pun seorang diri: graf pengetahuan tentang setiap orang dan proyek dalam hidup Anda, serta pencarian atas segalanya. ingatan otomatis di latar belakang agar Anda dapat hadir sepenuhnya. jurnal Anda selalu pribadi, hanya milik Anda. { $slot-5 } adalah perusahaan di baliknya, sebuah public benefit corporation (badan usaha manfaat publik menurut hukum Colorado) dengan komitmen hukum yang menegakkan privasi data dan kendali pemilik. sumber terbuka, di-host sendiri, dan layanan opsional yang dapat Anda percayai.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }satu kalimat{ $slot-2 }ingatan otomatis di latar belakang agar Anda dapat hadir sepenuhnya.
 
-site.brand.orangeink = tinta oranye
-
-site.brand.orangelogovstext = oranye — logo vs teks
-
 site.brand.ourpaletteisdefinedinhexfor = palet kami ditetapkan dalam hex. untuk cetak, konversi dari hex dalam alur kerja manajemen warna Anda. hex tetap menjadi acuan: saat percetakan membutuhkan warna spot, pilih warnanya dengan membandingkan bukti cetak dengan nilai hex, karena tidak ada warna Pantone tetap yang tampil persis sama dengan warna layar.
-
-site.brand.pagewebsurfacebackgroundneveranicon = latar belakang halaman / permukaan web; jangan pernah digunakan sebagai latar ikon
 
 site.brand.pdf = { $slot-1 }
 
@@ -128,31 +44,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = kode QR
-
-site.brand.qrcream = QR — krem
-
-site.brand.qrwhite = QR — putih
-
-site.brand.recolored = diwarnai ulang
-
 site.brand.rgb = RGB
-
-site.brand.rotated = diputar
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = terverifikasi dengan dua dekoder, menyandikan { $slot-1 }{ $slot-2 }{ $slot-3 }. minimum ~2{ $slot-4 }cm / 0,8{ $slot-5 }inci untuk cetak; pertahankan area kosong di sekelilingnya; jangan ubah warna atau potong. versi krem kanonis digunakan untuk permukaan krem/netral; versi putih sekunder tersedia untuk permukaan putih murni.
-
-site.brand.secondaryonlyforpurewhitesurfaces = sekunder — hanya untuk permukaan putih murni
-
-site.brand.seethefulldesignstoryofthe = lihat kisah desain lengkap di balik logo ini
-
-site.brand.shadowed = diberi bayangan
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }singkat{ $slot-2 }ingatan yang dapat digunakan agen Anda. di perangkat Anda, milik Anda.
-
-site.brand.singlecolorblackprintlimitedcolor = hitam satu warna { $slot-1 } cetak / warna terbatas
-
-site.brand.slogans = slogan
 
 site.brand.solgold = sol gold
 
@@ -180,47 +72,13 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = kode QR { $slot-1 }, krem —
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = kode QR { $slot-1 }, latar putih — menyandikan { $slot-2 }
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = diregangkan
-
 site.brand.surfacecream = krem permukaan
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = itulah keseluruhan sikap kami, dan sama seperti sikap produk kami: halaman merek yang dapat Anda buka dengan alat pengembang tanpa menemukan apa pun. tanpa akun, tanpa pelacakan, tanpa cookie, tanpa analitik, tanpa pihak ketiga apa pun. kami lebih memilih mendapatkannya daripada mengukurnya.
 
-site.brand.thebrandsystemthenumbersthecolors = sistem merek: angka, warna, instrumen surya, bidang pola, dan font
-
-site.brand.thecreams = warna krem
-
-site.brand.theinstallediconlookcreamsquirclebaked = tampilan ikon terinstal { $slot-1 } squircle krem menyatu di dalam (sudut transparan); untuk slide, dokumen { $slot-2 } penggunaan umum
-
-site.brand.thelogobesidesolstonewithnodomain = logo di samping { $slot-1 }{ $slot-2 }{ $slot-3 }, tanpa akhiran domain dan dengan logo diperbesar agar sebanding dengan wordmark. ini untuk dinding sponsor, kisi mitra, dan deretan logo mana pun tempat susunan logo bertumpuk di atas akan terlihat terlalu kecil di samping susunan ikon+wordmark merek lain. susunan logo bertumpuk tetap memakai { $slot-4 }.app{ $slot-5 }; yang ini berdampingan dengan nama merek lain, bukan domain mereka.
-
-site.brand.thelogofullcoloronlight = logo, warna penuh { $slot-1 } pada latar terang
-
-site.brand.thelogosbeams.v2 = sinar logo
-
 site.brand.theseassetsarefreetousefor = aset-aset ini bebas digunakan: untuk pers, untuk menulis tentang { $slot-1 }, untuk integrasi, dan untuk menunjukkan bahwa sebuah proyek bekerja dengan { $slot-2 }. tanpa akun, tanpa formulir, tanpa email izin. ambil apa yang Anda perlukan.
-
-site.brand.thesolstonelogoisonerecipeon = logo { $slot-1 } memakai satu resep di setiap permukaan: cincin { $slot-2 }#E8913A{ $slot-3 } dengan sinar { $slot-4 }#FFCC33{ $slot-5 }. logo adalah elemen grafis, bukan teks, sehingga aturan kontras teks (WCAG SC 1.4.3) tidak berlaku padanya dan sol orange tetap digunakan pada krem maupun putih. { $slot-6 }teks{ $slot-7 } oranye berbeda, dan pada latar terang terbagi menurut ukuran. teks oranye ukuran normal, termasuk tautan, menggunakan { $slot-8 }#A15F17{ $slot-9 }, yang lolos 4,5:1 pada putih, krem permukaan, dan krem petak. cincin fokus dan teks besar boleh menggunakan tinta oranye { $slot-10 }#B06A1A{ $slot-11 }, yang lolos 3:1. pada latar gelap aturannya terbalik dan sol orange { $slot-12 }#E8913A{ $slot-13 } lolos 4,5:1, pada rasio 7,08:1.
-
-site.brand.thesolstonelogoisthesunitself.v2 = logo { $slot-1 } adalah matahari itu sendiri: sepuluh sinar mengelilingi cincin terbuka, tanpa apa pun di dalamnya. { $slot-2 }wordmark perusahaan{ $slot-3 } menggunakan sinar dan cincin yang sama, digambar lebih lebar agar memuat "pbc" di dalamnya. cincin { $slot-4 } sengaja dibiarkan terbuka: tidak memerlukan kotak atau pelat di belakangnya.
-
-site.brand.thesolstonelogolockupsappiconcolors = logo, susunan logo, ikon aplikasi, warna, dan kata-kata { $slot-1 }. bebas digunakan, tanpa akun atau email izin. halaman ini tidak memuat apa pun dari server pihak lain.
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = logo, susunan logo, ikon aplikasi, warna, dan kata-kata { $slot-1 }. ambil apa yang Anda perlukan: untuk pers, untuk menulis tentang { $slot-2 }, untuk menunjukkan proyek Anda bekerja dengannya. tanpa akun, tanpa formulir, tanpa email izin.
-
-site.brand.thesolstonelogosringagraphic.v2 = cincin logo { $slot-1 } (elemen grafis, bukan teks, sehingga berada di luar aturan kontras teks); hanya hiasan
-
-site.brand.thesolstonepalettethesolpbcwordmark = palet { $slot-1 }. wordmark { $slot-2 } menggunakan emas dan oranye yang sama.
-
-site.brand.thesolsystem = sistem sol
-
-site.brand.thetwocreamsaredistinctfromthe = kedua warna krem berbeda dari warna logo dan tidak dapat saling menggantikan. krem petak lebih hangat agar ikon atau petak QR terbaca sebagai objek; krem permukaan nyaris putih untuk latar belakang halaman. keempat warna latar, termasuk putih dan tinta, ada di halaman { $slot-1 }sistem merek{ $slot-2 }.
-
-site.brand.thetypefacescomfortaaandinterareopen = font { $slot-1 }Comfortaa{ $slot-2 } dan { $slot-3 }Inter{ $slot-4 } bersifat sumber terbuka dan di-host sendiri. halaman ini menyajikannya dari { $slot-5 }, bukan dari CDN font. mana yang digunakan untuk apa, beserta gaya teks bernama, ada di halaman { $slot-6 }sistem merek{ $slot-7 }.
 
 site.brand.thewhy = alasannya
 
@@ -228,15 +86,7 @@ site.brand.thispageloadsnothingfromanyoneelse = halaman ini tidak memuat apa pun
 
 site.brand.tilecream = krem petak
 
-site.brand.using = penggunaan
-
 site.brand.usingthese = menggunakan aset ini
-
-site.brand.whitefordarkbackgrounds = putih, untuk latar belakang gelap
-
-site.brand.whitefordarkbackgroundsgarments = putih { $slot-1 } untuk latar belakang gelap { $slot-2 } pakaian
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } transparan, bagian tengah terbuka
 
 site.brandmerch.acreamhangtagaplainstring = label gantung krem: lubang tali polos di bagian atas, susunan logo bertumpuk di bawahnya
 
@@ -282,8 +132,6 @@ site.brandmerch.asquareinkclothwiththestacked = kain persegi warna tinta dengan 
 
 site.brandmerch.cloths = kain
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }warna.{ $slot-2 } berapa banyak warna yang boleh digunakan suatu objek tercantum di { $slot-3 }warna dan latar{ $slot-4 }. untuk cetak, konversi dari hex seperti yang dijelaskan { $slot-5 }halaman merek{ $slot-6 }. jika vendor memerlukan warna spot, bukti cetak kami mencocokkan sol orange dengan PMS 144 C dan sol gold dengan PMS 123 C. cocokkan dengan nilai hex pada bukti cetak.
-
 site.brandmerch.coversunrise = sampul, matahari terbit
 
 site.brandmerch.coversunset = sampul, matahari terbenam
@@ -299,8 +147,6 @@ site.brandmerch.eveningcream = sore, krem
 site.brandmerch.eveningink = sore, tinta
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }setiap ukuran, jarak, dan posisi pada halaman ini adalah panduan awal.{ $slot-2 } keputusan akhir ditentukan dengan penilaian mata, pada objek aslinya, saat desain dan pemeriksaan bukti cetak.
-
-site.brandmerch.howthebrandsystemgoesontophysical = cara { $slot-1 }sistem merek{ $slot-2 } diterapkan pada benda fisik: kaus, tas, buku catatan, casing ponsel, cangkir, kain, dan label. ini referensi kerja, dan akan terus berubah.
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = cara sistem merek { $slot-1 } diterapkan pada kaus, tas, buku catatan, casing ponsel, cangkir, kain, dan label. sebuah referensi kerja.
 
@@ -409,8 +255,6 @@ site.brandstickers.borderbody = kebanyakan percetakan menambahkannya kecuali And
 site.brandstickers.branddownload = memesan stiker? file cetak dan catatan untuk percetakan ada di { $slot-1 }halaman stiker{ $slot-2 }.
 
 site.brandstickers.brandnav = stiker
-
-site.brandstickers.brandstory = stiker: setiap file stiker, lengkap dengan catatan untuk percetakan
 
 site.brandstickers.clear = vinil transparan memerlukan tinta putih.
 
@@ -2463,8 +2307,6 @@ site.wellknownskillsdefaultskillmd.solstoneappmachttpsgithubcomsolpbc = **aplika
 
 site.wellknownskillsdefaultskillmd.theseinstructionsareforacodingagent = instruksi ini ditujukan bagi agen pemrograman dan manusia yang bekerja bersama. { $slot-1 } adalah platform jurnal pribadi. aplikasi { $slot-2 } menerima apa yang Anda bagikan dengannya, dan semuanya masuk ke jurnal Anda. jurnal Anda selalu pribadi, hanya milik Anda. sumber terbuka, dibuat oleh { $slot-3 }.
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = logo { $slot-1 } yang ditumpuk di atas { $slot-2 }{ $slot-3 }{ $slot-4 }, ditulis dengan huruf Comfortaa Bold: susunan logo pertama dalam sistem, untuk pakaian, stiker, dan materi cetak. gunakan warna penuh di setiap permukaan (oranye merek tetap tampil baik pada latar krem { $slot-5 } terang) dan warna putih di pakaian gelap. jaga agar sinar dan URL tetap bersama. jangan potong.
-
 site.brand.w1.altattention = logo status { $slot-1 }: perlu perhatian
 
 site.brand.w1.altconnecting = logo status { $slot-1 }: menghubungkan
@@ -2948,8 +2790,6 @@ site.brand.w1.tsbody = { $slot-1 }teks isi{ $slot-2 } · Inter, 17 px di web (16
 site.brand.w1.tsdisplay = { $slot-1 }display{ $slot-2 } · Comfortaa Bold, huruf kecil
 
 site.brand.w1.tseyebrow = { $slot-1 }eyebrow{ $slot-2 } · Inter Bold, 13 px, teks oranye (#A15F17 terang / #F2A451 gelap), setelah garis oranye pendek. tanpa spasi antarhuruf, tanpa huruf kapital.
-
-site.brand.w1.typeintro = dua font: Comfortaa untuk display dan Inter untuk teks. keduanya sumber terbuka dan di-host sendiri dari { $slot-1 }, tidak pernah dari CDN font. semuanya huruf kecil, jadi ukuran, ketebalan, dan warna membentuk hierarki melalui tujuh gaya bernama.
 
 site.brand.w1.voiceintro = deskripsi siap salin dan empat aturan untuk menulis tentang { $slot-1 }.
 

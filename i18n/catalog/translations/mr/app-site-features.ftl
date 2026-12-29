@@ -374,57 +374,27 @@ site.brandsystem.anobject = एखादी वस्तू
 
 site.brandsystem.anobjectisagroundonelogo = एका वस्तूमध्ये एक पार्श्वभूमीचा रंग, एक लोगो, जास्तीत जास्त एक आकृती आणि जास्तीत जास्त एक बांधणीतला उठावदार भाग असतो, तेही जास्तीत जास्त दोन रंगांमध्ये.
 
-site.brandsystem.anobjectusesoneortwocolors = एखादी वस्तू पार्श्वभूमीव्यतिरिक्त एक किंवा दोन रंग वापरते. लोगोचे स्वतःचे सोनेरी आणि नारिंगी रंग लोगोचाच भाग आहेत, त्यामुळे ते या दोन रंगांमध्ये मोजले जात नाहीत. एकाच रंगातील लोगो (शाई, टोन किंवा फॉइल) या दोनपैकी एक रंग घेतो.
-
 site.brandsystem.asyoulookattheobjectthe = वस्तूकडे पाहणाऱ्याच्या दृष्टीने, सूर्योदयाला लोगो वरच्या डाव्या बाजूने येतो आणि सूर्यास्ताला खालच्या उजव्या बाजूने मावळतो. तो मोठा असतो आणि कडेने कापला जातो, आणि तोच वस्तूचा एकमेव लोगो आणि एकमेव आकृती असतो.
 
 site.brandsystem.atimeofday = दिवसाची एक वेळ
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }मुख्य मजकूर{ $slot-2 } · Inter, 17 px, शाई
-
 site.brandsystem.brass = पितळ
-
-site.brandsystem.clearspace = मोकळी जागा
 
 site.brandsystem.colors = रंग
 
-site.brandsystem.colorsandgrounds = रंग आणि पार्श्वभूमी
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }डिस्प्ले{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = संध्याकाळ: लोगो खालच्या उजव्या बाजूने मावळतो
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = लोगोव्यतिरिक्त { $slot-1 } रेखाटताना वापरले जाणारे सर्व काही येथे आहे: काही संख्या, मर्यादित रंगसंगती, रेषेची एकच जाडी, एक आकृती, एक नक्षीचे क्षेत्र आणि प्रत्येक वस्तूसाठी एक नियम. बहुतेक भाग लोगोच्याच भूमितीमधून येतात; आकृती डेन्व्हरच्या आकाशावरून घेतली आहे.
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }लहान शीर्षक ओळ{ $slot-2 } · Inter Bold, 13 px, नारिंगी शाई, एका छोट्या नारिंगी रेषेनंतर. अक्षरांमध्ये अतिरिक्त अंतर नाही.
-
-site.brandsystem.fromtilecreamforadebossor = tile cream पासून तयार केलेले, दबलेल्या ठशासाठी किंवा टोनमधील पोतासाठी. टोन हा पार्श्वभूमीतच मोजला जातो.
-
-site.brandsystem.grounds = पार्श्वभूमीचे रंग
-
-site.brandsystem.hardwareandengravingneveranink = हार्डवेअर आणि कोरीव कामासाठी. शाई म्हणून कधीही नाही.
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }शीर्षक{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
 site.brandsystem.howitworks = हे कसे काम करते
 
-site.brandsystem.howthelogoitselfisbuilt = लोगो स्वतः कसा बनवला आहे
-
-site.brandsystem.inks = शाईचे रंग
-
 site.brandsystem.insidefulldose = आत: पूर्ण रंग
 
 site.brandsystem.inthelogoandthefieldangles = लोगो आणि नक्षीच्या क्षेत्रामध्ये कोन 36° किंवा त्याचे निम्मे, म्हणजे 18°, 9° आणि 4.5° असतात. प्रत्येक सरळ रेषा 18°, 54°, 90°, 126° किंवा 162° या पाच दिशांपैकी एका दिशेने जाते, आणि काहीही 30°, 45° किंवा 60° वर नसते.
 
-site.brandsystem.kind = प्रकार
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }सुरुवातीचा मजकूर{ $slot-2 } · Inter, 19 px, मऊ शाई
 
 site.brandsystem.liketherestofthebrandpages = इतर ब्रँड पेजप्रमाणेच हे पेजही इतर कोणाच्याही सर्व्हरवरून काहीही लोड करत नाही आणि कोणतीही कुकी ठेवत नाही.
-
-site.brandsystem.material = साहित्य
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }अतिरिक्त तपशील{ $slot-2 } · Inter, 13.5 px, फिकट शाई
 
@@ -434,17 +404,9 @@ site.brandsystem.middaythelogoatthetopof = माध्यान्ह: लो�
 
 site.brandsystem.morningthelogocomesinatthe = सकाळ: लोगो वरच्या डाव्या बाजूने येतो
 
-site.brandsystem.numbers = संख्या
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }वस्तूवर,{ $slot-2 } रेषा टोकांपासून सुमारे 3 mm पुढे थांबतात; हे सुरुवातीचे माप आहे, जे तुम्ही प्रत्यक्ष वस्तूवर जुळवून घेता. जागा बनवण्यासाठी कोणत्याही नक्षीमधून काहीही कापून काढले जात नाही.
-
 site.brandsystem.onanobjectthesolarinstrumentclose = वस्तूवर: सौर उपकरण जवळून, त्याच्या रेषा लोगोच्या टोकांच्या थोडेसे पुढे थांबलेल्या
 
-site.brandsystem.onanobjectthewordcomesfrom = वस्तूवर हा शब्द लोगोच्या दोन जुळण्यांपैकी एकीतून बाह्यरेषांप्रमाणे येतो, तो कधीही फॉन्टमध्ये टाइप केला जात नाही. तो नेहमी छोट्या इंग्रजी अक्षरांमध्ये असतो, आणि त्यासोबत कधीही टॅगलाइन किंवा दुसरा फॉन्ट नसतो. कोणती जुळणी कुठे जाते याची माहिती आणि त्या फाइल { $slot-1 }ब्रँड पेजवर{ $slot-2 } आहेत.
-
 site.brandsystem.onanobjectthewordcomesfrom.v2 = वस्तूवर हा शब्द लोगोच्या दोन जुळण्यांपैकी एकीतून बाह्यरेषांच्या स्वरूपात येतो, तो कधीही फॉन्टमध्ये टाइप केला जात नाही. तो नेहमी छोट्या इंग्रजी अक्षरांमध्ये असतो, आणि त्यासोबत कधीही टॅगलाइन किंवा दुसरा फॉन्ट नसतो. कोणती जुळणी कुठे जाते याची माहिती आणि त्या फाइल { $slot-1 }लोगो{ $slot-2 } या विभागात आहेत.
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }स्क्रीनवर,{ $slot-2 } लोगोच्या टोकांपासून रिंगच्या एका त्रिज्येइतकी मोकळी जागा ठेवा. त्यामध्ये फक्त पार्श्वभूमीचा रंग येतो.
 
 site.brandsystem.onascreenthelogocrossesthe = स्क्रीनवर लोगो दिवसभर स्क्रीन ओलांडून जातो. त्यालाच { $slot-1 }dayground{ $slot-2 } म्हणतात. छापील किंवा बनवलेली वस्तू त्यातील एकच क्षण निवडते.
 
@@ -458,21 +420,11 @@ site.brandsystem.ontheoutsideofanobjectthe = वस्तूच्या बा�
 
 site.brandsystem.outsideconstructiondose = बाहेर: बाह्यरेषा
 
-site.brandsystem.physicalthingsstartonalightground = प्रत्यक्ष वस्तूंची सुरुवात फिकट पार्श्वभूमीवरून होते, आणि कागदाला किंवा साहित्याला साजेशी असेल तेव्हा शाईची पार्श्वभूमीही वापरली जाते. कॉपी करण्यासाठी हेक्स मूल्ये { $slot-1 }ब्रँड पेजवर{ $slot-2 } आहेत.
-
 site.brandsystem.retiredandnotusedonanythingnew = बाद केलेले, आता कोणत्याही नवीन गोष्टीत वापरले जात नाहीत: जाळी, टाइल, रोझेट, पंखा, समकेंद्री रिंग आणि प्रत्येक कापून काढलेला भाग.
 
 site.brandsystem.seehowagentsreadit = एजंट हे कसे वाचतात ते पहा
 
 site.brandsystem.sixdatepathsfromthelongestday = सर्वात मोठ्या दिवसापासून सर्वात लहान दिवसापर्यंतचे सहा तारखांचे मार्ग 6:00 ते 18:00 या वेळांना छेदतात. कंस क्षितिजाच्या वर 20°, 40° आणि 60° दर्शवतात, आणि दर 10° वर छोट्या खुणा आहेत. रेषा लोगोच्या टोकांच्या थोडे पुढे थांबतात. हे पाच दिशांना नव्हे तर खऱ्या आकाशाला अनुसरते.
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }मजकूर कृती{ $slot-2 } · Inter Bold, 16 px, नारिंगी शाई, 3 px खाली 1 px अधोरेषा
-
-site.brandsystem.thebrandsystemsolstone = ब्रँड सिस्टम · { $slot-1 }
-
-site.brandsystem.thedrawing = आकृती
 
 site.brandsystem.thedrawingthesolarinstrument = आकृती: सौर उपकरण
 
@@ -488,13 +440,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }आकृती{ 
 
 site.brandsystem.theline = रेषा
 
-site.brandsystem.thelogoscolorsandthecolors = लोगोचे रंग आणि आकृतीचे रंग. नारिंगी मजकुरासाठी अधिक गडद नारिंगी शाई वापरली जाते, जी ब्रँड पेजवर आहे.
-
 site.brandsystem.thelogowiththesevenradiias = सात त्रिज्या वर्तुळे म्हणून आणि पाच दिशा केंद्रातून जाणाऱ्या रेषा म्हणून दाखवलेला लोगो
 
 site.brandsystem.thenumbers = संख्या
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = रंगसंगती ठरलेली आहे: चार पार्श्वभूमीचे रंग, दोन शाईचे रंग, दोन टोन आणि एक साहित्य. याला एकच अपवाद आहे: { $slot-1 }dayground च्या उत्तर ध्रुवीय प्रकाशातील{ $slot-2 } हिरवा आणि जांभळा रंग, जे त्याच्या सर्वात गडद तासांमध्येच राहतात.
 
 site.brandsystem.thereisonelineweightthehairline = रेषेची एकच जाडी आहे, बारीक रेषा: शेजारच्या लोगोवर मोजलेली रिंगच्या जाडीचा दहावा भाग, जेणेकरून रेषा सूर्याच्या प्रमाणात राहते. उठाव रंगातून येतो, दुसऱ्या जाडीतून कधीही नाही.
 
@@ -510,29 +458,15 @@ site.brandsystem.thesolarinstrumentisachartof = सौर उपकरण म्
 
 site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } ॲप तुम्ही ॲपसोबत जे शेअर करता ते घेते आणि ते सर्व तुमच्या जर्नलमध्ये जाते.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } ब्रँड सिस्टम: संख्या, रंग आणि पार्श्वभूमी, एक रेषा, सौर उपकरण, नक्षीचे क्षेत्र, दिवसाच्या वेळेनुसार लोगो, शब्द आणि अक्षरशैली. हे पेज इतर कोणाच्याही सर्व्हरवरून काहीही लोड करत नाही.
-
 site.brandsystem.thesystemisbuiltfromsevenradii = ही सिस्टम सात त्रिज्या आणि एका कोनापासून बनली आहे. पहिल्या पाच लोगोच्या स्वतःच्या आहेत: 5.632, 6.5, 7.368, 9.118 आणि 13.5, अशा एककांमध्ये जिथे किरण 13.5 पर्यंत पोहोचतात. आणखी दोन त्रिज्या तिला पेज आणि उत्पादनाच्या प्रमाणात नेतात: 13.5 × φ आणि 13.5 × φ².
 
 site.brandsystem.theword = शब्द
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }tile cream #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }surface cream #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }पांढरा #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }शाई #1A1A1A
-
-site.brandsystem.tones = टोन
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = दोन फॉन्ट: डिस्प्लेसाठी Comfortaa आणि मजकुरासाठी Inter. सर्व काही छोट्या इंग्रजी अक्षरांमध्ये असते, त्यामुळे आकार, जाडी आणि रंग काही निवडक शैलींमधून श्रेणीक्रम ठरवतात.
-
-site.brandsystem.type = अक्षरशैली
 
 site.brandsystem.updatednovember15 = 15 नोव्हेंबर रोजी अपडेट केले
 
 site.brandsystem.use = वापर
 
 site.brandsystem.useitlightwithinklineson = हे लाइट रूपात (क्रीमवर शाईच्या रेषा) किंवा गडद रूपात (शाईवर क्रीमच्या रेषा) वापरा. लोगो त्याचे स्वतःचे सोनेरी आणि नारिंगी रंग कायम ठेवतो. ती वस्तूची एकमेव आकृती असते, त्यामुळे तिच्यासोबत दुसरे काहीही येत नाही.
-
-site.brandsystem.usingthis = याचा वापर
-
-site.brandsystem.whatanobjectorapageis = एखादी वस्तू किंवा पेज कशापासून बनलेले असते. शाई ही पूर्ण पार्श्वभूमी आहे, गडद मोड नाही.
 
 site.brandsystem.whatgoesintoyourjournal = तुमच्या जर्नलमध्ये काय जाते
 

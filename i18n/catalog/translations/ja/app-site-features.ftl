@@ -372,57 +372,27 @@ site.brandsystem.anobject = 1つの物
 
 site.brandsystem.anobjectisagroundonelogo = 1つの物は、地色、1つのロゴ、多くても1つの図柄、多くても1つの作りのアクセントでできていて、使う色は2色までです。
 
-site.brandsystem.anobjectusesoneortwocolors = 1つの物には、地色のほかに1色か2色を使います。ロゴ自体のgoldとorangeはロゴの一部なので、この2色には数えません。1色のロゴ（インク色、色調、または箔押し）は、2色のうちの1色になります。
-
 site.brandsystem.asyoulookattheobjectthe = 物を正面から見たとき、ロゴは日の出に左上から入り、日の入りに右下へ沈みます。大きく置いて端で切ります。これがその物の唯一のロゴで、唯一の図柄でもあります。
 
 site.brandsystem.atimeofday = 1日のある時刻
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }本文{ $slot-2 } · Inter、17 px、インク色
-
 site.brandsystem.brass = 真鍮
-
-site.brandsystem.clearspace = 余白
 
 site.brandsystem.colors = 色
 
-site.brandsystem.colorsandgrounds = 色と地色
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }ディスプレイ{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = 夕方: ロゴが右下へ沈みます
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = ロゴ以外に{ $slot-1 }を描くためのすべてです。いくつかの数値、限定したパレット、1種類の線の太さ、1つの線画、1つのパターンの面、そしてすべての物に共通する1つの規則です。ほとんどはロゴ自体の図形から来ています。線画は、デンバーの空から来ています。
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }見出しの上の語句{ $slot-2 } · Inter Bold、13 px、orange ink、短いorangeの線のあと。字間は広げません。
-
-site.brandsystem.fromtilecreamforadebossor = タイルのクリーム色から作り、型押しや、同じ色調の質感に使います。色調は地色として数えます。
-
-site.brandsystem.grounds = 地色
-
-site.brandsystem.hardwareandengravingneveranink = 金具と刻印に使います。描く色として使うことは決してありません。
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }見出し{ $slot-2 } · Inter Bold、28 px、−0.01 em
 
 site.brandsystem.howitworks = 仕組み
 
-site.brandsystem.howthelogoitselfisbuilt = ロゴ自体の作り方
-
-site.brandsystem.inks = 描く色
-
 site.brandsystem.insidefulldose = 内側: 塗り
 
 site.brandsystem.inthelogoandthefieldangles = ロゴとパターンの面では、角度は36°か、それを半分ずつにした18°、9°、4.5°です。直線はすべて、18°、54°、90°、126°、162°の5つの方向のどれかに沿います。30°、45°、60°のものはありません。
 
-site.brandsystem.kind = 種類
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }リード文{ $slot-2 } · Inter、19 px、柔らかいインク色
 
 site.brandsystem.liketherestofthebrandpages = ほかのブランドページと同じく、このページは、ほかの誰のサーバーからも何も読み込まず、Cookieも設定しません。
-
-site.brandsystem.material = 素材
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }補足情報{ $slot-2 } · Inter、13.5 px、淡いインク色
 
@@ -432,15 +402,7 @@ site.brandsystem.middaythelogoatthetopof = 日中: 弧のいちばん高い位�
 
 site.brandsystem.morningthelogocomesinatthe = 朝: ロゴが左上から入ります
 
-site.brandsystem.numbers = 数値
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }物の上では、{ $slot-2 }線は先端を約3 mm過ぎたところで止まります。これは出発点の目安で、実物に合わせて調整します。場所を空けるためにパターンをくり抜くことはありません。
-
 site.brandsystem.onanobjectthesolarinstrumentclose = 物の上: 太陽の計器の拡大。線はロゴの先端を少し過ぎたところで止まります
-
-site.brandsystem.onanobjectthewordcomesfrom = 物の上では、ワードマークは2つのロゴの組み合わせのどちらかから、アウトラインとして取ります。フォントで文字を打つことは決してありません。いつも小文字で、キャッチコピーや2つ目の書体を添えることは決してありません。どちらの組み合わせをどこに使うかとファイルは、{ $slot-1 }ブランドページ{ $slot-2 }にあります。
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }画面の上では、{ $slot-2 }ロゴの先端から輪の半径1つ分を空けてください。その内側に置けるのは地色だけです。
 
 site.brandsystem.onascreenthelogocrossesthe = 画面の上では、ロゴは1日をかけて画面を渡ります。それが{ $slot-1 }dayground{ $slot-2 }です。印刷した物や作った物では、そのうちの1つの瞬間を選びます。
 
@@ -454,21 +416,11 @@ site.brandsystem.ontheoutsideofanobjectthe = 物の外側では、パターン�
 
 site.brandsystem.outsideconstructiondose = 外側: 輪郭
 
-site.brandsystem.physicalthingsstartonalightground = 実際の物は、明るい地色から始めます。素材に合う場合は、インク色も使えます。コピーできるHEX値は{ $slot-1 }ブランドページ{ $slot-2 }にあります。
-
 site.brandsystem.retiredandnotusedonanythingnew = 廃止し、新しいものには使いません: 格子、タイル、ロゼット、扇形、同心円、すべての切り抜き。
 
 site.brandsystem.seehowagentsreadit = エージェントによる読み取りの仕組みを見る
 
 site.brandsystem.sixdatepathsfromthelongestday = いちばん昼の長い日からいちばん短い日まで、6つの日付の太陽の道筋が、6:00から18:00までの時刻の線と交わります。弧は地平線から20°、40°、60°の高さを示し、まわりには10°ごとに目盛りがあります。線は、ロゴの先端を少し過ぎたところで止まります。従うのは実際の空で、5つの方向ではありません。
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }テキストの操作{ $slot-2 } · Inter Bold、16 px、orange ink、3 px下に1 pxの下線
-
-site.brandsystem.thebrandsystemsolstone = ブランドシステム · { $slot-1 }
-
-site.brandsystem.thedrawing = 線画
 
 site.brandsystem.thedrawingthesolarinstrument = 線画: 太陽の計器
 
@@ -484,13 +436,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }図柄{ $slot-2 }
 
 site.brandsystem.theline = 線
 
-site.brandsystem.thelogoscolorsandthecolors = ロゴの色で、図柄の色でもあります。オレンジの文字には、ブランドページにある、より濃いorange inkを使います。
-
 site.brandsystem.thelogowiththesevenradiias = 7つの半径を円で、5つの方向を中心を通る線で示したロゴ
 
 site.brandsystem.thenumbers = 数値
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = パレットは限定しています。4つの地色、2つの描く色、2つの色調、1つの素材です。唯一の例外は{ $slot-1 }daygroundのオーロラ{ $slot-2 }の緑と紫で、いちばん暗い時間帯にとどまります。
 
 site.brandsystem.thereisonelineweightthehairline = 線の太さは1種類、細い線だけです。隣に置くロゴで測った輪の線幅の10分の1なので、線はいつも太陽と釣り合います。強調は色で表し、2つ目の太さを使うことは決してありません。
 
@@ -506,29 +454,15 @@ site.brandsystem.thesolarinstrumentisachartof = 太陽の計器は、デンバ�
 
 site.brandsystem.thesolstoneapptakesinwhatyou = 共有したものを{ $slot-1 }アプリが受け取り、そのすべてがジャーナルに入ります。
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 }のブランドシステム: 数値、色と地色、1種類の線、太陽の計器、パターンの面、1日のある時刻のロゴ、ワードマーク、書体。このページは、ほかの誰のサーバーからも何も読み込みません。
-
 site.brandsystem.thesystemisbuiltfromsevenradii = このシステムは、7つの半径と1つの角度からできています。最初の5つはロゴ自体の半径で、光線が13.5に届く単位で5.632、6.5、7.368、9.118、13.5です。残りの2つ、13.5 × φと13.5 × φ²で、ページや製品の大きさに広げます。
 
 site.brandsystem.theword = ワードマーク
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }タイルのクリーム色 #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }サーフェスのクリーム色 #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }白 #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }インク色 #1A1A1A
-
-site.brandsystem.tones = 色調
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = 書体は2つです。ディスプレイにはComfortaa、テキストにはInterを使います。すべて小文字なので、大きさ、太さ、色で階層を表し、名前を付けたいくつかのスタイルにまとめています。
-
-site.brandsystem.type = 書体
 
 site.brandsystem.updatednovember15 = 11月15日更新
 
 site.brandsystem.use = 用途
 
 site.brandsystem.useitlightwithinklineson = クリーム色の地にインク色の線の明るい形か、インク色の地にクリーム色の線の暗い形で使います。ロゴは自身のgoldとorangeのままです。これがその物の唯一の図柄なので、ほかのものは加えません。
-
-site.brandsystem.usingthis = 使い方
-
-site.brandsystem.whatanobjectorapageis = 物やページの地になる色です。インク色は独立した地色で、ダークモードではありません。
 
 site.brandsystem.whatgoesintoyourjournal = ジャーナルに入るもの
 

@@ -1,24 +1,6 @@
 site.brand.afewthingstoprotectthepeople = 有几件事，用来保护信任这些名字的人：
 
-site.brand.appicon = 应用图标
-
-site.brand.appiconcream = app-icon-cream
-
-site.brand.appiconcreamsquircle = app-icon-cream-squircle
-
-site.brand.appiconqrtilegroundtheonly = 应用图标 / 二维码卡片底色：唯一用于图标的奶油色
-
-site.brand.appicontransparent = app-icon-transparent
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = 加框
-
 site.brand.brandsolstone = 品牌 · { $slot-1 }
-
-site.brand.canonicalencodessolstoneappscanverified = 标准版本，二维码指向 { $slot-1 }，已经过扫码验证
-
-site.brand.contentonlyonlightnormalsizetext = 仅用于浅色背景上的内容：常规字号的文字和链接使用 #A15F17；焦点环 { $slot-1 } 大字号文字可用此色（3:1）。此色不用作标志颜色，也不用于深色背景上的文字。
 
 site.brand.copy = 复制
 
@@ -34,91 +16,25 @@ site.brand.copyhexffcc33 = 复制十六进制 #FFCC33
 
 site.brand.copysvg = 复制 { $slot-1 }
 
-site.brand.daygroundthelogoasatimeof = dayground：随一天中不同时刻变化的标志背景，附完整规范和交互演示
-
 site.brand.dodont = 要 { $slot-1 } 不要
-
-site.brand.dontboxed = 不要：加框
-
-site.brand.dontmodifythelogosnorecoloring = 不要改动这些标志：不要重新着色（上面的无障碍规则除外）、拉伸、旋转或添加效果
-
-site.brand.dontrecolored = 不要：重新着色
-
-site.brand.dontrotated = 不要：旋转
-
-site.brand.dontshadowed = 不要：加阴影
-
-site.brand.dontstretched = 不要：拉伸
 
 site.brand.dontuseourlogosornames = 不要用我们的标志或名称，暗示 { $slot-1 } 制作或认可了我们并未参与制作的东西，或与我们并无关联的事物有关。
 
 site.brand.dontusethemasyourown = 不要把它们用作自己的产品、应用或社交身份标识，也不要以任何容易让人误以为“这就是 { $slot-1 }”的方式使用。
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }下载全部 { $slot-2 } 品牌素材{ $slot-3 }：所有变体和尺寸，提供 { $slot-4 } + { $slot-5 } + { $slot-6 }。
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#1A1A1A{ $slot-4 } 上 { $slot-5 } 7.08:1，{ $slot-6 }通过{ $slot-7 }，作为文本或标志都可以
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FCF3E4{ $slot-4 }（卡片奶油色）上 { $slot-5 } 2.23:1，作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（4.58:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（3.88:1）；作为{ $slot-12 }标志{ $slot-13 }可以
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FEFCF8{ $slot-4 }（表面奶油色）上 { $slot-5 } 2.40:1，作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（4.92:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（4.16:1）；作为{ $slot-12 }标志{ $slot-13 }可以（是图形，不是文本）
-
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } 在 { $slot-3 }#FFFFFF{ $slot-4 } 上 { $slot-5 } 2.46:1，作为{ $slot-6 }文本{ $slot-7 }不通过 → 橙色文本改用 { $slot-8 }#A15F17{ $slot-9 }（5.04:1），或 { $slot-10 }#B06A1A{ $slot-11 } 用于焦点环和大号文本（4.27:1）；作为{ $slot-12 }标志{ $slot-13 }可以
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = 用于深色背景
-
-site.brand.foundations = 基础
-
-site.brand.fullcolorforlightbackgrounds = 全彩，用于浅色背景
-
-site.brand.fullcolorondarkhighcontrastsurfaces = 全彩 { $slot-1 } 用于深色 / 高对比表面
-
 site.brand.hex = 十六进制
 
-site.brand.horizontallockup = 横向标志与名称的锁定组合
-
 site.brand.howthelogoisbuilt = 标志是怎么构成的
-
-site.brand.iossourcefullbleedcreamsquareios = iOS 源文件 { $slot-1 } 满版奶油色方形；iOS 会给它加上超椭圆蒙版。{ $slot-2 } { $slot-3 } { $slot-4 } 都源自这个母版。
-
-site.brand.lockup = 标志与名称的锁定组合
-
-site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
-
-site.brand.lockupsolstoneappwhite = lockup-{ $slot-1 }-app-white
-
-site.brand.lockupsolstonehorizontal = lockup-{ $slot-1 }-horizontal
-
-site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
-
-site.brand.logoswordmarks = 标志 { $slot-1 } 文字标志
-
-site.brand.mark = 标志
-
-site.brand.markblack = 标志，黑色
-
-site.brand.markwhite = 标志，白色
 
 site.brand.name = 名称
 
 site.brand.notsurejustasktheresa = 不确定？直接问。联系表单在 { $slot-1 }solpbc.org/contact{ $slot-2 }。
 
-site.brand.onelogoacrosstheecosystemthesolstone = 整个生态共用一个标志——{ $slot-1 } 标志以完整外形呈现，全程使用 sol 橙 { $slot-2 }#E8913A{ $slot-3 }。优先用已预置的超椭圆（安装后的图标外观）；满版方形是 iOS 源文件，透明、中心镂空的变体用于 { $slot-4 } { $slot-5 } { $slot-6 }。
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }一段话{ $slot-2 }{ $slot-3 } 是一个个人 journal 平台。{ $slot-4 } 应用收下你分享给它的内容，全部进入你的 journal。由此产生一个人独自无法拥有的能力：你生活中每一个人和每一个项目的知识图谱，以及对全部内容的搜索。环境自动记忆，让你可以完全在场。你的 journal 始终是私密的，而且只属于你。{ $slot-5 } 是它背后的公司，一家 public benefit corporation，其法律约定落实数据隐私和拥有者的控制。开源、可自行托管，以及你可以信任的可选服务。
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }一句话{ $slot-2 }在日常中自动留下记忆，让你专心活在当下。
 
-site.brand.orangeink = 橙墨
-
-site.brand.orangelogovstext = 橙色：标志和文字的用色区别
-
 site.brand.ourpaletteisdefinedinhexfor = 我们的调色板以十六进制定义。印刷时，在你的色彩管理工作流里从十六进制换算。十六进制始终是参照：当印刷方需要专色时，对照十六进制在样张上选定，因为没有固定的 Pantone 能呈现出和屏幕完全一样的颜色。
-
-site.brand.pagewebsurfacebackgroundneveranicon = 页面 / 网页表面背景；绝不用作图标底色
 
 site.brand.pdf = { $slot-1 }
 
@@ -128,31 +44,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = 二维码
-
-site.brand.qrcream = 二维码：奶油色
-
-site.brand.qrwhite = 二维码：白色
-
-site.brand.recolored = 重新着色
-
 site.brand.rgb = rgb
-
-site.brand.rotated = 旋转
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = 经两个解码器扫描验证，编码为 { $slot-1 }{ $slot-2 }{ $slot-3 }。印刷时最小约 2{ $slot-4 }cm / 0.8{ $slot-5 }in；保留静区；不要重新着色或裁切。奶油色规范版用于奶油色或中性表面；另有白色次要版，用于纯白表面。
-
-site.brand.secondaryonlyforpurewhitesurfaces = 备用版本：仅用于纯白背景
-
-site.brand.seethefulldesignstoryofthe = 看标志的完整设计故事
-
-site.brand.shadowed = 加阴影
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }短{ $slot-2 }一份你的智能体可以据此工作的记忆。在你的设备上，归你所有。
-
-site.brand.singlecolorblackprintlimitedcolor = 单色黑 { $slot-1 } 印刷 / 限色
-
-site.brand.slogans = 口号
 
 site.brand.solgold = sol 金
 
@@ -180,47 +72,13 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = { $slot-1 } 二维码，奶�
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = { $slot-1 } 二维码，白底，编码为 { $slot-2 }
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = 拉伸
-
 site.brand.surfacecream = 表面奶油色
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = 这就是我们的立场，也和产品一贯的做法一样：打开开发者工具，这个品牌页里找不到这些东西。无需账户，无跟踪，无 cookie，无访问统计，也不接入任何第三方。信任要靠行动赢得，我们不靠统计来衡量它。
 
-site.brand.thebrandsystemthenumbersthecolors = 品牌系统：数字、颜色、太阳仪、纹样和字体
-
-site.brand.thecreams = 奶油色
-
-site.brand.theinstallediconlookcreamsquirclebaked = 安装后的图标外观 { $slot-1 } 奶油色超椭圆已预置在内（转角透明）；用于幻灯片、文档 { $slot-2 } 一般使用
-
-site.brand.thelogobesidesolstonewithnodomain = 标志放在 { $slot-1 }{ $slot-2 }{ $slot-3 } 旁边，没有域名后缀，并把标志放大到与文字标志相称。它用于赞助墙、合作方网格，以及任何这样的一排标志：上面那套叠放的标志与名称的锁定组合挨着另一个品牌自己的图标加文字标志的锁定组合时，会显得分量不足。叠放的那套保留 { $slot-4 }.app{ $slot-5 }；这一套挨着其他品牌的名称，而不是它们的域名。
-
-site.brand.thelogofullcoloronlight = 标志，全彩 { $slot-1 } 在浅色上
-
-site.brand.thelogosbeams.v2 = 标志的光束
-
 site.brand.theseassetsarefreetousefor = 这些品牌资产文件可以自由使用：用于媒体报道、撰写有关 { $slot-1 } 的内容、做集成，或展示项目如何与 { $slot-2 } 配合。无需账户、表单或邮件许可。按需取用。
-
-site.brand.thesolstonelogoisonerecipeon = { $slot-1 } 标志在每个表面上是同一套配方：一个 { $slot-2 }#E8913A{ $slot-3 } 环，配 { $slot-4 }#FFCC33{ $slot-5 } 光束。标志是图形，不是文本，所以文本对比度规则（WCAG SC 1.4.3）并不适用于它，sol 橙在奶油色和白色上都保持不变。橙色{ $slot-6 }文本{ $slot-7 }则不同，在浅色上按字号分开。常规字号的橙色文本，包括链接，使用 { $slot-8 }#A15F17{ $slot-9 }，在白色、表面奶油色和卡片奶油色上都达到 4.5:1。焦点环和大号文本可以用橙墨 { $slot-10 }#B06A1A{ $slot-11 }，它达到 3:1。在深色上规则反过来，达到 4.5:1 的是 sol 橙 { $slot-12 }#E8913A{ $slot-13 }，数值为 7.08:1。
-
-site.brand.thesolstonelogoisthesunitself.v2 = { $slot-1 } 标志就是太阳本身：十条光束围绕一个敞开的环，环里什么也不放。{ $slot-2 }公司文字标志{ $slot-3 }就是同样的光束和环，画得更宽，以便把 "pbc" 放在里面。{ $slot-4 } 的环故意保持敞开：它背后不需要方框，也不需要衬板。
-
-site.brand.thesolstonelogolockupsappiconcolors = { $slot-1 } 的标志、标志与名称的锁定组合、应用图标、颜色和用词。可以自由使用，不需要账户或许可邮件。本页不从任何别人的服务器加载内容。
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = { $slot-1 } 的标志、标志与名称的锁定组合、应用图标、颜色和用词。按需取用：可以用于媒体报道、撰写有关 { $slot-2 } 的内容，或展示你的项目如何与它配合。无需账户、表单或邮件许可。
-
-site.brand.thesolstonelogosringagraphic.v2 = { $slot-1 } 标志的环（是图形，不是文本，因此在文本对比度规则之外）；仅作装饰
-
-site.brand.thesolstonepalettethesolpbcwordmark = { $slot-1 } 的调色板。{ $slot-2 } 的文字标志使用同样的金色和橙色。
-
-site.brand.thesolsystem = sol 色系
-
-site.brand.thetwocreamsaredistinctfromthe = 两种奶油色与标志的颜色不同，彼此也不能互换。卡片奶油色更暖，因此图标或二维码卡片看上去像一个物件；表面奶油色接近白色，用于页面背景。四种底色，白色和墨色也在其中，都在 { $slot-1 }品牌系统{ $slot-2 }页上。
-
-site.brand.thetypefacescomfortaaandinterareopen = 字体 { $slot-1 }Comfortaa{ $slot-2 } 和 { $slot-3 }Inter{ $slot-4 } 是开源的，并且自行托管。本页从 { $slot-5 } 提供它们，而不是从字体 CDN。哪一种做什么，以及具名的文本样式，都在 { $slot-6 }品牌系统{ $slot-7 }页上。
 
 site.brand.thewhy = 为什么
 
@@ -228,15 +86,7 @@ site.brand.thispageloadsnothingfromanyoneelse = 本页不会从第三方服务�
 
 site.brand.tilecream = 卡片奶油色
 
-site.brand.using = 使用
-
 site.brand.usingthese = 使用这些
-
-site.brand.whitefordarkbackgrounds = 白色，用于深色背景
-
-site.brand.whitefordarkbackgroundsgarments = 白色 { $slot-1 } 用于深色背景 { $slot-2 } 服装
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } 透明，中心镂空
 
 site.branddayground.abrowserdrawsthemidnightshoweras = 浏览器把午夜的流星雨画成静止的尾迹。这个按钮按 apple 设备上的 { $slot-1 } 应用那样播放流星。
 
@@ -648,8 +498,6 @@ site.brandmerch.asquareinkclothwiththestacked = 方形 ink 布巾，右下偏低
 
 site.brandmerch.cloths = 布巾
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }颜色。{ $slot-2 }一件物件可以用几种，见{ $slot-3 }颜色和底{ $slot-4 }。印刷时从十六进制转换，按{ $slot-5 }品牌页{ $slot-6 }所说。供应商需要专色时，我们的样张把 sol orange 对到了 PMS 144 C，把 sol gold 对到了 PMS 123 C。在样张上对照十六进制核对它们。
-
 site.brandmerch.coversunrise = 封面，日出
 
 site.brandmerch.coversunset = 封面，日落
@@ -665,8 +513,6 @@ site.brandmerch.eveningcream = 傍晚，cream
 site.brandmerch.eveningink = 傍晚，ink
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }本页的尺寸、距离和位置都只是建议起点。{ $slot-2 }最终效果要在设计和打样时看实物来定。
-
-site.brandmerch.howthebrandsystemgoesontophysical = { $slot-1 }品牌系统{ $slot-2 }如何落到实物上：上衣、包、笔记本、手机壳、马克杯、布巾和吊牌。这是一份使用中的参考，还会继续改。
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = { $slot-1 } 品牌系统如何落到上衣、包、笔记本、手机壳、马克杯、布巾和吊牌上。一份使用中的参考。
 
@@ -775,8 +621,6 @@ site.brandstickers.borderbody = 除非你明确要求满版出血，大多数印
 site.brandstickers.branddownload = 想印贴纸吗？印刷文件和给印厂的附注都在{ $slot-1 }贴纸页面{ $slot-2 }。
 
 site.brandstickers.brandnav = 贴纸
-
-site.brandstickers.brandstory = 贴纸：全部贴纸印刷文件，附给印厂的说明
 
 site.brandstickers.clear = 透明乙烯基需要铺白墨。
 
@@ -924,57 +768,27 @@ site.brandsystem.anobject = 一件物件
 
 site.brandsystem.anobjectisagroundonelogo = 一件物件由底色、一个标志、最多一个图形和最多一处结构点缀组成，颜色不超过两种。
 
-site.brandsystem.anobjectusesoneortwocolors = 一件物件用一种或两种颜色，再加上它的底。标志自己的金色和橙色就是标志，所以不计入这两种。用 ink、色调或烫箔做成的单色标志，占这两种里的一种。
-
 site.brandsystem.asyoulookattheobjectthe = 你看着这件物件时，标志在日出时从左上进来，在日落时在右下落下。它很大，被边缘裁切，并且是这件物件唯一的标志，也是它唯一的图形。
 
 site.brandsystem.atimeofday = 一天中的一个时刻
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }正文{ $slot-2 } · Inter, 17 px, ink
-
 site.brandsystem.brass = brass
-
-site.brandsystem.clearspace = 安全空间
 
 site.brandsystem.colors = 颜色
 
-site.brandsystem.colorsandgrounds = 颜色和底
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }展示用字体{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = 傍晚：标志在右下落下
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = 除了标志本身，绘制 { $slot-1 } 所用的一切：几个数字、一套封闭的色板、一种线宽、一幅图、一个场，以及每件物件一条规则。其中大部分来自标志自己的几何；这幅图来自丹佛的天空。
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }眉题{ $slot-2 } · Inter Bold, 13 px, orange ink，跟在一条短的橙色线之后。没有字距。
-
-site.brandsystem.fromtilecreamforadebossor = 取自 tile cream，用于压凹，或色调里的纹理。色调算作底。
-
-site.brandsystem.grounds = 底
-
-site.brandsystem.hardwareandengravingneveranink = 五金和雕刻。从不当成油墨。
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }标题{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
 site.brandsystem.howitworks = 运作方式
 
-site.brandsystem.howthelogoitselfisbuilt = 标志本身是怎么构成的
-
-site.brandsystem.inks = 油墨
-
 site.brandsystem.insidefulldose = 内侧：着色版
 
 site.brandsystem.inthelogoandthefieldangles = 标志和纹样中的角度为 36° 或逐次减半所得的 18°、9° 和 4.5°。每条直线都沿五个方向之一：18°、54°、90°、126° 或 162°。没有线条沿 30°、45° 或 60°。
 
-site.brandsystem.kind = 种类
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }导语{ $slot-2 } · Inter, 19 px, soft ink
 
 site.brandsystem.liketherestofthebrandpages = 和其余的品牌页一样，这一页不从别人的服务器加载任何东西，也不设置 cookie。
-
-site.brandsystem.material = 材料
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }附注{ $slot-2 } · Inter, 13.5 px, faint ink
 
@@ -984,15 +798,7 @@ site.brandsystem.middaythelogoatthetopof = 中午：标志在它弧线的顶端
 
 site.brandsystem.morningthelogocomesinatthe = 早晨：标志从左上进来
 
-site.brandsystem.numbers = 数字
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }在物件上，{ $slot-2 }线条在尖端之外大约 3 mm 处停下，这是你在实物上再调整的起点。不会为了腾出位置而从图案里挖去一块。
-
 site.brandsystem.onanobjectthesolarinstrumentclose = 在物件上：太阳仪的近景，线条在刚过标志尖端的地方停下
-
-site.brandsystem.onanobjectthewordcomesfrom = 在物件上，这个词来自两种标志与名称的锁定组合之一，做成轮廓，从不用字体排出来。它始终是小写，从不带标语，也不用第二种字体。哪一种标志与名称的锁定组合放在哪里，以及文件，都在{ $slot-1 }品牌页{ $slot-2 }。
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }在屏幕上，{ $slot-2 }从标志尖端向外留出一个圆环半径的净空。净空内只保留底色。
 
 site.brandsystem.onascreenthelogocrossesthe = 在屏幕上，标志整天横过屏幕。那就是 { $slot-1 }dayground{ $slot-2 }。印刷或做成的物件只取它的一个时刻。
 
@@ -1006,21 +812,11 @@ site.brandsystem.ontheoutsideofanobjectthe = 物件外侧的纹样只画轮廓�
 
 site.brandsystem.outsideconstructiondose = 外侧：轮廓版
 
-site.brandsystem.physicalthingsstartonalightground = 实物从浅色底开始；当底材合适时，也可以是 ink。要复制的十六进制值在 { $slot-1 }品牌页{ $slot-2 }。
-
 site.brandsystem.retiredandnotusedonanythingnew = 已停用，新东西上不再使用：格子、方块纹、圆花饰、扇形、同心圆，以及每一种挖空。
 
 site.brandsystem.seehowagentsreadit = 看看智能体怎么读它
 
 site.brandsystem.sixdatepathsfromthelongestday = 六条日期路径，从最长的一天到最短的一天，横跨 6:00 到 18:00。弧线标出地平线以上 20°、40° 和 60°，刻度每隔 10° 绕它一周。线条在刚过标志尖端的地方停下。它跟随真实的天空，而不是那五个方向。
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol gold #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol orange #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }文字链接{ $slot-2 } · Inter Bold，16 px，orange ink，下方 3 px 处有一条 1 px 的下划线
-
-site.brandsystem.thebrandsystemsolstone = 品牌系统 · { $slot-1 }
-
-site.brandsystem.thedrawing = 这幅图
 
 site.brandsystem.thedrawingthesolarinstrument = 这幅图：太阳仪
 
@@ -1036,13 +832,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }图形{ $slot-2 }
 
 site.brandsystem.theline = 这根线
 
-site.brandsystem.thelogoscolorsandthecolors = 标志的颜色，以及图形的颜色。橙色文字用一种更深的 orange ink，在品牌页上。
-
 site.brandsystem.thelogowiththesevenradiias = 标志，七个半径画成圆，五个方向画成穿过中心的线
 
 site.brandsystem.thenumbers = 这些数字
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = 色板是封闭的：四种底、两种油墨、两种色调，以及一种材料。唯一的例外是 { $slot-1 }dayground 的北极光{ $slot-2 }的绿色和紫色，它们留在它最暗的那些小时里。
 
 site.brandsystem.thereisonelineweightthehairline = 线宽只有一种，就是发丝线：圆环描边的十分之一，按它旁边的那枚标志来量，这样线条和太阳保持比例。强调来自颜色，从不来自第二种线宽。
 
@@ -1058,29 +850,15 @@ site.brandsystem.thesolarinstrumentisachartof = 太阳仪是一幅图，标出�
 
 site.brandsystem.thesolstoneapptakesinwhatyou = { $slot-1 } 应用收下你分享给它的内容，全部进入你的 journal。
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = { $slot-1 } 品牌系统：数字、颜色和底色、线条、太阳仪、纹样、一天中某个时刻的标志、字样和字体。本页不会从第三方服务器加载任何内容。
-
 site.brandsystem.thesystemisbuiltfromsevenradii = 这套系统由七个半径和一个角度构成。前五个是标志自己的：5.632、6.5、7.368、9.118 和 13.5，在光束达到 13.5 的单位里。另外两个把它带到页面和产品的尺度：13.5 × φ 和 13.5 × φ²。
 
 site.brandsystem.theword = 这个词
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }tile cream #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }surface cream #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }white #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }ink #1A1A1A
-
-site.brandsystem.tones = 色调
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = 两种字体：Comfortaa 用于展示用字体，Inter 用于正文。全部是小写，所以大小、字重和颜色通过几个有名字的样式来承担层级。
-
-site.brandsystem.type = 字体
 
 site.brandsystem.updatednovember15 = 11月15日更新
 
 site.brandsystem.use = 用途
 
 site.brandsystem.useitlightwithinklineson = 浅色时，用 cream 上的 ink 线条；深色时，用 ink 上的 cream 线条。标志保留自己的金色和橙色。它是一件物件唯一的图形，所以没有别的东西和它放在一起。
-
-site.brandsystem.usingthis = 使用这个
-
-site.brandsystem.whatanobjectorapageis = 一件物件或一页由什么做成。ink 是完整的底，不是深色模式。
 
 site.brandsystem.whatgoesintoyourjournal = 什么进入你的 journal
 
@@ -4801,8 +4579,6 @@ site.pagegallery.sleepchart = 睡眠与精力
 site.pagegallery.day = 日
 site.pagegallery.month = 月
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = { $slot-1 } 标志叠放在 { $slot-2 }{ $slot-3 }{ $slot-4 } 上方，使用 Comfortaa Bold 字体：这是系统中的第一个标志与名称的锁定组合，用于服饰、贴纸和印刷。在所有表面上都使用全彩（品牌橙色在奶油色 { $slot-5 } 浅色上成立），在深色衣物上使用白色。保持光束和 URL 在一起。不要裁切。
-
 site.brand.w1.altattention = { $slot-1 } 状态标志：需要处理
 
 site.brand.w1.altconnecting = { $slot-1 } 状态标志：正在连接
@@ -5286,8 +5062,6 @@ site.brand.w1.tsbody = { $slot-1 }正文{ $slot-2 } · Inter，网页端 17 px�
 site.brand.w1.tsdisplay = { $slot-1 }展示用字体{ $slot-2 } · Comfortaa Bold，小写
 
 site.brand.w1.tseyebrow = { $slot-1 }眉题{ $slot-2 } · Inter Bold，13 px，橙色文字（浅色 #A15F17 / 深色 #F2A451），跟在一条短橙色横线后。无字距，不大写。
-
-site.brand.w1.typeintro = 两款字体：展示用 Comfortaa，正文用 Inter。两者均开源，并从 { $slot-1 } 自行托管，绝不来自字体 CDN。文字一律小写，因此通过七套具名样式的字号、字重和颜色来建立层级。
 
 site.brand.w1.voiceintro = 可直接复制的简介，以及撰写 { $slot-1 } 相关内容时的四条规则。
 

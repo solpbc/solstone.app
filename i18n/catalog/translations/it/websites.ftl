@@ -1,24 +1,6 @@
 site.brand.afewthingstoprotectthepeople = poche cose, per proteggere le persone che si fidano di questi nomi:
 
-site.brand.appicon = icona dell'app
-
-site.brand.appiconcream = app-icon-cream
-
-site.brand.appiconcreamsquircle = app-icon-cream-squircle
-
-site.brand.appiconqrtilegroundtheonly = sfondo per l'icona dell'app e il riquadro QR — l'unico color crema per icone
-
-site.brand.appicontransparent = app-icon-transparent
-
-site.brand.b06a1a = #B06A1A
-
-site.brand.boxed = riquadrato
-
 site.brand.brandsolstone = brand · { $slot-1 }
-
-site.brand.canonicalencodessolstoneappscanverified = canonico — codifica { $slot-1 }, verificato alla scansione
-
-site.brand.contentonlyonlightnormalsizetext = solo per contenuti su sfondo chiaro — testo di dimensioni normali e link usano #A15F17; gli indicatori di focus { $slot-1 } il testo grande possono usare questo colore (3:1). non usarlo per il logo né per testo su sfondo scuro
 
 site.brand.copy = copia
 
@@ -34,91 +16,25 @@ site.brand.copyhexffcc33 = copia hex #FFCC33
 
 site.brand.copysvg = copia { $slot-1 }
 
-site.brand.daygroundthelogoasatimeof = dayground: il logo come sfondo che cambia con l'ora del giorno, con la specifica completa e un'area di prova
-
 site.brand.dodont = da fare { $slot-1 } da evitare
-
-site.brand.dontboxed = non: riquadrato
-
-site.brand.dontmodifythelogosnorecoloring = non modificare i loghi — niente ricolorazione (tranne la regola di accessibilità sopra), allungamento, rotazione o aggiunta di effetti
-
-site.brand.dontrecolored = non: ricolorato
-
-site.brand.dontrotated = non: ruotato
-
-site.brand.dontshadowed = non: ombreggiato
-
-site.brand.dontstretched = non: allungato
 
 site.brand.dontuseourlogosornames = non usare i nostri loghi o i nostri nomi per implicare che { $slot-1 } abbia costruito, avallato o abbia un'affiliazione con qualcosa che non abbiamo costruito o di cui non facciamo parte
 
 site.brand.dontusethemasyourown = non usarli come identità di un tuo prodotto, di una tua app o di un profilo social, né in un modo che possa ragionevolmente far pensare "questo è { $slot-1 }"
 
-site.brand.downloadallsolstoneeveryvariantfullsize = { $slot-1 }scarica tutto { $slot-2 }{ $slot-3 } — ogni variante, scala completa delle dimensioni, { $slot-4 } + { $slot-5 } + { $slot-6 }.
-
-site.brand.e8913aon1a1a1a7081pass = { $slot-1 }#E8913A{ $slot-2 } su { $slot-3 }#1A1A1A{ $slot-4 } { $slot-5 } 7,08:1 — { $slot-6 }passa{ $slot-7 } — va bene come testo o logo
-
-site.brand.e8913aonfcf3e4tilecream223 = { $slot-1 }#E8913A{ $slot-2 } su { $slot-3 }#FCF3E4{ $slot-4 } (crema dei riquadri) { $slot-5 } 2,23:1 — non passa come { $slot-6 }testo{ $slot-7 } → il testo arancione usa { $slot-8 }#A15F17{ $slot-9 } (4,58:1), oppure { $slot-10 }#B06A1A{ $slot-11 } per gli anelli di focus e il testo grande (3,88:1); va bene come { $slot-12 }logo{ $slot-13 }
-
-site.brand.e8913aonfefcf8surfacecream240 = { $slot-1 }#E8913A{ $slot-2 } su { $slot-3 }#FEFCF8{ $slot-4 } (crema di superficie) { $slot-5 } 2,40:1 — non passa come { $slot-6 }testo{ $slot-7 } → il testo arancione usa { $slot-8 }#A15F17{ $slot-9 } (4,92:1), oppure { $slot-10 }#B06A1A{ $slot-11 } per gli anelli di focus e il testo grande (4,16:1); va bene come { $slot-12 }logo{ $slot-13 } (una grafica, non testo)
-
-site.brand.e8913aonffffff2461fails = { $slot-1 }#E8913A{ $slot-2 } su { $slot-3 }#FFFFFF{ $slot-4 } { $slot-5 } 2,46:1 — non passa come { $slot-6 }testo{ $slot-7 } → il testo arancione usa { $slot-8 }#A15F17{ $slot-9 } (5,04:1), oppure { $slot-10 }#B06A1A{ $slot-11 } per gli anelli di focus e il testo grande (4,27:1); va bene come { $slot-12 }logo{ $slot-13 }
-
-site.brand.fcf3e4 = #FCF3E4
-
-site.brand.fefcf8 = #FEFCF8
-
-site.brand.fordarkbackgrounds = per sfondi scuri
-
-site.brand.foundations = fondamenti
-
-site.brand.fullcolorforlightbackgrounds = a colori, per sfondi chiari
-
-site.brand.fullcolorondarkhighcontrastsurfaces = a colori { $slot-1 } su superfici scure / ad alto contrasto
-
 site.brand.hex = hex
 
-site.brand.horizontallockup = lockup orizzontale
-
 site.brand.howthelogoisbuilt = come è costruito il logo
-
-site.brand.iossourcefullbleedcreamsquareios = sorgente per iOS { $slot-1 } quadrato color crema a tutta superficie; iOS usa una maschera per arrotondarne gli angoli. { $slot-2 } { $slot-3 } { $slot-4 } derivano da questo originale.
-
-site.brand.lockup = lockup
-
-site.brand.lockupsolstoneapp = lockup-{ $slot-1 }-app
-
-site.brand.lockupsolstoneappwhite = lockup-{ $slot-1 }-app-white
-
-site.brand.lockupsolstonehorizontal = lockup-{ $slot-1 }-horizontal
-
-site.brand.lockupsolstonehorizontalwhite = lockup-{ $slot-1 }-horizontal-white
-
-site.brand.logoswordmarks = loghi { $slot-1 } logotipi
-
-site.brand.mark = marchio
-
-site.brand.markblack = marchio, nero
-
-site.brand.markwhite = marchio, bianco
 
 site.brand.name = nome
 
 site.brand.notsurejustasktheresa = hai un dubbio? chiedi. c'è un modulo di contatto su { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.onelogoacrosstheecosystemthesolstone = un solo logo in tutto l'ecosistema — il logo { $slot-1 } a piena estensione, sol orange { $slot-2 }#E8913A{ $slot-3 } ovunque. parti dallo squircle incorporato (l'aspetto dell'icona installata); il quadrato al vivo è la sorgente iOS, e la variante trasparente con centro aperto è per { $slot-4 } { $slot-5 } { $slot-6 }.
-
 site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }un paragrafo{ $slot-2 }{ $slot-3 } è una piattaforma di diario personale. l'app { $slot-4 } riceve ciò che condividi con lei, e tutto va nel tuo diario. da lì emergono capacità che nessuno ha da solo: un grafo della conoscenza di ogni persona e progetto della tua vita, e la ricerca su tutto. memoria ambientale automatica, così puoi essere pienamente presente. il tuo diario è sempre privato, solo tuo. { $slot-5 } è l'azienda che c'è dietro, una public benefit corporation (forma societaria in Colorado) con patti legali che fanno rispettare la privacy dei dati e il controllo del proprietario. open source, self-hosted e servizi opzionali di cui ti puoi fidare.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }una frase{ $slot-2 }una memoria che si forma da sé, in sottofondo, così puoi vivere appieno il momento.
 
-site.brand.orangeink = inchiostro arancione
-
-site.brand.orangelogovstext = arancione — logo vs testo
-
 site.brand.ourpaletteisdefinedinhexfor = la nostra palette è definita in hex. per la stampa, converti da hex nel tuo flusso di lavoro con gestione del colore. hex resta il riferimento: quando chi stampa ha bisogno di un colore spot, sceglilo su una prova a confronto con hex, perché nessun Pantone fisso rende esattamente come il colore a schermo.
-
-site.brand.pagewebsurfacebackgroundneveranicon = sfondo di pagina / superficie web; mai un fondo di icona
 
 site.brand.pdf = { $slot-1 }
 
@@ -128,31 +44,7 @@ site.brand.png2048 = { $slot-1 } 2048
 
 site.brand.png512 = { $slot-1 } 512
 
-site.brand.qrcode = codice qr
-
-site.brand.qrcream = qr — crema
-
-site.brand.qrwhite = qr — bianco
-
-site.brand.recolored = ricolorato
-
 site.brand.rgb = rgb
-
-site.brand.rotated = ruotato
-
-site.brand.scanverifiedwithtwodecodersencodessolstone.v2 = verificato alla scansione con due decodificatori, codifica { $slot-1 }{ $slot-2 }{ $slot-3 }. minimo ~2{ $slot-4 }cm / 0,8{ $slot-5 }in in stampa; tieni la zona di quiete; non ricolorare o ritagliare. il canonico in crema è per superfici in crema o neutre; c'è un secondario bianco per le superfici di bianco puro.
-
-site.brand.secondaryonlyforpurewhitesurfaces = secondario — solo per superfici di bianco puro
-
-site.brand.seethefulldesignstoryofthe = vedi il racconto completo del design del logo
-
-site.brand.shadowed = ombreggiato
-
-site.brand.shortamemoryyouragentscanworkfrom = { $slot-1 }breve{ $slot-2 }una memoria su cui i tuoi agenti possono basarsi. sul tuo dispositivo, di tua proprietà.
-
-site.brand.singlecolorblackprintlimitedcolor = nero monocromatico { $slot-1 } stampa / pochi colori disponibili
-
-site.brand.slogans = slogan
 
 site.brand.solgold = sol gold
 
@@ -180,47 +72,13 @@ site.brand.solstoneqrcodecreamencodessolstoneapp = codice QR { $slot-1 }, crema 
 
 site.brand.solstoneqrcodewhitegroundencodessolstone = codice QR { $slot-1 }, fondo bianco — codifica { $slot-2 }
 
-site.brand.solstonesolstoneapp = { $slot-1 } { $slot-2 } { $slot-3 }
-
-site.brand.stretched = allungato
-
 site.brand.surfacecream = crema di superficie
 
 site.brand.svg = { $slot-1 }
 
 site.brand.thatsthewholestanceandit = questa è la nostra posizione, la stessa che vale per il prodotto: una pagina del brand dove puoi aprire gli strumenti per sviluppatori e non trovare nulla. niente account, niente tracciamento, niente cookie, niente analytics, niente di terze parti. preferiamo guadagnarci la tua fiducia invece di misurarla.
 
-site.brand.thebrandsystemthenumbersthecolors = il sistema di brand: i numeri, i colori, lo strumento solare, il campo e i caratteri
-
-site.brand.thecreams = i toni crema
-
-site.brand.theinstallediconlookcreamsquirclebaked = l'aspetto dell'icona installata { $slot-1 } squircle crema incorporato (angoli trasparenti); per slide, documenti { $slot-2 } uso generico
-
-site.brand.thelogobesidesolstonewithnodomain = il logo accanto a { $slot-1 }{ $slot-2 }{ $slot-3 }, senza suffisso di dominio e con il logo ingrandito per pareggiare il logotipo. è per muri di sponsor, griglie di partner e ogni fila di loghi in cui il lockup impilato sopra risulterebbe troppo leggero accanto al lockup icona+logotipo proprio di un altro brand. il lockup impilato mantiene il { $slot-4 }.app{ $slot-5 }; questo sta accanto ai nomi degli altri brand, non ai loro domini.
-
-site.brand.thelogofullcoloronlight = il logo, a colori { $slot-1 } su chiaro
-
-site.brand.thelogosbeams.v2 = i raggi del logo
-
 site.brand.theseassetsarefreetousefor = queste risorse sono a uso libero: per la stampa, per scrivere di { $slot-1 }, per le integrazioni e per mostrare che un progetto funziona con { $slot-2 }. niente account, niente modulo, niente email di permesso. prendi ciò che ti serve.
-
-site.brand.thesolstonelogoisonerecipeon = il logo { $slot-1 } è una sola ricetta su ogni superficie: un anello { $slot-2 }#E8913A{ $slot-3 } con raggi { $slot-4 }#FFCC33{ $slot-5 }. il logo è una grafica, non testo, quindi la regola di contrasto del testo (WCAG SC 1.4.3) non si applica al logo e sol orange regge su crema e bianco. il { $slot-6 }testo{ $slot-7 } arancione è diverso, e su sfondo chiaro cambia in base alla dimensione. il testo arancione di dimensione normale, link inclusi, usa { $slot-8 }#A15F17{ $slot-9 }, che supera 4,5:1 su bianco, su crema di superficie e su crema dei riquadri. gli anelli di focus e il testo grande possono usare l'inchiostro arancione { $slot-10 }#B06A1A{ $slot-11 }, che supera 3:1. su sfondo scuro la regola si inverte e sol orange { $slot-12 }#E8913A{ $slot-13 } è quello che supera 4,5:1, a 7,08:1.
-
-site.brand.thesolstonelogoisthesunitself.v2 = il logo { $slot-1 } è il sole stesso: dieci raggi intorno a un anello aperto, senza niente collocato al suo interno. il { $slot-2 }logotipo dell'azienda{ $slot-3 } è composto dagli stessi raggi e dallo stesso anello, disegnato più largo per contenere "pbc" al suo interno. l'anello di { $slot-4 } resta aperto di proposito: non gli serve una scatola o una piastra dietro.
-
-site.brand.thesolstonelogolockupsappiconcolors = il logo { $slot-1 }, i lockup, l'icona dell'app, i colori e le parole. a uso libero, niente account o email di permesso. questa pagina non carica niente dal server di qualcun altro.
-
-site.brand.thesolstonelogolockupsappiconcolorsx3bd47c51 = il logo { $slot-1 }, i lockup, l'icona dell'app, i colori e le parole. prendi ciò che ti serve: per la stampa, per scrivere di { $slot-2 }, per mostrare che il tuo progetto funziona con esso. niente account, niente modulo, niente email di permesso.
-
-site.brand.thesolstonelogosringagraphic.v2 = l'anello del logo di { $slot-1 } (una grafica, non testo, quindi fuori dalla regola di contrasto del testo); solo decorazione
-
-site.brand.thesolstonepalettethesolpbcwordmark = la palette di { $slot-1 }. il logotipo di { $slot-2 } usa lo stesso oro e lo stesso arancione.
-
-site.brand.thesolsystem = il sistema sol
-
-site.brand.thetwocreamsaredistinctfromthe = i due toni crema sono distinti dai colori del logo e non sono intercambiabili tra loro. la crema dei riquadri è più calda, così un'icona o un riquadro QR appare come un oggetto; la crema di superficie è quasi bianca, per gli sfondi di pagina. tutti e quattro i fondi, bianco e inchiostro compresi, sono sulla pagina { $slot-1 }il sistema di brand{ $slot-2 }.
-
-site.brand.thetypefacescomfortaaandinterareopen = i caratteri tipografici, { $slot-1 }Comfortaa{ $slot-2 } e { $slot-3 }Inter{ $slot-4 }, sono open source e self-hosted. questa pagina li eroga da { $slot-5 }, non da una CDN di font. quale fa cosa, con gli stili di testo nominati, è sulla pagina { $slot-6 }il sistema di brand{ $slot-7 }.
 
 site.brand.thewhy = il perché
 
@@ -228,15 +86,7 @@ site.brand.thispageloadsnothingfromanyoneelse = questa pagina non carica nulla d
 
 site.brand.tilecream = crema dei riquadri
 
-site.brand.using = uso
-
 site.brand.usingthese = uso di questi
-
-site.brand.whitefordarkbackgrounds = bianco, per sfondi scuri
-
-site.brand.whitefordarkbackgroundsgarments = bianco { $slot-1 } per sfondi scuri { $slot-2 } capi
-
-site.brand.windowslinuxtransparenttilecreamcenter = { $slot-1 } + { $slot-2 } { $slot-3 } trasparente, centro aperto
 
 site.branddayground.abrowserdrawsthemidnightshoweras = un browser disegna la pioggia di mezzanotte come scie ferme. questo pulsante riproduce le scie come fanno le app di { $slot-1 } sui dispositivi apple.
 
@@ -648,8 +498,6 @@ site.brandmerch.asquareinkclothwiththestacked = un panno quadrato inchiostro con
 
 site.brandmerch.cloths = panni
 
-site.brandmerch.colorshowmanyanobjectmayuse = { $slot-1 }colori.{ $slot-2 } quanti ne può usare un oggetto è sotto { $slot-3 }colori e fondi{ $slot-4 }. per la stampa, converti da hex, come dice { $slot-5 }la pagina del brand{ $slot-6 }. dove un fornitore ha bisogno di tinte piatte, le nostre prove hanno fatto corrispondere sol arancione al PMS 144 C e sol oro al PMS 123 C. controllali su una prova rispetto all'hex.
-
 site.brandmerch.coversunrise = copertina, alba
 
 site.brandmerch.coversunset = copertina, tramonto
@@ -665,8 +513,6 @@ site.brandmerch.eveningcream = sera, crema
 site.brandmerch.eveningink = sera, inchiostro
 
 site.brandmerch.everysizedistanceandplaceonthis = { $slot-1 }ogni misura, distanza e posizione su questa pagina è una guida di partenza.{ $slot-2 } la decisione finale si prende a occhio, sull'oggetto vero, in fase di progetto e di prova.
-
-site.brandmerch.howthebrandsystemgoesontophysical = come si applica { $slot-1 }il sistema di brand{ $slot-2 } agli oggetti fisici: magliette, borse, taccuini, la custodia del telefono, la tazza, i panni e i cartellini. è un riferimento di lavoro e continuerà a cambiare.
 
 site.brandmerch.howthesolstonebrandsystemgoesonto = come il sistema di brand { $slot-1 } va su magliette, borse, taccuini, la custodia del telefono, la tazza, i panni e i cartellini. un riferimento di lavoro.
 
@@ -775,8 +621,6 @@ site.brandstickers.borderbody = la maggior parte delle tipografie ne aggiunge un
 site.brandstickers.branddownload = ordini adesivi? i file di stampa e una nota per la tipografia sono alla { $slot-1 }pagina degli adesivi{ $slot-2 }.
 
 site.brandstickers.brandnav = adesivi
-
-site.brandstickers.brandstory = adesivi: ogni file di adesivo, con una nota per la tipografia
 
 site.brandstickers.clear = il vinile trasparente richiede inchiostro bianco.
 
@@ -924,57 +768,27 @@ site.brandsystem.anobject = un oggetto
 
 site.brandsystem.anobjectisagroundonelogo = un oggetto è un fondo, un logo, al massimo una grafica e al massimo un accento costruito, al massimo in due colori.
 
-site.brandsystem.anobjectusesoneortwocolors = un oggetto usa uno o due colori, più il proprio fondo. l'oro e l'arancione propri del logo sono il logo, quindi non contano per i due. un logo in un solo colore, inchiostro, tono o foil, occupa uno dei due.
-
 site.brandsystem.asyoulookattheobjectthe = per chi guarda l'oggetto, il logo entra in alto a sinistra all'alba e scende in basso a destra al tramonto. è grande e ritagliato dal bordo, ed è l'unico logo e l'unica grafica dell'oggetto.
 
 site.brandsystem.atimeofday = un momento della giornata
 
-site.brandsystem.bodyinter17pxink = { $slot-1 }corpo{ $slot-2 } · Inter, 17 px, inchiostro
-
 site.brandsystem.brass = ottone
-
-site.brandsystem.clearspace = spazio libero
 
 site.brandsystem.colors = colori
 
-site.brandsystem.colorsandgrounds = colori e fondi
-
-site.brandsystem.displaycomfortaabold = { $slot-1 }display{ $slot-2 } · Comfortaa Bold
-
-site.brandsystem.efe4cfe4d6bc = { $slot-1 }{ $slot-2 }#EFE4CF{ $slot-3 }{ $slot-4 }{ $slot-5 }#E4D6BC
-
 site.brandsystem.eveningthelogogoesdownatthe = sera: il logo scende in basso a destra
-
-site.brandsystem.everythingsolstoneisdrawnwithbeyondthe = tutto ciò con cui si disegna { $slot-1 } oltre il logo stesso: pochi numeri, una tavolozza chiusa, un solo spessore di linea, un disegno, un campo e una regola per ogni oggetto. la maggior parte viene dalla geometria propria del logo; il disegno viene dal cielo sopra denver.
-
-site.brandsystem.eyebrowinterbold13pxorangeink = { $slot-1 }occhiello{ $slot-2 } · Inter Bold, 13 px, inchiostro arancione, dopo una breve linea arancione. niente spaziatura tra le lettere.
-
-site.brandsystem.fromtilecreamforadebossor = dalla crema dei riquadri, per un deboss o una texture tono su tono. un tono conta come fondo.
-
-site.brandsystem.grounds = fondi
-
-site.brandsystem.hardwareandengravingneveranink = minuteria e incisione. mai un inchiostro.
 
 site.brandsystem.headinginterbold28px001 = { $slot-1 }titolo{ $slot-2 } · Inter Bold, 28 px, −0.01 em
 
 site.brandsystem.howitworks = come funziona
 
-site.brandsystem.howthelogoitselfisbuilt = come è costruito il logo stesso
-
-site.brandsystem.inks = inchiostri
-
 site.brandsystem.insidefulldose = interno: dose piena
 
 site.brandsystem.inthelogoandthefieldangles = nel logo e nel campo, gli angoli sono 36° o le sue metà, 18°, 9° e 4,5°, ogni linea retta corre su una delle cinque direzioni, 18°, 54°, 90°, 126° o 162°, e niente sta a 30°, 45° o 60°.
 
-site.brandsystem.kind = tipo
-
 site.brandsystem.ledeinter19pxsoftink = { $slot-1 }testo introduttivo{ $slot-2 } · Inter, 19 px, inchiostro tenue
 
 site.brandsystem.liketherestofthebrandpages = come il resto delle pagine del brand, questa pagina non carica niente dal server di nessun altro e non imposta cookie.
-
-site.brandsystem.material = materiale
 
 site.brandsystem.metainter135pxfaintink = { $slot-1 }meta{ $slot-2 } · Inter, 13.5 px, inchiostro tenue
 
@@ -984,15 +798,7 @@ site.brandsystem.middaythelogoatthetopof = mezzogiorno: il logo in cima al propr
 
 site.brandsystem.morningthelogocomesinatthe = mattina: il logo entra in alto a sinistra
 
-site.brandsystem.numbers = numeri
-
-site.brandsystem.onanobjectlinesstopabout3 = { $slot-1 }su un oggetto,{ $slot-2 } le linee si fermano a circa 3 mm oltre le punte, un punto di partenza che regoli sull'oggetto vero. non si buca un motivo per fare spazio.
-
 site.brandsystem.onanobjectthesolarinstrumentclose = su un oggetto: lo strumento solare da vicino, con le linee che si fermano appena oltre le punte del logo
-
-site.brandsystem.onanobjectthewordcomesfrom = su un oggetto la parola viene da uno dei due lockup, come tracciati, mai composta in un font. è sempre in minuscolo, mai con un payoff o un secondo carattere. quale lockup va dove, e i file, sono sulla { $slot-1 }pagina del brand{ $slot-2 }.
-
-site.brandsystem.onascreenkeeponeringradius = { $slot-1 }su uno schermo,{ $slot-2 } lascia libero un raggio dell'anello oltre le punte del logo. all'interno ci va solo il fondo.
 
 site.brandsystem.onascreenthelogocrossesthe = su uno schermo il logo attraversa lo schermo per tutto il giorno. quello è { $slot-1 }il dayground{ $slot-2 }. un oggetto stampato o fatto ne sceglie un momento.
 
@@ -1006,21 +812,11 @@ site.brandsystem.ontheoutsideofanobjectthe = all'esterno di un oggetto il campo 
 
 site.brandsystem.outsideconstructiondose = esterno: dose di costruzione
 
-site.brandsystem.physicalthingsstartonalightground = le cose fisiche partono su un fondo chiaro, e l'inchiostro c'è quando il supporto lo consente. i valori hex da copiare sono sulla { $slot-1 }pagina del brand{ $slot-2 }.
-
 site.brandsystem.retiredandnotusedonanythingnew = ritirati, e non usati su niente di nuovo: il reticolo, le tessere, la rosetta, il ventaglio, gli anelli concentrici e ogni ritaglio.
 
 site.brandsystem.seehowagentsreadit = vedi come gli agenti lo leggono
 
 site.brandsystem.sixdatepathsfromthelongestday = sei percorsi delle date, dal giorno più lungo al più corto, attraversano le ore dalle 6:00 alle 18:00. gli archi segnano 20°, 40° e 60° sopra l'orizzonte, e le tacche gli corrono intorno ogni 10°. le linee si fermano appena oltre le punte del logo. il disegno segue il cielo vero, non le cinque direzioni.
-
-site.brandsystem.solgoldffcc33solorangee8913a = { $slot-1 }{ $slot-2 }sol oro #FFCC33{ $slot-3 }{ $slot-4 }{ $slot-5 }sol arancione #E8913A
-
-site.brandsystem.textactioninterbold16pxorange = { $slot-1 }azione testuale{ $slot-2 } · Inter Bold, 16 px, inchiostro arancione, sottolineatura di 1 px a 3 px dal testo
-
-site.brandsystem.thebrandsystemsolstone = il sistema di brand · { $slot-1 }
-
-site.brandsystem.thedrawing = il disegno
 
 site.brandsystem.thedrawingthesolarinstrument = il disegno: lo strumento solare
 
@@ -1036,13 +832,9 @@ site.brandsystem.thegraphicisthesolarinstrumentor = { $slot-1 }la grafica{ $slot
 
 site.brandsystem.theline = la linea
 
-site.brandsystem.thelogoscolorsandthecolors = i colori del logo, e i colori di una grafica. il testo arancione usa un inchiostro arancione più scuro, sulla pagina del brand.
-
 site.brandsystem.thelogowiththesevenradiias = il logo con i sette raggi come cerchi e le cinque direzioni come linee attraverso il centro
 
 site.brandsystem.thenumbers = i numeri
-
-site.brandsystem.thepaletteisclosedfourgroundstwo = la tavolozza è chiusa: quattro fondi, due inchiostri, due toni e un materiale. l'unica eccezione è il verde e il violetto delle { $slot-1 }aurore boreali del dayground{ $slot-2 }, che restano nelle ore più buie.
 
 site.brandsystem.thereisonelineweightthehairline = c'è un solo spessore di linea, il filetto: un decimo del tratto dell'anello, misurato sul logo a cui sta accanto, così una linea resta in proporzione al sole. l'enfasi viene dal colore, mai da un secondo spessore.
 
@@ -1058,29 +850,15 @@ site.brandsystem.thesolarinstrumentisachartof = lo strumento solare traccia il p
 
 site.brandsystem.thesolstoneapptakesinwhatyou = l'app di { $slot-1 } prende ciò che condividi con lei, e tutto va nel tuo diario.
 
-site.brandsystem.thesolstonebrandsystemthenumbersthe = il sistema di brand { $slot-1 }: i numeri, i colori e i fondi, una linea, lo strumento solare, il campo, il logo in un momento della giornata, la parola e i caratteri. questa pagina non carica niente dal server di nessun altro.
-
 site.brandsystem.thesystemisbuiltfromsevenradii = il sistema si basa su sette raggi e un angolo. i primi cinque raggi sono quelli del logo: 5,632; 6,5; 7,368; 9,118 e 13,5, nella scala in cui i fasci si estendono fino a 13,5. altri due estendono il sistema alla scala della pagina e del prodotto: 13,5 × φ e 13,5 × φ².
 
 site.brandsystem.theword = la parola
-
-site.brandsystem.tilecreamfcf3e4surfacecreamfefcf8whiteffffffink1a1a1a = { $slot-1 }{ $slot-2 }crema dei riquadri #FCF3E4{ $slot-3 }{ $slot-4 }{ $slot-5 }crema di superficie #FEFCF8{ $slot-6 }{ $slot-7 }{ $slot-8 }bianco #FFFFFF{ $slot-9 }{ $slot-10 }{ $slot-11 }inchiostro #1A1A1A
-
-site.brandsystem.tones = toni
-
-site.brandsystem.twotypefacescomfortaafordisplayandinter = due caratteri: Comfortaa per il display e Inter per il testo. tutto è in minuscolo, quindi la gerarchia si legge nelle dimensioni, nel peso e nel colore di pochi stili con un nome.
-
-site.brandsystem.type = caratteri
 
 site.brandsystem.updatednovember15 = aggiornato il 15 novembre
 
 site.brandsystem.use = uso
 
 site.brandsystem.useitlightwithinklineson = usalo chiaro, con linee in inchiostro su crema, o scuro, con linee in crema su inchiostro. il logo tiene il proprio oro e il proprio arancione. è l'unica grafica di un oggetto, quindi non si aggiunge nient'altro.
-
-site.brandsystem.usingthis = come usarlo
-
-site.brandsystem.whatanobjectorapageis = di cosa è fatto un oggetto o una pagina. l'inchiostro è un fondo pieno, non una modalità scura.
 
 site.brandsystem.whatgoesintoyourjournal = cosa va nel tuo diario
 
@@ -4802,8 +4580,6 @@ site.pagegallery.sleepchart = sonno ed energia
 site.pagegallery.day = giorno
 site.pagegallery.month = mese
 
-site.brand.thesolstonelogostackedoversolstoneapp.v3 = il logo { $slot-1 } impilato sopra { $slot-2 }{ $slot-3 }{ $slot-4 }, composto in Comfortaa Bold: il primo lockup del sistema, per abbigliamento, adesivi e stampa. usa la versione a colori su ogni superficie (l'arancione del marchio regge su superfici crema { $slot-5 } chiare) e la versione bianca sui capi scuri. tieni uniti i raggi e l'URL. non ritagliare.
-
 site.brand.w1.altattention = logo di stato di { $slot-1 }: attenzione
 
 site.brand.w1.altconnecting = logo di stato di { $slot-1 }: connessione in corso
@@ -5287,8 +5063,6 @@ site.brand.w1.tsbody = { $slot-1 }corpo{ $slot-2 } · Inter, 17 px sul web (16 p
 site.brand.w1.tsdisplay = { $slot-1 }display{ $slot-2 } · Comfortaa Bold, minuscolo
 
 site.brand.w1.tseyebrow = { $slot-1 }occhiello{ $slot-2 } · Inter Bold, 13 px, testo arancione (#A15F17 chiaro / #F2A451 scuro), dopo una breve linea arancione. niente spaziatura tra le lettere, niente maiuscole.
-
-site.brand.w1.typeintro = due caratteri: Comfortaa per il display e Inter per il testo. entrambi sono open source e self-hosted da { $slot-1 }, mai da una CDN di font. tutto è in minuscolo, quindi dimensione, peso e colore guidano la gerarchia attraverso sette stili con nome.
 
 site.brand.w1.voiceintro = descrizioni pronte da copiare e le quattro regole per scrivere di { $slot-1 }.
 
