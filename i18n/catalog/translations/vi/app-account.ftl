@@ -868,7 +868,7 @@ account.portal.newest = đang hiển thị
 
 account.portal.no = không
 
-account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = không phân tích dữ liệu sử dụng, không có dữ liệu hành vi, không có bên thứ ba theo dõi: đây không phải là lời hứa, mà là cam kết ràng buộc theo
+account.portal.noanalyticsnobehavioraldatanothirdpartytrackin = không phân tích dữ liệu sử dụng (analytics), không có dữ liệu hành vi, không có bên thứ ba theo dõi: đây không phải là lời hứa, mà là cam kết ràng buộc theo
 
 account.portal.noticeversion = phiên bản thông báo
 
@@ -932,7 +932,7 @@ account.portal.renewsonat = gia hạn vào { $date } ở mức { $price }, { $ta
 
 account.portal.requestistiedyoursignin = yêu cầu gắn với hồ sơ đăng nhập của bạn
 
-account.portal.restated20260501and = (được sửa đổi, ban hành lại ngày 01/05/2026) và
+account.portal.restated20260501and = (được sửa đổi, ban hành lại ngày 1 tháng 5, 2026) và
 
 account.portal.sayswhoelsecanseethemthereandwhy = nói rõ ai khác có thể xem những thông tin đó ở đó và vì sao.
 

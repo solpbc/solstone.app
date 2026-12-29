@@ -30,7 +30,7 @@ site.brand.name = tên
 
 site.brand.notsurejustasktheresa = không chắc? cứ hỏi. có biểu mẫu liên hệ tại { $slot-1 }solpbc.org/contact{ $slot-2 }.
 
-site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }một đoạn văn{ $slot-2 }{ $slot-3 } là nền tảng nhật ký cá nhân. ứng dụng { $slot-4 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn. từ đó hình thành những khả năng mà không ai tự có được: đồ thị tri thức về mọi người và mọi dự án trong cuộc sống của bạn, cùng khả năng tìm kiếm trên mọi nội dung. ký ức tự hình thành trong nền để bạn có thể hiện diện trọn vẹn. nhật ký của bạn luôn riêng tư, chỉ là của bạn. { $slot-5 } là công ty đứng sau nền tảng này, một public benefit corporation (công ty vì lợi ích cộng đồng) với các cam kết ràng buộc về pháp lý thực thi quyền riêng tư dữ liệu và quyền kiểm soát cho chủ của nhật ký. mã nguồn mở, tự vận hành và các dịch vụ không bắt buộc mà bạn có thể tin cậy.
+site.brand.oneparagraphsolstoneisapersonaljournalplatform = { $slot-1 }một đoạn văn{ $slot-2 }{ $slot-3 } là nền tảng nhật ký cá nhân. ứng dụng { $slot-4 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn. từ đó hình thành những khả năng mà không ai tự có được: đồ thị tri thức về từng người và từng dự án trong cuộc sống của bạn, cùng khả năng tìm kiếm trên mọi nội dung. ký ức tự hình thành trong nền để bạn có thể hiện diện trọn vẹn. nhật ký của bạn luôn riêng tư, chỉ là của bạn. { $slot-5 } là công ty đứng sau nền tảng này, một public benefit corporation (công ty vì lợi ích công cộng) có các cam kết ràng buộc về mặt pháp lý. các cam kết này buộc công ty phải bảo vệ quyền riêng tư dữ liệu và giữ quyền kiểm soát trong tay chủ của nhật ký. nền tảng này có mã nguồn mở và do bạn tự vận hành. ngoài ra còn có các dịch vụ không bắt buộc mà bạn có thể tin cậy.
 
 site.brand.onesentenceambientautomaticmemorysoyoucan = { $slot-1 }một câu{ $slot-2 }ký ức tự hình thành trong nền để bạn có thể hiện diện trọn vẹn.
 
@@ -124,11 +124,11 @@ site.brand.w1.ba2good = cài { $slot-1 } trên thiết bị của bạn. nhật 
 
 site.brand.w1.ba2why = không dựng rào đăng ký, gọi là nhật ký của bạn thay vì cơ sở dữ liệu đám mây, và nói rõ dữ liệu nằm trên máy.
 
-site.brand.w1.ba3bad = đừng viết: "Chính sách quyền riêng tư của chúng tôi hứa sẽ không bao giờ bán dữ liệu của bạn."
+site.brand.w1.ba3bad = đừng viết: "Chính sách quyền riêng tư của chúng tôi hứa rằng chúng tôi sẽ không bao giờ bán dữ liệu của bạn."
 
-site.brand.w1.ba3good = Article 8 trong articles of incorporation (văn bản thành lập công ty) của { $slot-1 } cấm bán dữ liệu của bạn; điều khoản này không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau nhà sáng lập, nội dung chỉ có thể mạnh hơn, không bao giờ yếu đi.
+site.brand.w1.ba3good = Article 8 trong articles of incorporation (văn bản thành lập công ty) của { $slot-1 } cấm bán dữ liệu của bạn; điều khoản này không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau khi nhà sáng lập không còn là thành viên hội đồng quản trị, lời văn của điều khoản này chỉ có thể mạnh hơn, không bao giờ yếu đi.
 
-site.brand.w1.ba3why = một cam kết ràng buộc trong văn bản thành lập thay vì lời hứa ở chính sách quyền riêng tư, nêu rõ điều khoản có thể và không thể thay đổi như thế nào.
+site.brand.w1.ba3why = một quy định ràng buộc trong charter (văn bản thành lập công ty) thay vì lời hứa trong chính sách quyền riêng tư, nêu rõ quy định đó có thể và không thể thay đổi như thế nào.
 
 site.brand.w1.beforeafter = trước & sau
 
@@ -358,7 +358,7 @@ site.brand.w1.linehomehead = { $slot-1 }tiêu đề trang chính{ $slot-2 }nhậ
 
 site.brand.w1.linehomesub = { $slot-1 }dòng phụ trang chính{ $slot-2 }luôn trên máy · 100% mã nguồn mở · chỉ là của bạn
 
-site.brand.w1.linepress = { $slot-1 }đoạn giới thiệu báo chí{ $slot-2 }{ $slot-3 } là một public benefit corporation (công ty vì lợi ích cộng đồng) tại Colorado xây dựng các công cụ mã nguồn mở, tôn trọng quyền riêng tư cho quyền tự quyết về đời sống số: giúp mỗi cá nhân trực tiếp thu thập và rút ra hiểu biết từ dữ liệu cá nhân của mình. sản phẩm chủ lực của công ty là { $slot-4 }, nền tảng nhật ký cá nhân mã nguồn mở, ưu tiên trên máy của bạn. ứng dụng { $slot-4 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn, một ký ức mà các tác nhân AI bạn dùng có thể làm việc cùng, luôn riêng tư, chỉ là của bạn. các cam kết ràng buộc trong Article 8 thuộc articles of incorporation (văn bản thành lập công ty) của { $slot-3 } khóa chặt các cam kết về quyền riêng tư: mọi bên kế nhiệm phải tiếp nhận các cam kết không kém phần bảo vệ, và dữ liệu của bạn không bao giờ bị bán. các cam kết này không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau nhà sáng lập, nội dung chỉ có thể mạnh hơn, không bao giờ yếu đi. được thành lập năm 2026 bởi jeremie miller (người tạo ra XMPP/Jabber).
+site.brand.w1.linepress = { $slot-1 }đoạn giới thiệu dành cho báo chí{ $slot-2 }{ $slot-3 } là một public benefit corporation (công ty vì lợi ích công cộng) tại Colorado, xây dựng các công cụ mã nguồn mở, tôn trọng quyền riêng tư, phục vụ quyền tự quyết về đời sống số: giúp mỗi cá nhân trực tiếp thu thập dữ liệu cá nhân của mình và rút ra hiểu biết từ dữ liệu đó. sản phẩm chủ lực của công ty là { $slot-4 }, nền tảng nhật ký cá nhân mã nguồn mở, ưu tiên lưu trữ và hoạt động trên máy của bạn. ứng dụng { $slot-4 } nhận những gì bạn chia sẻ với ứng dụng, và tất cả đi vào nhật ký của bạn: một nguồn ký ức để các tác nhân AI bạn dùng có thể làm việc dựa trên đó. nhật ký của bạn luôn riêng tư, chỉ là của bạn. các cam kết ràng buộc trong Article 8 thuộc articles of incorporation (văn bản thành lập công ty) của { $slot-3 } khóa chặt những điều công ty đã cam kết về quyền riêng tư: mọi bên kế thừa phải tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn mức bảo vệ của các cam kết trong Article 8 nói trên, và dữ liệu của bạn không bao giờ bị bán. các cam kết ràng buộc này không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau khi nhà sáng lập không còn là thành viên hội đồng quản trị, lời văn của các cam kết chỉ có thể mạnh hơn, không bao giờ yếu đi. công ty do jeremie miller (tác giả của XMPP/Jabber) sáng lập năm 2026.
 
 site.brand.w1.lockups = lockup
 
@@ -2198,7 +2198,7 @@ site.home.r6check = bạn chọn tác nhân và những gì tác nhân được 
 
 site.home.r6true = tác nhân bạn kết nối chỉ đọc được những gì bạn cho phép. tác nhân có thể lưu ghi chú riêng, nhưng không thể thay đổi hay xóa nội dung gốc của bạn.
 
-site.home.r7check = điều này nằm trong { $slot-1 }articles of incorporation{ $slot-2 } (văn bản thành lập công ty) của chúng tôi. điều khoản không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập jeremie miller, và sau nhà sáng lập, nội dung chỉ có thể mạnh hơn, không bao giờ yếu đi.
+site.home.r7check = điều này nằm trong { $slot-1 }articles of incorporation{ $slot-2 } (văn bản thành lập công ty) của chúng tôi. điều khoản này không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập jeremie miller, và sau khi nhà sáng lập không còn là thành viên hội đồng quản trị, lời văn của điều khoản chỉ có thể mạnh hơn, không bao giờ yếu đi.
 
 site.home.r7true = { $slot-1 } không thể bán hoặc cấp phép dữ liệu của bạn, kể cả khi đã ẩn danh hoặc đã tổng hợp.
 
@@ -2494,7 +2494,7 @@ site.llms.docs = Tài liệu
 
 site.llms.optional = Optional
 
-site.llms.theprojectismaintainedbysolpbc = dự án do { $slot-1 } ({ $slot-2 } duy trì, một public benefit corporation (công ty vì lợi ích cộng đồng) tại Colorado. các cam kết ràng buộc về dữ liệu trong articles of incorporation (văn bản thành lập công ty) của công ty không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau nhà sáng lập, nội dung chỉ có thể mạnh hơn, không bao giờ yếu đi. mọi thương vụ mua lại đều có điều kiện: bên kế nhiệm phải chịu ràng buộc pháp lý để gìn giữ benefit purpose (mục đích vì lợi ích cộng đồng của công ty) về cơ bản tương đương và tiếp nhận các cam kết ràng buộc không kém phần bảo vệ so với Article 8. mã nguồn là mã nguồn mở.
+site.llms.theprojectismaintainedbysolpbc = đơn vị duy trì dự án là { $slot-1 } ({ $slot-2 } một public benefit corporation (công ty vì lợi ích công cộng) tại Colorado. các cam kết ràng buộc về dữ liệu trong articles of incorporation (văn bản thành lập công ty) của công ty không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau khi nhà sáng lập không còn là thành viên hội đồng quản trị, lời văn của các cam kết này chỉ có thể mạnh hơn, không bao giờ yếu đi. mọi thương vụ mua lại đều có điều kiện: bên kế thừa phải có nghĩa vụ pháp lý vừa gìn giữ một benefit purpose (mục đích vì lợi ích công cộng của công ty) tương đương về cơ bản, vừa tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn mức bảo vệ của các cam kết trong Article 8 thuộc articles of incorporation nói trên. dự án có mã nguồn mở.
 
 site.llms.yourjournalholdstranscriptspeopleandprojects = nhật ký của bạn giữ bản chép lời, mọi người và dự án, cuộc họp, đồ thị tri thức và thông tin rút ra hàng ngày. đây là một thư mục gồm các thư mục con theo ngày. nhật ký có tìm kiếm toàn văn, duyệt bản chép lời và màn hình lịch.
 
@@ -3090,7 +3090,7 @@ site.pageindex.searchacrossallofit = tìm kiếm trên tất cả
 
 site.pageindex.seetheservices = xem các dịch vụ →
 
-site.pageindex.solpbccantsellorlicense = { $slot-1 } không thể bán hoặc cấp phép dữ liệu của bạn, kể cả khi đã ẩn danh hoặc đã tổng hợp, và không thể dùng dữ liệu đó cho quảng cáo nhắm mục tiêu hay lập hoặc dùng hồ sơ hành vi. điều này được ghi trong { $slot-2 }articles of incorporation{ $slot-3 } (văn bản thành lập công ty) của chúng tôi, và không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập jeremie miller. sau ông, nội dung chỉ có thể mạnh hơn, không bao giờ yếu đi.
+site.pageindex.solpbccantsellorlicense = { $slot-1 } không thể bán hoặc cấp phép dữ liệu của bạn, kể cả khi đã ẩn danh hoặc đã tổng hợp, và không thể dùng dữ liệu đó cho quảng cáo nhắm mục tiêu, cũng như không thể dùng dữ liệu đó để lập hoặc dùng hồ sơ hành vi. điều này được ghi trong { $slot-2 }articles of incorporation{ $slot-3 } (văn bản thành lập công ty) của chúng tôi, và không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập jeremie miller. sau khi nhà sáng lập không còn là thành viên hội đồng quản trị, lời văn của điều khoản này chỉ có thể mạnh hơn, không bao giờ yếu đi.
 
 site.pageindex.solpbcrunsafewservicesif = { $slot-1 } vận hành một vài dịch vụ nếu bạn muốn dùng. mỗi dịch vụ đều có cách miễn phí để bạn tự làm mà chúng tôi hỗ trợ đầy đủ, không ràng buộc, và bạn không bao giờ bắt buộc phải trả tiền cho chúng tôi.
 

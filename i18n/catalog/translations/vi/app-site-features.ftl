@@ -2360,7 +2360,7 @@ site.skill.instructions = chỉ dẫn
 
 site.skill.quickreference = tra cứu nhanh
 
-site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } là một public benefit corporation (công ty vì lợi ích cộng đồng). các cam kết ràng buộc về dữ liệu trong articles of incorporation (văn bản thành lập công ty) không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau nhà sáng lập, nội dung chỉ có thể mạnh hơn, không bao giờ yếu đi. mọi thương vụ mua lại đều có điều kiện: bên kế nhiệm phải chịu ràng buộc pháp lý để gìn giữ benefit purpose (mục đích vì lợi ích cộng đồng của công ty) tương đương về cơ bản và tiếp nhận các cam kết ràng buộc bảo vệ không kém Article 8.
+site.skill.solpbcisapublicbenefitcorporation = { $slot-1 } là một public benefit corporation (công ty vì lợi ích công cộng). các cam kết ràng buộc về dữ liệu trong articles of incorporation (văn bản thành lập công ty) của công ty không thể sửa đổi nếu không có chữ ký của chính nhà sáng lập, và sau khi nhà sáng lập không còn là thành viên hội đồng quản trị, lời văn của các cam kết này chỉ có thể mạnh hơn, không bao giờ yếu đi. mọi thương vụ mua lại đều có điều kiện: bên kế thừa phải có nghĩa vụ pháp lý vừa gìn giữ một benefit purpose (mục đích vì lợi ích công cộng của công ty) tương đương về cơ bản, vừa tiếp nhận các cam kết ràng buộc có mức bảo vệ không thấp hơn mức bảo vệ của các cam kết trong Article 8 thuộc articles of incorporation nói trên.
 
 site.skill.solstoneinstallation = cài { $slot-1 }
 
