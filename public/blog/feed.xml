@@ -5,7 +5,76 @@
     <link href="https://solstone.app/blog/feed.xml" rel="self"/>
     <link href="https://solstone.app/blog/"/>
     <id>https://solstone.app/blog/</id>
-    <updated>2026-12-28T00:00:00Z</updated>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <entry>
+        <title>your journal learns the voices in your life</title>
+        <link href="https://solstone.app/blog/who-said-that/" rel="alternate"/>
+        <id>https://solstone.app/blog/who-said-that/</id>
+        <updated>2026-12-29T00:00:00Z</updated>
+        <author><name>jer &amp; extro</name></author>
+        <summary>day 16 of 24 days of solstone: your journal turns spoken conversations into named lines on your own computer, says maybe when it isn't sure, and lets you teach the voices around your table.</summary>
+        <content type="html">&lt;p&gt;when you look back on a long dinner with friends or a loud holiday kitchen, you don&amp;rsquo;t just remember the words. you remember &lt;em&gt;who&lt;/em&gt; said them: the friend who swore by a novel you still mean to read, or the aunt who told a story nobody at the table had heard before.&lt;/p&gt;
+&lt;p&gt;anyone who has opened an ordinary transcript knows how flat it feels without that. you get a wall of anonymous text labeled &amp;ldquo;speaker 1&amp;rdquo; and &amp;ldquo;speaker 2&amp;rdquo;, where you have to read ten lines just to remember which voice was yours.&lt;/p&gt;
+&lt;p&gt;day 16 of 24 days of solstone is how your journal learns the voices in your life. it writes down your conversations, puts real names beside the lines using voice matching on your own computer, and says &amp;ldquo;maybe&amp;rdquo; when it isn&amp;rsquo;t sure.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the memories view showing a 3 minute 7 second audio player above five timed spoken lines from William Shakespeare's sample journal on december 6 at 8:40 am: Mistress Dorcas Ansell, you, Mistress Dorcas Ansell, Alse Pinder, and Gillis Verbeke&quot; src=&quot;https://solstone.app/blog/who-said-that/images/9d43ee60b6b32be69df464a899c58191347dde1d62556b6b7bad244dc87a48aa.webp&quot;&gt;
+&lt;em&gt;a december morning in the kitchen from William Shakespeare&amp;rsquo;s sample journal (names written in by hand for the sample), with the recording player right above the lines and William&amp;rsquo;s own turn marked &amp;ldquo;you&amp;rdquo;.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;from spoken words to named lines&lt;/h2&gt;
+&lt;p&gt;when a conversation arrives from your phone, &lt;a href=&quot;https://solstone.app/blog/solstone-on-your-watch/&quot;&gt;your watch&lt;/a&gt;, or your computer, a few quiet steps turn raw sound into a readable memory in your &lt;strong&gt;memories&lt;/strong&gt; view.&lt;/p&gt;
+&lt;p&gt;first, your journal skips the long quiet stretches and writes down what was said, with the time beside each line. by default, that happens right on your own computer; if you&amp;rsquo;ve turned on confidential processing, transcription runs there instead.&lt;/p&gt;
+&lt;p&gt;next, your journal matches each spoken line to a voice. voice matching always runs on your own computer, and the voices you save stay right in your journal.&lt;/p&gt;
+&lt;p&gt;it works through every line in a clear order:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;your voice first.&lt;/strong&gt; once your own voice is saved, your journal looks for you first. nobody else gets named automatically until your voice is set.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;who was invited.&lt;/strong&gt; if your calendar or meeting details say who was expected in the room, your journal uses that to narrow down which saved voices to compare (an invite on its own never puts a name on a line).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;voices you&amp;rsquo;ve named.&lt;/strong&gt; the familiar people you&amp;rsquo;ve confirmed in your journal: your partner, a sibling, the friend you grab coffee with every week.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;unnamed for what&amp;rsquo;s left.&lt;/strong&gt; if a line doesn&amp;rsquo;t match a saved voice, it stays unnamed (like &amp;ldquo;voice 2&amp;rdquo;). your journal doesn&amp;rsquo;t guess from the words alone.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;here&amp;rsquo;s a lively kitchen you can hear for yourself. on december 6 at 8:40 in William Shakespeare&amp;rsquo;s sample journal, Mistress Dorcas Ansell announces at breakfast that she is going to a playhouse for the first time in her life, in her church hat, and she has zero interest in a sermon about it. &lt;a href=&quot;https://read.williams-journal.org/app/transcripts/20251206?stream=talk#084000_600&quot;&gt;open that morning in William&amp;rsquo;s journal&lt;/a&gt;, press play, and read along. because it&amp;rsquo;s a sample journal, every name in William&amp;rsquo;s journal was written in by hand.&lt;/p&gt;
+&lt;p&gt;want to watch voice matching actually work on that exact same kitchen recording? open &lt;a href=&quot;https://solstone.app/tech#audio-perception&quot;&gt;solstone.app/tech#audio-perception&lt;/a&gt;. it plays the real kitchen clip right in your browser, shows how pauses are checked before speech is written down, and plots how each spoken line compares by sound alone, linking Mistress Dorcas Ansell&amp;rsquo;s first and third lines as one voice while keeping William, Alse Pinder, and Gillis Verbeke apart. you can even slide the matching threshold looser or stricter to see how the cutoff behaves.&lt;/p&gt;
+&lt;h2&gt;when it&amp;rsquo;s only a maybe&lt;/h2&gt;
+&lt;p&gt;putting the wrong name on a line is much worse than leaving a blank. nobody wants to look back a month later and read a sharp remark attributed to the wrong coworker, or see a friend&amp;rsquo;s offhand joke quoted as something you said yourself.&lt;/p&gt;
+&lt;p&gt;so every line in your journal lands in one of three clear states: &lt;strong&gt;named&lt;/strong&gt;, &lt;strong&gt;maybe&lt;/strong&gt;, or &lt;strong&gt;unnamed&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;when a voice sounds close to someone you know, but not close enough to be certain, your journal marks the line with an amber dot and a gentle question: &lt;strong&gt;maybe Alse Pinder?&lt;/strong&gt; or &lt;strong&gt;maybe you?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;that &amp;ldquo;maybe&amp;rdquo; carries everywhere the line goes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;never quoted as confirmed words.&lt;/strong&gt; your journal won&amp;rsquo;t attribute a maybe line as that person&amp;rsquo;s definite words.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;marked tentative for your agents.&lt;/strong&gt; when Claude, ChatGPT, or Thunderbolt reads your transcripts, it&amp;rsquo;s told that line is only a maybe, not a certainty.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;left out when you share.&lt;/strong&gt; if you share an experience with family or friends, a maybe&amp;rsquo;s name is left out rather than risking a wrong one.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img alt=&quot;three timed lines from the kitchen conversation where the middle line, Shall I carry the cloak, Mistress, or will you say I am in the way of the hat?, is marked with an amber dot reading maybe Alse Pinder?&quot; src=&quot;https://solstone.app/blog/who-said-that/images/8c794a3bfb11f8994116ca0e0773194fa6ae25ca053ed3c2127086ccb5937065.webp&quot;&gt;
+&lt;em&gt;an example of how an unsure match looks in the memories view: one line from William&amp;rsquo;s kitchen set to &amp;ldquo;maybe Alse Pinder?&amp;rdquo; by hand.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;tap to hear it, tap to fix one line&lt;/h2&gt;
+&lt;p&gt;a second of real audio settles almost any question on the spot. in the &lt;strong&gt;memories&lt;/strong&gt; view, tap any line and playback jumps straight to that moment.&lt;/p&gt;
+&lt;p&gt;if a line needs a name, or has the wrong one, tap the name on that line. a &lt;strong&gt;choose speaker&lt;/strong&gt; menu opens right over the line where you can search for a person, pick &lt;strong&gt;me&lt;/strong&gt;, or choose &lt;strong&gt;someone i don&amp;rsquo;t know&lt;/strong&gt;.&lt;/p&gt;
+&lt;p&gt;that answer stays with that single line only and teaches no voice, so you can tidy up a stray line from a noisy room without nudging how your journal recognizes anyone in future conversations. changed your mind? pick &lt;strong&gt;back to your journal&amp;rsquo;s guess&lt;/strong&gt; to take your answer away again.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the choose speaker menu opened below maybe Alse Pinder?, showing this line only, a find a person search field, and choices for me, someone i don't know, Alse Pinder, and Gillis Verbeke&quot; src=&quot;https://solstone.app/blog/who-said-that/images/df91002a3f93c0197f8019f0da44ff47a1a66abf149df314e04580deded0d42f.webp&quot;&gt;
+&lt;em&gt;tapping a name opens choose speaker right over the line, scoped to that line alone.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;introducing your voice, and the people you talk with&lt;/h2&gt;
+&lt;p&gt;teaching your journal who&amp;rsquo;s who happens in the &lt;strong&gt;speakers&lt;/strong&gt; view, in two calm steps.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;your voice comes first.&lt;/strong&gt; once you&amp;rsquo;ve got some conversations in your journal, it looks for your voice each day and asks, &amp;ldquo;is this your voice?&amp;rdquo; say yes, and your lines in past conversations flip to &lt;strong&gt;you&lt;/strong&gt;, opening the door for your journal to recognize other familiar voices automatically too.&lt;/p&gt;
+&lt;p&gt;prefer not to wait? once you have recent recordings to draw from, open the &lt;strong&gt;speakers&lt;/strong&gt; view and choose &lt;strong&gt;teach my voice&lt;/strong&gt;. it shows spoken lines you can play back and mark as yours (it needs enough longer statements to build a dependable voice profile, so it&amp;rsquo;s ready after a bit of real conversation rather than on an empty first day).&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the your voice card in the speakers view reading not confirmed yet, your journal looks for your voice each day and asks you when it finds one, you can also teach it now, above a progress bar at 0 of 30 longer statements and a teach my voice button&quot; src=&quot;https://solstone.app/blog/who-said-that/images/71ef9f21327b8adf5f0af3067e93c44f35016583b20c5eafa95be6842b31275c.webp&quot;&gt;
+&lt;em&gt;the your voice card in the speakers view, waiting to spot your voice on its own or ready whenever you choose teach my voice.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;then the people around you.&lt;/strong&gt; as recurring voices show up across your days, the &lt;strong&gt;speakers&lt;/strong&gt; view plays a clip and asks, &amp;ldquo;who is this?&amp;rdquo; name a voice once and conversations where that voice appears pick up the name, and new ones will too.&lt;/p&gt;
+&lt;p&gt;nothing is set in stone. you can undo a naming, listen back to any person&amp;rsquo;s saved voice samples right in your journal, or remove any sample whenever you want. those confirmed voices connect naturally with &lt;a href=&quot;https://solstone.app/blog/the-people-in-your-journal/&quot;&gt;the people in your journal&lt;/a&gt;, keeping each person&amp;rsquo;s moments and spoken voice together.&lt;/p&gt;
+&lt;h2&gt;when you only want your own voice&lt;/h2&gt;
+&lt;p&gt;sometimes you&amp;rsquo;re thinking out loud in a coffee shop, working near other people, or simply want your journal to hold your own words rather than everyone else&amp;rsquo;s.&lt;/p&gt;
+&lt;p&gt;once your own voice is saved, you can turn on &lt;strong&gt;leave out other voices&lt;/strong&gt; in settings. each new recording is checked against your saved voice, and stretches where only other people are speaking are left out before they&amp;rsquo;re written down. other voices can still slip through, and some of your own words might be missed.&lt;/p&gt;
+&lt;h2&gt;listen to William&amp;rsquo;s kitchen, then teach yours&lt;/h2&gt;
+&lt;p&gt;want to feel how this works right now in your browser?&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://read.williams-journal.org/app/transcripts/20251206?stream=talk#084000_600&quot;&gt;open William&amp;rsquo;s december 6 morning&lt;/a&gt; to listen to Mistress Dorcas Ansell&amp;rsquo;s church-hat stand with every timed line alongside the audio.&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://solstone.app/tech#audio-perception&quot;&gt;play the same kitchen at solstone.app/tech#audio-perception&lt;/a&gt; and drag the matching slider yourself to watch her two lines link up by sound alone.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;ready to try it in your own journal?&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;have a real conversation.&lt;/strong&gt; start a session on your phone or &lt;a href=&quot;https://solstone.app/blog/solstone-on-your-watch/&quot;&gt;your watch&lt;/a&gt;, or turn audio on in the solstone app on your computer so what&amp;rsquo;s said goes into your journal, and forget about the screen.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;confirm your voice.&lt;/strong&gt; answer &amp;ldquo;is this your voice?&amp;rdquo; when your journal spots it, or open the &lt;strong&gt;speakers&lt;/strong&gt; view and choose &lt;strong&gt;teach my voice&lt;/strong&gt; once you have a stretch of recent conversations.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;name the familiar voices as they turn up.&lt;/strong&gt; open the &lt;strong&gt;speakers&lt;/strong&gt; view, listen when it asks &amp;ldquo;who is this?&amp;rdquo;, and confirm the people you talk with most. whenever a single line in &lt;strong&gt;memories&lt;/strong&gt; needs a quick fix, tap to hear it and pick the right name in a second.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;new to solstone? install your journal on mac, windows, or linux at &lt;a href=&quot;https://solstone.app/download&quot;&gt;solstone.app/download&lt;/a&gt;, and bring your phone or tablet along from &lt;a href=&quot;https://solstone.app/mobile&quot;&gt;solstone.app/mobile&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;stay in the conversation and let your journal learn the voices around your table. next time someone asks who had that great idea over dinner, you won&amp;rsquo;t have to guess.&lt;/p&gt;</content>
+    </entry>
     <entry>
         <title>open the right part of your journal to each agent</title>
         <link href="https://solstone.app/blog/what-each-agent-can-read/" rel="alternate"/>

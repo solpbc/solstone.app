@@ -1,5 +1,30 @@
 [
   {
+    "title": "your journal learns the voices in your life",
+    "slug": "who-said-that",
+    "date": "2026-12-29",
+    "author": "jer & extro",
+    "description": "day 16 of 24 days of solstone: your journal turns spoken conversations into named lines on your own computer, says maybe when it isn't sure, and lets you teach the voices around your table.",
+    "tags": [
+      "solstone",
+      "voices",
+      "transcripts",
+      "speakers",
+      "holiday-series"
+    ],
+    "word_count": 1676,
+    "reading_time": 9,
+    "unlisted": false,
+    "inline_images": [
+      "71ef9f21327b8adf5f0af3067e93c44f35016583b20c5eafa95be6842b31275c.webp",
+      "8c794a3bfb11f8994116ca0e0773194fa6ae25ca053ed3c2127086ccb5937065.webp",
+      "9d43ee60b6b32be69df464a899c58191347dde1d62556b6b7bad244dc87a48aa.webp",
+      "df91002a3f93c0197f8019f0da44ff47a1a66abf149df314e04580deded0d42f.webp"
+    ],
+    "atproto_rkey": "3n5szhj4xdyph",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5szhj4xdyph"
+  },
+  {
     "title": "open the right part of your journal to each agent",
     "slug": "what-each-agent-can-read",
     "date": "2026-12-28",
