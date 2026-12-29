@@ -1286,6 +1286,8 @@ site.chrome.download = tải xuống
 
 site.chrome.earlydaysonamaconwindows = { $slot-1 }giai đoạn đầu.{ $slot-2 } trên máy Mac, trên { $slot-3 } và trên điện thoại của bạn, { $slot-4 } cài như bất kỳ ứng dụng nào. trên { $slot-5 }, việc thiết lập ban đầu cần thêm một bước trong terminal. có thể vẫn còn vài chỗ chưa mượt, và { $slot-6 }hãy cho chúng tôi biết{ $slot-7 } khi bạn gặp phải.
 
+site.chrome.english.notice = chính sách quyền riêng tư và trang quản lý dịch vụ hiển thị bằng tiếng Anh. nếu bạn có thắc mắc, hãy hỏi tại support.solstone.app.
+
 site.chrome.footer = chân trang
 
 site.chrome.gallery = thư viện
