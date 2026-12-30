@@ -576,7 +576,7 @@ site.features.apersonspageinthejournal.v2 = ジャーナルにある、ある人
 
 site.features.apictureattheminuteitwas = 撮った時刻に置かれた写真。
 
-site.features.apictureinthejournalwithits = ジャーナルにある写真と、そのキャプション
+site.features.apictureinthejournalwithits = ジャーナルにある写真と、ジャーナルが生成した説明
 
 site.features.applehealthouraandstravashownas = Apple Health、Oura、{ $slot-1 }、Garminのデータを、入ってきたままの形で表示します。平均や比較は表示しません。
 
@@ -594,7 +594,7 @@ site.features.atranscriptlinewithapossiblename = 文字起こしの1行。言葉
 
 site.features.backupsencryptedbeforetheyleave = 送り出す前に暗号化されるバックアップ{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = BlueskyまたはAtmosphereのアカウントを1つ以上接続すると、公開投稿、返信、引用、リポスト、いいね、Standard.siteの記事を取り込めます。サインインではアカウントを確認し、アカウントでの投稿や変更の許可は求めません。ジャーナルは、アカウントのサーバーから直接読み取ります。何かが保存される前に、どの種類を、どこまでさかのぼって取り込むかを選びます。接続を解除しても、すでにジャーナルにあるものは残ります。
+site.features.blueskybody = BlueskyまたはAtmosphereのアカウントを1つ以上接続すると、公開投稿、返信、引用、リポスト、いいね、Standard.siteとWhiteWindの記事を取り込めます。サインインではアカウントを確認し、アカウントでの投稿や変更の許可は求めません。ジャーナルは、アカウントのサーバーから直接読み取ります。何かが保存される前に、どの種類を、どこまでさかのぼって取り込むかを選びます。接続を解除しても、すでにジャーナルにあるものは残ります。
 
 site.features.blueskyhead = BlueskyとAtmosphereの投稿
 
@@ -608,7 +608,7 @@ site.features.bydefaultaheadsetmicrophoneisused = デフォルトでは、ヘッ
 
 site.features.calendarsstartoff = カレンダーは最初はオフです{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 }、Geminiのエクスポート、TelegramとSlackのチャットのエクスポート、Evernote、Google Keep、ジャーナル（Apple）、Day One、Daylio、WordPress、Blogger、Tumblr、LiveJournal、Dreamwidthの古いブログ、mac用のsolstoneアプリを通じたメモ（Apple）、音声のコレクション、FirefliesとWhisperの文字起こし、カレンダー、写真、PDFを取り込めます。項目や投稿は、それぞれ自身の日付に入ります。AIチャットのエクスポートは、ファイル名ではなく中身で認識します。mac、windows、linuxでは、solstoneアプリのインポートで、「ダウンロード」または別のローカルフォルダに、ジャーナルが対応するエクスポートがあるかを確認することもできます。確認は1回だけにも、繰り返しにもでき、何を取り込むかは自分で選びます。
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 }、Geminiのエクスポート、TelegramとSlackのチャットのエクスポート、Evernote、Google Keep、Mem、ジャーナル（Apple）、Day One、Daylio、WordPress、Blogger、Tumblr、LiveJournal、Dreamwidthの古いブログ、mac用のsolstoneアプリを通じたメモ（Apple）、音声のコレクション、FirefliesとWhisperの文字起こし、カレンダー、写真、PDFを取り込めます。項目や投稿は、それぞれ自身の日付に入ります。AIチャットのエクスポートは、ファイル名ではなく中身で認識します。mac、windows、linuxでは、solstoneアプリのインポートで、「ダウンロード」または別のローカルフォルダに、ジャーナルが対応するエクスポートがあるかを確認することもできます。確認は1回だけにも、繰り返しにもでき、何を取り込むかは自分で選びます。
 
 site.features.checkingandleaving = 確認と、やめるとき
 
@@ -694,7 +694,7 @@ site.features.howanagentreachesyourjournal = エージェントがジャーナ�
 
 site.features.howlongoriginalmediaiskept = 元のメディアを残しておく期間。
 
-site.features.importbody = ジャーナルでインポートを開いてください。LinkedInのエクスポートにはLinkedInを、FacebookのエクスポートにあるMessengerのチャットにはFacebookを選んで、ZIPをアップロードします。
+site.features.importbody = ジャーナルでインポートを開いてください。LinkedInのエクスポートにはLinkedInを、Facebookのエクスポートにある投稿、コメント、イベント、MessengerのチャットにはFacebookを選んで、ZIPをアップロードします。
 
 site.features.importedtranscriptskeeptheirownwordsand = インポートした文字起こしは、元の言葉と時刻を保ちます{ $slot-1 }#{ $slot-2 }
 
@@ -702,7 +702,7 @@ site.features.importtitle = LinkedInとMessenger
 
 site.features.ittakesinthewordsona.v2 = ページ上の言葉と変わった部分を受け取り、そのすべてがジャーナルに入ります。アドレスからは検索語とサインインの情報を取り除き、プライベートウィンドウでは決して動きません。
 
-site.features.languagesbody = 英語、スペイン語（中南米）、ポルトガル語（ブラジル）、ドイツ語、イタリア語、フランス語、インドネシア語、タイ語、ヒンディー語、テルグ語、ミャンマー語、日本語、韓国語、中国語（簡体字）に対応しています。アプリ、ウェブサイト、ブラウザの拡張機能は、デバイスまたはブラウザの言語に従います。ジャーナルも、journalアプリ、solstoneコマンド、またはwindows、linux、iphone、ipad、androidのsolstoneアプリから開くと、その言語に従います。設定では、ジャーナルの要約に使う言語を、ミャンマー語を除くこれらの言語から選べます。文字起こしは、英語とヨーロッパの多くの言語に対応しています。
+site.features.languagesbody = 英語、スペイン語（中南米）、ポルトガル語（ブラジル）、ドイツ語、イタリア語、フランス語、インドネシア語、タイ語、ヒンディー語、テルグ語、ミャンマー語、日本語、韓国語、中国語（簡体字）に対応しています。アプリ、ウェブサイト、ブラウザの拡張機能は、デバイスまたはブラウザの言語に従います。ジャーナルも、journalアプリ、solstoneコマンド、またはwindows、linux、iphone、ipad、androidのsolstoneアプリから開くと、その言語に従います。設定では、ジャーナルの要約に使う言語を、ミャンマー語を除くこれらの言語から選べます。文字起こしは、英語とヨーロッパの多くの言語に対応しています。ジャーナルのコンピューターでは、linux、windows、Apple siliconのmacのどれでも、中国語（標準語）、ヒンディー語、タイ語、テルグ語、ミャンマー語、インドネシア語、韓国語、日本語の文字起こしにも対応しています。
 
 site.features.languageshead = 自分の言語でsolstoneを
 
@@ -816,7 +816,7 @@ site.features.seeitinajournalanagent.v2 = ジャーナルで見てみる: ジャ
 
 site.features.seeitinajournalaperson.v2 = ジャーナルで見てみる: ジャーナルにある、ある人のページ。その人のために選んだ写真が付いています
 
-site.features.seeitinajournalapicture = ジャーナルで見てみる: ジャーナルにある写真と、そのキャプション
+site.features.seeitinajournalapicture = ジャーナルで見てみる: ジャーナルにある写真と、ジャーナルが生成した説明
 
 site.features.seeitinajournalatranscript = ジャーナルで見てみる: 文字起こしの1行。言葉の横に名前の候補が付いています
 
@@ -892,7 +892,7 @@ site.features.thatsnotrightchangesthejournal = 「これは違います」でジ
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = 「これは違います」でジャーナルが変わります{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = 音声、ジャーナルがその中で認識した内容、ジャーナルの要約、自分で加えた修正は、別々のものとして残ります。
+site.features.theaudiowhatyourjournalrecognizedin = 話された内容、誰が話したか、ジャーナルの要約、自分で加えた修正は、別々のものとして残ります。
 
 site.features.thedemojournals2025asa.v2 = デモジャーナルの2025年を日ごとに並べたグリッド。各日の色は、その日にあるアクティビティの件数を示します
 
@@ -944,7 +944,7 @@ site.features.thesolstoneappforlinuxtakesin = { $slot-2 }用の{ $slot-1 }アプ
 
 site.features.thesolstoneextensiontakesintextnot = { $slot-1 }の拡張機能が受け取るのはテキストで、画像ではありません{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = ジャーナルに追加したソースは一語一句そのまま残り、生成された要約は常に別に置かれます。
+site.features.thesourcesyouaddtoyourjournal = 生成された要約は常に別に置かれ、ジャーナルがソースから残したものを書き換えることは決してありません。
 
 site.features.thethatsnotrightmenuon.v2 = 会議に表示した{ $slot-1 }これは違います{ $slot-2 }メニューと、その3つの選択肢
 
@@ -2401,3 +2401,7 @@ site.worker.mb = { $size } MB
 site.worker.sizelead = { $size }、
 
 site.brandsystem.onanobjectthewordcomesfrom.v2 = 物の上では、ワードマークは2つのロゴの組み合わせのどちらかから、アウトラインとして取ります。フォントで文字を打つことは決してありません。いつも小文字で、キャッチコピーも2つ目の書体も決して添えません。どちらの組み合わせをどこに使うかとファイルは、{ $slot-1 }ロゴ{ $slot-2 }のセクションにあります。
+
+site.features.entitiesbody = 組織も含め、それぞれに専用のメモがジャーナルに作られます。場所は、読んだり聞いたりしただけでも対象になります。ジャーナルは、友人、猫、銀行など、1～2語のラベルを付けることがあります。自分で入力したラベルを、ジャーナルが変更することは決してありません。
+
+site.features.entitieshead = 何度も出てくる人、場所、プロジェクト

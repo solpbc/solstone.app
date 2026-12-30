@@ -167520,7 +167520,7 @@
         },
         {
           "locale": "ja",
-          "source": "a45d30e9285599fc885c16dbc1dc8f8625bb4c70b470dd0072b8b0d92f9ad1c5",
+          "source": "f11aba95ff1b7599c506e5b88919422540946fd8c2ca552aa950788435b0420f",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
@@ -188590,7 +188590,7 @@
         },
         {
           "locale": "ja",
-          "source": "28f557fc93f57514f2ead14895218a4ad63752ef3e5bd6f91fa3e9357487b6b2",
+          "source": "c3519c443b6c1927d7797151a8fc40af1394bed8b4b0ca43a1a760231ff54d9e",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "e4abed620805489dfe94c2abbbfa49ece56f3b22437d16fcce4201103f126368"
         },
@@ -278312,7 +278312,7 @@
         },
         {
           "locale": "ja",
-          "source": "773f1b68e3bae9204082abbdee6562297ee44f2fce1ab2ff8497e184b87e242c",
+          "source": "4de6aefe7c41229e3eacb44b7a1a4a2ec13adfedf63b6242bd10b08d882a92c4",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
@@ -279194,7 +279194,7 @@
         },
         {
           "locale": "ja",
-          "source": "ba0d9ae35985a5fa0cc3ab4204f8af487a32a44ae05f966c55fd9c4cef91fa04",
+          "source": "0a526c52ca3f3fe878c5eae51929d38ca9b71134a2d60dffbb6b3d5a214395e5",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
@@ -279880,7 +279880,7 @@
         },
         {
           "locale": "ja",
-          "source": "8389438729141981d6cd1d8bbd764c41b82fca7fd112aeb06644ec2331b3504e",
+          "source": "72f633359447e26c66542a47810e4b7158d0f6f04d9b0c21d792b39aa0e321fa",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "444547a9d05f0e386ad294f512b72da1901b09a1e9bda97621615a357cd93946"
         },
@@ -282683,14 +282683,28 @@
       "source": "ad6bad125e10c692b08819e9f60bced2f9f34268f55c88cc71169f60a7f5252b",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
-      "locales": []
+      "locales": [
+        {
+          "locale": "ja",
+          "source": "ad6bad125e10c692b08819e9f60bced2f9f34268f55c88cc71169f60a7f5252b",
+          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+          "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        }
+      ]
     },
     {
       "id": "site.features.entitieshead",
       "source": "8e67fcf7e26b62614aa1b5d20e26e263b92333419a162aca566d04ca164c7d6b",
       "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
       "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
-      "locales": []
+      "locales": [
+        {
+          "locale": "ja",
+          "source": "8e67fcf7e26b62614aa1b5d20e26e263b92333419a162aca566d04ca164c7d6b",
+          "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
+          "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        }
+      ]
     },
     {
       "id": "site.features.everycalendarstartsoffincludingonesyou",
@@ -284108,7 +284122,7 @@
         },
         {
           "locale": "ja",
-          "source": "271fc2593b6623e99adc335cf6d7d82154519aea92245bf99d7db98c0d65fd22",
+          "source": "11f21472170d3b777b67dee19f5c6ed19fd2f64e3c881932048764ff01a69a09",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
@@ -284500,7 +284514,7 @@
         },
         {
           "locale": "ja",
-          "source": "003c2e6a4354e15ec863bc888c230349bcd5088bae46efaae1adeecccb28f670",
+          "source": "87651e1516fd29c2ec944e7c11476c9f5862638dbc057c6ddc00ee83017ec9db",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
@@ -290086,7 +290100,7 @@
         },
         {
           "locale": "ja",
-          "source": "dd399ecf334acb3efa5d87d7a9a63af512fb74313beabb8970aaef9df7366924",
+          "source": "8e890beba48e920a312d09756a3f18260ba06fdafcd192ec1bf1f58d54846064",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
@@ -293810,7 +293824,7 @@
         },
         {
           "locale": "ja",
-          "source": "7e2c92ac5a7fb8bde48744fa2b97478576897e3774260e7988642ea16ed6d423",
+          "source": "0e7fcd5eb634c28c06328c6819326efced9cbf963e9121566b7c2ecf9a5c8000",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
@@ -296358,7 +296372,7 @@
         },
         {
           "locale": "ja",
-          "source": "72059081c72dc43d4e910315d6ed6b5936a4f5218f4da5d286211da4720861f4",
+          "source": "ea42e94d5c631ff8b4436ad9134d13dfc09f414301fd57c058df4de58685cb8a",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
         },
@@ -323602,7 +323616,7 @@
         },
         {
           "locale": "ja",
-          "source": "eb19a68ca13bb65a877fbcba2f33cd31f8c174e928a203e1dd19e2116c301a60",
+          "source": "805e1a2f2bafa715192952c4179ab637a5518a3ecbbcb374ebcfd92a38041c5e",
           "contract": "8a5ccf516e1ddd1e6845a51578bf3090e7732eef71f84117434e952b20202586",
           "protected": "340ca6c1b3ecf990c615b53dc2b20cf01e02be53d142a4ed207c364350a522d4"
         },
