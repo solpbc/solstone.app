@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "features.html, body of the row headed by site.features.entitieshead. a label is a short word the journal or the owner gives an entry.",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 1200,
+  "source_revision": "ad6bad125e10c692b08819e9f60bced2f9f34268f55c88cc71169f60a7f5252b",
+  "risk": "routine",
+  "auto_merge": true
+}

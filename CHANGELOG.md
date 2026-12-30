@@ -4,6 +4,8 @@
 
 ### added
 
+- solstone.app/features adds the people, places and projects your journal keeps notes on, and names more languages that can be transcribed on your journal's computer: Mandarin, Hindi, Thai, Telugu, Burmese, Indonesian, Korean and Japanese.
+- solstone.app/features adds Mem notes, WhiteWind articles, and Facebook posts, comments and events to what you can bring in.
 - solstone.app is now in Vietnamese. the services portal, the services terms and the privacy policy stay in English.
 - solstone.app and the services portal are now in Marathi. the services terms and the withdraw and cancel steps are in Marathi too. checkout, renewal emails and the privacy policy stay in English.
 - solstone.app and the services portal are now in Japanese and Korean, and solstone.app/features names them among solstone's languages.
@@ -42,6 +44,7 @@
 
 ### fixed
 
+- screens on solstone.app/features that had changed are retaken from journal 2.0.125: the week, the year, a day of Apple Health, the map, imports, Obsidian notes, a picture, a person, and export.
 - solstone.app/features and its evidence page no longer say sources are kept verbatim or that your journal keeps the audio. they now say generated summaries are always separate and never rewrite what your journal keeps from your sources, and list what was said, who said it, the summary and your corrections as separate things.
 - solstone.app/features/custody now shows how your device checks the fingerprint your journal sends back.
 - solstone.app/features and its evidence page no longer say your journal guesses who spoke when no voice matches. they now say only saved voices match, context like a calendar invite can narrow which saved voices are checked, and unmatched lines stay unnamed.

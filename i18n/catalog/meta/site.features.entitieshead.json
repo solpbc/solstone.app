@@ -1,0 +1,16 @@
+{
+  "description": "Website copy.",
+  "context": "features.html, heading of a feature row. people, organizations, places and projects the journal keeps an entry for.",
+  "surfaces": [
+    "website"
+  ],
+  "bundles": [
+    "website"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 135,
+  "source_revision": "8e67fcf7e26b62614aa1b5d20e26e263b92333419a162aca566d04ca164c7d6b",
+  "risk": "routine",
+  "auto_merge": true
+}

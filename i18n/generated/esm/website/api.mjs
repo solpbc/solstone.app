@@ -7578,6 +7578,18 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "site.features.entitiesbody": {
+    resourceKey: "m736974652e66656174757265732e656e746974696573626f6479",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "site.features.entitieshead": {
+    resourceKey: "m736974652e66656174757265732e656e74697469657368656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
   "site.features.everycalendarstartsoffincludingonesyou": {
     resourceKey: "m736974652e66656174757265732e657665727963616c656e6461727374617274736f6666696e636c7564696e676f6e6573796f75",
     formatIntent: "text",
