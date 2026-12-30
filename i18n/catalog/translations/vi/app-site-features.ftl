@@ -1094,7 +1094,7 @@ site.featurescustody.areportoneveryfile = báo cáo kèm mã nhận diện từn
 
 site.featurescustody.available = có sẵn
 
-site.featurescustody.beforeanythinggoesthesolstoneappfor = trước khi gửi bất cứ gì, ứng dụng { $slot-1 } cho { $slot-2 } kiểm tra xem vẫn đang ghép nối với cùng nhật ký đó không, và lượt gửi đã bắt đầu không bao giờ bị hủy.
+site.featurescustody.beforeanythinggoesthesolstoneappfor = trước khi gửi bất cứ gì, ứng dụng { $slot-1 } cho { $slot-2 } kiểm tra xem vẫn còn được ghép nối với cùng nhật ký đó không, và lượt gửi đã bắt đầu không bao giờ bị hủy.
 
 site.featurescustody.checkseachfileagainst = tạo mã nhận diện cho từng tệp nhận được
 
