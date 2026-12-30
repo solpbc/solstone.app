@@ -136,7 +136,7 @@ account.deletion.confirmwithyouremailcodecontinue = xác nhận bằng mã email
 
 account.deletion.confirmwithyourpasskey = xác nhận bằng passkey
 
-account.deletion.couldntsendcode = không gửi được mã xác minh ngay lúc này. thử lại sau ít phút.
+account.deletion.couldntsendcode = không gửi được mã xác minh ngay lúc này. thử lại sau một lát.
 
 account.deletion.datatransparency = minh bạch dữ liệu
 
@@ -222,7 +222,7 @@ account.deletion.yourrequestcantbeconfirmedright = không xác nhận được y
 
 account.deletion.yourrequestcantbeconfirmedright2 = không xác nhận được yêu cầu lúc này. thử lại.
 
-account.deletion.yourrequestwentthroughbutthispage = yêu cầu đã được gửi, nhưng trang này chưa tải xong. quay lại trang quản lý dịch vụ để xem tình trạng, hoặc để đổi ý.
+account.deletion.yourrequestwentthroughbutthispage = yêu cầu đã được gửi, nhưng trang này không tải xong. quay lại trang quản lý dịch vụ để xem tình trạng, hoặc để đổi ý.
 
 account.deletion.yourservicesarestoppingandyoursigninclosesatun = các dịch vụ của bạn đang dừng, và hồ sơ đăng nhập sẽ đóng vào { $deadline }. trước lúc đó, bạn vẫn có thể đổi ý.
 
@@ -300,7 +300,7 @@ account.enable.gobackyourjournalcheckthatit = quay lại nhật ký của bạn 
 
 account.enable.howitshandled = cách xử lý
 
-account.enable.ifthecheckfails = nếu kiểm tra thất bại
+account.enable.ifthecheckfails = nếu kiểm tra không đạt
 
 account.enable.ifyougotherefromyourjournal = nếu bạn mở trang này từ nhật ký, hãy thử lại từ đó. nếu không, đóng tab này.
 
@@ -352,7 +352,7 @@ account.enable.scoutapprovalrequired = cần phê duyệt scout
 
 account.enable.seeyoursubscription = xem gói đăng ký của bạn
 
-account.enable.serviceunavailabletryagain = không hoàn tất được yêu cầu đó ngay lúc này. thử lại sau ít phút.
+account.enable.serviceunavailabletryagain = không hoàn tất được yêu cầu đó ngay lúc này. thử lại sau một lát.
 
 account.enable.shared.ack = tôi hiểu rằng bản ghi công khai của các địa chỉ solstone.me thuộc nhật ký của tôi sẽ vẫn công khai vĩnh viễn.
 
@@ -584,7 +584,7 @@ account.passkey.registrationcouldnotbeverified = không xác minh được việ
 
 account.passkey.responserequired = cần có phản hồi
 
-account.passkey.signinfailed = đăng nhập thất bại
+account.passkey.signinfailed = không đăng nhập được
 
 account.passkey.signinrequired = cần đăng nhập
 
@@ -940,7 +940,7 @@ account.portal.scoutacknowledgementsaved = đã lưu xác nhận scout.
 
 account.portal.scoutrequestreceived = đã nhận yêu cầu scout.
 
-account.portal.servererrorlead = không hoàn tất được yêu cầu đó ngay lúc này. thử lại sau ít phút.
+account.portal.servererrorlead = không hoàn tất được yêu cầu đó ngay lúc này. thử lại sau một lát.
 
 account.portal.servicesandbilling = dịch vụ và thanh toán
 
@@ -1100,7 +1100,7 @@ account.reclaim.lead = khi hồ sơ đăng nhập được đóng chỉ bằng e
 
 account.reclaim.listlead = những bản sao lưu được mã hóa này đang được giữ cho email bạn đã xác nhận. để lưu về, cần máy tính mở được terminal.
 
-account.reclaim.listunavailable = không tải được danh sách bản sao lưu đang giữ lúc này. tải lại trang sau ít phút để thử lại.
+account.reclaim.listunavailable = không tải được danh sách bản sao lưu đang giữ lúc này. tải lại trang sau một lát để thử lại.
 
 account.reclaim.rowkept = giữ đến { $until }
 

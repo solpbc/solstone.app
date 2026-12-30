@@ -70,7 +70,7 @@ account.backuperase.errrecoverykeymismatch = khóa khôi phục đó không kh�
 
 account.backuperase.errstateconflict = trạng thái của bản sao lưu đó đã thay đổi trong lúc bạn đang xác nhận. tải lại trang để xem trạng thái hiện tại.
 
-account.backuperase.errstorageunavailable = { $slot-1 } hiện không xác minh được bản sao lưu đó trong bộ lưu trữ. chưa có gì bị xóa. thử lại sau ít phút.
+account.backuperase.errstorageunavailable = { $slot-1 } hiện không xác minh được bản sao lưu đó trong bộ lưu trữ. chưa có gì bị xóa. thử lại sau một lát.
 
 account.backuperase.finishcheckstatus = không xác nhận được yêu cầu đã gửi đi hay chưa. tải lại trang này hoặc kiểm tra trang sao lưu được mã hóa trước khi thử lại.
 
@@ -144,7 +144,7 @@ account.backuperase.listleadmany = chọn một nhật ký bên dưới để ch
 
 account.backuperase.listleadone = xóa một bản sao lưu chỉ gỡ bản sao được mã hóa đó. việc xóa không hủy gói đăng ký sao lưu được mã hóa và không động đến nhật ký trên các thiết bị của bạn.
 
-account.backuperase.listunavailable = { $slot-1 } hiện không tải được các bản sao lưu được mã hóa của bạn. tải lại sau ít phút để thử lại.
+account.backuperase.listunavailable = { $slot-1 } hiện không tải được các bản sao lưu được mã hóa của bạn. tải lại sau một lát để thử lại.
 
 account.backuperase.metaaccepted = đã bắt đầu
 

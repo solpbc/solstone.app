@@ -1324,7 +1324,7 @@ site.chrome.services = dịch vụ
 
 site.chrome.setupsteps = các bước thiết lập ban đầu
 
-site.chrome.signedbysolpbcnotarizedbyapple = đã được { $slot-1 } ký và Apple công chứng.
+site.chrome.signedbysolpbcnotarizedbyapple = do { $slot-1 } ký, được Apple công chứng.
 
 site.chrome.skiptocontent = chuyển đến nội dung
 
@@ -2278,7 +2278,7 @@ site.integrate.activity = thao tác
 
 site.integrate.agentsthatsupportmcpresourcescanalso = tác nhân hỗ trợ tài nguyên MCP cũng có thể đọc các hình ảnh và đoạn âm thanh này dưới dạng tài nguyên. mỗi mục do công cụ trả về mang một { $slot-1 } trong { $slot-2 }, { $slot-3 } hoặc { $slot-4 }, và phiên ở bản { $slot-5 } trở lên còn nhận thêm khối MCP { $slot-6 } sau hình hoặc đoạn âm thanh nội dòng (không có ở { $slot-7 }, và không dùng cùng { $slot-8 }). { $slot-9 } liệt kê các địa chỉ { $slot-10 } kết nối này được đọc: ảnh và ảnh chụp màn hình đã nhập, ảnh hồ sơ, một khoảnh khắc trên màn hình và đoạn âm thanh, mỗi mục chỉ khi đủ loại quyền và tùy chọn cần thiết. { $slot-11 } trả về mục dưới dạng { $slot-12 } base64 theo cùng quyền đã cấp, tạm dừng và chốt kiểm tra như các công cụ, còn hoạt động của tác nhân liệt kê là { $slot-13 }. { $slot-14 } luôn rỗng và không có đăng ký nhận cập nhật. các địa chỉ này chỉ đọc được qua một kết nối theo quyền đã cấp riêng; nhật ký không tạo liên kết công khai nào.
 
-site.integrate.ahiddenactivityandwhatyourjournal = hoạt động đã ẩn và những gì nhật ký viết cho hoạt động đó, như câu chuyện của hoạt động đó, sẽ không đưa vào tìm kiếm và tác nhân không chạm tới được. kết quả tìm kiếm đánh dấu các hoạt động có mục chuyện và phần nhìn lại tuần qua là { $slot-1 }. hãy đọc đoạn nguồn gốc trước khi coi bản tóm tắt là lời của ai đó. việc bỏ một ký ức hay câu trích khỏi trang tuần vẫn để nguồn của mục đó cho các công cụ khác dùng.
+site.integrate.ahiddenactivityandwhatyourjournal = hoạt động đã ẩn và những gì nhật ký viết cho hoạt động đó, như câu chuyện của hoạt động đó, sẽ không đưa vào tìm kiếm và tác nhân không chạm tới được. kết quả tìm kiếm đánh dấu các hoạt động có mục chuyện và phần nhìn lại hàng tuần là { $slot-1 }. hãy đọc đoạn nguồn gốc trước khi coi bản tóm tắt là lời của ai đó. việc bỏ một ký ức hay câu trích khỏi trang tuần vẫn để nguồn của mục đó cho các công cụ khác dùng.
 
 site.integrate.anyofthesekindstranscriptsmessagestransactions = bất kỳ loại nào trong các loại sau:{ $slot-1 }{ $slot-2 }bản chép lời{ $slot-3 }: những gì được nói trong bản ghi âm và bản nhập của bạn, dạng văn bản, không bao giờ gồm hình ảnh màn hình. tùy chọn { $slot-4 }gồm cả âm thanh{ $slot-5 } cho phép tác nhân lấy âm thanh của bản ghi âm theo từng đoạn khi nhật ký vẫn còn giữ.{ $slot-6 }{ $slot-7 }tin nhắn{ $slot-8 }: lời viết và gửi trong các cuộc trò chuyện, trò chuyện AI đã nhập và email bạn chọn giữ, tệp đính kèm chỉ ghi tên. tác nhân cần cả bản chép lời lẫn tin nhắn để đọc một cuộc trò chuyện khi nhật ký không phân biệt được là nói hay viết.{ $slot-9 }{ $slot-10 }giao dịch{ $slot-11 }: bản tóm tắt không kèm số tiền. bật dòng giao dịch gốc để tác nhân tra cứu số tiền. cài đặt địa điểm quyết định tác nhân có thấy tọa độ nơi mua hay không và chính xác đến mức nào. thực thể và bản tóm tắt hoạt động dựa trên giao dịch tuân theo quyền của riêng từng loại.{ $slot-12 }{ $slot-13 }thực thể{ $slot-14 }: mọi người, địa điểm và dự án nhật ký biết cùng những gì đã ghi chú về từng thực thể. tùy chọn { $slot-15 }ảnh hồ sơ{ $slot-16 } thêm ảnh nhật ký hiển thị cho mỗi người.{ $slot-17 }{ $slot-18 }bản tóm tắt{ $slot-19 }, được cấp dưới dạng facets: tên và mô tả khía cạnh cùng các hoạt động, sự kiện và bản tóm tắt xếp vào đó.{ $slot-20 }{ $slot-21 }chữ trên màn hình{ $slot-22 }: chữ nhận diện từ màn hình hoặc hiển thị trong terminal kèm thời điểm xuất hiện. điều này chỉ cho biết những gì đã hiển thị, không phải những gì bạn đã đọc, gõ hay làm. việc che mật khẩu và bí mật khác chỉ ở mức cố gắng tốt nhất; quy tắc che nội dung của bạn không áp dụng. tùy chọn { $slot-23 }gồm cả ảnh chụp màn hình{ $slot-24 } cho phép tác nhân xem ảnh chụp màn hình và xin ảnh màn hình tại một thời điểm khi nhật ký vẫn còn giữ bản ghi màn hình.{ $slot-25 }{ $slot-26 }cơ thể{ $slot-27 }: số đo, giấc ngủ, buổi tập, phiên chú tâm và những gì bạn ghi nhận như đồ ăn hay triệu chứng, nhập từ ứng dụng và thiết bị như Apple Health, Oura hoặc { $slot-28 }, kèm giá trị và ghi chú bạn viết.{ $slot-29 }{ $slot-30 }ghi chú{ $slot-31 }: ghi chú bạn nhập, phần được đánh dấu và ghi chú do tác nhân khác lưu.{ $slot-32 }{ $slot-33 }tài liệu{ $slot-34 }: văn bản từ tài liệu đã nhập như PDF và tệp Word.{ $slot-35 }{ $slot-36 }lịch{ $slot-37 }: sự kiện từ các lịch bạn đã kết nối hoặc nhập.{ $slot-38 }{ $slot-39 }địa điểm{ $slot-40 }: địa điểm và thời gian từ lịch sử vị trí của nhật ký theo mức chi tiết bạn chọn. địa điểm bạn ẩn không đưa vào.{ $slot-41 }{ $slot-42 }ảnh{ $slot-43 }: ảnh bạn nhập, cả hình ảnh lẫn phần mô tả của nhật ký.
 
@@ -2392,7 +2392,7 @@ site.integrate.postregisterdynamicclientregistrationora = { $slot-1 }: đăng k�
 
 site.integrate.posttokenauthorizationcodeandrefreshtoken = { $slot-1 }, { $slot-2 } và { $slot-3 }. token truy cập có hiệu lực 1 giờ. token làm mới được đổi mỗi lần dùng, và dùng lại token cũ sẽ thu hồi quyền đã cấp.
 
-site.integrate.readaweekdrawnfrom = đọc một tuần, hoặc khoảng ngày tối đa 366 ngày mỗi ngày một hàng. tuần được dựng từ các hoạt động, ngay cả khi chưa tạo phần nhìn lại tuần qua. ký ức được rút ra từ hoạt động; câu trích (khi có) là lời của người chủ. tuần chỉ liệt kê một phần hoạt động; { $slot-1 } mới có tất cả.
+site.integrate.readaweekdrawnfrom = đọc một tuần, hoặc khoảng ngày tối đa 366 ngày, mỗi ngày một hàng. tuần được dựng từ các hoạt động, ngay cả khi chưa tạo phần nhìn lại hàng tuần. ký ức được rút ra từ hoạt động; câu trích (khi có) là lời của người chủ. tuần chỉ liệt kê một phần hoạt động; { $slot-1 } mới có tất cả.
 
 site.integrate.readtiles = liệt kê ô, kiểm tra một ô hoặc đọc một phần tệp trong gói ô. công cụ này không đọc dữ liệu đã lưu của ô.
 
@@ -2452,7 +2452,7 @@ site.integrate.tileask = thử nhờ một tác nhân đã kết nối: "dùng {
 
 site.integrate.tilereview = xem lại đề xuất trong { $slot-1 }ô{ $slot-2 }. bạn có thể bỏ qua. chỉ bạn mới thêm hoặc cập nhật được ô, và chỉ bạn mới mở được trong ứng dụng { $slot-3 }.
 
-site.integrate.tiles = ô
+site.integrate.tiles = ô trong nhật ký
 
 site.integrate.tilesneeded = quyền ô
 

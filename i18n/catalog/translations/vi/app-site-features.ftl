@@ -976,7 +976,7 @@ site.features.thinkinghappenswhereyouchoosexba0a0c37 = suy nghĩ diễn ra ở n
 
 site.features.tilebody = tác nhân có thể đề xuất một ô cho nhật ký của bạn. bạn quyết định có thêm hay không.
 
-site.features.tiletitle = ô
+site.features.tiletitle = ô trong nhật ký
 
 site.features.toptenfeatures = mười tính năng nổi bật
 
@@ -1482,7 +1482,7 @@ site.pagedownload.setup = thiết lập ban đầu
 
 site.pagedownload.signedbysolpbc = do { $slot-1 } ký
 
-site.pagedownload.signedbysolpbcnotarizedbyapple = do { $slot-1 } ký, được Apple xác nhận an toàn
+site.pagedownload.signedbysolpbcnotarizedbyapple = do { $slot-1 } ký, được Apple công chứng
 
 site.pagedownload.size = dung lượng
 
@@ -1602,7 +1602,7 @@ site.pagedownloadjournal.justthesolstoneapp = chỉ ứng dụng { $slot-1 }
 
 site.pagedownloadjournal.openthejournalappandchooseupdates = mở ứng dụng journal rồi chọn { $slot-1 }cập nhật{ $slot-2 } ở thanh bên để kiểm tra bản cập nhật.
 
-site.pagedownloadjournal.thejournalisthememoryitsown = nhật ký là ký ức của bạn, có biểu tượng ứng dụng riêng trên Dock, đã ký và được Apple xác nhận an toàn. tải cho máy mac Apple silicon.
+site.pagedownloadjournal.thejournalisthememoryitsown = nhật ký là ký ức của bạn, có biểu tượng ứng dụng riêng trên Dock, đã ký và được Apple công chứng. tải cho máy mac Apple silicon.
 
 site.pagedownloadjournal.thejournalisunavailablewhiletheapp = nhật ký tạm không dùng được trong lúc ứng dụng khởi động lại. khi ứng dụng mở lại, chọn { $slot-1 }mở nhật ký của bạn{ $slot-2 } rồi kiểm tra phiên bản trong chi tiết trạng thái.
 
@@ -1668,7 +1668,7 @@ site.pagedownloadmac.onecommandeitherapporboth = một lệnh, một trong hai �
 
 site.pagedownloadmac.onedownloadtwoappsthesolstoneapp = một tệp tải xuống, hai ứng dụng. ứng dụng { $slot-1 } nhận những gì bạn chia sẻ, và nhật ký của bạn ghi nhớ những điều đó, trên máy mac bạn sở hữu.
 
-site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = một tệp tải xuống, hai ứng dụng: ứng dụng { $slot-1 } và ứng dụng journal, đã ký và được Apple xác nhận an toàn, cho máy mac Apple silicon.
+site.pagedownloadmac.onedownloadtwoappsthesolstoneapp2 = một tệp tải xuống, hai ứng dụng: ứng dụng { $slot-1 } và ứng dụng journal, đã ký và được Apple công chứng, cho máy mac Apple silicon.
 
 site.pagedownloadmac.remembers = ghi nhớ
 
@@ -1722,7 +1722,7 @@ site.pageinstall.anyagentthatspeaksmcpcanconnect.v2 = mọi tác nhân hỗ tr�
 
 site.pageinstall.bringyourownproviderkeyclaudegemini = dùng khóa nhà cung cấp của riêng bạn ({ $slot-1 }, Gemini hoặc GPT), hoặc dùng điểm cuối tương thích với { $slot-2 } do bạn tự chạy. nhà cung cấp thấy những gì nhật ký gửi để suy nghĩ, theo điều khoản của nhà cung cấp đó, và bạn trả tiền trực tiếp cho họ. { $slot-3 } không bao giờ nằm trên đường truyền.
 
-site.pageinstall.checkitsoursbothmacapps = { $slot-1 }kiểm tra đúng là của chúng tôi.{ $slot-2 } cả hai ứng dụng mac đều do { $slot-3 } ký và được Apple xác nhận an toàn. các bản ghi phát hành đã ký của nhật ký nằm trên { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
+site.pageinstall.checkitsoursbothmacapps = { $slot-1 }kiểm tra đúng là của chúng tôi.{ $slot-2 } cả hai ứng dụng mac đều do { $slot-3 } ký và được Apple công chứng. các bản ghi phát hành đã ký của nhật ký nằm trên { $slot-4 }trust.{ $slot-5 }{ $slot-6 }.
 
 site.pageinstall.checkitsoursgoogleplaylists = { $slot-1 }kiểm tra đúng là của chúng tôi.{ $slot-2 } { $slot-3 } ghi { $slot-4 } là nhà phát triển. tải từ chúng tôi thay vì cửa hàng? { $slot-5 }tự kiểm tra tệp tải xuống{ $slot-6 }.
 
