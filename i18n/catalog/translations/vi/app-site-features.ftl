@@ -612,7 +612,7 @@ site.features.bydefaultaheadsetmicrophoneisused = mặc định, micrô của ta
 
 site.features.calendarsstartoff = lịch luôn tắt lúc đầu{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = bản xuất { $slot-1 }, { $slot-2 } và Gemini, bản xuất trò chuyện Telegram và Slack, Evernote, Google Keep, Mem, ứng dụng Nhật ký của Apple, Day One, Daylio, blog cũ từ WordPress, Blogger, Tumblr, LiveJournal và Dreamwidth, Ghi chú của Apple qua ứng dụng solstone cho mac, kho âm thanh, bản chép lời từ Fireflies và Whisper, lịch, ảnh và PDF. mỗi mục hay bài đăng nằm đúng ngày của mục đó. bản xuất trò chuyện AI được nhận diện qua nội dung bên trong, không qua tên tệp. trên mac, windows và linux, tính năng nhập trong ứng dụng solstone cũng có thể kiểm tra thư mục Tải xuống hoặc thư mục cục bộ khác tìm bản xuất được hỗ trợ, một lần hoặc định kỳ, và bạn chọn nội dung nào đưa vào.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = bản xuất { $slot-1 }, { $slot-2 } và Gemini, bản xuất trò chuyện Telegram và Slack, Evernote, Google Keep, Mem, ứng dụng Nhật ký của Apple, Day One, Daylio, blog cũ từ WordPress, Blogger, Tumblr, LiveJournal và Dreamwidth, Ghi chú của Apple qua ứng dụng solstone cho mac, kho âm thanh cũ, bản chép lời từ Fireflies và Whisper, lịch, ảnh và PDF. mỗi mục hay bài đăng nằm đúng ngày của mục đó. bản xuất trò chuyện AI được nhận diện qua nội dung bên trong, không qua tên tệp. trên mac, windows và linux, tính năng nhập trong ứng dụng solstone cũng có thể kiểm tra thư mục Tải xuống hoặc thư mục cục bộ khác tìm bản xuất được hỗ trợ, một lần hoặc định kỳ, và bạn chọn nội dung nào đưa vào.
 
 site.features.checkingandleaving = kiểm tra và rời đi
 

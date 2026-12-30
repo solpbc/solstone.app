@@ -4547,7 +4547,7 @@ site.features.glowbody = ouvre la lueur pour dire une pensée à voix haute ou l
 site.features.tiletitle = tuiles
 site.features.tilebody = un agent peut suggérer une tuile pour ton journal. tu décides de l’ajouter ou non.
 site.features.importtitle = LinkedIn et Messenger
-site.features.importbody = ouvre les importations dans ton journal. choisis LinkedIn pour ton export LinkedIn ou Facebook pour les publications, commentaires, événements et discussions Messenger de ton export Facebook, puis téléverse le ZIP.
+site.features.importbody = ouvre les importations dans ton journal. choisis LinkedIn pour ton export LinkedIn ou Facebook pour les publications, commentaires, évènements et discussions Messenger de ton export Facebook, puis téléverse le ZIP.
 
 site.features.sharingguide = comment fonctionne le partage
 site.features.storebuilds = sur iphone et ipad, une langue nouvellement ajoutée arrive d’abord dans TestFlight ; la version de l’App Store ne l’inclut donc peut-être pas encore.

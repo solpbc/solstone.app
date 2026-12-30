@@ -4457,7 +4457,7 @@ site.integrate.onaconnectionthatreadsyourwholejournaland = 对于读取你整个
 site.features.blueskybody = 连接一个或多个 Bluesky 或 Atmosphere 账户，收进公开帖子、回复、引用、转发、点赞，以及 Standard.site 和 WhiteWind 文章。登录仅用于验证账户，不会请求发帖或更改账户上的任何内容，你的 journal 会直接从托管你账户的服务器读取。在保存任何内容之前，你可以选择收进哪些种类以及回溯多久；断开连接会保留 journal 中已有的内容。
 
 site.features.blueskyhead = 你的 Bluesky 和 Atmosphere 帖子
-site.features.languagesbody = 英语、拉丁美洲西班牙语、巴西葡萄牙语、德语、意大利语、法语、印度尼西亚语、泰语、印地语、泰卢固语、缅甸语、日语、韩语和简体中文。各款应用、网站和浏览器扩展会跟随你设备或浏览器的语言；从 journal 应用、solstone 命令，或 windows、linux、iphone、ipad、android 上的 solstone 应用打开时，你的 journal 也会跟随该语言。在设置中，你可以选择除缅甸语之外的上述任一语言用于 journal 摘要。转写支持英语及多种欧洲语言。在你的 journal 所在的电脑上，无论是 linux、windows 还是搭载 apple silicon 的 mac，转写还支持中文普通话、印地语、泰语、泰卢固语、缅甸语、印度尼西亚语、韩语和日语。
+site.features.languagesbody = 英语、拉丁美洲西班牙语、巴西葡萄牙语、德语、意大利语、法语、印度尼西亚语、泰语、印地语、泰卢固语、缅甸语、日语、韩语和简体中文。各款应用、网站和浏览器扩展会跟随你的设备或浏览器的语言；从 journal 应用、solstone 命令，或 windows、linux、iphone、ipad、android 上的 solstone 应用打开时，你的 journal 也会跟随该语言。在设置中，你可以选择除缅甸语之外的上述任一语言用于 journal 摘要。转写支持英语及多种欧洲语言。在你的 journal 所在的电脑上，无论是 linux、windows 还是搭载 apple silicon 的 mac，转写还支持中文普通话、印地语、泰语、泰卢固语、缅甸语、印度尼西亚语、韩语和日语。
 
 site.features.languageshead = 用你的语言使用 solstone
 site.features.lockbody = 为你的仪表盘设置 PIN 码，或在 mac、windows、android、iphone 和 ipad 上使用指纹、面容或密码解锁。这是为了有人拿起你的手机或坐到你的电脑前的时候。你分享的内容仍会进入你的 journal，你的智能体也会继续工作。

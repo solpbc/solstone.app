@@ -2402,7 +2402,7 @@ site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, dan
 
-site.features.entitiesbody = masing-masing memiliki catatannya sendiri di jurnal Anda, termasuk organisasi. sebuah tempat tetap dihitung meskipun Anda hanya membaca atau mendengarnya. jurnal Anda mungkin menambahkan label, satu atau dua kata seperti teman, kucing, atau bank, dan tidak pernah mengubah label yang Anda ketik.
+site.features.entitiesbody = masing-masing memiliki catatannya sendiri di jurnal Anda, termasuk organisasi. sebuah tempat tetap dihitung meskipun Anda hanya membaca tentangnya atau mendengar tentangnya. jurnal Anda mungkin menambahkan label, satu atau dua kata seperti teman, kucing, atau bank, dan tidak pernah mengubah label yang Anda ketik.
 
 site.features.entitieshead = orang, tempat, dan proyek yang terus muncul
 
