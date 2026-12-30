@@ -1536,7 +1536,7 @@ site.features.bydefaultaheadsetmicrophoneisused = 默认只有在别的应用正
 
 site.features.calendarsstartoff = 日历一开始是关闭的{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote、Google Keep、Mem、Apple“手记”、Day One、Daylio，来自 WordPress、Blogger、Tumblr、LiveJournal 和 Dreamwidth 的旧博客，通过 mac 版 solstone 应用导入的 Apple 备忘录，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。每个条目或帖子都会落在各自的日期上。AI 聊天导出是按其中的内容识别的，不是按文件名。在 mac、windows 和 linux 上，solstone 应用中的导入功能还可以单次或定期检查 Downloads 或其他本地文件夹，查找你的 journal 支持的导出文件，并由你选择要收进哪些内容。
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote、Google Keep、Mem、Apple“手记”、Day One、Daylio，来自 WordPress、Blogger、Tumblr、LiveJournal 和 Dreamwidth 的旧博客，通过 mac 版 solstone 应用导入的 Apple 备忘录，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。每个条目或帖子都会落在各自的日期上。AI 聊天导出是按其中的内容识别的，不是按文件名。在 mac、windows 和 linux 上，solstone 应用中的导入功能还可以单次或定期检查“下载”文件夹或其他本地文件夹，查找你的 journal 支持的导出文件，并由你选择要收进哪些内容。
 
 site.features.checkingandleaving = 检查和离开
 
@@ -4547,7 +4547,7 @@ site.features.glowbody = 打开 glow，说出想法或输入到你的 journal。
 site.features.tiletitle = 卡片
 site.features.tilebody = 智能体可以为你的 journal 建议一张卡片。由你决定是否添加。
 site.features.importtitle = LinkedIn 和 Messenger
-site.features.importbody = 在你的 journal 中打开导入。导入 LinkedIn 导出文件时选择 LinkedIn，导入 Facebook 导出文件中的帖子、评论、活动和 Messenger 聊天记录时选择 Facebook，然后上传 ZIP 文件。
+site.features.importbody = 在你的 journal 中打开“导入”。导入 LinkedIn 导出文件时选择 LinkedIn，导入 Facebook 导出文件中的帖子、评论、活动和 Messenger 聊天记录时选择 Facebook，然后上传 ZIP 文件。
 
 site.features.sharingguide = 分享如何运作
 site.features.storebuilds = 在 iphone 和 ipad 上，新添加的语言会先在 TestFlight 中提供，因此 App Store 版本可能还没有这种语言。

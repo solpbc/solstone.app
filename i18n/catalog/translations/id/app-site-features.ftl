@@ -610,7 +610,7 @@ site.features.bydefaultaheadsetmicrophoneisused = secara default, mikrofon heads
 
 site.features.calendarsstartoff = kalender awalnya nonaktif{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Mem, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di mac, windows, dan linux, impor di aplikasi solstone juga dapat mencari ekspor yang didukung jurnal Anda di Downloads atau folder lokal lain, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Mem, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di mac, windows, dan linux, impor di aplikasi solstone juga dapat mencari ekspor yang didukung jurnal Anda di folder Unduhan atau folder lokal lain, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
 
 site.features.checkingandleaving = memeriksa dan berhenti memakai
 

@@ -4548,7 +4548,7 @@ site.features.glowbody = abre glow para decir en voz alta un pensamiento o escri
 site.features.tiletitle = mosaicos
 site.features.tilebody = un agente puede sugerir un mosaico para tu diario. tú decides si agregarlo.
 site.features.importtitle = LinkedIn y Messenger
-site.features.importbody = abre importaciones en tu diario. elige LinkedIn para tu exportación de LinkedIn o Facebook para las publicaciones, los comentarios, los eventos y los chats de Messenger de tu exportación de Facebook, y luego sube el ZIP.
+site.features.importbody = abre importaciones en tu diario. elige LinkedIn para tu exportación de LinkedIn, o Facebook para las publicaciones, los comentarios, los eventos y los chats de Messenger de tu exportación de Facebook, y luego sube el ZIP.
 
 site.features.sharingguide = cómo funciona el uso compartido
 site.features.storebuilds = en iphone y ipad, un idioma recién agregado llega primero a TestFlight, así que es posible que la versión del App Store todavía no lo incluya.
@@ -5474,5 +5474,5 @@ site.llmstxt.brandmd = [Marca (texto plano)]({ $slot-1 } la guía de marca de { 
 
 site.features.entitiesbody = cada uno tiene sus propias notas en tu diario, incluidas las organizaciones. un lugar cuenta incluso si solo leíste sobre él u oíste hablar de él. tu diario puede agregar una etiqueta, una o dos palabras como amigo, gato o banco, y nunca cambia una etiqueta que tú escribiste.
 
-site.features.entitieshead = las personas, lugares y proyectos que siguen apareciendo
+site.features.entitieshead = las personas, los lugares y los proyectos que siguen apareciendo
 

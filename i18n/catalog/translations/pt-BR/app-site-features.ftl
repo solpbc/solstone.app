@@ -588,7 +588,7 @@ site.features.atranscriptlinewithapossiblename = uma fala da transcrição com u
 
 site.features.backupsencryptedbeforetheyleave = backups criptografados antes de saírem{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = conecte uma ou mais contas do Bluesky ou do Atmosphere para importar posts públicos, respostas, citações, repostagens, curtidas e artigos do Standard.site e do WhiteWind. entrar confirma a conta sem pedir para publicar nem mudar nada nela, e o seu diário lê direto do host da sua conta. antes de qualquer coisa ser salva, você escolhe quais tipos e até onde voltar, e desconectar mantém o que já está no seu diário.
+site.features.blueskybody = conecte uma ou mais contas do Bluesky ou do Atmosphere para importar posts públicos, respostas, citações, repostagens, curtidas e artigos do Standard.site e do WhiteWind. entrar confirma a conta sem pedir para publicar nem mudar nada nela, e o seu diário lê direto do servidor da sua conta. antes de qualquer coisa ser salva, você escolhe quais tipos e até onde voltar, e desconectar mantém o que já está no seu diário.
 
 site.features.blueskyhead = os seus posts no Bluesky e no Atmosphere
 
@@ -2370,7 +2370,7 @@ site.releases.short = clipes de áudio curtos agora mostram a duração real.
 site.releases.watchchannels = o download direto para wear os pode estar à frente do Google Play.
 site.features.glowlink = como abrir o glow
 
-site.features.entitiesbody = cada um ganha as próprias notas no seu diário, incluindo organizações. um lugar conta mesmo se você só leu ou ouviu falar dele. o seu diário pode adicionar um rótulo, uma palavra ou duas como amigo, gato ou banco, e nunca altera um rótulo que você digitou.
+site.features.entitiesbody = cada um ganha as próprias notas no seu diário, incluindo organizações. um lugar conta mesmo se você só leu sobre ele ou ouviu falar dele. o seu diário pode adicionar um rótulo, uma palavra ou duas como amigo, gato ou banco, e nunca altera um rótulo que você digitou.
 
 site.features.entitieshead = as pessoas, os lugares e os projetos que continuam aparecendo
 

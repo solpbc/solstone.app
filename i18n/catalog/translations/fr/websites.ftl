@@ -5471,7 +5471,7 @@ site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = le fond de jour rogne e
 
 site.llmstxt.brandmd = [Marque (texte brut)]({ $slot-1 } le guide de marque { $slot-2 } en un seul fichier markdown en texte brut pour les agents de programmation : URL des ressources, logos d’état, couleurs, jetons sombres, géométrie du système et voix.
 
-site.features.entitiesbody = chacun a ses propres notes dans ton journal, y compris les organisations. un lieu compte même si tu en as seulement lu ou entendu parler. ton journal peut ajouter un libellé, un mot ou deux comme ami, chat ou banque, et ne modifie jamais un libellé que tu as saisi.
+site.features.entitiesbody = chacun a ses propres notes dans ton journal, y compris les organisations. un lieu compte même si tu n’as fait que lire à son sujet ou en entendre parler. ton journal peut ajouter un libellé, un mot ou deux comme ami, chat ou banque, et ne modifie jamais un libellé que tu as saisi.
 
 site.features.entitieshead = les personnes, lieux et projets qui reviennent souvent
 

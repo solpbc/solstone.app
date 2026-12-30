@@ -4548,7 +4548,7 @@ site.features.glowbody = apri il glow per dire un pensiero a voce o digitarlo ne
 site.features.tiletitle = riquadri
 site.features.tilebody = un agente può suggerire un riquadro per il tuo diario. decidi tu se aggiungerlo.
 site.features.importtitle = LinkedIn e Messenger
-site.features.importbody = apri le importazioni nel tuo diario. scegli LinkedIn per la tua esportazione di LinkedIn o Facebook per i post, i commenti, gli eventi e le chat di Messenger nella tua esportazione di Facebook, poi carica lo ZIP.
+site.features.importbody = apri le importazioni nel tuo diario. scegli LinkedIn per la tua esportazione di LinkedIn, o Facebook per i post, i commenti, gli eventi e le chat di Messenger nella tua esportazione di Facebook, poi carica lo ZIP.
 
 site.features.sharingguide = come funziona la condivisione
 site.features.storebuilds = su iphone e ipad, una lingua appena aggiunta arriva prima su TestFlight, quindi la versione sull'App Store potrebbe non averla ancora.

@@ -698,7 +698,7 @@ site.features.howanagentreachesyourjournal = एजंट तुमच्या 
 
 site.features.howlongoriginalmediaiskept = मूळ मीडिया किती काळ ठेवला जातो.
 
-site.features.importbody = तुमच्या जर्नलमध्ये इंपोर्ट उघडा. LinkedIn एक्सपोर्टसाठी LinkedIn किंवा तुमच्या Facebook एक्सपोर्टमधील पोस्ट, टिप्पण्या, कार्यक्रम आणि Messenger चॅटसाठी Facebook निवडा, नंतर ZIP अपलोड करा.
+site.features.importbody = तुमच्या जर्नलमध्ये इंपोर्ट उघडा. LinkedIn एक्सपोर्टसाठी LinkedIn किंवा तुमच्या Facebook एक्सपोर्टमधील पोस्ट, टिप्पण्या, इव्हेंट आणि Messenger चॅटसाठी Facebook निवडा, नंतर ZIP अपलोड करा.
 
 site.features.importedtranscriptskeeptheirownwordsand = इंपोर्ट केलेली ट्रान्सक्रिप्ट स्वतःचे शब्द आणि वेळा कायम ठेवतात{ $slot-1 }#{ $slot-2 }
 

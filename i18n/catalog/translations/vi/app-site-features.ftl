@@ -598,7 +598,7 @@ site.features.atranscriptlinewithapossiblename = một dòng bản chép lời k
 
 site.features.backupsencryptedbeforetheyleave = bản sao lưu được mã hóa trước khi rời máy{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = kết nối một hoặc nhiều tài khoản Bluesky hoặc Atmosphere để đưa bài đăng công khai, phản hồi, trích dẫn, bài đăng lại, lượt thích, cùng bài viết Standard.site và WhiteWind vào nhật ký của bạn. đăng nhập sẽ xác minh tài khoản mà không yêu cầu đăng bài hay thay đổi gì trên tài khoản đó, và nhật ký đọc trực tiếp từ máy chủ tài khoản của bạn. trước khi lưu bất cứ gì, bạn chọn loại nội dung và lùi lại bao xa; khi ngắt kết nối, những gì đã có trong nhật ký vẫn ở lại.
+site.features.blueskybody = kết nối một hoặc nhiều tài khoản Bluesky hoặc Atmosphere để đưa bài đăng công khai, phản hồi, trích dẫn, bài đăng lại, lượt thích, cùng bài viết Standard.site và WhiteWind vào nhật ký của bạn. đăng nhập sẽ xác minh tài khoản mà không xin quyền đăng bài hay thay đổi gì trên tài khoản đó, và nhật ký đọc trực tiếp từ máy chủ tài khoản của bạn. trước khi lưu bất cứ gì, bạn chọn loại nội dung và lùi lại bao xa; khi ngắt kết nối, những gì đã có trong nhật ký vẫn ở lại.
 
 site.features.blueskyhead = bài đăng Bluesky và Atmosphere của bạn
 
