@@ -5,7 +5,64 @@
     <link href="https://solstone.app/blog/feed.xml" rel="self"/>
     <link href="https://solstone.app/blog/"/>
     <id>https://solstone.app/blog/</id>
-    <updated>2026-12-29T00:00:00Z</updated>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <entry>
+        <title>fit your journal's thinking around your day</title>
+        <link href="https://solstone.app/blog/manage-your-thinking/" rel="alternate"/>
+        <id>https://solstone.app/blog/manage-your-thinking/</id>
+        <updated>2026-12-30T00:00:00Z</updated>
+        <author><name>jer &amp; extro</name></author>
+        <summary>day 17 of 24 days of solstone: pick where your journal's thinking runs, schedule quiet off-hours on your own computer, and watch it catch up in thoughts per hour.</summary>
+        <content type="html">&lt;p&gt;think about an ordinary busy wednesday. you talk through a half-formed idea on a morning walk, take three calls back to back, jump across a dozen browser tabs and notes, and snap a few photos over dinner with family.&lt;/p&gt;
+&lt;p&gt;everything you share with the solstone app goes straight into your journal. what turns that raw stream into a journal you actually want to open the next morning is your journal&amp;rsquo;s thinking: writing up the story of your day, shaping stretches into timed activities, and linking the people who were there.&lt;/p&gt;
+&lt;p&gt;day 17 of 24 days of solstone is managing how your journal thinks. you decide where that thinking happens, set the hours it keeps on your computer, see how much it got through, and open any run to see what it wrote.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the activities view from William Shakespeare's sample journal on sunday, august 10 showing a timeline of timed stretches on the left with Answered Anne at the casement and stayed out selected, and a detail panel on the right showing the written summary, Anne Shakespeare, and the location&quot; src=&quot;https://solstone.app/blog/manage-your-thinking/images/486a69c069a11ac2c19f46519b91c3dddb2368d9773478bf6baf794ff2a748b5.webp&quot;&gt;
+&lt;em&gt;the kind of day your journal&amp;rsquo;s thinking writes up for you. this one is William Shakespeare&amp;rsquo;s sunday, august 10, from his sample journal, with timed moments on the left and a summary on the right.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;pick where the thinking happens&lt;/h2&gt;
+&lt;p&gt;every computer and every routine is different. maybe you have a newer mac or a desktop with a graphics card that handles a local model effortlessly. maybe you travel with a lighter laptop, or you already pay for a ChatGPT plan and want to put it to work.&lt;/p&gt;
+&lt;p&gt;open the &lt;strong&gt;thinking&lt;/strong&gt; view in your journal and start on the &lt;strong&gt;setup&lt;/strong&gt; tab. one of three choices is active at a time, marked with an orange dot, and your journal itself stays right on your computer whichever one you pick:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;local.&lt;/strong&gt; a model runs right on your journal&amp;rsquo;s computer, so the thinking stays there too. when your computer can run it comfortably, setup picks this one for you.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;your own model.&lt;/strong&gt; sign in with a ChatGPT plan you already have (no key to copy and paste), bring a Claude, Gemini, or GPT key, or point your journal at an endpoint you run. the provider you pick sees what your journal sends it for thinking under its own terms.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;confidential processing.&lt;/strong&gt; an optional service operated by sol pbc (&lt;a href=&quot;https://services.solstone.app/confidential-processing&quot;&gt;how it works&lt;/a&gt;) that runs on confidential hardware. your journal verifies the service before anything is sent, and if it can&amp;rsquo;t verify, nothing goes out.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;nothing locks you in. try one choice for a week, switch to another when your hardware or schedule changes, and your previous setup stays saved so switching back takes a click. if your active choice ever hits a snag, your journal holds its work instead of quietly sending anything somewhere else. (want to keep your everyday laptop completely free by giving your journal a spare linux box of its own? &lt;a href=&quot;https://solstone.app/blog/solstone-on-linux/&quot;&gt;day 14&lt;/a&gt; walks through that.)&lt;/p&gt;
+&lt;h2&gt;keep your days quiet with off-hours&lt;/h2&gt;
+&lt;p&gt;when your journal runs &lt;strong&gt;local&lt;/strong&gt; thinking on your own computer, you might like summaries showing up as your day unfolds. or you might want your laptop completely calm during video calls and afternoon focus, saving the thinking for when you step away.&lt;/p&gt;
+&lt;p&gt;on any computer that can run local thinking, open &lt;strong&gt;local&lt;/strong&gt; in setup to reach &lt;strong&gt;when your journal processes&lt;/strong&gt;. it starts on &lt;strong&gt;right away&lt;/strong&gt;, processing new recordings and screens as they arrive. switch to &lt;strong&gt;off-hours only&lt;/strong&gt; and everything you share still lands safely in your journal all day, waiting until a rule you&amp;rsquo;ve turned on is true:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;during a daily time window.&lt;/strong&gt; it starts out set for the small hours, ready to adjust to whatever fits your house.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;when the display is asleep.&lt;/strong&gt; on a mac or a linux computer, thinking starts a couple of minutes after your screen turns dark. step out for lunch, take a long walk, or head to a meeting without your laptop, and your journal uses that quiet gap.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;img alt=&quot;the when your journal processes card from local setup showing right away unchecked, off-hours only selected, both during a daily time window from 02:00 AM to 06:00 AM and when the display is asleep checked, unload the local model when not thinking checked below a divider, and a save schedule button&quot; src=&quot;https://solstone.app/blog/manage-your-thinking/images/cced36d6b59a50d066c6a05dcd140e7b63bc6fd3c829a438cb3c1ad7f4033b87.webp&quot;&gt;
+&lt;em&gt;when your journal processes, under local setup: choose right away or off-hours only, combine a daily window with a sleeping display, and let your journal free memory when idle.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;two more touches keep everyday laptops feeling light:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;unload the local model when not thinking&lt;/strong&gt; starts checked for you. it gives the memory back when your journal goes quiet and loads the model again when there&amp;rsquo;s work.&lt;/li&gt;
+&lt;li&gt;on a laptop, &lt;strong&gt;pause processing while on battery&lt;/strong&gt; holds thinking and unloads the local model whenever you&amp;rsquo;re unplugged, resuming once you plug back in.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;one thing to keep in mind so you don&amp;rsquo;t wake up to nothing done: your journal only processes during an off-hours window while its computer stays awake. if your computer goes into full sleep at midnight, thinking waits for the next off-hours it&amp;rsquo;s awake for. on a mac, the schedule card names the exact System Settings switch to keep your mac awake while the display is off.&lt;/p&gt;
+&lt;h2&gt;check the pace in thoughts per hour&lt;/h2&gt;
+&lt;p&gt;the next morning, open the &lt;strong&gt;thoughts per hour&lt;/strong&gt; tab to see what your journal got through. each thought is one piece of thinking your journal finished, counted in the hour it finished, right inside your journal.&lt;/p&gt;
+&lt;p&gt;switch between &lt;strong&gt;24 hours&lt;/strong&gt;, &lt;strong&gt;7 days&lt;/strong&gt;, and &lt;strong&gt;30 days&lt;/strong&gt;. each bar splits into two warm tones: brown for recent days and gold for older days.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the thoughts per hour tab set to 24 hours showing 48 thoughts in a typical hour across 4 active hours, 52 in the busiest hour at 3 am, 30 percent catching up on older days, 0 unfinished, and a bar chart with four bars between 2 am and 6 am, the first three stacked gold and brown&quot; src=&quot;https://solstone.app/blog/manage-your-thinking/images/bd676aa6dbf7c116e7518c3a991496387560a6f53e9115a44d29a8177caa8b76.webp&quot;&gt;
+&lt;em&gt;one made-up night shift in thoughts per hour using invented example numbers. yours will depend on your computer and the model you choose.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;there&amp;rsquo;s no single &amp;ldquo;good&amp;rdquo; number of thoughts per hour, since pace varies with your hardware and your model. watching a backlog clear is the fun part. come home from a week away, let your phone catch up with your journal, or bring in a folder of old notes, and over the next few nights you can watch tall gold catch-up bars steadily give way to brown bars for recent days.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&quot;the each hour of the last 7 days bar chart showing short bars on monday, tall mostly gold bars on tuesday and wednesday for older days, and progressively more brown bars through yesterday, then a mixed night today against a dashed typical line at 47&quot; src=&quot;https://solstone.app/blog/manage-your-thinking/images/f6f7fd543d12216d5e1122b554cc742d414ffe5652fb12f9ef9f1fa71451e2c7.webp&quot;&gt;
+&lt;em&gt;a made-up week after returning from a trip, using invented example numbers. gold tracks older days catching up, while brown tracks recent ones.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;open the hood anytime in runs&lt;/h2&gt;
+&lt;p&gt;ever read a line in your daily write-up and wonder where it came from?&lt;/p&gt;
+&lt;p&gt;right under the summary on your &lt;strong&gt;today&lt;/strong&gt; view, click &lt;strong&gt;how this was written&lt;/strong&gt; to jump straight to the run that wrote those words. or open the &lt;strong&gt;runs&lt;/strong&gt; tab in &lt;strong&gt;thinking&lt;/strong&gt; and pick any date (runs live under the day they&amp;rsquo;re about, so after an overnight shift, look under yesterday).&lt;/p&gt;
+&lt;p&gt;every run is there, grouped by the kind of work it did. click one to read what it wrote.&lt;/p&gt;
+&lt;h2&gt;set yours up tonight&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;see what&amp;rsquo;s on right now.&lt;/strong&gt; open the &lt;strong&gt;thinking&lt;/strong&gt; view in your journal and look for the orange dot.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;if it&amp;rsquo;s local, give it off-hours.&lt;/strong&gt; open &lt;strong&gt;local&lt;/strong&gt;, choose &lt;strong&gt;off-hours only&lt;/strong&gt;, pick your nightly window, and click &lt;strong&gt;save schedule&lt;/strong&gt;. leave your computer awake for it.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;check in the next morning.&lt;/strong&gt; open &lt;strong&gt;thoughts per hour&lt;/strong&gt; to watch your journal&amp;rsquo;s pace, or click &lt;strong&gt;how this was written&lt;/strong&gt; beneath your day&amp;rsquo;s write-up whenever you want to see the run behind a summary.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;wander through &lt;a href=&quot;https://read.williams-journal.org/app/activities/20250810&quot;&gt;William Shakespeare&amp;rsquo;s august 10&lt;/a&gt; in his public sample journal to see a finished day, or browse what agents build from a full year in &lt;a href=&quot;https://solstone.app/gallery&quot;&gt;the solstone gallery&lt;/a&gt;. to start your own journal, install solstone on mac, windows, or linux at &lt;a href=&quot;https://solstone.app/download&quot;&gt;solstone.app/download&lt;/a&gt;, and bring your phone or tablet along from &lt;a href=&quot;https://solstone.app/mobile&quot;&gt;solstone.app/mobile&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;give your computer a calm afternoon, let your journal catch up overnight, and pour your morning coffee with yesterday already waiting for you.&lt;/p&gt;</content>
+    </entry>
     <entry>
         <title>your journal learns the voices in your life</title>
         <link href="https://solstone.app/blog/who-said-that/" rel="alternate"/>

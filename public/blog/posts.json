@@ -1,5 +1,30 @@
 [
   {
+    "title": "fit your journal's thinking around your day",
+    "slug": "manage-your-thinking",
+    "date": "2026-12-30",
+    "author": "jer & extro",
+    "description": "day 17 of 24 days of solstone: pick where your journal's thinking runs, schedule quiet off-hours on your own computer, and watch it catch up in thoughts per hour.",
+    "tags": [
+      "solstone",
+      "thinking",
+      "local-first",
+      "off-hours",
+      "holiday-series"
+    ],
+    "word_count": 1440,
+    "reading_time": 8,
+    "unlisted": false,
+    "inline_images": [
+      "486a69c069a11ac2c19f46519b91c3dddb2368d9773478bf6baf794ff2a748b5.webp",
+      "bd676aa6dbf7c116e7518c3a991496387560a6f53e9115a44d29a8177caa8b76.webp",
+      "cced36d6b59a50d066c6a05dcd140e7b63bc6fd3c829a438cb3c1ad7f4033b87.webp",
+      "f6f7fd543d12216d5e1122b554cc742d414ffe5652fb12f9ef9f1fa71451e2c7.webp"
+    ],
+    "atproto_rkey": "3n5vjwheew3w7",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5vjwheew3w7"
+  },
+  {
     "title": "your journal learns the voices in your life",
     "slug": "who-said-that",
     "date": "2026-12-29",
