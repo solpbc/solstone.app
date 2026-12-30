@@ -52,9 +52,8 @@ six status logos, and no seventh. every one answers one question: *is your journ
 ## 3. app icons & QR
 
 - squircle (`#FCF3E4` @ 97%, transparent corners; slides & docs): `/brand/assets/solstone/svg/app-icon-cream-squircle.svg`
-- light square (`#FCF3E4` @ 97%; ios / Google Play full-bleed source): `/brand/assets/solstone/svg/app-icon-cream.svg`
-- dark square (`#221C19` @ 97%; OS dark mode): `/brand/assets/solstone/svg/app-icon-dark.svg`
-- watch (`#000000` OLED @ 95%; watchos / wear os): `/brand/assets/solstone/svg/app-icon-watch.svg`
+- light square (`#FCF3E4` @ 97%; ios, macos, watchos and Google Play full-bleed source; wear os uses the same `#FCF3E4` ground with a 66/108 adaptive foreground): `/brand/assets/solstone/svg/app-icon-cream.svg`
+- dark square (`#221C19` @ 97%; OS dark mode on ios, macos and android): `/brand/assets/solstone/svg/app-icon-dark.svg`
 - transparent (100% edge-to-edge open center; windows, linux, extensions, favicons, Garmin): `/brand/assets/solstone/svg/app-icon-transparent.svg`
 - journal app icon (separate ring-free owner mark; generic `your · journal` waiting tile on `#FCF3E4`): `/brand/assets/solstone/svg/journal-app-icon-cream-squircle.svg`
 - QR code (encodes `https://solstone.app`, scan-verified, minimum 2 cm / 0.8 in): `/brand/assets/solstone/qr/qr-solstone-app.svg`, `qr-cream-1024.png`, `qr-white-1024.png`

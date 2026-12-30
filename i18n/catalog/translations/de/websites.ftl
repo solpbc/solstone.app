@@ -4590,7 +4590,6 @@ site.brand.w1.alterror = { $slot-1 }-Statuslogo: Fehler
 
 site.brand.w1.alticondark = { $slot-1 }-App-Symbol, dunkles Quadrat
 
-site.brand.w1.alticonwatch = { $slot-1 }-App-Symbol, Uhr
 
 site.brand.w1.altjournalicon = Journal-App-Symbol, Wartekachel
 
@@ -4816,9 +4815,7 @@ site.brand.w1.icontransparent = transparent
 
 site.brand.w1.icontransparentnote = offene Mitte, 100 % von Rand zu Rand auf Transparenz. für Windows, Linux, Browser-Erweiterungen, Favicons und Garmin.
 
-site.brand.w1.iconwatch = Uhr
 
-site.brand.w1.iconwatchnote = randfüllendes OLED-Schwarz #000000 mit 95 % Skalierung. für runde Launcher auf watchOS und Wear OS.
 
 site.brand.w1.idheading = Identität & Orangetext
 

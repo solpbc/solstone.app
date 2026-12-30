@@ -4590,7 +4590,6 @@ site.brand.w1.alterror = { $slot-1 } स्थिति लोगो: त्र�
 
 site.brand.w1.alticondark = { $slot-1 } ऐप आइकन, गहरा चौकोर
 
-site.brand.w1.alticonwatch = { $slot-1 } ऐप आइकन, घड़ी
 
 site.brand.w1.altjournalicon = जर्नल ऐप आइकन, प्रतीक्षा टाइल
 
@@ -4816,9 +4815,7 @@ site.brand.w1.icontransparent = पारदर्शी
 
 site.brand.w1.icontransparentnote = खुला केंद्र, पारदर्शी पृष्ठभूमि पर 100% किनारे तक। windows, linux, ब्राउज़र एक्सटेंशन, फ़ेविकॉन और Garmin के लिए।
 
-site.brand.w1.iconwatch = घड़ी
 
-site.brand.w1.iconwatchnote = 95% आकार पर किनारों तक भरा OLED काला #000000। watchos और wear os के गोल लॉन्चरों के लिए।
 
 site.brand.w1.idheading = पहचान और नारंगी टेक्स्ट
 

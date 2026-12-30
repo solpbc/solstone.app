@@ -4591,7 +4591,6 @@ site.brand.w1.alterror = logo di stato di { $slot-1 }: errore
 
 site.brand.w1.alticondark = icona dell'app di { $slot-1 }, quadrato scuro
 
-site.brand.w1.alticonwatch = icona dell'app di { $slot-1 }, orologio
 
 site.brand.w1.altjournalicon = icona dell'app del diario, riquadro in attesa
 
@@ -4817,9 +4816,7 @@ site.brand.w1.icontransparent = trasparente
 
 site.brand.w1.icontransparentnote = centro aperto, 100% da bordo a bordo su sfondo trasparente. per windows, linux, estensioni per browser, favicon e Garmin.
 
-site.brand.w1.iconwatch = orologio
 
-site.brand.w1.iconwatchnote = nero OLED #000000 a tutta superficie in scala 95%. per i launcher circolari su watchos e wear os.
 
 site.brand.w1.idheading = identità e testo arancione
 

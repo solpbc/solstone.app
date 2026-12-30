@@ -4591,7 +4591,6 @@ site.brand.w1.alterror = { $slot-1 } స్థితి లోగో: లోప�
 
 site.brand.w1.alticondark = { $slot-1 } యాప్ ఐకాన్, ముదురు చదరం
 
-site.brand.w1.alticonwatch = { $slot-1 } యాప్ ఐకాన్, వాచ్
 
 site.brand.w1.altjournalicon = జర్నల్ యాప్ ఐకాన్, వేచి ఉండే టైల్
 
@@ -4817,9 +4816,7 @@ site.brand.w1.icontransparent = పారదర్శకం
 
 site.brand.w1.icontransparentnote = తెరిచిన మధ్యభాగం, పారదర్శక నేపథ్యంపై 100% అంచు నుండి అంచు వరకు. windows, linux, బ్రౌజర్ ఎక్స్‌టెన్షన్‌లు, ఫేవికాన్‌లు, Garmin కోసం.
 
-site.brand.w1.iconwatch = వాచ్
 
-site.brand.w1.iconwatchnote = 95% స్కేల్ వద్ద ఫుల్-బ్లీడ్ OLED నలుపు #000000. watchos, wear os లోని గుండ్రని లాంచర్‌ల కోసం.
 
 site.brand.w1.idheading = గుర్తింపు, నారింజ వచనం
 

@@ -98,7 +98,6 @@ site.brand.w1.alterror = { $slot-1 } 상태 로고: 오류
 
 site.brand.w1.alticondark = { $slot-1 } 앱 아이콘, 어두운 정사각형
 
-site.brand.w1.alticonwatch = { $slot-1 } 앱 아이콘, 워치
 
 site.brand.w1.altjournalicon = 저널 앱 아이콘, 대기 타일
 
@@ -324,9 +323,7 @@ site.brand.w1.icontransparent = 투명
 
 site.brand.w1.icontransparentnote = 가운데가 열림, 투명 배경에 가장자리까지 100%. windows, linux, 브라우저 확장 프로그램, 파비콘, Garmin용.
 
-site.brand.w1.iconwatch = 워치
 
-site.brand.w1.iconwatchnote = 가장자리까지 꽉 찬 OLED 검은색 #000000, 95% 배율. watchos와 wear os의 원형 런처용.
 
 site.brand.w1.idheading = 로고 색상 및 주황색 텍스트
 

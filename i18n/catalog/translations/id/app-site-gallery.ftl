@@ -2315,7 +2315,6 @@ site.brand.w1.alterror = logo status { $slot-1 }: kesalahan
 
 site.brand.w1.alticondark = ikon aplikasi { $slot-1 }, persegi gelap
 
-site.brand.w1.alticonwatch = ikon aplikasi { $slot-1 }, jam tangan
 
 site.brand.w1.altjournalicon = ikon aplikasi jurnal, petak tunggu
 
@@ -2541,9 +2540,7 @@ site.brand.w1.icontransparent = transparan
 
 site.brand.w1.icontransparentnote = bagian tengah terbuka, 100% tepi ke tepi di atas dasar transparan. untuk windows, linux, ekstensi browser, favicon, dan Garmin.
 
-site.brand.w1.iconwatch = jam tangan
 
-site.brand.w1.iconwatchnote = hitam OLED #000000 penuh sampai tepi pada skala 95%. untuk peluncur melingkar di watchos dan wear os.
 
 site.brand.w1.idheading = identitas dan teks oranye
 

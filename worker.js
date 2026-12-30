@@ -619,6 +619,13 @@ async function route(request, env, { packaged, textFor }) {
       return Response.redirect(url.toString(), 301);
     }
 
+    // Published brand asset paths never 404. The watches use the light square now.
+    const retiredIcon = pathname.match(/^\/brand\/assets\/solstone\/(svg|png|pdf)\/app-icon-watch((?:-\d+)?\.(?:svg|png|pdf))$/);
+    if (retiredIcon) {
+      url.pathname = `/brand/assets/solstone/${retiredIcon[1]}/app-icon-cream${retiredIcon[2]}`;
+      return Response.redirect(url.toString(), 301);
+    }
+
     if (/^\/brands(?:\.html)?\/?$/.test(pathname)) {
       url.pathname = "/brand";
       return Response.redirect(url.toString(), 301);

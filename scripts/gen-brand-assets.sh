@@ -55,7 +55,6 @@ mark-error                        solstone/mark-error.svg
 app-icon-cream-squircle           solstone/app-icon/app-icon-cream-squircle.svg
 app-icon-cream                    solstone/app-icon/app-icon-cream.svg
 app-icon-dark                     solstone/app-icon/app-icon-dark.svg
-app-icon-watch                    solstone/app-icon/app-icon-watch.svg
 app-icon-transparent              solstone/app-icon/app-icon-transparent.svg
 journal-app-icon-cream-squircle   journal/app-icon/journal-app-icon-cream-squircle.svg
 lockup-solstone-app               solstone/lockup-solstone-app.svg

@@ -123,6 +123,19 @@ test("/brand/mark and its .html and slash forms 301 to /brand/logo with the quer
   }
 });
 
+test("the retired watch icon's published paths 301 to the light square, and each target is a file", async () => {
+  const env = { ASSETS: { fetch: async () => new Response("missing", { status: 404 }) } };
+  const names = ["svg/app-icon-watch.svg", "pdf/app-icon-watch.pdf", ...[16, 32, 64, 128, 256, 512, 1024].map((n) => `png/app-icon-watch-${n}.png`)];
+  for (const name of names) {
+    assert.ok(!existsSync(new URL(`public/brand/assets/solstone/${name}`, root)), `${name} is no longer a file`);
+    const response = await worker.fetch(new Request(`https://solstone.app/brand/assets/solstone/${name}`), env, {});
+    const target = `/brand/assets/solstone/${name.replace("app-icon-watch", "app-icon-cream")}`;
+    assert.equal(response.status, 301, name);
+    assert.equal(new URL(response.headers.get("location")).pathname, target);
+    assert.ok(existsSync(new URL(`public${target}`, root)), `${target} is a committed file`);
+  }
+});
+
 test("/brands and /brands/mark, the old solpbc.org paths on this domain, 301 to /brand and /brand/logo", async (t) => {
   t.mock.method(globalThis, "fetch", () => assert.fail("the redirect must not fetch"));
   const env = { ASSETS: { fetch: () => assert.fail("the redirect must not read an asset") } };
@@ -390,7 +403,6 @@ test("sticker masters: PNGs say 1024 dpi, PDF pages match the size in the name, 
     "solstone/svg/mark-offline.svg",
     "solstone/svg/mark-error.svg",
     "solstone/svg/app-icon-dark.svg",
-    "solstone/svg/app-icon-watch.svg",
     "solstone/svg/journal-app-icon-cream-squircle.svg",
   ]) {
     assert.ok(all.includes(member), `solstone.zip holds ${member}`);

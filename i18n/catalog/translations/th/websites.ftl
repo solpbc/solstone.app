@@ -4590,7 +4590,6 @@ site.brand.w1.alterror = โลโก้สถานะ { $slot-1 }: ข้อ�
 
 site.brand.w1.alticondark = ไอคอนแอป { $slot-1 } สี่เหลี่ยมสีเข้ม
 
-site.brand.w1.alticonwatch = ไอคอนแอป { $slot-1 } สำหรับนาฬิกา
 
 site.brand.w1.altjournalicon = ไอคอนแอป journal ไทล์รอตั้งค่า
 
@@ -4816,9 +4815,7 @@ site.brand.w1.icontransparent = โปร่งใส
 
 site.brand.w1.icontransparentnote = วงแหวนเปิดตรงกลาง ขนาด 100% เต็มขอบบนพื้นโปร่งใส สำหรับ windows, linux, ส่วนขยายเบราว์เซอร์, favicon และ Garmin
 
-site.brand.w1.iconwatch = นาฬิกา
 
-site.brand.w1.iconwatchnote = สีดำ OLED #000000 เต็มพื้นที่ที่ขนาด 95% สำหรับตัวเปิดแอปทรงกลมบน watchos และ wear os
 
 site.brand.w1.idheading = อัตลักษณ์ & ข้อความสีส้ม
 

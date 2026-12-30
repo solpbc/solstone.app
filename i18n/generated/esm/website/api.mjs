@@ -335,12 +335,6 @@ const MESSAGES = {
     arguments: [
     ],
   },
-  "site.brand.w1.alticonwatch": {
-    resourceKey: "m736974652e6272616e642e77312e616c7469636f6e7761746368",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
   "site.brand.w1.altjournalicon": {
     resourceKey: "m736974652e6272616e642e77312e616c746a6f75726e616c69636f6e",
     formatIntent: "text",
@@ -1009,18 +1003,6 @@ const MESSAGES = {
   },
   "site.brand.w1.icontransparentnote": {
     resourceKey: "m736974652e6272616e642e77312e69636f6e7472616e73706172656e746e6f7465",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.brand.w1.iconwatch": {
-    resourceKey: "m736974652e6272616e642e77312e69636f6e7761746368",
-    formatIntent: "text",
-    arguments: [
-    ],
-  },
-  "site.brand.w1.iconwatchnote": {
-    resourceKey: "m736974652e6272616e642e77312e69636f6e77617463686e6f7465",
     formatIntent: "text",
     arguments: [
     ],

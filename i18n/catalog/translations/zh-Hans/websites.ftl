@@ -4590,7 +4590,6 @@ site.brand.w1.alterror = { $slot-1 } 状态标志：错误
 
 site.brand.w1.alticondark = { $slot-1 } 应用图标，深色方形
 
-site.brand.w1.alticonwatch = { $slot-1 } 应用图标，手表
 
 site.brand.w1.altjournalicon = journal 应用图标，等待卡片
 
@@ -4816,9 +4815,7 @@ site.brand.w1.icontransparent = 透明
 
 site.brand.w1.icontransparentnote = 中心镂空，100% 满版透明背景。用于 windows、linux、浏览器扩展、网站图标和 Garmin。
 
-site.brand.w1.iconwatch = 手表
 
-site.brand.w1.iconwatchnote = 满版 OLED 纯黑 #000000，95% 比例。用于 watchos 和 wear os 上的圆形启动器。
 
 site.brand.w1.idheading = 识别色与橙色文字
 

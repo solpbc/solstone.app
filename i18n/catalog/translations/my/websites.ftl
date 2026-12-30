@@ -4590,7 +4590,6 @@ site.brand.w1.alterror = { $slot-1 } အခြေအနေပြ လိုဂိ
 
 site.brand.w1.alticondark = { $slot-1 } အက်ပ်အိုင်ကွန်၊ အမှောင် စတုရန်း
 
-site.brand.w1.alticonwatch = { $slot-1 } အက်ပ်အိုင်ကွန်၊ လက်ပတ်နာရီ
 
 site.brand.w1.altjournalicon = ဂျာနယ်အက်ပ် အိုင်ကွန်၊ စောင့်နေသည့် tile
 
@@ -4816,9 +4815,7 @@ site.brand.w1.icontransparent = ဖောက်မြင်ရ
 
 site.brand.w1.icontransparentnote = ဖောက်မြင်ရသည့် နောက်ခံပေါ်တွင် အလယ်အပွင့်နှင့် အစွန်းအထိ 100% ပုံစံ။ windows၊ linux၊ ဘရောက်ဇာ အက်ပ်တိုးချဲ့ချက်များ၊ favicon များနှင့် Garmin အတွက်။
 
-site.brand.w1.iconwatch = လက်ပတ်နာရီ
 
-site.brand.w1.iconwatchnote = အစွန်းအထိ ဖြည့်ထားသည့် OLED အနက်ရောင် #000000 (95% အရွယ်အစား)။ watchos နှင့် wear os ပေါ်ရှိ စက်ဝိုင်းပုံ အက်ပ်ဖွင့်ရာများအတွက်။
 
 site.brand.w1.idheading = အမှတ်လက္ခဏာနှင့် လိမ္မော်ရောင် စာသား
 

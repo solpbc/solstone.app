@@ -96,7 +96,6 @@ site.brand.w1.alterror = logo trạng thái { $slot-1 }: lỗi
 
 site.brand.w1.alticondark = biểu tượng ứng dụng { $slot-1 }, hình vuông tối
 
-site.brand.w1.alticonwatch = biểu tượng ứng dụng { $slot-1 }, đồng hồ
 
 site.brand.w1.altjournalicon = biểu tượng ứng dụng journal, ô chờ
 
@@ -322,9 +321,7 @@ site.brand.w1.icontransparent = nền trong suốt
 
 site.brand.w1.icontransparentnote = vòng giữa mở, tràn sát mép 100% trên nền trong suốt. cho windows, linux, tiện ích mở rộng trình duyệt, favicon và Garmin.
 
-site.brand.w1.iconwatch = đồng hồ
 
-site.brand.w1.iconwatchnote = nền đen OLED #000000 tràn viền ở tỷ lệ 95%. cho trình khởi chạy tròn trên watchos và wear os.
 
 site.brand.w1.idheading = nhận diện & chữ cam
 

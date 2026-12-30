@@ -8,7 +8,7 @@ what's in this zip
          (healthy uses mark.svg; plus mark-connecting, mark-connecting-animated,
          mark-attention, mark-paused, mark-offline, mark-error), stacked and
          horizontal lockups (full color and white), solstone app icons
-         (cream-squircle, cream, dark, watch, transparent), and the generic
+         (cream-squircle, cream, dark, transparent), and the generic
          journal app icon (journal-app-icon-cream-squircle).
   png/   raster ladders rendered directly from SVG (16, 32, 64, 128, 256, 512,
          1024 px) for every static SVG above.

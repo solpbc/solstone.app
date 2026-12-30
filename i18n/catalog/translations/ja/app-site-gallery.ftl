@@ -98,7 +98,6 @@ site.brand.w1.alterror = { $slot-1 }のステータスロゴ: エラー
 
 site.brand.w1.alticondark = { $slot-1 }のアプリアイコン、ダークの正方形
 
-site.brand.w1.alticonwatch = { $slot-1 }のアプリアイコン、スマートウォッチ
 
 site.brand.w1.altjournalicon = journalアプリのアイコン、待機用タイル
 
@@ -324,9 +323,7 @@ site.brand.w1.icontransparent = 透明
 
 site.brand.w1.icontransparentnote = 中央は開いたままで、透明の地の端から端まで100%。windows、linux、ブラウザの拡張機能、ファビコン、Garmin用です。
 
-site.brand.w1.iconwatch = スマートウォッチ
 
-site.brand.w1.iconwatchnote = 余白のない有機ELの黒#000000、縮尺95%。watchosとwear osの円形ランチャー用です。
 
 site.brand.w1.idheading = ロゴの色とオレンジのテキスト
 

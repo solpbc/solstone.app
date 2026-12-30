@@ -7,7 +7,6 @@
   --toc-hover: var(--cream);
   --checker-a: #F4ECE0;
   --checker-b: #E7DCC9;
-  --watch-stage: #EFE4CF;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -15,7 +14,6 @@
     --toc-hover: var(--cream-bright);
     --checker-a: #312923;
     --checker-b: #26201B;
-    --watch-stage: #332820;
   }
 }
 
@@ -314,7 +312,6 @@
 .spec .stage.cream { background: #FCF3E4; }
 .spec .stage.light { background: #FEFCF8; }
 .spec .stage.dark { background: #1A1A1A; }
-.spec .stage.watch-ground { background: var(--watch-stage); }
 .spec .stage.checker {
   background-color: var(--checker-a);
   background-image:
@@ -331,7 +328,6 @@
 .spec .stage svg.lockup-h { width: 100%; height: auto; max-height: 76px; }
 .spec .stage img.appicon { width: 104px; height: 104px; display: block; }
 .spec .stage img.appicon.framed { border-radius: 6px; outline: 1px solid rgba(26, 26, 26, 0.12); }
-.spec .stage img.appicon.watch-round { border-radius: 50%; outline: 1px solid rgba(252, 243, 228, 0.2); }
 .spec .stage img.qr { width: 148px; height: 148px; display: block; border-radius: 8px; }
 
 /* reduced motion: connecting status logo falls back to static frame */
