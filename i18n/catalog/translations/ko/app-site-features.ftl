@@ -576,7 +576,7 @@ site.features.apersonspageinthejournal.v2 = 저널 속 한 사람의 페이지�
 
 site.features.apictureattheminuteitwas = 찍은 바로 그 시각에 놓인 사진.
 
-site.features.apictureinthejournalwithits = 설명이 붙은 저널 속 사진
+site.features.apictureinthejournalwithits = 내 저널이 생성한 설명이 붙은 저널 속 사진
 
 site.features.applehealthouraandstravashownas = 들어온 그대로 보여 주는 Apple Health, Oura, { $slot-1 }, Garmin 데이터. 평균도 비교도 없어요.
 
@@ -594,7 +594,7 @@ site.features.atranscriptlinewithapossiblename = 한 단어 옆에 가능한 이
 
 site.features.backupsencryptedbeforetheyleave = 기기를 떠나기 전에 암호화되는 백업{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = Bluesky나 Atmosphere 계정을 하나 이상 연결하면 공개 게시물, 답글, 인용, 재게시, 좋아요, Standard.site 글을 가져와요. 로그인은 계정을 확인할 뿐, 그 계정에 게시하거나 무언가를 변경할 권한을 요청하지 않아요. 내 저널은 계정의 호스트에서 직접 읽어요. 항목을 저장하기 전에 어떤 종류를 얼마나 이전까지 가져올지 고를 수 있고, 연결을 끊어도 이미 내 저널에 있는 것은 그대로 남아요.
+site.features.blueskybody = Bluesky나 Atmosphere 계정을 하나 이상 연결하면 공개 게시물, 답글, 인용, 재게시, 좋아요, Standard.site 및 WhiteWind 글을 가져와요. 로그인은 계정을 확인할 뿐, 그 계정에 게시하거나 무언가를 변경할 권한을 요청하지 않아요. 내 저널은 계정의 호스트에서 직접 읽어요. 항목을 저장하기 전에 어떤 종류를 얼마나 이전까지 가져올지 고를 수 있고, 연결을 끊어도 이미 내 저널에 있는 것은 그대로 남아요.
 
 site.features.blueskyhead = Bluesky와 Atmosphere 게시물
 
@@ -608,7 +608,7 @@ site.features.bydefaultaheadsetmicrophoneisused = 헤드셋 마이크는 기본�
 
 site.features.calendarsstartoff = 캘린더는 꺼진 상태로 시작해요{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 }, Gemini 내보내기 파일, Telegram과 Slack 채팅 내보내기 파일, Evernote, Google Keep, Apple 일기, Day One, Daylio, WordPress, Blogger, Tumblr, LiveJournal, Dreamwidth의 옛 블로그, mac용 solstone 앱을 통한 Apple 메모, 오디오 보관함, Fireflies와 Whisper의 전사문, 캘린더, 사진, PDF를 가져올 수 있어요. 항목이나 게시물은 저마다의 날짜에 놓여요. AI 채팅 내보내기 파일은 파일 이름이 아니라 안에 든 내용으로 알아봐요. mac, windows, linux에서는 solstone 앱의 가져오기 화면이 다운로드 폴더나 다른 로컬 폴더에 내 저널이 지원하는 내보내기 파일이 있는지 한 번 또는 되풀이해서 확인할 수도 있고, 무엇을 가져올지는 직접 골라요.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 }, Gemini 내보내기 파일, Telegram과 Slack 채팅 내보내기 파일, Evernote, Google Keep, Mem, Apple 일기, Day One, Daylio, WordPress, Blogger, Tumblr, LiveJournal, Dreamwidth의 옛 블로그, mac용 solstone 앱을 통한 Apple 메모, 오디오 보관함, Fireflies와 Whisper의 전사문, 캘린더, 사진, PDF를 가져올 수 있어요. 항목이나 게시물은 저마다의 날짜에 놓여요. AI 채팅 내보내기 파일은 파일 이름이 아니라 안에 든 내용으로 알아봐요. mac, windows, linux에서는 solstone 앱의 가져오기 화면이 다운로드 폴더나 다른 로컬 폴더에 내 저널이 지원하는 내보내기 파일이 있는지 한 번 또는 되풀이해서 확인할 수도 있고, 무엇을 가져올지는 직접 골라요.
 
 site.features.checkingandleaving = 확인하기와 떠나기
 
@@ -694,7 +694,7 @@ site.features.howanagentreachesyourjournal = 에이전트가 내 저널에 연�
 
 site.features.howlongoriginalmediaiskept = 원본 미디어를 보관하는 기간.
 
-site.features.importbody = 내 저널에서 가져오기 화면을 여세요. LinkedIn 내보내기 파일은 LinkedIn을, Facebook 내보내기 파일에 들어 있는 Messenger 채팅은 Facebook을 선택한 다음 ZIP을 업로드하세요.
+site.features.importbody = 내 저널에서 가져오기 화면을 여세요. LinkedIn 내보내기 파일은 LinkedIn을, Facebook 내보내기 파일에 들어 있는 게시물, 댓글, 이벤트, Messenger 채팅은 Facebook을 선택한 다음 ZIP을 업로드하세요.
 
 site.features.importedtranscriptskeeptheirownwordsand = 가져온 전사문은 원래의 말과 시각을 유지해요{ $slot-1 }#{ $slot-2 }
 
@@ -702,7 +702,7 @@ site.features.importtitle = LinkedIn과 Messenger
 
 site.features.ittakesinthewordsona.v2 = 확장 프로그램은 페이지의 글과 바뀐 내용을 받고, 그 모두가 내 저널에 들어가요. 주소에서 검색어와 로그인 세부 정보를 빼고, 시크릿 창에서는 결코 실행되지 않아요.
 
-site.features.languagesbody = 영어, 라틴 아메리카 스페인어, 브라질 포르투갈어, 독일어, 이탈리아어, 프랑스어, 인도네시아어, 태국어, 힌디어, 텔루구어, 버마어, 일본어, 한국어, 중국어(간체)를 지원해요. 앱과 웹사이트, 브라우저 확장 프로그램은 기기나 브라우저의 언어를 따라가요. 내 저널은 저널 앱이나 solstone 명령, 또는 windows, linux, iphone, ipad, android의 solstone 앱에서 열면 그 언어를 따라가요. 설정에서 저널 요약의 언어로 버마어를 뺀 나머지를 고를 수 있고, 전사는 영어와 여러 유럽 언어를 지원해요.
+site.features.languagesbody = 영어, 라틴 아메리카 스페인어, 브라질 포르투갈어, 독일어, 이탈리아어, 프랑스어, 인도네시아어, 태국어, 힌디어, 텔루구어, 버마어, 일본어, 한국어, 중국어(간체)를 지원해요. 앱과 웹사이트, 브라우저 확장 프로그램은 기기나 브라우저의 언어를 따라가요. 내 저널은 저널 앱이나 solstone 명령, 또는 windows, linux, iphone, ipad, android의 solstone 앱에서 열면 그 언어를 따라가요. 설정에서 저널 요약의 언어로 버마어를 뺀 나머지를 고를 수 있어요. 전사는 영어와 여러 유럽 언어를 지원해요. linux, windows, apple silicon mac 중 어느 것이든, 내 저널이 있는 컴퓨터에서는 표준 중국어, 힌디어, 태국어, 텔루구어, 버마어, 인도네시아어, 한국어, 일본어 전사도 지원해요.
 
 site.features.languageshead = 내 언어로 쓰는 solstone
 
@@ -729,6 +729,10 @@ site.features.lockbody = 대시보드에 PIN을 설정하거나, mac, windows, a
 site.features.lockhead = 대시보드 잠그기
 
 site.features.lunchmoneybody = 직접 발급받은 API 토큰으로 Lunch Money를 연결하고 어떤 계정을 가져올지 고르세요. 전체 내역이 최신 것부터 들어오고, 거래는 저마다의 날짜에 놓이며, 새 거래와 수정된 거래도 따라 들어와요. 내 저널은 Lunch Money에서 아무것도 변경하지 않고, 합계나 예산, 추세도 보여 주지 않아요. 요약에는 금액이 빠지고, 에이전트는 직접 허용해야만 금액을 볼 수 있어요.
+
+site.features.entitieshead = 계속 나오는 사람, 장소, 프로젝트
+
+site.features.entitiesbody = 저마다 내 저널에 따로 메모가 생기고, 조직도 마찬가지예요. 장소는 읽거나 듣기만 한 곳이어도 포함돼요. 내 저널이 친구, 고양이, 은행처럼 한두 단어로 된 레이블을 붙일 수 있지만, 직접 입력한 레이블은 절대 바꾸지 않아요.
 
 site.features.lunchmoneyhead = Lunch Money 거래
 
@@ -816,7 +820,7 @@ site.features.seeitinajournalanagent.v2 = 저널에서 보기: 각각 삭제 버
 
 site.features.seeitinajournalaperson.v2 = 저널에서 보기: 저널 속 한 사람의 페이지와 그 사람을 위해 고른 사진
 
-site.features.seeitinajournalapicture = 저널에서 보기: 설명이 붙은 저널 속 사진
+site.features.seeitinajournalapicture = 저널에서 보기: 내 저널이 생성한 설명이 붙은 저널 속 사진
 
 site.features.seeitinajournalatranscript = 저널에서 보기: 한 단어 옆에 가능한 이름이 표시된 전사문 한 줄
 
@@ -892,7 +896,7 @@ site.features.thatsnotrightchangesthejournal = "사실과 다름"이 저널을 �
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "사실과 다름"이 저널을 바꿔요{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = 오디오, 내 저널이 거기에서 알아들은 것, 저널의 요약, 내가 수정한 내용은 서로 다른 것으로 보관돼요.
+site.features.theaudiowhatyourjournalrecognizedin = 말한 내용, 말한 사람, 저널의 요약, 내가 수정한 내용은 서로 다른 것으로 보관돼요.
 
 site.features.thedemojournals2025asa.v2 = 데모 저널의 2025년을 나타낸 날짜 그리드. 날마다 담긴 활동의 수에 따라 색이 다름
 
@@ -944,7 +948,7 @@ site.features.thesolstoneappforlinuxtakesin = { $slot-2 }용 { $slot-1 } 앱은 
 
 site.features.thesolstoneextensiontakesintextnot = { $slot-1 } 확장 프로그램은 그림이 아니라 텍스트를 받아요{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = 내 저널에 추가한 소스는 원문 그대로 보관되고, 생성된 요약은 언제나 따로 있어요.
+site.features.thesourcesyouaddtoyourjournal = 생성된 요약은 언제나 따로 있고, 내 저널이 소스에서 받아 보관하는 내용을 절대 고쳐 쓰지 않아요.
 
 site.features.thethatsnotrightmenuon.v2 = 회의에서 연 { $slot-1 }사실과 다름{ $slot-2 } 메뉴와 세 가지 선택지
 
