@@ -4606,8 +4606,8 @@
   "catalog/translations/ko/app-lines.ftl": "85dc602a3c648bb798db53dfa600c717ea86184c197d6643e8b4a53ffebd9813",
   "catalog/translations/ko/app-notices.ftl": "c5c4e6fb51105e3cd8251f920040b2fce3dc155f83eec0cb62cb484a1e5edbbb",
   "catalog/translations/ko/app-renewal.ftl": "c704807982bc09f654929fbb8d267fcd4a67cece2d06c0c980d064818706b2b4",
-  "catalog/translations/ko/app-site-features.ftl": "33bd38449856bef647928edc9b1c9c5308a006d63ca1b4c76adec34d7aaa6146",
-  "catalog/translations/ko/app-site-gallery.ftl": "087ce28b3fa9ef5e22bd95bdff238909713cc1afe625596ae60ac092d8b5a81d",
+  "catalog/translations/ko/app-site-features.ftl": "fcdc21159283dff1a6f3872934c838067bc4f177aeeefc5eae66856721a789da",
+  "catalog/translations/ko/app-site-gallery.ftl": "47fc1de9a3558691a24c6d14210321c77eb8a574c3552cb8a70fd0d888e8fd39",
   "catalog/translations/ko/app-terms.ftl": "302bf6bb4e849d38af8c023e8f6b360b47027afda9a73f0aa6ec08794b34ba2c",
   "catalog/translations/ko/app-withdrawal.ftl": "9216d8a7712143ae7f2e8ae28f18d64ac5829a296d129b28b281410b7d9c4804",
   "catalog/translations/mr/app-account-tail.ftl": "eb3b6294c1d5d81f89ef120fba8babc9d30de505304ccafb00dbc2fd9ed32dce",
@@ -4707,6 +4707,6 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "76e5aa987a317cf012b8eb27df18405f7eae15f451b433d5fb31ccceb45f3b60",
-  "generated/esm/website/catalogs.mjs": "fd5e56eab5287669a71e398ef6c5e4e9a54893ceced05e334886ec3681570a36",
+  "generated/esm/website/catalogs.mjs": "9ec288c8c0247de3a5ddeee63d3003075deaae549aadef72b3772fe5347d372b",
   "generated/terms-locales.mjs": "c1b1aea0933d076328f50534a25d861baa3d8c7e96c74e5d9cfb4906677e3209"
 }

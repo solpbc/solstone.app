@@ -896,7 +896,7 @@ site.features.thatsnotrightchangesthejournal = "사실과 다름"이 저널을 �
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "사실과 다름"이 저널을 바꿔요{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = 말한 내용, 말한 사람, 저널의 요약, 내가 수정한 내용은 서로 다른 것으로 보관돼요.
+site.features.theaudiowhatyourjournalrecognizedin = 무슨 말을 했는지, 누가 말했는지, 저널의 요약, 내가 수정한 내용은 각각 따로 보관돼요.
 
 site.features.thedemojournals2025asa.v2 = 데모 저널의 2025년을 나타낸 날짜 그리드. 날마다 담긴 활동의 수에 따라 색이 다름
 

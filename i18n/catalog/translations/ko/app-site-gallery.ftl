@@ -2144,7 +2144,7 @@ site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }누가 말했
 
 site.featuresevidence.yourcorrectionyou = 내 수정{ $slot-1 }나{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = 내 저널은 말한 내용, 말한 사람, 저널이 쓴 요약, 직접 수정한 것을 서로 다른 것으로 보관해요. 하루를 읽어 내는 일은 기억에 더해질 뿐, 말한 내용을 절대 고쳐 쓰지 않아요. { $slot-1 }수정{ $slot-2 }은 내 것이고, 되돌릴 수 있어요.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = 내 저널은 무슨 말을 했는지, 누가 말했는지, 저널이 쓴 요약, 내가 수정한 내용을 각각 따로 보관해요. 하루를 해석한 내용은 기억에 더해질 뿐, 말한 내용을 절대 고쳐 쓰지 않아요. { $slot-1 }수정{ $slot-2 }은 내 것이고, 되돌릴 수 있어요.
 
 site.home.altday = "Tuesday, before light": 윌리엄의 저널 속 하루를 그린 삽화 일기 페이지, 배경은 촛불을 밝힌 방
 
