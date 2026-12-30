@@ -1332,7 +1332,7 @@ site.features.apersonspageinthejournal.v2 = la página de una persona en el diar
 
 site.features.apictureattheminuteitwas = una foto, en el minuto en que se tomó.
 
-site.features.apictureinthejournalwithits = una foto en el diario con su leyenda
+site.features.apictureinthejournalwithits = una imagen en el diario con la descripción que generó tu diario
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } y Garmin, tal como llegaron, sin promedios ni comparaciones.
 
@@ -1354,7 +1354,7 @@ site.features.bydefaultaheadsetmicrophoneisused = de forma predeterminada, el mi
 
 site.features.calendarsstartoff = los calendarios empiezan desactivados{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportaciones de { $slot-1 }, { $slot-2 } y Gemini, exportaciones de chats de Telegram y Slack, Evernote, Google Keep, Diario de Apple, Day One, Daylio, blogs antiguos de WordPress, Blogger, Tumblr, LiveJournal y Dreamwidth, Notas de Apple mediante la app de solstone para mac, colecciones de audio, transcripciones de Fireflies y Whisper, calendarios, fotos y PDF. cada entrada o publicación queda en su propia fecha. las exportaciones de chats de IA se reconocen por su contenido, no por el nombre del archivo. en mac, windows y linux, la importación en la app de solstone también puede revisar Descargas u otra carpeta local en busca de exportaciones compatibles con tu diario, una sola vez o en revisiones periódicas, y tú eliges qué incorporar.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportaciones de { $slot-1 }, { $slot-2 } y Gemini, exportaciones de chats de Telegram y Slack, Evernote, Google Keep, Mem, Diario de Apple, Day One, Daylio, blogs antiguos de WordPress, Blogger, Tumblr, LiveJournal y Dreamwidth, Notas de Apple mediante la app de solstone para mac, colecciones de audio, transcripciones de Fireflies y Whisper, calendarios, fotos y PDF. cada entrada o publicación queda en su propia fecha. las exportaciones de chats de IA se reconocen por su contenido, no por el nombre del archivo. en mac, windows y linux, la importación en la app de solstone también puede revisar Descargas u otra carpeta local en busca de exportaciones compatibles con tu diario, una sola vez o en revisiones periódicas, y tú eliges qué incorporar.
 
 site.features.checkingandleaving = revisar y salir
 
@@ -1508,7 +1508,7 @@ site.features.seeitinajournalanagent.v2 = verlo en un diario: los recuerdos de u
 
 site.features.seeitinajournalaperson.v2 = verlo en un diario: la página de una persona en el diario, con la foto elegida para ella
 
-site.features.seeitinajournalapicture = verlo en un diario: una imagen en el diario con su pie de foto
+site.features.seeitinajournalapicture = verlo en un diario: una imagen en el diario con la descripción que generó tu diario
 
 site.features.seeitinajournalatranscript = verlo en un diario: una línea de transcripción con un nombre posible junto a una palabra
 
@@ -1556,7 +1556,7 @@ site.features.thatsnotrightchangesthejournal = "eso no es correcto" cambia el di
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "eso no es correcto" cambia el diario{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = el audio, lo que tu diario reconoció en él, el resumen del diario y tus correcciones se conservan como cosas distintas.
+site.features.theaudiowhatyourjournalrecognizedin = lo que se dijo, quién lo dijo, el resumen del diario y tus correcciones se conservan como cosas distintas.
 
 site.features.thedemojournals2025asa.v2 = el 2025 del diario de demostración como una cuadrícula de días, cada uno coloreado según cuántas actividades guarda
 
@@ -1608,7 +1608,7 @@ site.features.thesolstoneappforlinuxtakesin = la app de { $slot-1 } para { $slot
 
 site.features.thesolstoneextensiontakesintextnot = la extensión de { $slot-1 } recibe texto, no imágenes{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = las fuentes que añades a tu diario se conservan tal cual, y los resúmenes generados están siempre separados.
+site.features.thesourcesyouaddtoyourjournal = los resúmenes generados están siempre separados y nunca reescriben lo que tu diario conserva de tus fuentes.
 
 site.features.thethatsnotrightmenuon.v2 = el menú { $slot-1 }eso no es correcto{ $slot-2 } de una reunión, con sus tres opciones
 
@@ -2148,7 +2148,7 @@ site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quién habló
 
 site.featuresevidence.yourcorrectionyou = tu corrección{ $slot-1 }tú{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = tu diario guarda por separado el audio, lo que reconoció, su resumen y tus correcciones. una interpretación de tu día complementa un recuerdo y nunca reescribe lo que se dijo. { $slot-1 }una corrección{ $slot-2 } es tuya y puedes retirarla.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = tu diario guarda por separado lo que se dijo, quién lo dijo, su resumen y tus correcciones. una interpretación de tu día complementa un recuerdo y nunca reescribe lo que se dijo. { $slot-1 }una corrección{ $slot-2 } es tuya y puedes retirarla.
 
 site.index.alwayslocal = siempre local
 
@@ -4455,9 +4455,11 @@ site.chrome.blog = blog
 site.integrate.listentitiesalsotakesquerytexttofind = { $slot-1 } también acepta { $slot-2 }: texto que se busca en cualquier parte del nombre de una entidad, sin distinguir mayúsculas de minúsculas. no puede estar en blanco y puede tener hasta 256 bytes antes de quitar los espacios de ambos extremos. en una conexión que lee todo tu diario, también busca en cualquier parte de los alias. para leer la página siguiente, pasa { $slot-3 } y repite { $slot-2 } exactamente igual, salvo los espacios de ambos extremos.
 
 site.integrate.onaconnectionthatreadsyourwholejournaland = en una conexión que lee todo tu diario y tiene entidades, un agente también puede encontrar a una persona o a otra entidad por uno de sus alias guardados. en estas entradas un alias debe coincidir por completo: { $slot-1 } de { $slot-2 }, { $slot-7 } y { $slot-3 }, { $slot-4 } de { $slot-3 } y { $slot-5 }, donde también funciona tu propio alias. solo { $slot-10 } de { $slot-9 } coincide también con una parte de un alias. una búsqueda cuyas palabras simples son exactamente un alias devuelve la entidad junto con los resultados en { $slot-6 }, salvo que tenga fecha, ponga { $slot-8 } en true o esté limitada a tipos que excluyen entidades. la búsqueda sigue usando las palabras que diste. { $slot-1 } y { $slot-4 } no coinciden con tu propio alias ni con los alias de las entidades que ocultaste. una conexión que solo puede leer ciertas facetas, o una sin entidades, no coincide con alias. los resultados no muestran los alias.
-site.features.blueskybody = conecta una o más cuentas de Bluesky o Atmosphere para traer publicaciones públicas, respuestas, citas, republicaciones, me gusta y artículos de Standard.site. al iniciar sesión se verifica la cuenta sin pedir permiso para publicar ni cambiar nada en ella, y tu diario lee directamente del host de tu cuenta. antes de guardar nada, eliges qué tipos y hasta dónde retroceder, y al desconectar se conserva lo que ya está en tu diario.
+site.features.blueskybody = conecta una o más cuentas de Bluesky o Atmosphere para traer publicaciones públicas, respuestas, citas, republicaciones, me gusta y artículos de Standard.site y WhiteWind. al iniciar sesión se verifica la cuenta sin pedir permiso para publicar ni cambiar nada en ella, y tu diario lee directamente del host de tu cuenta. antes de guardar nada, eliges qué tipos y hasta dónde retroceder, y al desconectar se conserva lo que ya está en tu diario.
+
 site.features.blueskyhead = tus publicaciones de Bluesky y Atmosphere
-site.features.languagesbody = inglés, español latinoamericano, portugués de Brasil, alemán, italiano, francés, indonesio, tailandés, hindi, telugu, birmano, japonés, coreano y chino simplificado. las apps, los sitios web y la extensión del navegador siguen el idioma de tu dispositivo o de tu navegador, y tu diario lo sigue cuando se abre desde la app del diario, el comando solstone o la app de solstone en windows, linux, iphone, ipad o android. en la configuración, puedes elegir cualquiera de estos salvo el birmano para los resúmenes de tu diario, y la transcripción abarca inglés y muchos idiomas europeos.
+site.features.languagesbody = inglés, español latinoamericano, portugués de Brasil, alemán, italiano, francés, indonesio, tailandés, hindi, telugu, birmano, japonés, coreano y chino simplificado. las apps, los sitios web y la extensión del navegador siguen el idioma de tu dispositivo o de tu navegador, y tu diario lo sigue cuando se abre desde la app del diario, el comando solstone o la app de solstone en windows, linux, iphone, ipad o android. en la configuración, puedes elegir cualquiera de estos salvo el birmano para los resúmenes de tu diario. la transcripción abarca inglés y muchos idiomas europeos. en la computadora de tu diario, ya sea linux, windows o una mac con apple silicon, la transcripción también abarca mandarín, hindi, tailandés, telugu, birmano, indonesio, coreano y japonés.
+
 site.features.languageshead = solstone en tu idioma
 site.features.lockbody = configura un PIN para tu panel o ábrelo con tu huella digital, rostro o contraseña en mac, windows, android, iphone y ipad. es para cuando alguien toma tu teléfono o se sienta frente a tu computadora. lo que compartes sigue entrando en tu diario y tus agentes siguen funcionando.
 site.features.lockhead = bloquea tu panel
@@ -4546,7 +4548,8 @@ site.features.glowbody = abre glow para decir en voz alta un pensamiento o escri
 site.features.tiletitle = mosaicos
 site.features.tilebody = un agente puede sugerir un mosaico para tu diario. tú decides si agregarlo.
 site.features.importtitle = LinkedIn y Messenger
-site.features.importbody = abre importaciones en tu diario. elige LinkedIn para tu exportación de LinkedIn o Facebook para los chats de Messenger de tu exportación de Facebook, y luego sube el ZIP.
+site.features.importbody = abre importaciones en tu diario. elige LinkedIn para tu exportación de LinkedIn o Facebook para las publicaciones, los comentarios, los eventos y los chats de Messenger de tu exportación de Facebook, y luego sube el ZIP.
+
 site.features.sharingguide = cómo funciona el uso compartido
 site.features.storebuilds = en iphone y ipad, un idioma recién agregado llega primero a TestFlight, así que es posible que la versión del App Store todavía no lo incluya.
 site.features.watchbuilds = la descarga directa para wear os puede ir por delante de la de Google Play.
@@ -5076,7 +5079,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sobre { $slot-1 }#E8913A{ $s
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto naranja en modo oscuro) · 6.96:1 / 7.50:1 / 8.18:1 · { $slot-3 }pasa (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = el logo de { $slot-1 } es una sola receta en cada superficie: anillo #E8913A con rayos #FFCC33. como el logo es un gráfico y no texto, las reglas WCAG de contraste de texto no se le aplican, y el naranja sol funciona sobre crema y blanco. el texto naranja es distinto. sobre blanco, crema de superficie y crema de mosaico, el texto y los enlaces naranjas de tamaño normal usan #A15F17 (supera 4.5:1 sobre los tres; usa #1A1A1A sobre tinte naranja y tonos), mientras que los anillos de enfoque y el texto grande pueden usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fondo gráfico, #E8913A da 7.08:1 para el logo y la decoración, mientras que ambos naranjas de texto en claro no superan 4.5:1 (#B06A1A en 4.08:1, #A15F17 en 3.45:1), así que el texto sobre tinta pura usa blanco #FFFFFF. en modo oscuro de web y apps, el texto y el enfoque naranjas usan #F2A451 (6.96:1 sobre #332820, 7.50:1 sobre #2B231C, 8.18:1 sobre #221C19), y los botones principales siempre mantienen tinta oscura #1A1A1A sobre #E8913A plano (7.08:1).
+site.brand.w1.wcagbody = el logo de { $slot-1 } a todo color es una sola receta en cada superficie: anillo #E8913A con rayos #FFCC33 (con variantes en blanco y en tinta para fondos oscuros y monocromáticos). como el logo es un gráfico y no texto, las reglas WCAG de contraste de texto no se le aplican, y el naranja sol funciona sobre crema y blanco. el texto naranja es distinto. sobre blanco, crema de superficie y crema de mosaico, el texto y los enlaces naranjas de tamaño normal usan #A15F17 (supera 4.5:1 sobre los tres; usa #1A1A1A sobre tinte naranja y tonos), mientras que los anillos de enfoque y el texto grande pueden usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fondo gráfico, #E8913A da 7.08:1 para el logo y la decoración, mientras que ambos naranjas de texto del modo claro no superan 4.5:1 (#B06A1A en 4.08:1, #A15F17 en 3.45:1), así que el texto sobre tinta pura usa blanco #FFFFFF. en modo oscuro de web y apps, el texto y el enfoque naranjas usan #F2A451 (6.96:1 sobre #332820, 7.50:1 sobre #2B231C, 8.18:1 sobre #221C19), y los botones principales siempre mantienen tinta oscura #1A1A1A sobre #E8913A plano (7.08:1).
 
 site.brand.w1.wcagheading = naranja: logo vs. texto y contraste WCAG
 
@@ -5471,3 +5474,8 @@ site.brandsystem.onanobjectthewordcomesfrom.v2 = en un objeto la palabra sale de
 site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = el dayground recorta y desvanece el logo a propósito, y un objeto que lleva [un momento del dayground]({ $slot-1 } también recorta el logo. en cualquier otro lugar, deja el logo como está.
 
 site.llmstxt.brandmd = [Marca (texto plano)]({ $slot-1 } la guía de marca de { $slot-2 } como un solo archivo markdown de texto plano para agentes de código: URL de recursos, logos de estado, colores, tokens oscuros, geometría del sistema y voz.
+
+site.features.entitiesbody = cada uno tiene sus propias notas en tu diario, incluidas las organizaciones. un lugar cuenta incluso si solo leíste u oíste hablar de él. tu diario puede agregar una etiqueta, una o dos palabras como amigo, gato o banco, y nunca cambia una etiqueta que tú escribiste.
+
+site.features.entitieshead = las personas, lugares y proyectos que siguen apareciendo
+

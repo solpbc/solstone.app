@@ -1508,7 +1508,7 @@ site.features.apersonspageinthejournal.v2 = la page d’une personne dans le jou
 
 site.features.apictureattheminuteitwas = une photo, à la minute où elle a été prise.
 
-site.features.apictureinthejournalwithits = une photo dans le journal avec sa légende
+site.features.apictureinthejournalwithits = une photo dans le journal, avec la description générée par ton journal
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } et Garmin, tels qu’ils ont été reçus, sans moyenne ni comparaison.
 
@@ -1536,7 +1536,7 @@ site.features.bydefaultaheadsetmicrophoneisused = par défaut, le micro d’un c
 
 site.features.calendarsstartoff = les calendriers sont désactivés au départ{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = exports de { $slot-1 }, { $slot-2 } et Gemini, exports de discussions Telegram et Slack, Evernote, Google Keep, Apple Journal, Day One, Daylio, anciens blogs WordPress, Blogger, Tumblr, LiveJournal et Dreamwidth, Apple Notes via l’app solstone pour mac, archives audio, transcriptions de Fireflies et Whisper, calendriers, photos et PDF. chaque entrée ou publication arrive à sa propre date. les exports de discussions avec une IA sont reconnus par leur contenu, sans tenir compte de leur nom de fichier. sur mac, windows et linux, l’importation dans l’app solstone peut aussi vérifier Téléchargements ou un autre dossier local pour trouver des exports pris en charge par ton journal, une fois ou de façon répétée, et tu choisis ce que tu veux importer.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = exports de { $slot-1 }, { $slot-2 } et Gemini, exports de discussions Telegram et Slack, Evernote, Google Keep, Mem, Apple Journal, Day One, Daylio, anciens blogs WordPress, Blogger, Tumblr, LiveJournal et Dreamwidth, Apple Notes via l’app solstone pour mac, archives audio, transcriptions de Fireflies et Whisper, calendriers, photos et PDF. chaque entrée ou publication arrive à sa propre date. les exports de discussions avec une IA sont reconnus par leur contenu, sans tenir compte de leur nom de fichier. sur mac, windows et linux, l’importation dans l’app solstone peut aussi vérifier Téléchargements ou un autre dossier local pour trouver des exports pris en charge par ton journal, une fois ou de façon répétée, et tu choisis ce que tu veux importer.
 
 site.features.checkingandleaving = vérifier et partir
 
@@ -1704,7 +1704,7 @@ site.features.seeitinajournalanagent.v2 = voir dans un journal : les souvenirs 
 
 site.features.seeitinajournalaperson.v2 = voir dans un journal : la page d’une personne dans le journal, avec la photo choisie pour elle
 
-site.features.seeitinajournalapicture = voir dans un journal : une photo dans le journal avec sa légende
+site.features.seeitinajournalapicture = voir dans un journal : une photo dans le journal, avec la description générée par ton journal
 
 site.features.seeitinajournalatranscript = voir dans un journal : une réplique transcrite avec un nom possible à côté d’un mot
 
@@ -1768,7 +1768,7 @@ site.features.thatsnotrightchangesthejournal = "ce n’est pas ça" modifie le j
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "ce n’est pas ça" modifie le journal{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = l’audio, ce que ton journal y a reconnu, le résumé du journal et tes corrections sont conservés à part les uns des autres.
+site.features.theaudiowhatyourjournalrecognizedin = ce qui a été dit, qui l’a dit, le résumé du journal et tes corrections sont conservés à part les uns des autres.
 
 site.features.thedemojournals2025asa.v2 = l’année 2025 du journal de démonstration en grille de jours, chacun coloré selon le nombre d’activités qu’il contient
 
@@ -1820,7 +1820,7 @@ site.features.thesolstoneappforlinuxtakesin = l’app { $slot-1 } pour { $slot-2
 
 site.features.thesolstoneextensiontakesintextnot = l’extension { $slot-1 } reçoit du texte, sans images{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = les sources que tu ajoutes à ton journal sont conservées mot pour mot. les résumés générés sont toujours séparés.
+site.features.thesourcesyouaddtoyourjournal = les résumés générés sont toujours séparés et ne réécrivent jamais ce que ton journal conserve de tes sources.
 
 site.features.thethatsnotrightmenuon.v2 = le menu { $slot-1 }ce n’est pas ça{ $slot-2 } sur une réunion, avec ses trois choix
 
@@ -2362,7 +2362,7 @@ site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }qui a parlé.
 
 site.featuresevidence.yourcorrectionyou = ta correction{ $slot-1 }toi{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = ton journal conserve séparément l’audio, ce qu’il a reconnu, son résumé et tes corrections. une lecture de ta journée enrichit un souvenir sans jamais réécrire ce qui a été dit. { $slot-1 }une correction{ $slot-2 } t’appartient et tu peux la retirer.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = ton journal conserve séparément ce qui a été dit, qui l’a dit, son résumé et tes corrections. une lecture de ta journée enrichit un souvenir sans jamais réécrire ce qui a été dit. { $slot-1 }une correction{ $slot-2 } t’appartient et tu peux la retirer.
 
 site.home.altday = Mardi, avant le jour : une page de journal illustrée d’une journée du journal de William, au-dessus d’une pièce éclairée à la bougie
 
@@ -4454,9 +4454,11 @@ site.chrome.blog = blog
 site.integrate.listentitiesalsotakesquerytexttofind = { $slot-1 } accepte aussi { $slot-2 } : un texte à trouver n’importe où dans le nom d’une entité, sans tenir compte des majuscules. il ne peut pas être vide et peut faire jusqu’à 256 octets avant que les espaces aux deux extrémités soient retirés. sur une connexion qui lit ton journal entier, il cherche aussi n’importe où dans les alias. pour lire la page suivante, passe { $slot-3 } et répète exactement le même { $slot-2 }, aux espaces près en début et en fin.
 
 site.integrate.onaconnectionthatreadsyourwholejournaland = sur une connexion qui lit ton journal entier et a accès aux entités, un agent peut aussi trouver une personne ou une autre entité grâce à l’un de ses alias enregistrés. dans ces entrées, un alias doit correspondre en entier : { $slot-1 } de { $slot-2 }, de { $slot-7 } et de { $slot-3 }, { $slot-4 } de { $slot-3 } et { $slot-5 }, où ton propre alias fonctionne aussi. seul { $slot-10 } de { $slot-9 } correspond aussi à une partie d’un alias. une recherche dont les mots simples sont exactement un alias renvoie l’entité avec les résultats dans { $slot-6 }, sauf si elle porte une date, met { $slot-8 } à true ou se limite à des types qui excluent les entités. la recherche porte toujours sur les mots que tu as donnés. { $slot-1 } et { $slot-4 } ne correspondent ni à ton propre alias ni aux alias des entités que tu as masquées. une connexion qui ne peut lire que certaines facettes, ou une connexion sans entités, ne correspond pas aux alias. les résultats n’affichent pas les alias eux-mêmes.
-site.features.blueskybody = connecte un ou plusieurs comptes Bluesky ou Atmosphere pour importer des publications publiques, réponses, citations, republications, mentions j’aime et articles Standard.site. la connexion vérifie le compte sans demander à publier ni à modifier quoi que ce soit, et ton journal lit directement depuis l’hébergeur de ton compte. avant tout enregistrement, tu choisis quels types et jusqu’où remonter, et la déconnexion conserve ce qui est déjà dans ton journal.
+site.features.blueskybody = connecte un ou plusieurs comptes Bluesky ou Atmosphere pour importer des publications publiques, réponses, citations, republications, mentions j’aime et articles Standard.site et WhiteWind. la connexion vérifie le compte sans demander à publier ni à modifier quoi que ce soit, et ton journal lit directement depuis l’hébergeur de ton compte. avant tout enregistrement, tu choisis quels types et jusqu’où remonter, et la déconnexion conserve ce qui est déjà dans ton journal.
+
 site.features.blueskyhead = tes publications Bluesky et Atmosphere
-site.features.languagesbody = anglais, espagnol d’Amérique latine, portugais du Brésil, allemand, italien, français, indonésien, thaï, hindi, télougou, birman, japonais, coréen et chinois simplifié. les apps, sites web et l’extension de navigateur suivent la langue de ton appareil ou de ton navigateur, et ton journal la suit quand il est ouvert depuis l’app journal, la commande solstone ou l’app solstone sur windows, linux, iphone, ipad ou android. dans les paramètres, tu peux choisir n’importe laquelle de ces langues sauf le birman pour les résumés de ton journal, et la transcription couvre l’anglais et de nombreuses langues européennes.
+site.features.languagesbody = anglais, espagnol d’Amérique latine, portugais du Brésil, allemand, italien, français, indonésien, thaï, hindi, télougou, birman, japonais, coréen et chinois simplifié. les apps, sites web et l’extension de navigateur suivent la langue de ton appareil ou de ton navigateur, et ton journal la suit quand il est ouvert depuis l’app journal, la commande solstone ou l’app solstone sur windows, linux, iphone, ipad ou android. dans les paramètres, tu peux choisir n’importe laquelle de ces langues sauf le birman pour les résumés de ton journal. la transcription couvre l’anglais et de nombreuses langues européennes. sur l’ordinateur de ton journal, que ce soit linux, windows ou un mac avec apple silicon, la transcription couvre aussi le mandarin, l’hindi, le thaï, le télougou, le birman, l’indonésien, le coréen et le japonais.
+
 site.features.languageshead = solstone dans ta langue
 site.features.lockbody = définis un code PIN pour ton tableau de bord, ou ouvre-le avec ton empreinte digitale, ton visage ou ton mot de passe sur mac, windows, android, iphone et ipad. c’est pensé pour quelqu’un qui prend ton téléphone ou s’assoit devant ton ordinateur. ce que tu partages va toujours dans ton journal, et tes agents continuent de fonctionner.
 site.features.lockhead = verrouille ton tableau de bord
@@ -4545,7 +4547,8 @@ site.features.glowbody = ouvre la lueur pour dire une pensée à voix haute ou l
 site.features.tiletitle = tuiles
 site.features.tilebody = un agent peut suggérer une tuile pour ton journal. tu décides de l’ajouter ou non.
 site.features.importtitle = LinkedIn et Messenger
-site.features.importbody = ouvre les importations dans ton journal. choisis LinkedIn pour ton export LinkedIn ou Facebook pour les discussions Messenger de ton export Facebook, puis téléverse le ZIP.
+site.features.importbody = ouvre les importations dans ton journal. choisis LinkedIn pour ton export LinkedIn ou Facebook pour les publications, commentaires, événements et discussions Messenger de ton export Facebook, puis téléverse le ZIP.
+
 site.features.sharingguide = comment fonctionne le partage
 site.features.storebuilds = sur iphone et ipad, une langue nouvellement ajoutée arrive d’abord dans TestFlight ; la version de l’App Store ne l’inclut donc peut-être pas encore.
 site.features.watchbuilds = le téléchargement direct pour wear os peut être en avance sur Google Play.
@@ -5075,7 +5078,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sur { $slot-1 }#E8913A{ $slo
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sur { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texte orange en mode sombre) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }conforme (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = le logo { $slot-1 } suit une seule recette sur chaque surface : anneau #E8913A et rayons #FFCC33. comme le logo est un élément graphique plutôt que du texte, les règles de contraste WCAG pour le texte ne s’y appliquent pas, et l’orange sol tient sur le crème comme sur le blanc. pour le texte orange, c’est différent. sur blanc, crème de fond et crème de l’icône, le texte orange et les liens de taille normale utilisent #A15F17 (dépasse 4,5:1 sur les trois ; utilise #1A1A1A sur le lavis orange et les tons), tandis que les contours de focus et le texte de grande taille peuvent utiliser #B06A1A (dépasse 3:1). sur l’encre pure #1A1A1A en tant que fond graphique, #E8913A atteint 7,08:1 pour le logo et la décoration, mais les deux oranges de texte du mode clair échouent à 4,5:1 (#B06A1A à 4,08:1, #A15F17 à 3,45:1) : le texte sur encre pure utilise donc du blanc #FFFFFF. en mode sombre web et app, le texte orange et le focus utilisent #F2A451 (6,96:1 sur #332820, 7,50:1 sur #2B231C, 8,18:1 sur #221C19), et les boutons principaux gardent toujours une encre sombre #1A1A1A sur aplat #E8913A (7,08:1).
+site.brand.w1.wcagbody = le logo { $slot-1 } en couleur suit une seule recette sur chaque surface : anneau #E8913A et rayons #FFCC33 (avec des variantes blanche et encre pour les fonds sombres et monochromes). comme le logo est un élément graphique plutôt que du texte, les règles de contraste WCAG pour le texte ne s’y appliquent pas, et l’orange sol tient sur le crème comme sur le blanc. pour le texte orange, c’est différent. sur blanc, crème de fond et crème de l’icône, le texte orange et les liens de taille normale utilisent #A15F17 (dépasse 4,5:1 sur les trois ; utilise #1A1A1A sur le lavis orange et les tons), tandis que les contours de focus et le texte de grande taille peuvent utiliser #B06A1A (dépasse 3:1). sur l’encre pure #1A1A1A en tant que fond graphique, #E8913A mesure 7,08:1 pour le logo et la décoration, mais les deux oranges de texte du mode clair échouent à 4,5:1 (#B06A1A à 4,08:1, #A15F17 à 3,45:1) : le texte sur encre pure utilise donc du blanc #FFFFFF. en mode sombre web et app, le texte orange et le focus utilisent #F2A451 (6,96:1 sur #332820, 7,50:1 sur #2B231C, 8,18:1 sur #221C19), et les boutons principaux gardent toujours une encre sombre #1A1A1A sur aplat #E8913A (7,08:1).
 
 site.brand.w1.wcagheading = orange : logo contre texte, contraste WCAG
 
@@ -5470,3 +5473,8 @@ site.brandsystem.onanobjectthewordcomesfrom.v2 = sur un objet, le nom vient d’
 site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = le fond de jour rogne et estompe le logo par choix. un objet qui porte [un instant du fond de jour]({ $slot-1 } rogne aussi le logo. partout ailleurs, laisse le logo tel quel.
 
 site.llmstxt.brandmd = [Marque (texte brut)]({ $slot-1 } le guide de marque { $slot-2 } en un seul fichier markdown en texte brut pour les agents de programmation : URL des ressources, logos d’état, couleurs, jetons sombres, géométrie du système et voix.
+
+site.features.entitiesbody = chacun a ses propres notes dans ton journal, y compris les organisations. un lieu compte même si tu en as seulement lu ou entendu parler. ton journal peut ajouter un libellé, un mot ou deux comme ami, chat ou banque, et ne modifie jamais un libellé que tu as saisi.
+
+site.features.entitieshead = les personnes, lieux et projets qui reviennent souvent
+

@@ -580,7 +580,7 @@ site.features.apersonspageinthejournal.v2 = trang của một người trong nh�
 
 site.features.apictureattheminuteitwas = một bức ảnh, vào đúng phút đã chụp.
 
-site.features.apictureinthejournalwithits = một bức ảnh trong nhật ký kèm chú thích
+site.features.apictureinthejournalwithits = một bức ảnh trong nhật ký, kèm mô tả mà nhật ký của bạn đã tạo
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } và Garmin, hiển thị đúng như lúc đưa vào, không tính trung bình hay so sánh.
 
@@ -598,7 +598,7 @@ site.features.atranscriptlinewithapossiblename = một dòng bản chép lời k
 
 site.features.backupsencryptedbeforetheyleave = bản sao lưu được mã hóa trước khi rời máy{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = kết nối một hoặc nhiều tài khoản Bluesky hoặc Atmosphere để đưa bài đăng công khai, phản hồi, trích dẫn, bài đăng lại, lượt thích và bài viết Standard.site vào nhật ký của bạn. đăng nhập sẽ xác minh tài khoản mà không yêu cầu đăng bài hay thay đổi gì trên tài khoản đó, và nhật ký đọc trực tiếp từ máy chủ tài khoản của bạn. trước khi lưu bất cứ gì, bạn chọn loại nội dung và lùi lại bao xa; khi ngắt kết nối, những gì đã có trong nhật ký vẫn ở lại.
+site.features.blueskybody = kết nối một hoặc nhiều tài khoản Bluesky hoặc Atmosphere để đưa bài đăng công khai, phản hồi, trích dẫn, bài đăng lại, lượt thích, cùng bài viết Standard.site và WhiteWind vào nhật ký của bạn. đăng nhập sẽ xác minh tài khoản mà không yêu cầu đăng bài hay thay đổi gì trên tài khoản đó, và nhật ký đọc trực tiếp từ máy chủ tài khoản của bạn. trước khi lưu bất cứ gì, bạn chọn loại nội dung và lùi lại bao xa; khi ngắt kết nối, những gì đã có trong nhật ký vẫn ở lại.
 
 site.features.blueskyhead = bài đăng Bluesky và Atmosphere của bạn
 
@@ -612,7 +612,7 @@ site.features.bydefaultaheadsetmicrophoneisused = mặc định, micrô của ta
 
 site.features.calendarsstartoff = lịch luôn tắt lúc đầu{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = bản xuất { $slot-1 }, { $slot-2 } và Gemini, bản xuất trò chuyện Telegram và Slack, Evernote, Google Keep, ứng dụng Nhật ký của Apple, Day One, Daylio, blog cũ từ WordPress, Blogger, Tumblr, LiveJournal và Dreamwidth, Ghi chú của Apple qua ứng dụng solstone cho mac, kho âm thanh, bản chép lời từ Fireflies và Whisper, lịch, ảnh và PDF. mỗi mục hay bài đăng nằm đúng ngày của mục đó. bản xuất trò chuyện AI được nhận diện qua nội dung bên trong, không qua tên tệp. trên mac, windows và linux, tính năng nhập trong ứng dụng solstone cũng có thể kiểm tra thư mục Tải xuống hoặc thư mục cục bộ khác tìm bản xuất được hỗ trợ, một lần hoặc định kỳ, và bạn chọn nội dung nào đưa vào.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = bản xuất { $slot-1 }, { $slot-2 } và Gemini, bản xuất trò chuyện Telegram và Slack, Evernote, Google Keep, Mem, ứng dụng Nhật ký của Apple, Day One, Daylio, blog cũ từ WordPress, Blogger, Tumblr, LiveJournal và Dreamwidth, Ghi chú của Apple qua ứng dụng solstone cho mac, kho âm thanh, bản chép lời từ Fireflies và Whisper, lịch, ảnh và PDF. mỗi mục hay bài đăng nằm đúng ngày của mục đó. bản xuất trò chuyện AI được nhận diện qua nội dung bên trong, không qua tên tệp. trên mac, windows và linux, tính năng nhập trong ứng dụng solstone cũng có thể kiểm tra thư mục Tải xuống hoặc thư mục cục bộ khác tìm bản xuất được hỗ trợ, một lần hoặc định kỳ, và bạn chọn nội dung nào đưa vào.
 
 site.features.checkingandleaving = kiểm tra và rời đi
 
@@ -698,7 +698,7 @@ site.features.howanagentreachesyourjournal = cách tác nhân kết nối tới 
 
 site.features.howlongoriginalmediaiskept = thời gian giữ tệp phương tiện gốc.
 
-site.features.importbody = mở phần nhập dữ liệu trong nhật ký của bạn. chọn LinkedIn cho bản xuất LinkedIn hoặc Facebook cho cuộc trò chuyện Messenger trong bản xuất Facebook, rồi tải tệp ZIP lên.
+site.features.importbody = mở phần nhập dữ liệu trong nhật ký của bạn. chọn LinkedIn cho bản xuất LinkedIn, hoặc Facebook cho bài đăng, bình luận, sự kiện và cuộc trò chuyện Messenger trong bản xuất Facebook, rồi tải tệp ZIP lên.
 
 site.features.importedtranscriptskeeptheirownwordsand = bản chép lời nhập vào giữ nguyên câu chữ và thời gian{ $slot-1 }#{ $slot-2 }
 
@@ -706,7 +706,7 @@ site.features.importtitle = LinkedIn và Messenger
 
 site.features.ittakesinthewordsona.v2 = tiện ích nhận chữ trên trang web và những gì thay đổi, và tất cả đi vào nhật ký của bạn. tiện ích bỏ từ khóa tìm kiếm và thông tin đăng nhập khỏi địa chỉ, và không bao giờ chạy trong cửa sổ riêng tư.
 
-site.features.languagesbody = tiếng Anh, tiếng Tây Ban Nha (Mỹ Latinh), tiếng Bồ Đào Nha (Brazil), tiếng Đức, tiếng Ý, tiếng Pháp, tiếng Indonesia, tiếng Thái, tiếng Hindi, tiếng Telugu, tiếng Miến Điện, tiếng Nhật, tiếng Hàn và tiếng Trung giản thể. các ứng dụng, trang web và tiện ích mở rộng trình duyệt theo ngôn ngữ trên thiết bị hoặc trình duyệt của bạn, còn nhật ký theo ngôn ngữ đó khi mở từ ứng dụng journal, lệnh solstone, hoặc ứng dụng solstone trên windows, linux, iphone, ipad hay android. trong cài đặt, bạn có thể chọn bất kỳ ngôn ngữ nào trên đây trừ tiếng Miến Điện cho bản tóm tắt của nhật ký; phần chép lời hỗ trợ tiếng Anh và nhiều ngôn ngữ châu Âu.
+site.features.languagesbody = tiếng Anh, tiếng Tây Ban Nha (Mỹ Latinh), tiếng Bồ Đào Nha (Brazil), tiếng Đức, tiếng Ý, tiếng Pháp, tiếng Indonesia, tiếng Thái, tiếng Hindi, tiếng Telugu, tiếng Miến Điện, tiếng Nhật, tiếng Hàn và tiếng Trung giản thể. các ứng dụng, trang web và tiện ích mở rộng trình duyệt theo ngôn ngữ trên thiết bị hoặc trình duyệt của bạn, còn nhật ký theo ngôn ngữ đó khi mở từ ứng dụng journal, lệnh solstone, hoặc ứng dụng solstone trên windows, linux, iphone, ipad hay android. trong cài đặt, bạn có thể chọn bất kỳ ngôn ngữ nào trên đây trừ tiếng Miến Điện cho bản tóm tắt của nhật ký. phần chép lời hỗ trợ tiếng Anh và nhiều ngôn ngữ châu Âu. trên máy tính chạy nhật ký của bạn, dù là linux, windows hay máy mac dùng apple silicon, phần chép lời còn hỗ trợ tiếng Quan Thoại, tiếng Hindi, tiếng Thái, tiếng Telugu, tiếng Miến Điện, tiếng Indonesia, tiếng Hàn và tiếng Nhật.
 
 site.features.languageshead = solstone bằng ngôn ngữ của bạn
 
@@ -820,7 +820,7 @@ site.features.seeitinajournalanagent.v2 = xem trong nhật ký: ký ức của t
 
 site.features.seeitinajournalaperson.v2 = xem trong nhật ký: trang của một người trong nhật ký, kèm ảnh đã chọn cho cô ấy
 
-site.features.seeitinajournalapicture = xem trong nhật ký: một bức ảnh trong nhật ký kèm chú thích
+site.features.seeitinajournalapicture = xem trong nhật ký: một bức ảnh trong nhật ký, kèm mô tả mà nhật ký của bạn đã tạo
 
 site.features.seeitinajournalatranscript = xem trong nhật ký: một dòng bản chép lời kèm một tên có thể đúng đặt cạnh một từ
 
@@ -2403,3 +2403,8 @@ site.worker.macbothjournal = ứng dụng journal { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, và
+
+site.features.entitiesbody = mỗi mục đều có ghi chú riêng trong nhật ký của bạn, kể cả tổ chức. một địa điểm vẫn được tính dù bạn mới chỉ đọc hoặc nghe nhắc đến. nhật ký có thể thêm một nhãn gồm một hai từ như bạn bè, mèo hoặc ngân hàng, và không bao giờ sửa nhãn bạn đã gõ.
+
+site.features.entitieshead = những người, địa điểm và dự án xuất hiện lặp lại
+

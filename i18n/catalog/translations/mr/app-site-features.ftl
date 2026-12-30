@@ -580,7 +580,7 @@ site.features.apersonspageinthejournal.v2 = जर्नलमधील एक�
 
 site.features.apictureattheminuteitwas = एक फोटो, तो ज्या मिनिटाला काढला त्याच मिनिटावर दाखवलेला.
 
-site.features.apictureinthejournalwithits = जर्नलमधील एक फोटो, त्याच्या वर्णनासह
+site.features.apictureinthejournalwithits = जर्नलमधील एक फोटो, तुमच्या जर्नलने तयार केलेल्या वर्णनासह
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } आणि Garmin, कोणत्याही सरासरी किंवा तुलनेशिवाय जसे आले तसे दाखवलेले.
 
@@ -598,7 +598,7 @@ site.features.atranscriptlinewithapossiblename = ट्रान्सक्र�
 
 site.features.backupsencryptedbeforetheyleave = बाहेर जाण्यापूर्वीच एन्क्रिप्ट केलेले बॅकअप{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = सार्वजनिक पोस्ट, प्रत्युत्तरे, कोट, रीपोस्ट, लाइक आणि Standard.site लेख जर्नलमध्ये आणण्यासाठी एक किंवा अधिक Bluesky किंवा Atmosphere खाती कनेक्ट करा. साइन इन केल्याने खात्याची पडताळणी होते, त्यावर काही पोस्ट करण्याची किंवा बदल करण्याची परवानगी मागितली जात नाही, आणि तुमचे जर्नल थेट तुमच्या खात्याच्या होस्टवरून वाचते. काहीही सेव्ह करण्यापूर्वी कोणते प्रकार आणि किती मागच्या दिवसांपर्यंत आणायचे हे तुम्ही निवडता, आणि डिस्कनेक्ट केल्यावर तुमच्या जर्नलमध्ये आधीच असलेले जतन राहते.
+site.features.blueskybody = सार्वजनिक पोस्ट, प्रत्युत्तरे, कोट, रीपोस्ट, लाइक, तसेच Standard.site आणि WhiteWind लेख जर्नलमध्ये आणण्यासाठी एक किंवा अधिक Bluesky किंवा Atmosphere खाती कनेक्ट करा. साइन इन केल्याने खात्याची पडताळणी होते, त्यावर काही पोस्ट करण्याची किंवा बदल करण्याची परवानगी मागितली जात नाही, आणि तुमचे जर्नल थेट तुमच्या खात्याच्या होस्टवरून वाचते. काहीही सेव्ह करण्यापूर्वी कोणते प्रकार आणि किती मागच्या दिवसांपर्यंत आणायचे हे तुम्ही निवडता, आणि डिस्कनेक्ट केल्यावर तुमच्या जर्नलमध्ये आधीच असलेले जतन राहते.
 
 site.features.blueskyhead = तुमच्या Bluesky आणि Atmosphere पोस्ट
 
@@ -612,7 +612,7 @@ site.features.bydefaultaheadsetmicrophoneisused = डीफॉल्टपणे
 
 site.features.calendarsstartoff = कॅलेंडर सुरुवातीला बंद असतात{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 } आणि Gemini एक्सपोर्ट, Telegram आणि Slack चॅट एक्सपोर्ट, Evernote, Google Keep, Apple Journal, Day One, Daylio, WordPress, Blogger, Tumblr, LiveJournal आणि Dreamwidth वरील जुने ब्लॉग, mac साठीच्या solstone ॲपमधून Apple Notes, ऑडिओ संग्रह, Fireflies आणि Whisper चे ट्रान्सक्रिप्ट, कॅलेंडर, फोटो आणि PDF. प्रत्येक नोंद किंवा पोस्ट स्वतःच्या तारखेवर जाते. AI चॅट एक्सपोर्ट त्यांच्या फाइलच्या नावावरून नव्हे तर आतील मजकुरावरून ओळखले जातात. mac, windows आणि linux वर, solstone ॲपमधील इंपोर्ट सुविधा तुमचे जर्नल सपोर्ट करत असलेल्या एक्सपोर्टसाठी Downloads किंवा दुसरे लोकल फोल्डर एकदा किंवा पुन्हा पुन्हा तपासू शकते, आणि काय इंपोर्ट करायचे हे तुम्ही निवडता.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }, { $slot-2 } आणि Gemini एक्सपोर्ट, Telegram आणि Slack चॅट एक्सपोर्ट, Evernote, Google Keep, Mem, Apple Journal, Day One, Daylio, WordPress, Blogger, Tumblr, LiveJournal आणि Dreamwidth वरील जुने ब्लॉग, mac साठीच्या solstone ॲपमधून Apple Notes, ऑडिओ संग्रह, Fireflies आणि Whisper चे ट्रान्सक्रिप्ट, कॅलेंडर, फोटो आणि PDF. प्रत्येक नोंद किंवा पोस्ट स्वतःच्या तारखेवर जाते. AI चॅट एक्सपोर्ट त्यांच्या फाइलच्या नावावरून नव्हे तर आतील मजकुरावरून ओळखले जातात. mac, windows आणि linux वर, solstone ॲपमधील इंपोर्ट सुविधा तुमचे जर्नल सपोर्ट करत असलेल्या एक्सपोर्टसाठी Downloads किंवा दुसरे लोकल फोल्डर एकदा किंवा पुन्हा पुन्हा तपासू शकते, आणि काय इंपोर्ट करायचे हे तुम्ही निवडता.
 
 site.features.checkingandleaving = पडताळणे आणि बाहेर पडणे
 
@@ -698,7 +698,7 @@ site.features.howanagentreachesyourjournal = एजंट तुमच्या 
 
 site.features.howlongoriginalmediaiskept = मूळ मीडिया किती काळ ठेवला जातो.
 
-site.features.importbody = तुमच्या जर्नलमध्ये इंपोर्ट उघडा. LinkedIn एक्सपोर्टसाठी LinkedIn किंवा तुमच्या Facebook एक्सपोर्टमधील Messenger चॅटसाठी Facebook निवडा, नंतर ZIP अपलोड करा.
+site.features.importbody = तुमच्या जर्नलमध्ये इंपोर्ट उघडा. LinkedIn एक्सपोर्टसाठी LinkedIn किंवा तुमच्या Facebook एक्सपोर्टमधील पोस्ट, टिप्पण्या, कार्यक्रम आणि Messenger चॅटसाठी Facebook निवडा, नंतर ZIP अपलोड करा.
 
 site.features.importedtranscriptskeeptheirownwordsand = इंपोर्ट केलेली ट्रान्सक्रिप्ट स्वतःचे शब्द आणि वेळा कायम ठेवतात{ $slot-1 }#{ $slot-2 }
 
@@ -706,7 +706,7 @@ site.features.importtitle = LinkedIn आणि Messenger
 
 site.features.ittakesinthewordsona.v2 = ते पेजवरील शब्द आणि त्यात झालेले बदल घेते, आणि ते सर्व तुमच्या जर्नलमध्ये जाते. ते पत्त्यांमधील शोध शब्द आणि साइन-इन तपशील काढून टाकते, आणि खाजगी विंडोमध्ये कधीही चालत नाही.
 
-site.features.languagesbody = इंग्रजी, लॅटिन अमेरिकन स्पॅनिश, ब्राझिलियन पोर्तुगीज, जर्मन, इटालियन, फ्रेंच, इंडोनेशियन, थाई, हिंदी, तेलुगू, बर्मीज, जपानी, कोरियन आणि सरलीकृत चिनी. ॲप्स, वेबसाइट आणि ब्राउझर एक्सटेंशन तुमच्या डिव्हाइसची किंवा ब्राउझरची भाषा वापरतात, आणि तुमचे जर्नल journal ॲप, solstone कमांड, किंवा windows, linux, iphone, ipad अथवा android वरील solstone ॲपमधून उघडल्यावर तीच भाषा वापरते. सेटिंग्जमध्ये तुम्ही तुमच्या जर्नलच्या सारांशांसाठी बर्मीज वगळून यांपैकी कोणतीही भाषा निवडू शकता, आणि ट्रान्सक्रिप्शनमध्ये इंग्रजीसह अनेक युरोपीय भाषा समाविष्ट आहेत.
+site.features.languagesbody = इंग्रजी, लॅटिन अमेरिकन स्पॅनिश, ब्राझिलियन पोर्तुगीज, जर्मन, इटालियन, फ्रेंच, इंडोनेशियन, थाई, हिंदी, तेलुगू, बर्मीज, जपानी, कोरियन आणि सरलीकृत चिनी. ॲप्स, वेबसाइट आणि ब्राउझर एक्सटेंशन तुमच्या डिव्हाइसची किंवा ब्राउझरची भाषा वापरतात, आणि तुमचे जर्नल journal ॲप, solstone कमांड, किंवा windows, linux, iphone, ipad अथवा android वरील solstone ॲपमधून उघडल्यावर तीच भाषा वापरते. सेटिंग्जमध्ये तुम्ही तुमच्या जर्नलच्या सारांशांसाठी बर्मीज वगळून यांपैकी कोणतीही भाषा निवडू शकता. ट्रान्सक्रिप्शनमध्ये इंग्रजीसह अनेक युरोपीय भाषा समाविष्ट आहेत. तुमच्या जर्नलच्या संगणकावर, मग तो linux, windows असो किंवा apple silicon असलेला mac, ट्रान्सक्रिप्शनमध्ये मंदारिन, हिंदी, थाई, तेलुगू, बर्मीज, इंडोनेशियन, कोरियन आणि जपानी यांचाही समावेश आहे.
 
 site.features.languageshead = तुमच्या भाषेत solstone
 
@@ -820,7 +820,7 @@ site.features.seeitinajournalanagent.v2 = जर्नलमध्ये पह�
 
 site.features.seeitinajournalaperson.v2 = जर्नलमध्ये पहा: जर्नलमधील एका व्यक्तीचे पेज, तिच्यासाठी निवडलेल्या फोटोसह
 
-site.features.seeitinajournalapicture = जर्नलमध्ये पहा: जर्नलमधील एक फोटो, त्याच्या वर्णनासह
+site.features.seeitinajournalapicture = जर्नलमध्ये पहा: जर्नलमधील एक फोटो, तुमच्या जर्नलने तयार केलेल्या वर्णनासह
 
 site.features.seeitinajournalatranscript = जर्नलमध्ये पहा: ट्रान्सक्रिप्टमधील एक ओळ, शब्दाशेजारी संभाव्य नावासह
 
@@ -896,7 +896,7 @@ site.features.thatsnotrightchangesthejournal = "हे बरोबर नाह
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "हे बरोबर नाही" ने जर्नल बदलते{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = ऑडिओ, तुमच्या जर्नलने त्यात ओळखलेले, जर्नलचा सारांश आणि तुमच्या दुरुस्त्या या सर्व वेगवेगळ्या गोष्टी म्हणून ठेवल्या जातात.
+site.features.theaudiowhatyourjournalrecognizedin = काय बोलले गेले, कोणी बोलले, जर्नलचा सारांश आणि तुमच्या दुरुस्त्या या सर्व वेगवेगळ्या गोष्टी म्हणून ठेवल्या जातात.
 
 site.features.thedemojournals2025asa.v2 = डेमो जर्नलचे 2025 वर्ष दिवसांच्या ग्रिडच्या रूपात, प्रत्येक दिवस त्यात किती ॲक्टिव्हिटी आहेत त्यानुसार रंगवलेला
 
@@ -948,7 +948,7 @@ site.features.thesolstoneappforlinuxtakesin = { $slot-2 } साठीचे { $
 
 site.features.thesolstoneextensiontakesintextnot = { $slot-1 } एक्सटेंशन मजकूर घेते, चित्रे नाही{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = तुम्ही तुमच्या जर्नलमध्ये जोडलेले स्रोत जसे आहेत तसेच ठेवले जातात, आणि तयार केलेले सारांश नेहमी वेगळे असतात.
+site.features.thesourcesyouaddtoyourjournal = तयार केलेले सारांश नेहमी वेगळे असतात आणि तुमच्या जर्नलने स्रोतांतून ठेवलेली माहिती कधीही पुन्हा लिहीत नाहीत.
 
 site.features.thethatsnotrightmenuon.v2 = मीटिंगवरील { $slot-1 }हे बरोबर नाही{ $slot-2 } मेनू, त्याच्या तीन पर्यायांसह
 
@@ -2403,3 +2403,8 @@ site.worker.macbothjournal = journal ॲप { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, आणि
+
+site.features.entitiesbody = संस्थांसह प्रत्येकाला तुमच्या जर्नलमध्ये स्वतःच्या नोट्स मिळतात. एखाद्या ठिकाणाबद्दल तुम्ही फक्त वाचले किंवा ऐकले असले तरी ते मोजले जाते. तुमचे जर्नल मित्र, मांजर किंवा बँक यांसारखे एखाद-दोन शब्दांचे लेबल जोडू शकते, आणि तुम्ही टाइप केलेले लेबल ते कधीही बदलत नाही.
+
+site.features.entitieshead = वारंवार येणारी माणसे, ठिकाणे आणि प्रकल्प
+

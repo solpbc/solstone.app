@@ -1390,9 +1390,9 @@ account.scout.nbspscoutaccessisapprovedforthissignin = { $slot-1 }akses scout di
 
 account.scout.nocontentisretainednohumanreviewsitnothingisus = tidak ada konten yang disimpan · tidak ada manusia yang meninjaunya · tidak ada yang digunakan untuk pelatihan
 
-account.scout.pending = menunggu
+account.scout.pending = tertunda
 
-account.scout.pendingapplied = menunggu, diajukan { $relativeTime }
+account.scout.pendingapplied = tertunda, diajukan { $relativeTime }
 
 account.scout.scout = scout
 
@@ -1992,7 +1992,7 @@ account.support.optionalopenaboutchoosecopyandpaste = opsional. buka tentang, pi
 
 account.support.optionalscreenshotslogs = tangkapan layar/log opsional
 
-account.support.pending = menunggu
+account.support.pending = tertunda
 
 account.support.proposalready = usulan siap
 
@@ -2360,7 +2360,7 @@ account.transparency.passkeysincludingrevokedpasskeys = kunci sandi, termasuk ku
 
 account.transparency.pastdue = lewat jatuh tempo
 
-account.transparency.pending = menunggu
+account.transparency.pending = tertunda
 
 account.transparency.peppereddigestthatsuppressesduplicatesend = hash ber-pepper yang mencegah pengiriman ganda
 

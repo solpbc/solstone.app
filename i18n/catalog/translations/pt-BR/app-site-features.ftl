@@ -570,7 +570,7 @@ site.features.apersonspageinthejournal.v2 = a página de uma pessoa no diário, 
 
 site.features.apictureattheminuteitwas = uma foto, no minuto em que foi tirada.
 
-site.features.apictureinthejournalwithits = uma foto no diário, com a legenda
+site.features.apictureinthejournalwithits = uma foto no diário, com a descrição gerada pelo seu diário
 
 site.features.applehealthouraandstravashownas = app Saúde, Oura, { $slot-1 } e Garmin, mostrados como chegaram, sem médias nem comparações.
 
@@ -588,7 +588,7 @@ site.features.atranscriptlinewithapossiblename = uma fala da transcrição com u
 
 site.features.backupsencryptedbeforetheyleave = backups criptografados antes de saírem{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = conecte uma ou mais contas do Bluesky ou do Atmosphere para importar posts públicos, respostas, citações, repostagens, curtidas e artigos do Standard.site. entrar confirma a conta sem pedir para publicar nem mudar nada nela, e o seu diário lê direto do host da sua conta. antes de qualquer coisa ser salva, você escolhe quais tipos e até onde voltar, e desconectar mantém o que já está no seu diário.
+site.features.blueskybody = conecte uma ou mais contas do Bluesky ou do Atmosphere para importar posts públicos, respostas, citações, repostagens, curtidas e artigos do Standard.site e do WhiteWind. entrar confirma a conta sem pedir para publicar nem mudar nada nela, e o seu diário lê direto do host da sua conta. antes de qualquer coisa ser salva, você escolhe quais tipos e até onde voltar, e desconectar mantém o que já está no seu diário.
 
 site.features.blueskyhead = os seus posts no Bluesky e no Atmosphere
 
@@ -602,7 +602,7 @@ site.features.bydefaultaheadsetmicrophoneisused = por padrão, o microfone do fo
 
 site.features.calendarsstartoff = calendários começam desativados{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportações do { $slot-1 }, do { $slot-2 } e do Gemini, exportações de conversa do Telegram e do Slack, Evernote, Google Keep, Diário da Apple, Day One, Daylio, blogs antigos do WordPress, do Blogger, do Tumblr, do LiveJournal e do Dreamwidth, Notas da Apple pelo app solstone para mac, acervos de áudio, transcrições do Fireflies e do Whisper, calendários, fotos e PDFs. cada entrada ou postagem fica na própria data. exportações de conversa com IA são reconhecidas pelo que têm dentro, não pelo nome do arquivo. no mac, no windows e no linux, importar no app solstone também pode olhar a pasta Downloads ou outra pasta local em busca de exportações que o seu diário aceita, uma vez ou em verificações repetidas, e você escolhe o que importar.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = exportações do { $slot-1 }, do { $slot-2 } e do Gemini, exportações de conversa do Telegram e do Slack, Evernote, Google Keep, Mem, Diário da Apple, Day One, Daylio, blogs antigos do WordPress, do Blogger, do Tumblr, do LiveJournal e do Dreamwidth, Notas da Apple pelo app solstone para mac, acervos de áudio, transcrições do Fireflies e do Whisper, calendários, fotos e PDFs. cada entrada ou postagem fica na própria data. exportações de conversa com IA são reconhecidas pelo que têm dentro, não pelo nome do arquivo. no mac, no windows e no linux, importar no app solstone também pode olhar a pasta Downloads ou outra pasta local em busca de exportações que o seu diário aceita, uma vez ou em verificações repetidas, e você escolhe o que importar.
 
 site.features.checkingandleaving = conferir e sair
 
@@ -682,7 +682,7 @@ site.features.importedtranscriptskeeptheirownwordsand = transcrições importada
 
 site.features.ittakesinthewordsona.v2 = ela recebe as palavras de uma página e o que mudou, e tudo isso vai para o seu diário. ela remove termos de busca e dados de acesso dos endereços, e nunca roda em janelas privadas.
 
-site.features.languagesbody = inglês, espanhol da América Latina, português do Brasil, alemão, italiano, francês, indonésio, tailandês, hindi, télugo, birmanês, japonês, coreano e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app do diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário, e a transcrição cobre o inglês e muitas línguas europeias.
+site.features.languagesbody = inglês, espanhol da América Latina, português do Brasil, alemão, italiano, francês, indonésio, tailandês, hindi, télugo, birmanês, japonês, coreano e chinês simplificado. os apps, os sites e a extensão de navegador seguem o idioma do seu dispositivo ou do seu navegador, e o seu diário segue esse idioma quando aberto pelo app do diário, pelo comando solstone, ou pelo app solstone no windows, no linux, no iphone, no ipad ou no android. nas configurações, você pode escolher qualquer um destes, menos o birmanês, para os resumos do seu diário. a transcrição cobre o inglês e muitas línguas europeias. no computador do seu diário, seja linux, windows ou um mac com apple silicon, a transcrição também cobre mandarim, hindi, tailandês, télugo, birmanês, indonésio, coreano e japonês.
 
 site.features.languageshead = o solstone no seu idioma
 
@@ -784,7 +784,7 @@ site.features.seeitinajournalanagent.v2 = veja num diário: as lembranças de um
 
 site.features.seeitinajournalaperson.v2 = veja num diário: a página de uma pessoa no diário, com a foto escolhida para ela
 
-site.features.seeitinajournalapicture = veja num diário: uma foto no diário, com a legenda
+site.features.seeitinajournalapicture = veja num diário: uma foto no diário, com a descrição gerada pelo seu diário
 
 site.features.seeitinajournalatranscript = veja num diário: uma fala da transcrição com um nome possível ao lado de uma palavra
 
@@ -856,7 +856,7 @@ site.features.thatsnotrightchangesthejournal = "isto não está certo" muda o di
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "isto não está certo" muda o diário{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = o áudio, o que o seu diário reconheceu nele, o resumo do diário e as suas correções ficam guardados como coisas diferentes.
+site.features.theaudiowhatyourjournalrecognizedin = o que foi dito, quem disse, o resumo do diário e as suas correções ficam guardados como coisas diferentes.
 
 site.features.thedemojournals2025asa.v2 = o ano de 2025 do diário de demonstração como uma grade de dias, cada um colorido conforme o número de atividades que guarda
 
@@ -908,7 +908,7 @@ site.features.thesolstoneappforlinuxtakesin = o app { $slot-1 } para { $slot-2 }
 
 site.features.thesolstoneextensiontakesintextnot = a extensão { $slot-1 } recebe texto, não imagens{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = as fontes que você adiciona ao seu diário são mantidas na íntegra, e os resumos gerados ficam sempre separados.
+site.features.thesourcesyouaddtoyourjournal = os resumos gerados ficam sempre separados e nunca reescrevem o que o seu diário guarda das suas fontes.
 
 site.features.thethatsnotrightmenuon.v2 = o menu { $slot-1 }isto não está certo{ $slot-2 } numa reunião, com as três escolhas
 
@@ -2351,7 +2351,8 @@ site.features.glowbody = abra o glow para falar ou digitar um pensamento no seu 
 site.features.tiletitle = tiles
 site.features.tilebody = um agente pode sugerir um tile para o seu diário. você decide se quer adicionar ou não.
 site.features.importtitle = LinkedIn e Messenger
-site.features.importbody = abra importações no seu diário. escolha LinkedIn para a sua exportação do LinkedIn ou Facebook para as conversas do Messenger na sua exportação do Facebook e depois envie o ZIP.
+site.features.importbody = abra importações no seu diário. escolha LinkedIn para a sua exportação do LinkedIn, ou Facebook para os posts, comentários, eventos e conversas do Messenger na sua exportação do Facebook, e depois envie o ZIP.
+
 site.features.sharingguide = como funciona o compartilhamento
 site.features.storebuilds = no iphone e no ipad, um idioma recém-adicionado chega primeiro ao TestFlight, então a versão da App Store pode ainda não tê-lo.
 site.features.watchbuilds = o download direto para wear os pode estar à frente do Google Play.
@@ -2368,3 +2369,8 @@ site.releases.restore = com o diário 2.0.120 ou posterior, o app pode reabrir a
 site.releases.short = clipes de áudio curtos agora mostram a duração real.
 site.releases.watchchannels = o download direto para wear os pode estar à frente do Google Play.
 site.features.glowlink = como abrir o glow
+
+site.features.entitiesbody = cada um ganha as próprias notas no seu diário, incluindo organizações. um lugar conta mesmo se você só leu ou ouviu falar dele. o seu diário pode adicionar um rótulo, uma palavra ou duas como amigo, gato ou banco, e nunca altera um rótulo que você digitou.
+
+site.features.entitieshead = as pessoas, os lugares e os projetos que continuam aparecendo
+

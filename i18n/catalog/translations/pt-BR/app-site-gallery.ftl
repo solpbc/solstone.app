@@ -1253,7 +1253,7 @@ site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }quem falou.{ 
 
 site.featuresevidence.yourcorrectionyou = a sua correção{ $slot-1 }você{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = o seu diário guarda o áudio, o que reconheceu, o resumo e as suas correções como coisas separadas. uma leitura do seu dia acrescenta a uma lembrança e nunca reescreve o que foi dito. { $slot-1 }uma correção{ $slot-2 } é sua, e você pode retirá-la.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = o seu diário guarda o que foi dito, quem disse, o resumo e as suas correções como coisas separadas. uma leitura do seu dia acrescenta a uma lembrança e nunca reescreve o que foi dito. { $slot-1 }uma correção{ $slot-2 } é sua, e você pode retirá-la.
 
 site.home.altday = terça-feira, antes da luz: uma página ilustrada de um dia do diário de William, sobre um quarto à luz de vela
 
@@ -2340,7 +2340,7 @@ site.brand.w1.cdd1dont = texto branco sobre #E8913A, ou preenchimentos em gradie
 
 site.brand.w1.cdd1dontbody = branco sobre sol orange falha com 2,46:1, e os botões nunca usam gradientes.
 
-site.brand.w1.cdd2do = #A15F17 para texto laranja no claro, #F2A451 no escuro
+site.brand.w1.cdd2do = #A15F17 para texto laranja no modo claro, #F2A451 no modo escuro
 
 site.brand.w1.cdd2dobody = todo link laranja de tamanho normal atinge AA no fundo correspondente.
 
@@ -2770,7 +2770,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } sobre { $slot-1 }#E8913A{ $s
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } sobre { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (texto laranja no modo escuro) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }passa (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = o logo do { $slot-1 } tem uma única receita em toda superfície: anel #E8913A com raios #FFCC33. como o logo é um gráfico e não texto, as regras de contraste de texto WCAG não se aplicam a ele, e o sol orange funciona sobre creme e branco. texto laranja é diferente. sobre branco, creme de superfície e creme do tile, texto e links laranja de tamanho normal usam #A15F17 (supera 4,5:1 nos três; use #1A1A1A sobre fundo laranja suave e tons), enquanto anéis de foco e texto grande podem usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fundo gráfico, #E8913A supera 7,08:1 para o logo e decoração, enquanto os dois laranjas de texto do modo claro não atingem 4,5:1 (#B06A1A com 4,08:1, #A15F17 com 3,45:1), então texto sobre tinta pura usa branco #FFFFFF. no modo escuro da web e dos apps, texto e foco laranja usam #F2A451 (6,96:1 sobre #332820, 7,50:1 sobre #2B231C, 8,18:1 sobre #221C19), e botões principais sempre mantêm tinta escura #1A1A1A sobre #E8913A chapado (7,08:1).
+site.brand.w1.wcagbody = o logo colorido do { $slot-1 } tem uma única receita em toda superfície: anel #E8913A com raios #FFCC33 (com variantes branca e tinta para fundos escuros e monocromáticos). como o logo é um gráfico e não texto, as regras de contraste de texto WCAG não se aplicam a ele, e o sol orange funciona sobre creme e branco. texto laranja é diferente. sobre branco, creme de superfície e creme do tile, texto e links laranja de tamanho normal usam #A15F17 (supera 4,5:1 nos três; use #1A1A1A sobre fundo laranja suave e tons), enquanto anéis de foco e texto grande podem usar #B06A1A (supera 3:1). sobre tinta pura #1A1A1A como fundo gráfico, #E8913A mede 7,08:1 para o logo e decoração, enquanto os dois laranjas de texto do modo claro não atingem 4,5:1 (#B06A1A com 4,08:1, #A15F17 com 3,45:1), então texto sobre tinta pura usa branco #FFFFFF. no modo escuro da web e dos apps, texto e foco laranja usam #F2A451 (6,96:1 sobre #332820, 7,50:1 sobre #2B231C, 8,18:1 sobre #221C19), e botões principais sempre mantêm tinta escura #1A1A1A sobre #E8913A chapado (7,08:1).
 
 site.brand.w1.wcagheading = laranja: logo vs. texto e contraste WCAG
 

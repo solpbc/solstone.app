@@ -1508,7 +1508,7 @@ site.features.apersonspageinthejournal.v2 = journal 里一个人的页面，带�
 
 site.features.apictureattheminuteitwas = 一张图片，就在拍下的那一分钟。
 
-site.features.apictureinthejournalwithits = journal 里的一张图片，带着它的说明文字
+site.features.apictureinthejournalwithits = journal 里的一张图片，带着你的 journal 生成的描述
 
 site.features.applehealthouraandstravashownas = Apple Health、Oura、{ $slot-1 } 和 Garmin 的读数按导入时的原样呈现，不做平均，也不做比较。
 
@@ -1536,7 +1536,7 @@ site.features.bydefaultaheadsetmicrophoneisused = 默认只有在别的应用正
 
 site.features.calendarsstartoff = 日历一开始是关闭的{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote、Google Keep、Apple“手记”、Day One、Daylio，来自 WordPress、Blogger、Tumblr、LiveJournal 和 Dreamwidth 的旧博客，通过 mac 版 solstone 应用导入的 Apple 备忘录，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。每个条目或帖子都会落在各自的日期上。AI 聊天导出是按其中的内容识别的，不是按文件名。在 mac、windows 和 linux 上，solstone 应用中的导入功能还可以单次或定期检查 Downloads 或其他本地文件夹，查找你的 journal 支持的导出文件，并由你选择要收进哪些内容。
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = { $slot-1 }、{ $slot-2 } 和 Gemini 的导出，Telegram 和 Slack 的聊天导出，Evernote、Google Keep、Mem、Apple“手记”、Day One、Daylio，来自 WordPress、Blogger、Tumblr、LiveJournal 和 Dreamwidth 的旧博客，通过 mac 版 solstone 应用导入的 Apple 备忘录，音频存档，Fireflies 和 Whisper 的转写，日历、照片和 PDF。每个条目或帖子都会落在各自的日期上。AI 聊天导出是按其中的内容识别的，不是按文件名。在 mac、windows 和 linux 上，solstone 应用中的导入功能还可以单次或定期检查 Downloads 或其他本地文件夹，查找你的 journal 支持的导出文件，并由你选择要收进哪些内容。
 
 site.features.checkingandleaving = 检查和离开
 
@@ -1704,7 +1704,7 @@ site.features.seeitinajournalanagent.v2 = 在 journal 里看看：journal 里一
 
 site.features.seeitinajournalaperson.v2 = 在 journal 里看看：journal 里一个人的页面，带有为她选定的照片
 
-site.features.seeitinajournalapicture = 在 journal 里看看：journal 里的一张图片，带着它的说明文字
+site.features.seeitinajournalapicture = 在 journal 里看看：journal 里的一张图片，带着你的 journal 生成的描述
 
 site.features.seeitinajournalatranscript = 在 journal 里看看：转写的一行，一个词旁边有一个可能的名字
 
@@ -1768,7 +1768,7 @@ site.features.thatsnotrightchangesthejournal = “这不对”会改变 journal
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = “这不对”会改变 journal{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = 音频、你的 journal 从中识别出的内容、journal 的摘要，以及你的更正，是作为不同的东西保留的。
+site.features.theaudiowhatyourjournalrecognizedin = 说过的话、说话人、journal 的摘要，以及你的更正，是作为不同的东西保留的。
 
 site.features.thedemojournals2025asa.v2 = 演示 journal 的 2025年，排成一天一格，每一格按它留着的活动多少着色
 
@@ -1820,7 +1820,7 @@ site.features.thesolstoneappforlinuxtakesin = 用于 { $slot-2 } 的 { $slot-1 }
 
 site.features.thesolstoneextensiontakesintextnot = { $slot-1 } 扩展收下的是文本，不是图片{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = 你添加到 journal 的来源会逐字保留，生成的摘要始终是分开的。
+site.features.thesourcesyouaddtoyourjournal = 生成的摘要始终是分开的，绝不会改写你的 journal 从来源保留的内容。
 
 site.features.thethatsnotrightmenuon.v2 = 一次会议上的{ $slot-1 }这不对{ $slot-2 }菜单，有三个选项
 
@@ -2362,7 +2362,7 @@ site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }谁说的。{
 
 site.featuresevidence.yourcorrectionyou = 你的更正{ $slot-1 }你{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = 你的 journal 会分别保存音频、从中识别出的内容、摘要和你的更正。对当天内容的解读会补充记忆，但不会改写原话。{ $slot-1 }更正{ $slot-2 }由你作出，也可以撤回。
+site.featuresevidence.yourjournalkeepstheaudiowhatit = 你的 journal 会分别保存说过的话、说话人、摘要和你的更正。对当天内容的解读会补充记忆，但不会改写原话。{ $slot-1 }更正{ $slot-2 }由你作出，也可以撤回。
 
 site.home.altday = 星期二，天亮之前：威廉 journal 里某一天的插图日记页，叠在蜡烛照亮的房间之上
 
@@ -4454,9 +4454,11 @@ site.chrome.blog = 博客
 site.integrate.listentitiesalsotakesquerytexttofind = { $slot-1 } 还接受 { $slot-2 }：在实体名称任意位置查找的文本，不区分大小写。它不能为空，去掉两端空格之前最长 256 字节。对读取你整个 journal 的连接，它也会在别名的任意位置查找。要读取下一页，传入 { $slot-3 }，并原样重复同一个 { $slot-2 }，两端的空格除外。
 
 site.integrate.onaconnectionthatreadsyourwholejournaland = 对于读取你整个 journal 且拥有实体权限的连接，智能体也可以通过为某个人或其他实体保存的别名找到它。在这些输入中，别名必须完整匹配：{ $slot-2 }、{ $slot-7 } 和 { $slot-3 } 的 { $slot-1 }，{ $slot-3 } 的 { $slot-4 }，以及 { $slot-5 }（你自己的别名在这里也有效）。只有 { $slot-9 } 的 { $slot-10 } 还能匹配别名的一部分。词语为普通文本、且恰好是某个别名的搜索，会把该实体连同结果一起放在 { $slot-6 } 中返回，除非它带有日期、把 { $slot-8 } 设为 true，或限定了不含实体的类型。搜索仍然使用你给出的词语。{ $slot-1 } 和 { $slot-4 } 不会匹配你自己的别名，也不会匹配你已隐藏的实体的别名。只能读取部分分面的连接，或没有实体权限的连接，不会匹配别名。结果不会显示别名本身。
-site.features.blueskybody = 连接一个或多个 Bluesky 或 Atmosphere 账户，收进公开帖子、回复、引用、转发、点赞和 Standard.site 文章。登录仅用于验证账户，不会请求发帖或更改账户上的任何内容，你的 journal 会直接从托管你账户的服务器读取。在保存任何内容之前，你可以选择收进哪些种类以及回溯多久；断开连接会保留 journal 中已有的内容。
+site.features.blueskybody = 连接一个或多个 Bluesky 或 Atmosphere 账户，收进公开帖子、回复、引用、转发、点赞，以及 Standard.site 和 WhiteWind 文章。登录仅用于验证账户，不会请求发帖或更改账户上的任何内容，你的 journal 会直接从托管你账户的服务器读取。在保存任何内容之前，你可以选择收进哪些种类以及回溯多久；断开连接会保留 journal 中已有的内容。
+
 site.features.blueskyhead = 你的 Bluesky 和 Atmosphere 帖子
-site.features.languagesbody = 英语、拉丁美洲西班牙语、巴西葡萄牙语、德语、意大利语、法语、印度尼西亚语、泰语、印地语、泰卢固语、缅甸语、日语、韩语和简体中文。各款应用、网站和浏览器扩展会跟随你设备或浏览器的语言；从 journal 应用、solstone 命令，或 windows、linux、iphone、ipad、android 上的 solstone 应用打开时，你的 journal 也会跟随该语言。在设置中，你可以选择除缅甸语之外的上述任一语言用于 journal 摘要；转写支持英语及多种欧洲语言。
+site.features.languagesbody = 英语、拉丁美洲西班牙语、巴西葡萄牙语、德语、意大利语、法语、印度尼西亚语、泰语、印地语、泰卢固语、缅甸语、日语、韩语和简体中文。各款应用、网站和浏览器扩展会跟随你设备或浏览器的语言；从 journal 应用、solstone 命令，或 windows、linux、iphone、ipad、android 上的 solstone 应用打开时，你的 journal 也会跟随该语言。在设置中，你可以选择除缅甸语之外的上述任一语言用于 journal 摘要。转写支持英语及多种欧洲语言。在你的 journal 所在的电脑上，无论是 linux、windows 还是搭载 apple silicon 的 mac，转写还支持中文普通话、印地语、泰语、泰卢固语、缅甸语、印度尼西亚语、韩语和日语。
+
 site.features.languageshead = 用你的语言使用 solstone
 site.features.lockbody = 为你的仪表盘设置 PIN 码，或在 mac、windows、android、iphone 和 ipad 上使用指纹、面容或密码解锁。这是为了有人拿起你的手机或坐到你的电脑前的时候。你分享的内容仍会进入你的 journal，你的智能体也会继续工作。
 site.features.lockhead = 锁定你的仪表盘
@@ -4545,7 +4547,8 @@ site.features.glowbody = 打开 glow，说出想法或输入到你的 journal。
 site.features.tiletitle = 卡片
 site.features.tilebody = 智能体可以为你的 journal 建议一张卡片。由你决定是否添加。
 site.features.importtitle = LinkedIn 和 Messenger
-site.features.importbody = 在你的 journal 中打开导入。导入 LinkedIn 导出文件时选择 LinkedIn，导入 Facebook 导出文件中的 Messenger 聊天记录时选择 Facebook，然后上传 ZIP 文件。
+site.features.importbody = 在你的 journal 中打开导入。导入 LinkedIn 导出文件时选择 LinkedIn，导入 Facebook 导出文件中的帖子、评论、活动和 Messenger 聊天记录时选择 Facebook，然后上传 ZIP 文件。
+
 site.features.sharingguide = 分享如何运作
 site.features.storebuilds = 在 iphone 和 ipad 上，新添加的语言会先在 TestFlight 中提供，因此 App Store 版本可能还没有这种语言。
 site.features.watchbuilds = wear os 的直接下载版可能超前于 Google Play 上的版本。
@@ -5075,7 +5078,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } 配 { $slot-1 }#E8913A{ $slo
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } 配 { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 }（深色模式橙色文字）· 6.96:1 / 7.50:1 / 8.18:1 · { $slot-3 }通过（AA）{ $slot-4 }
 
-site.brand.w1.wcagbody = { $slot-1 } 标志在每个表面上都是同一套配方：#E8913A 圆环配 #FFCC33 光束。因为标志是图形而不是文字，WCAG 文本对比度规则并不适用于它，sol 橙在奶油色和白色上都能成立。橙色文字则不同：在白色、表面奶油色和卡片奶油色上，常规字号的橙色文字和链接使用 #A15F17（在三种底色上均达到 4.5:1；在橙色淡底和色调上则用 #1A1A1A），焦点环和大号文字可用 #B06A1A（达到 3:1）。以纯墨色 #1A1A1A 作图形底色时，#E8913A 用于标志和装饰达到 7.08:1，而两种浅色模式文字橙色都达不到 4.5:1（#B06A1A 为 4.08:1，#A15F17 为 3.45:1），因此纯墨底上的文字使用白色 #FFFFFF。在网页和应用深色模式下，橙色文字和焦点环使用 #F2A451（在 #332820 上为 6.96:1，在 #2B231C 上为 7.50:1，在 #221C19 上为 8.18:1），主按钮始终保持扁平 #E8913A 配深色墨 #1A1A1A（7.08:1）。
+site.brand.w1.wcagbody = { $slot-1 } 全彩标志在每个表面上都是同一套配方：#E8913A 圆环配 #FFCC33 光束（另有白色和墨色版本用于深色和单色底色）。因为标志是图形而不是文字，WCAG 文本对比度规则并不适用于它，sol 橙在奶油色和白色上都能成立。橙色文字则不同：在白色、表面奶油色和卡片奶油色上，常规字号的橙色文字和链接使用 #A15F17（在三种底色上均达到 4.5:1；在橙色淡底和色调上则用 #1A1A1A），焦点环和大号文字可用 #B06A1A（达到 3:1）。以纯墨色 #1A1A1A 作图形底色时，#E8913A 用于标志和装饰的对比度为 7.08:1，而两种浅色模式文字橙色都达不到 4.5:1（#B06A1A 为 4.08:1，#A15F17 为 3.45:1），因此纯墨底上的文字使用白色 #FFFFFF。在网页和应用深色模式下，橙色文字和焦点环使用 #F2A451（在 #332820 上为 6.96:1，在 #2B231C 上为 7.50:1，在 #221C19 上为 8.18:1），主按钮始终保持扁平 #E8913A 配深色墨 #1A1A1A（7.08:1）。
 
 site.brand.w1.wcagheading = 橙色：标志与文字的区别，以及 WCAG 对比度
 
@@ -5470,3 +5473,8 @@ site.brandsystem.onanobjectthewordcomesfrom.v2 = 在物件上，这个词来自�
 site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = dayground 会有意裁切并淡出标志，承载 [dayground 的一个时刻]({ $slot-1 } 的物件也会裁切标志。在其他任何地方，保持标志原样。
 
 site.llmstxt.brandmd = [品牌（纯文本）]({ $slot-1 } 面向编程智能体的 { $slot-2 } 品牌指南纯文本 Markdown 文件：品牌资产文件 URL、状态标志、颜色、深色设计令牌、系统几何与语调。
+
+site.features.entitiesbody = 包括组织在内，每一项在你的 journal 里都有自己的笔记。即使你只是读到或听到过某个地方，它也会算在内。你的 journal 可能会加上一两个词的文字标签，比如朋友、猫或银行，但绝不会更改你输入的文字标签。
+
+site.features.entitieshead = 反复出现的人、地点和项目
+

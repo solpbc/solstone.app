@@ -578,7 +578,7 @@ site.features.apersonspageinthejournal.v2 = halaman seseorang di jurnal, dengan 
 
 site.features.apictureattheminuteitwas = foto, tepat pada menit diambil.
 
-site.features.apictureinthejournalwithits = foto di jurnal beserta keterangannya
+site.features.apictureinthejournalwithits = foto di jurnal beserta deskripsi yang dihasilkan jurnal Anda
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 }, dan Garmin, ditampilkan apa adanya saat masuk, tanpa rata-rata atau perbandingan.
 
@@ -596,7 +596,7 @@ site.features.atranscriptlinewithapossiblename = baris transkrip dengan kemungki
 
 site.features.backupsencryptedbeforetheyleave = cadangan dienkripsi sebelum keluar{ $slot-1 }#{ $slot-2 }
 
-site.features.blueskybody = hubungkan satu atau lebih akun Bluesky atau Atmosphere untuk memasukkan postingan publik, balasan, kutipan, posting ulang, suka, dan artikel Standard.site. proses masuk memverifikasi akun tanpa meminta izin untuk memposting atau mengubah apa pun di dalamnya, dan jurnal Anda membaca langsung dari host akun Anda. sebelum apa pun disimpan, Anda memilih jenis mana dan seberapa jauh ke belakang, dan memutuskan koneksi tetap mempertahankan apa yang sudah ada di jurnal Anda.
+site.features.blueskybody = hubungkan satu atau lebih akun Bluesky atau Atmosphere untuk memasukkan postingan publik, balasan, kutipan, posting ulang, suka, serta artikel Standard.site dan WhiteWind. proses masuk memverifikasi akun tanpa meminta izin untuk memposting atau mengubah apa pun di dalamnya, dan jurnal Anda membaca langsung dari host akun Anda. sebelum apa pun disimpan, Anda memilih jenis mana dan seberapa jauh ke belakang, dan memutuskan koneksi tetap mempertahankan apa yang sudah ada di jurnal Anda.
 
 site.features.blueskyhead = postingan Bluesky dan Atmosphere Anda
 
@@ -610,7 +610,7 @@ site.features.bydefaultaheadsetmicrophoneisused = secara default, mikrofon heads
 
 site.features.calendarsstartoff = kalender awalnya nonaktif{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di mac, windows, dan linux, impor di aplikasi solstone juga dapat mencari ekspor yang didukung jurnal Anda di Downloads atau folder lokal lain, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = ekspor { $slot-1 }, { $slot-2 }, dan Gemini, ekspor obrolan Telegram dan Slack, Evernote, Google Keep, Mem, Jurnal (Apple), Day One, Daylio, blog lama dari WordPress, Blogger, Tumblr, LiveJournal, dan Dreamwidth, Catatan (Apple) melalui aplikasi solstone untuk mac, koleksi audio, transkrip dari Fireflies dan Whisper, kalender, foto, dan PDF. setiap entri atau postingan berada di tanggalnya masing-masing. ekspor obrolan AI dikenali dari isinya, bukan nama filenya. di mac, windows, dan linux, impor di aplikasi solstone juga dapat mencari ekspor yang didukung jurnal Anda di Downloads atau folder lokal lain, sekali atau secara berkala, dan Anda memilih apa yang dimasukkan.
 
 site.features.checkingandleaving = memeriksa dan berhenti memakai
 
@@ -696,7 +696,7 @@ site.features.howanagentreachesyourjournal = cara agen terhubung ke jurnal Anda.
 
 site.features.howlongoriginalmediaiskept = berapa lama media asli disimpan.
 
-site.features.importbody = buka impor di jurnal Anda. pilih LinkedIn untuk ekspor LinkedIn Anda atau Facebook untuk obrolan Messenger di ekspor Facebook Anda, lalu unggah file ZIP tersebut.
+site.features.importbody = buka impor di jurnal Anda. pilih LinkedIn untuk ekspor LinkedIn Anda atau Facebook untuk postingan, komentar, acara, dan obrolan Messenger di ekspor Facebook Anda, lalu unggah file ZIP tersebut.
 
 site.features.importedtranscriptskeeptheirownwordsand = transkrip yang diimpor mempertahankan kata-kata dan waktunya sendiri{ $slot-1 }#{ $slot-2 }
 
@@ -704,7 +704,7 @@ site.features.importtitle = LinkedIn dan Messenger
 
 site.features.ittakesinthewordsona.v2 = ekstensi ini menerima kata-kata di halaman dan perubahannya, dan semuanya masuk ke jurnal Anda. ekstensi ini membuang kata pencarian dan detail masuk dari alamat web, dan tidak pernah berjalan di jendela pribadi.
 
-site.features.languagesbody = Inggris, Spanyol Amerika Latin, Portugis Brasil, Jerman, Italia, Prancis, Indonesia, Thai, Hindi, Telugu, Burma, Jepang, Korea, dan Tionghoa Sederhana. aplikasi, situs web, dan ekstensi browser mengikuti bahasa perangkat atau browser Anda, dan jurnal Anda mengikutinya saat dibuka dari aplikasi jurnal, perintah solstone, atau aplikasi solstone di windows, linux, iphone, ipad, atau android. di Pengaturan, Anda dapat memilih salah satu bahasa ini kecuali Burma untuk ringkasan jurnal Anda, dan transkripsi mencakup bahasa Inggris dan banyak bahasa Eropa.
+site.features.languagesbody = Inggris, Spanyol Amerika Latin, Portugis Brasil, Jerman, Italia, Prancis, Indonesia, Thai, Hindi, Telugu, Burma, Jepang, Korea, dan Tionghoa Sederhana. aplikasi, situs web, dan ekstensi browser mengikuti bahasa perangkat atau browser Anda, dan jurnal Anda mengikutinya saat dibuka dari aplikasi jurnal, perintah solstone, atau aplikasi solstone di windows, linux, iphone, ipad, atau android. di Pengaturan, Anda dapat memilih salah satu bahasa ini kecuali Burma untuk ringkasan jurnal Anda. transkripsi mencakup bahasa Inggris dan banyak bahasa Eropa. di komputer jurnal Anda, baik linux, windows, maupun mac dengan apple silicon, transkripsi juga mencakup bahasa Mandarin, Hindi, Thai, Telugu, Burma, Indonesia, Korea, dan Jepang.
 
 site.features.languageshead = solstone dalam bahasa Anda
 
@@ -818,7 +818,7 @@ site.features.seeitinajournalanagent.v2 = lihat di jurnal: kenangan agen di jurn
 
 site.features.seeitinajournalaperson.v2 = lihat di jurnal: halaman seseorang di jurnal, dengan foto yang dipilih untuknya
 
-site.features.seeitinajournalapicture = lihat di jurnal: foto di jurnal beserta keterangannya
+site.features.seeitinajournalapicture = lihat di jurnal: foto di jurnal beserta deskripsi yang dihasilkan jurnal Anda
 
 site.features.seeitinajournalatranscript = lihat di jurnal: baris transkrip dengan kemungkinan nama di samping kata
 
@@ -894,7 +894,7 @@ site.features.thatsnotrightchangesthejournal = "itu tidak benar" mengubah jurnal
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "itu tidak benar" mengubah jurnal{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = audio, apa yang dikenali jurnal Anda di dalamnya, ringkasan jurnal, dan koreksi Anda disimpan sebagai hal yang berbeda.
+site.features.theaudiowhatyourjournalrecognizedin = apa yang diucapkan, siapa yang mengucapkannya, ringkasan jurnal, dan koreksi Anda disimpan sebagai hal yang berbeda.
 
 site.features.thedemojournals2025asa.v2 = tahun 2025 di jurnal demo sebagai kisi hari, masing-masing diwarnai menurut jumlah aktivitas yang disimpannya
 
@@ -946,7 +946,7 @@ site.features.thesolstoneappforlinuxtakesin = aplikasi { $slot-1 } untuk { $slot
 
 site.features.thesolstoneextensiontakesintextnot = ekstensi { $slot-1 } menerima teks, bukan gambar{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = sumber yang Anda tambahkan ke jurnal Anda disimpan apa adanya, dan ringkasan yang dihasilkan selalu terpisah.
+site.features.thesourcesyouaddtoyourjournal = ringkasan yang dihasilkan selalu terpisah dan tidak pernah menulis ulang apa yang disimpan jurnal Anda dari sumber Anda.
 
 site.features.thethatsnotrightmenuon.v2 = menu { $slot-1 }itu tidak benar{ $slot-2 } pada rapat, dengan tiga pilihannya
 
@@ -2401,3 +2401,8 @@ site.worker.macbothjournal = aplikasi jurnal { $version }
 site.worker.mb = { $size } MB
 
 site.worker.sizelead = { $size }, dan
+
+site.features.entitiesbody = masing-masing memiliki catatannya sendiri di jurnal Anda, termasuk organisasi. sebuah tempat tetap dihitung meskipun Anda hanya membaca atau mendengarnya. jurnal Anda mungkin menambahkan label, satu atau dua kata seperti teman, kucing, atau bank, dan tidak pernah mengubah label yang Anda ketik.
+
+site.features.entitieshead = orang, tempat, dan proyek yang terus muncul
+

@@ -154,7 +154,7 @@ site.brand.w1.cdd1dont = chữ trắng trên #E8913A, hoặc nền chuyển màu
 
 site.brand.w1.cdd1dontbody = chữ trắng trên sol orange không đạt ở mức 2,46:1, và nút không bao giờ dùng dải chuyển màu.
 
-site.brand.w1.cdd2do = #A15F17 cho chữ cam trên nền sáng, #F2A451 trên nền tối
+site.brand.w1.cdd2do = #A15F17 cho chữ cam ở chế độ sáng, #F2A451 cho chế độ tối
 
 site.brand.w1.cdd2dobody = mọi liên kết màu cam cỡ thường đều đạt AA trên nền tương ứng.
 
@@ -584,7 +584,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } trên { $slot-1 }#E8913A{ $s
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } trên { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (chữ cam chế độ tối) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }đạt (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = logo { $slot-1 } dùng chung một công thức trên mọi bề mặt: vòng #E8913A với tia #FFCC33. vì logo là hình đồ họa chứ không phải chữ nên quy tắc tương phản chữ của WCAG không áp dụng cho logo, và sol orange vẫn dùng được trên nền kem và trắng. chữ cam thì khác. trên nền trắng, surface cream và tile cream, chữ và liên kết cam cỡ thường dùng #A15F17 (đạt 4,5:1 trên cả ba; dùng #1A1A1A trên orange wash và các tông trung gian), còn vòng chọn và chữ lớn có thể dùng #B06A1A (đạt 3:1). trên nền đồ họa mực thuần #1A1A1A, #E8913A đạt 7,08:1 cho logo và trang trí trong khi cả hai màu chữ cam sáng đều không đạt 4,5:1 (#B06A1A là 4,08:1, #A15F17 là 3,45:1), nên chữ trên mực thuần dùng trắng #FFFFFF. ở chế độ tối trên web và ứng dụng, chữ cam và vòng chọn dùng #F2A451 (6,96:1 trên #332820, 7,50:1 trên #2B231C, 8,18:1 trên #221C19), còn nút chính luôn giữ mực tối #1A1A1A trên nền phẳng #E8913A (7,08:1).
+site.brand.w1.wcagbody = logo { $slot-1 } đầy màu dùng chung một công thức trên mọi bề mặt: vòng #E8913A với tia #FFCC33 (có bản trắng và bản mực cho nền tối và đơn sắc). vì logo là hình đồ họa chứ không phải chữ nên quy tắc tương phản chữ của WCAG không áp dụng cho logo, và sol orange vẫn dùng được trên nền kem và trắng. chữ cam thì khác. trên nền trắng, surface cream và tile cream, chữ và liên kết cam cỡ thường dùng #A15F17 (đạt 4,5:1 trên cả ba; dùng #1A1A1A trên orange wash và các tông trung gian), còn vòng chọn và chữ lớn có thể dùng #B06A1A (đạt 3:1). trên nền đồ họa mực thuần #1A1A1A, #E8913A đo được 7,08:1 cho logo và trang trí trong khi cả hai màu cam dùng cho chữ ở chế độ sáng đều không đạt 4,5:1 (#B06A1A là 4,08:1, #A15F17 là 3,45:1), nên chữ trên mực thuần dùng trắng #FFFFFF. ở chế độ tối trên web và ứng dụng, chữ cam và vòng chọn dùng #F2A451 (6,96:1 trên #332820, 7,50:1 trên #2B231C, 8,18:1 trên #221C19), còn nút chính luôn giữ mực tối #1A1A1A trên nền phẳng #E8913A (7,08:1).
 
 site.brand.w1.wcagheading = màu cam: logo so với chữ & độ tương phản WCAG
 

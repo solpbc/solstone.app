@@ -1494,7 +1494,7 @@ site.features.apersonspageinthejournal.v2 = die Seite einer Person im Journal, m
 
 site.features.apictureattheminuteitwas = ein Bild, in der Minute, in der es gemacht wurde.
 
-site.features.apictureinthejournalwithits = ein Bild im Journal mit seiner Bildunterschrift
+site.features.apictureinthejournalwithits = ein Bild im Journal mit der Beschreibung, die dein Journal erstellt hat
 
 site.features.applehealthouraandstravashownas = Apple Health, Oura, { $slot-1 } und Garmin, gezeigt, wie sie angekommen sind, ohne Mittelwerte oder Vergleiche.
 
@@ -1516,7 +1516,7 @@ site.features.bydefaultaheadsetmicrophoneisused = standardmäßig wird ein Heads
 
 site.features.calendarsstartoff = Kalender sind anfangs aus{ $slot-1 }#{ $slot-2 }
 
-site.features.chatgptclaudeandgeminiexportsevernoteaudio = Exporte aus { $slot-1 }, { $slot-2 } und Gemini, Chat-Exporte aus Telegram und Slack, Evernote, Google Keep, Apple Journal, Day One, Daylio, alte Blogs von WordPress, Blogger, Tumblr, LiveJournal und Dreamwidth, Apple Notizen über die solstone-App für den Mac, Audio-Archive, Transkripte von Fireflies und Whisper, Kalender, Fotos und PDFs. jeder Eintrag oder Beitrag landet auf seinem eigenen Datum. KI-Chat-Exporte werden an ihrem Inhalt erkannt, nicht an ihren Dateinamen. auf dem Mac, unter Windows und Linux kann der Import in der solstone-App auch Downloads oder einen anderen lokalen Ordner auf Exporte prüfen, die dein Journal unterstützt, einmalig oder bei wiederholten Prüfungen, und du wählst aus, was übernommen wird.
+site.features.chatgptclaudeandgeminiexportsevernoteaudio = Exporte aus { $slot-1 }, { $slot-2 } und Gemini, Chat-Exporte aus Telegram und Slack, Evernote, Google Keep, Mem, Apple Journal, Day One, Daylio, alte Blogs von WordPress, Blogger, Tumblr, LiveJournal und Dreamwidth, Apple Notizen über die solstone-App für den Mac, Audio-Archive, Transkripte von Fireflies und Whisper, Kalender, Fotos und PDFs. jeder Eintrag oder Beitrag landet auf seinem eigenen Datum. KI-Chat-Exporte werden an ihrem Inhalt erkannt, nicht an ihren Dateinamen. auf dem Mac, unter Windows und Linux kann der Import in der solstone-App auch Downloads oder einen anderen lokalen Ordner auf Exporte prüfen, die dein Journal unterstützt, einmalig oder bei wiederholten Prüfungen, und du wählst aus, was übernommen wird.
 
 site.features.checkingandleaving = prüfen und gehen
 
@@ -1678,7 +1678,7 @@ site.features.seeitinajournalanagent.v2 = sieh es in einem Journal: die Erinneru
 
 site.features.seeitinajournalaperson.v2 = sieh es in einem Journal: die Seite einer Person im Journal, mit dem für sie gewählten Foto
 
-site.features.seeitinajournalapicture = sieh es in einem Journal: ein Bild im Journal mit seiner Bildunterschrift
+site.features.seeitinajournalapicture = sieh es in einem Journal: ein Bild im Journal mit der Beschreibung, die dein Journal erstellt hat
 
 site.features.seeitinajournalatranscript = sieh es in einem Journal: eine Transkriptzeile mit einem möglichen Namen neben einem Wort
 
@@ -1726,7 +1726,7 @@ site.features.thatsnotrightchangesthejournal = "das stimmt nicht" ändert das Jo
 
 site.features.thatsnotrightchangesthejournalx4afc1fa5 = "das stimmt nicht" ändert das Journal{ $slot-1 }#{ $slot-2 }
 
-site.features.theaudiowhatyourjournalrecognizedin = die Audiodaten, das, was dein Journal darin erkannt hat, die Zusammenfassung des Journals und deine Korrekturen werden getrennt aufbewahrt.
+site.features.theaudiowhatyourjournalrecognizedin = was gesagt wurde, wer es gesagt hat, die Zusammenfassung des Journals und deine Korrekturen werden getrennt aufbewahrt.
 
 site.features.thedemojournals2025asa.v2 = das Jahr 2025 des Demo-Journals als Raster aus Tagen, eingefärbt nach der Zahl der Aktivitäten pro Tag
 
@@ -1778,7 +1778,7 @@ site.features.thesolstoneappforlinuxtakesin = die { $slot-1 }-App für { $slot-2
 
 site.features.thesolstoneextensiontakesintextnot = die { $slot-1 }-Erweiterung nimmt Text entgegen, keine Bilder{ $slot-2 }#{ $slot-3 }
 
-site.features.thesourcesyouaddtoyourjournal = die Quellen, die du deinem Journal hinzufügst, werden im Wortlaut bewahrt. erzeugte Zusammenfassungen bleiben immer davon getrennt.
+site.features.thesourcesyouaddtoyourjournal = erzeugte Zusammenfassungen bleiben immer getrennt und schreiben nie um, was dein Journal aus deinen Quellen behält.
 
 site.features.thethatsnotrightmenuon.v2 = das { $slot-1 }das stimmt nicht{ $slot-2 }-Menü bei einer Besprechung, mit seinen drei Auswahlmöglichkeiten
 
@@ -2320,7 +2320,7 @@ site.featuresevidence.whospokeyoursavedvoicefirstthen = { $slot-1 }wer gesproche
 
 site.featuresevidence.yourcorrectionyou = deine Korrektur{ $slot-1 }du{ $slot-2 }
 
-site.featuresevidence.yourjournalkeepstheaudiowhatit = dein Journal behält das Audio, das Erkannte, seine Zusammenfassung und deine Korrekturen als getrennte Dinge. eine Lesart deines Tages ergänzt eine Erinnerung und schreibt nie um, was gesagt wurde. { $slot-1 }eine Korrektur{ $slot-2 } gehört dir, und du kannst sie zurücknehmen.
+site.featuresevidence.yourjournalkeepstheaudiowhatit = dein Journal behält, was gesagt wurde, wer es gesagt hat, seine Zusammenfassung und deine Korrekturen als getrennte Dinge. eine Lesart deines Tages ergänzt eine Erinnerung und schreibt nie um, was gesagt wurde. { $slot-1 }eine Korrektur{ $slot-2 } gehört dir, und du kannst sie zurücknehmen.
 
 site.index.alwayslocal = immer lokal
 
@@ -4454,9 +4454,11 @@ site.chrome.blog = Blog
 site.integrate.listentitiesalsotakesquerytexttofind = { $slot-1 } akzeptiert auch { $slot-2 }: Text, der irgendwo im Namen einer Entität vorkommt, ohne Beachtung der Groß- und Kleinschreibung. der Text darf nicht leer sein und kann bis zu 256 Byte lang sein, bevor Leerzeichen an beiden Enden entfernt werden. bei einer Verbindung, die dein ganzes Journal liest, wird auch irgendwo in Aliasen gesucht. um die nächste Seite zu lesen, übergib { $slot-3 } und wiederhole { $slot-2 } genau so, abgesehen von Leerzeichen an beiden Enden.
 
 site.integrate.onaconnectionthatreadsyourwholejournaland = bei einer Verbindung, die dein ganzes Journal liest und Entitäten freigegeben hat, kann ein Agent eine Person oder andere Entität auch über einen für sie gespeicherten Alias finden. in diesen Eingaben muss ein Alias vollständig übereinstimmen: { $slot-1 } bei { $slot-2 }, { $slot-7 } und { $slot-3 }, { $slot-4 } bei { $slot-3 } und { $slot-5 }, wo auch dein eigener Alias funktioniert. nur { $slot-10 } bei { $slot-9 } findet auch einen Teil eines Alias. eine Suche, deren einfache Wörter genau ein Alias sind, liefert die Entität zusammen mit den Ergebnissen in { $slot-6 }, außer sie hat ein Datum, setzt { $slot-8 } auf true oder ist auf Arten beschränkt, die Entitäten ausschließen. die Suche läuft weiterhin mit den Wörtern, die du angegeben hast. { $slot-1 } und { $slot-4 } treffen weder deinen eigenen Alias noch die Aliase von Entitäten, die du ausgeblendet hast. eine Verbindung, die nur bestimmte Facetten lesen darf, oder eine ohne Entitäten findet nichts über Aliase. die Ergebnisse zeigen die Aliase selbst nicht.
-site.features.blueskybody = verbinde ein oder mehrere Bluesky- oder Atmosphere-Konten, um öffentliche Beiträge, Antworten, Zitate, Reposts, Likes und Standard.site-Artikel hereinzuholen. die Anmeldung bestätigt das Konto, ohne Berechtigung zum Posten oder Ändern zu verlangen, und dein Journal liest direkt vom Host deines Kontos. bevor etwas gespeichert wird, wählst du, welche Arten und wie weit zurück es gehen soll, und beim Trennen bleibt alles, was bereits in deinem Journal ist.
+site.features.blueskybody = verbinde ein oder mehrere Bluesky- oder Atmosphere-Konten, um öffentliche Beiträge, Antworten, Zitate, Reposts, Likes sowie Standard.site- und WhiteWind-Artikel hereinzuholen. die Anmeldung bestätigt das Konto, ohne Berechtigung zum Posten oder Ändern zu verlangen, und dein Journal liest direkt vom Host deines Kontos. bevor etwas gespeichert wird, wählst du, welche Arten und wie weit zurück es gehen soll, und beim Trennen bleibt alles, was bereits in deinem Journal ist.
+
 site.features.blueskyhead = deine Bluesky- und Atmosphere-Beiträge
-site.features.languagesbody = Englisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Italienisch, Französisch, Indonesisch, Thai, Hindi, Telugu, Birmanisch, Japanisch, Koreanisch und vereinfachtes Chinesisch. die Apps, Websites und die Browser-Erweiterung folgen der Sprache deines Geräts oder Browsers, und dein Journal folgt ihr, wenn es über die Journal-App, den solstone-Befehl oder die solstone-App unter Windows, Linux oder Android oder auf dem iPhone oder iPad geöffnet wird. in den Einstellungen kannst du jede dieser Sprachen außer Birmanisch für die Zusammenfassungen deines Journals wählen, und die Transkription deckt Englisch und viele europäische Sprachen ab.
+site.features.languagesbody = Englisch, lateinamerikanisches Spanisch, brasilianisches Portugiesisch, Deutsch, Italienisch, Französisch, Indonesisch, Thai, Hindi, Telugu, Birmanisch, Japanisch, Koreanisch und vereinfachtes Chinesisch. die Apps, Websites und die Browser-Erweiterung folgen der Sprache deines Geräts oder Browsers, und dein Journal folgt ihr, wenn es über die Journal-App, den solstone-Befehl oder die solstone-App unter Windows, Linux oder Android oder auf dem iPhone oder iPad geöffnet wird. in den Einstellungen kannst du jede dieser Sprachen außer Birmanisch für die Zusammenfassungen deines Journals wählen. die Transkription deckt Englisch und viele europäische Sprachen ab. auf dem Computer deines Journals, egal ob Linux, Windows oder ein Mac mit Apple Silicon, deckt die Transkription außerdem Mandarin, Hindi, Thai, Telugu, Birmanisch, Indonesisch, Koreanisch und Japanisch ab.
+
 site.features.languageshead = solstone in deiner Sprache
 site.features.lockbody = richte eine PIN für dein Dashboard ein, oder öffne es mit Fingerabdruck, Gesicht oder Passwort auf dem Mac, iPhone und iPad sowie unter Windows und Android. das ist für jemanden gedacht, der dein Telefon in die Hand nimmt oder sich an deinen Computer setzt. was du teilst, geht weiter in dein Journal, und deine Agenten arbeiten weiter.
 site.features.lockhead = dein Dashboard sperren
@@ -4545,7 +4547,8 @@ site.features.glowbody = öffne Glow, um einen Gedanken in dein Journal zu sprec
 site.features.tiletitle = Kacheln
 site.features.tilebody = ein Agent kann eine Kachel für dein Journal vorschlagen. du entscheidest, ob du sie hinzufügst.
 site.features.importtitle = LinkedIn und Messenger
-site.features.importbody = öffne Importe in deinem Journal. wähle LinkedIn für deinen LinkedIn-Export oder Facebook für die Messenger-Chats in deinem Facebook-Export und lade dann das ZIP hoch.
+site.features.importbody = öffne Importe in deinem Journal. wähle LinkedIn für deinen LinkedIn-Export oder Facebook für die Beiträge, Kommentare, Veranstaltungen und Messenger-Chats in deinem Facebook-Export und lade dann das ZIP hoch.
+
 site.features.sharingguide = so funktioniert das Teilen
 site.features.storebuilds = auf iPhone und iPad kommt eine neu hinzugefügte Sprache zuerst zu TestFlight, sodass die Version im App Store sie möglicherweise noch nicht hat.
 site.features.watchbuilds = der direkte Download für Wear OS ist Google Play möglicherweise voraus.
@@ -4645,7 +4648,7 @@ site.brand.w1.cdd1dont = weißer Text auf #E8913A oder Verlaufsfüllungen
 
 site.brand.w1.cdd1dontbody = Weiß auf sol-Orange fällt mit 2,46:1 durch, und Schaltflächen nutzen nie Verläufe.
 
-site.brand.w1.cdd2do = #A15F17 für Orangetext auf hellem Grund, #F2A451 auf dunklem
+site.brand.w1.cdd2do = #A15F17 für Orangetext im hellen Modus, #F2A451 im dunklen Modus
 
 site.brand.w1.cdd2dobody = jeder orangefarbene Link in normaler Größe erreicht AA auf seinem passenden Untergrund.
 
@@ -5075,7 +5078,7 @@ site.brand.w1.wcag4 = { $slot-1 }#1A1A1A{ $slot-2 } auf { $slot-1 }#E8913A{ $slo
 
 site.brand.w1.wcag5 = { $slot-1 }#F2A451{ $slot-2 } auf { $slot-1 }#332820{ $slot-2 } / { $slot-1 }#2B231C{ $slot-2 } / { $slot-1 }#221C19{ $slot-2 } (Orangetext im dunklen Modus) · 6,96:1 / 7,50:1 / 8,18:1 · { $slot-3 }bestanden (AA){ $slot-4 }
 
-site.brand.w1.wcagbody = das { $slot-1 }-Logo hat auf jeder Oberfläche dasselbe Rezept: Ring in #E8913A mit Strahlen in #FFCC33. weil das Logo eine Grafik und kein Text ist, gelten die WCAG-Textkontrastregeln nicht dafür, und sol-Orange funktioniert auf Creme und Weiß. bei Orangetext ist es anders. auf Weiß, Flächen-Creme und Kachel-Creme nutzen orangefarbener Text in normaler Größe und Links #A15F17 (schafft 4,5:1 auf allen dreien; nutze #1A1A1A auf der Orange-Tönung und den Tönen), während Fokusringe und großer Text #B06A1A nutzen dürfen (schafft 3:1). auf reiner Tinte #1A1A1A als Grafikuntergrund erreicht #E8913A 7,08:1 für Logo und Dekoration, während beide Textorangetöne für den hellen Modus 4,5:1 verfehlen (#B06A1A mit 4,08:1, #A15F17 mit 3,45:1), also nutzt Text auf reiner Tinte Weiß #FFFFFF. im dunklen Modus von Web und App nutzen Orangetext und Fokus #F2A451 (6,96:1 auf #332820, 7,50:1 auf #2B231C, 8,18:1 auf #221C19), und primäre Schaltflächen behalten immer dunkle Tinte #1A1A1A auf flachem #E8913A (7,08:1).
+site.brand.w1.wcagbody = das vollfarbige { $slot-1 }-Logo hat auf jeder Oberfläche dasselbe Rezept: Ring in #E8913A mit Strahlen in #FFCC33 (mit weißen und dunklen Varianten für dunkle und einfarbige Gründe). weil das Logo eine Grafik und kein Text ist, gelten die WCAG-Textkontrastregeln nicht dafür, und sol-Orange funktioniert auf Creme und Weiß. bei Orangetext ist es anders. auf Weiß, Flächen-Creme und Kachel-Creme nutzen orangefarbener Text in normaler Größe und Links #A15F17 (schafft 4,5:1 auf allen dreien; nutze #1A1A1A auf der Orange-Tönung und den Tönen), während Fokusringe und großer Text #B06A1A nutzen dürfen (schafft 3:1). auf reiner Tinte #1A1A1A als Grafikuntergrund misst #E8913A 7,08:1 für Logo und Dekoration, während beide Textorangetöne für den hellen Modus 4,5:1 verfehlen (#B06A1A mit 4,08:1, #A15F17 mit 3,45:1), also nutzt Text auf reiner Tinte Weiß #FFFFFF. im dunklen Modus von Web und App nutzen Orangetext und Fokus #F2A451 (6,96:1 auf #332820, 7,50:1 auf #2B231C, 8,18:1 auf #221C19), und primäre Schaltflächen behalten immer dunkle Tinte #1A1A1A auf flachem #E8913A (7,08:1).
 
 site.brand.w1.wcagheading = Orange: Logo vs. Text & WCAG-Kontrast
 
@@ -5470,3 +5473,8 @@ site.brandsystem.onanobjectthewordcomesfrom.v2 = auf einem Objekt kommt das Wort
 site.daygroundspec.thedaygroundcropsandfadesthelogo.v2 = der dayground beschneidet das Logo mit Absicht und lässt es verblassen, und ein Objekt, das [einen Moment des dayground]({ $slot-1 } trägt, beschneidet das Logo ebenfalls. überall sonst lass das Logo, wie es ist.
 
 site.llmstxt.brandmd = [Marke (reiner Text)]({ $slot-1 } der { $slot-2 }-Markenleitfaden als einzelne Markdown-Textdatei für Coding-Agenten: Asset-URLs, Statuslogos, Farben, dunkle Tokens, Systemgeometrie und Stimme.
+
+site.features.entitiesbody = jeder Eintrag bekommt eigene Notizen in deinem Journal, auch Organisationen. ein Ort zählt selbst dann, wenn du nur davon gelesen oder gehört hast. dein Journal fügt eventuell eine Bezeichnung hinzu, ein oder zwei Wörter wie Freund, Katze oder Bank, und ändert nie eine Bezeichnung, die du selbst eingegeben hast.
+
+site.features.entitieshead = die Menschen, Orte und Projekte, die immer wieder vorkommen
+
