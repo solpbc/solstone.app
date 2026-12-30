@@ -10,7 +10,7 @@ import {
   TERMS_LOCALES,
   WITHDRAWAL_LOCALES,
 } from '../i18n/generated/terms-locales.mjs';
-import { messages, rowsFtl } from '../i18n/rows.mjs';
+import { checkServed, messages, rowsFtl } from '../i18n/rows.mjs';
 import {
   cancelMessages,
   checkoutMessages,
@@ -126,6 +126,21 @@ test('withdrawal needs the whole set, the shorter notice and translated Terms', 
   }, ['es-419']).partial.map(({ locale, have, need }) => [locale, have, need]);
   assert.deepEqual(partial('account.withdrawal.receipt.renewed'), [['de', 6, 7], ['es-419', 6, 7]]);
   assert.deepEqual(partial(WITHDRAWAL_NOTICE), []);
+});
+
+test('a message only takes a language its own Worker serves', () => {
+  const { bundles } = JSON.parse(readFileSync(new URL('../i18n/compiler.json', import.meta.url), 'utf8'));
+  const bundlesOf = (id) => JSON.parse(readFileSync(new URL(`../i18n/catalog/meta/${id}.json`, import.meta.url), 'utf8')).bundles;
+  const site = 'site.chrome.english.notice';
+  const [terms] = readdirSync(new URL('../i18n/catalog/meta/', import.meta.url)).filter((name) => name.startsWith('account.terms.')).map((name) => name.slice(0, -5));
+  // Vietnamese is on the site, and the portal answers it in English.
+  assert.ok(bundles.website.includes('vi') && !bundles.account.includes('vi'));
+  assert.doesNotThrow(() => checkServed('vi', [site], bundlesOf, bundles));
+  assert.throws(() => checkServed('vi', [site, terms], bundlesOf, bundles), /account does not serve vi/);
+  assert.doesNotThrow(() => checkServed('mr', [site, terms], bundlesOf, bundles));
+  for (const locales of [TERMS_LOCALES, WITHDRAWAL_LOCALES, CANCEL_LOCALES, CHECKOUT_LOCALES, RENEWAL_LOCALES]) {
+    assert.ok(locales.every((locale) => bundles.account.includes(locale)));
+  }
 });
 
 test('a set of approved rows goes in against today\'s English, and never loses a message', () => {

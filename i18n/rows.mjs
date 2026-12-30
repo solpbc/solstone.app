@@ -42,23 +42,33 @@ export function rowsFtl({ source, slots, elsewhere, previous, rows }) {
   return rows.filter(({ id }) => !elsewhere.has(id)).map(({ id, tr }) => `${id} = ${tr}`).join('\n\n') + '\n';
 }
 
+// Each Worker has its own language list, so a message only takes a language its own Worker serves.
+export function checkServed(locale, ids, bundlesOf, bundles) {
+  for (const id of ids) {
+    const own = bundlesOf(id);
+    if (!own.some((bundle) => bundles[bundle]?.includes(locale))) throw new Error(`${own.join(', ')} does not serve ${locale}: ${id}`);
+  }
+}
+
 // One file of a language's translations, ready to be replaced.
 export function catalogFile(locale, file) {
   const pin = JSON.parse(readFileSync(new URL('compiler.json', import.meta.url), 'utf8'));
   const compiler = process.env.I18N_COMPILER;
   if (!compiler) throw new Error('Set I18N_COMPILER to the pinned i18n-catalog binary.');
-  if (locale === 'en-US' || !pin.bundles.account.includes(locale)) throw new Error(`Not a translated language: ${locale}`);
+  if (locale === 'en-US' || !Object.values(pin.bundles).some((locales) => locales.includes(locale))) throw new Error(`Not a translated language: ${locale}`);
   const directory = join(catalog, 'translations', locale);
   const target = join(directory, file);
   const previous = existsSync(target) ? readFileSync(target, 'utf8') : null;
+  const meta = (id) => JSON.parse(readFileSync(join(catalog, 'meta', `${id}.json`), 'utf8'));
   return {
     source: readFileSync(join(catalog, 'source/en-US.ftl'), 'utf8'),
-    slots: (id) => Object.fromEntries((JSON.parse(readFileSync(join(catalog, 'meta', `${id}.json`), 'utf8')).protected_slots ?? [])
+    slots: (id) => Object.fromEntries((meta(id).protected_slots ?? [])
       .map(({ name, value }) => [name, value])),
     elsewhere: readdirSync(directory).filter((name) => name !== file)
       .map((name) => readFileSync(join(directory, name), 'utf8')).join('\n'),
     previous: previous ?? '',
     write(ftl) {
+      checkServed(locale, messages(ftl).keys(), (id) => meta(id).bundles, pin.bundles);
       const scratch = mkdtempSync(join(tmpdir(), 'catalog-ids-'));
       try {
         writeFileSync(target, ftl);

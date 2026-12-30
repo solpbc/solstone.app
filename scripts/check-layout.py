@@ -57,7 +57,7 @@ EXTRA_SEAM_ROUTES = {
     "/brand", "/brand/logo", "/brand/dayground", "/brand/stickers",
 }
 
-LOCALES = ["", "de", "es-419", "fr", "hi", "id", "it", "ja", "ko", "mr", "my", "pt-br", "te", "th", "zh-hans"]
+LOCALES = ["", "de", "es-419", "fr", "hi", "id", "it", "ja", "ko", "mr", "my", "pt-br", "te", "th", "vi", "zh-hans"]
 LOCALE_WIDTHS = [320, 375, 390, 768, 1081, 1440]
 
 

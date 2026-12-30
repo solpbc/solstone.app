@@ -92,6 +92,12 @@ function regenerate(channel = null) {
       console.warn(`${locale} has ${have} of ${need} withdrawal messages: that step will be English.`);
     }
     const { cancel, checkout, renewal } = contractLocales(ir, terms.complete, withdrawal.complete);
+    if (targetChannel === 'production') {
+      // These steps run on the portal, so only its own languages can have them.
+      for (const locale of [terms.complete, withdrawal.complete, cancel, checkout, renewal].flat()) {
+        if (!pin.bundles.account.includes(locale)) throw new Error(`The portal does not serve ${locale}, but it has translated contract steps.`);
+      }
+    }
     const siteNotices = siteNoticeLocales(ir, {
       terms: terms.complete,
       withdrawal: withdrawal.complete,

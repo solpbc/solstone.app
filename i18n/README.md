@@ -60,6 +60,7 @@ English button and is still used wherever the step is in English.
 
 ## Other approved rows
 
+Both imports refuse a message whose own Worker doesn't serve the language.
 `import-rows.mjs` takes any set of approved messages, such as the lines where a
 reader agrees to the Terms. Give each set its own file, named `app-<set>.ftl`. The
 rows have the same form as the Terms rows. The import refuses a row that doesn't
@@ -75,7 +76,8 @@ or command, keep it with the sentence and preserve its markup in protected
 slots. The Dayground generator reads the catalog before expanding the worked
 examples in `scripts/dayground/dayground.src.md`.
 
-Both Workers serve `en-US`, `de`, `es-419`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `mr`, `my`, `pt-BR`, `te`, `th` and `zh-Hans`. The site generates English files in `public/` and all packaged locales in `dist/public/`,
+Both Workers serve `en-US`, `de`, `es-419`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `mr`, `my`, `pt-BR`, `te`, `th` and `zh-Hans`. The site also
+serves `vi`; the account portal stays in English for Vietnamese, so `vi` is absent from the `account` bundle here and in the compiler's registry. The site generates English files in `public/` and all packaged locales in `dist/public/`,
 and reads the `website` bundle for copy composed by the Worker. The account
 portal reads the `account` bundle for pages and transactional mail.
 
@@ -101,13 +103,13 @@ keeps a line that says so without naming the policy.
 
 ## Draft locales
 
-Any future draft locale registered in the pinned locale registry (`tier: "draft"`; `development` released, `production` withheld) keeps its draft translations in `catalog/translations/<locale>.ftl` (or sharded files under `catalog/translations/<locale>/`), and production builds exclude it. The fourteen translated locales (`de`, `es-419`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `mr`, `my`, `pt-BR`, `te`, `th` and `zh-Hans`) are released in production alongside `en-US`. Unapproved legal and statutory messages stay absent from translation files for draft and ordinary release locales and fall back to English in development and production builds. When editing English prose, run `i18n-catalog lock i18n/catalog` to refresh `source-lock.json`, copy each changed `source` hash into its sidecar `source_revision`, and do not pass `--acknowledge <locale>` for any locale whose translation you have not updated: leaving prior acknowledgments untouched marks edited entries stale until a translator updates them.
+Any future draft locale registered in the pinned locale registry (`tier: "draft"`; `development` released, `production` withheld) keeps its draft translations in `catalog/translations/<locale>.ftl` (or sharded files under `catalog/translations/<locale>/`), and production builds exclude it. The fifteen translated locales (`de`, `es-419`, `fr`, `hi`, `id`, `it`, `ja`, `ko`, `mr`, `my`, `pt-BR`, `te`, `th`, `vi` and `zh-Hans`) are released in production alongside `en-US`. Unapproved legal and statutory messages stay absent from translation files for draft and ordinary release locales and fall back to English in development and production builds. When editing English prose, run `i18n-catalog lock i18n/catalog` to refresh `source-lock.json`, copy each changed `source` hash into its sidecar `source_revision`, and do not pass `--acknowledge <locale>` for any locale whose translation you have not updated: leaving prior acknowledgments untouched marks edited entries stale until a translator updates them.
 
 ## Handle policy
 
 Translate `account.handles.*` in the account catalog. Each entry holds one or
 more complete labels. Follow the translator notes in `catalog/meta/`. The
-production build combines all released languages and requires a current
+production build combines all the portal's languages and requires a current
 translation for each one. Have a fluent reader check the labels and ordinary
 names that should still pass before opening registration.
 

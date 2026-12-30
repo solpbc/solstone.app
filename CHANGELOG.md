@@ -4,6 +4,7 @@
 
 ### added
 
+- solstone.app is now in Vietnamese. the services portal, the services terms and the privacy policy stay in English.
 - solstone.app and the services portal are now in Marathi. the services terms and the withdraw and cancel steps are in Marathi too. checkout, renewal emails and the privacy policy stay in English.
 - solstone.app and the services portal are now in Japanese and Korean, and solstone.app/features names them among solstone's languages.
 - solstone.app/features now names Indonesian among solstone's languages.

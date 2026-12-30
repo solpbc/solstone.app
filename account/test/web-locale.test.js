@@ -20,6 +20,7 @@ import {
   termsTranslated,
   withRequestLocale,
 } from '../../i18n/account.mjs';
+import pin from '../../i18n/compiler.json';
 import { CANCEL_LOCALES, TERMS_LOCALES, WITHDRAWAL_LOCALES } from '../../i18n/generated/terms-locales.mjs';
 import worker, { html, redirect } from '../src/index.js';
 import { canonicalJson, decryptEmail, framedHmacSha256Base64Url } from '../src/crypto.js';
@@ -432,6 +433,97 @@ describe('AC3: headers, HEAD handling, Vary merging, and zero new cookies', () =
     }), testEnv);
     expect(unmatched.headers.get('Content-Language')).toBe('de');
     expect(unmatched.headers.get('Vary')).toBe('Accept-Language');
+  });
+});
+
+describe('Vietnamese: the site has it, and the portal answers in English', () => {
+  beforeEach(resetDb);
+
+  afterEach(() => {
+    vi.restoreAllMocks();
+    vi.unstubAllGlobals();
+  });
+
+  it('packages vi for the site only', () => {
+    expect(pin.bundles.website).toContain('vi');
+    expect(PACKAGED_LOCALES).not.toContain('vi');
+    expect(PACKAGED_LOCALES).toContain('mr');
+  });
+
+  const routes = ['/', '/terms', '/backup', '/private-network', '/confidential-processing', '/solstone-me', '/support', '/transparency', '/scout', '/withdraw', '/cancel', '/enable/spp', '/does-not-exist', '/vi/', '/vi/terms'];
+  const steady = (body) => body.replace(/(nonce-|nonce="|csrf[^>]*value=")[A-Za-z0-9+/=_-]{16,}/g, '$1');
+  const where = (location) => {
+    if (!location) return location;
+    const url = new URL(location, ORIGIN);
+    const next = url.searchParams.get('next');
+    return [url.pathname, url.searchParams.get('lang'), next && atob(next).replace(/handoff=[\w-]+/, 'handoff=')];
+  };
+  const asks = [['?lang=vi', null], ['?lang=vi-VN', null], ['?lang=vi', 'vi-VN,vi;q=0.9'], ['', 'vi'], ['', 'vi-VN,vi;q=0.9'], ['', 'vi-Latn-VN']];
+  it.each(routes)('answers %s exactly as it answers English', async (path) => {
+    const page = async (query, language) => {
+      const res = await worker.fetch(new Request(`${ORIGIN}${path}${query}`, language ? { headers: { 'Accept-Language': language } } : {}), makeTestEnv());
+      return { status: res.status, type: res.headers.get('Content-Language'), location: res.headers.get('Location'), body: await res.text() };
+    };
+    const plain = await page('', 'en-US');
+    for (const [query, language] of asks) {
+      const got = await page(query, language);
+      expect([query, language, got.status, got.type]).toEqual([query, language, plain.status, plain.type]);
+      // A redirect keeps the address it had in English, apart from its one-time token.
+      expect(where(got.location)).toEqual(where(plain.location));
+      // Whole pages are too long to print, so report which text was found and where the pages part.
+      expect(got.body.match(/hreflang="vi"|lang=vi|<html[^>]* lang="vi"|Tiếng Việt/)?.[0]).toBeUndefined();
+      if (!query) {
+        const [one, other] = [steady(got.body), steady(plain.body)];
+        const at = one === other ? -1 : [...one].findIndex((char, i) => char !== other[i]);
+        expect(at === -1 ? 'the same page' : one.slice(Math.max(0, at - 60), at + 60)).toBe('the same page');
+      }
+    }
+    const marathi = await page('?lang=mr', null);
+    if (plain.type && plain.status === 200) expect(marathi.type).toBe('mr');
+  });
+
+  it('signs in, emails and sends to Stripe in English', async () => {
+    const { testEnv, sent } = makeFakeEmailEnv();
+    vi.stubGlobal('fetch', async () => jsonRes({ success: true }));
+    await seedAccount({ email: 'owner@example.com', testEnv });
+    const browser = { 'Accept-Language': 'vi-VN,vi;q=0.9' };
+    const landing = await worker.fetch(new Request(`${ORIGIN}/?signin&lang=vi`, { headers: browser }), testEnv);
+    const start = await worker.fetch(new Request(`${ORIGIN}/signin/start?lang=vi`, {
+      method: 'POST',
+      headers: { ...browser, Origin: ORIGIN, 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: new URLSearchParams({ csrf: extractHidden(await landing.text(), 'csrf'), email: 'owner@example.com', 'cf-turnstile-response': 'test-token' }),
+    }), testEnv);
+    expect(start.status).toBe(303);
+    expect(start.headers.get('Location')).toMatch(/^\/signin\/verify(?!.*lang=)/);
+    const plain = makeFakeEmailEnv();
+    await sendOtpEmail({ env: plain.testEnv, address: 'owner@example.com', code: extractOtp(sent[0]) });
+    expect([sent.length, sent[0].subject, sent[0].text]).toEqual([1, plain.sent[0].subject, plain.sent[0].text]);
+
+    const { calls } = installStripeFetchMock({
+      'POST api.stripe.com/v1/checkout/sessions': async () => jsonRes({ id: 'cs_1', url: 'https://checkout.stripe.test/1' }),
+      'POST api.stripe.com/v1/billing_portal/sessions': async () => jsonRes({ id: 'bps_1', url: 'https://billing.stripe.test/1' }),
+    });
+    await withRequestLocale({ ...resolveRequestLocale('vi-VN,vi;q=0.9', 'vi'), url: new URL(`${ORIGIN}/billing?lang=vi`), method: 'POST' }, async () => {
+      await createCheckoutSession(testEnv, {
+        accountId: 'acc_1',
+        priceId: 'price_1',
+        customerEmail: 'owner@example.com',
+        successUrl: `${ORIGIN}/billing/return?status=success`,
+        cancelUrl: `${ORIGIN}/billing/return?status=cancel`,
+        idempotencyKey: 'idem-1',
+        service: 'spl',
+      });
+      await createPortalSession(testEnv, { customer: 'cus_1', returnUrl: `${ORIGIN}/billing`, subscriptionId: 'sub_1' });
+    });
+    expect(calls.map((call) => call.body.get('locale'))).toEqual(['en', 'en']);
+    expect(calls[0].body.get('success_url')).toBe(`${ORIGIN}/billing/return?status=success`);
+    expect(calls[0].body.get('cancel_url')).toBe(`${ORIGIN}/billing/return?status=cancel`);
+    expect(calls[1].body.get('return_url')).toBe(`${ORIGIN}/billing`);
+  });
+
+  it('gives the next language in a Vietnamese browser its turn', async () => {
+    const res = await worker.fetch(new Request(`${ORIGIN}/?lang=vi`, { headers: { 'Accept-Language': 'vi-VN,fr;q=0.8' } }), makeTestEnv());
+    expect(res.headers.get('Content-Language')).toBe('fr');
   });
 });
 
