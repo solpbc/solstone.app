@@ -33,7 +33,7 @@
 
 ### changed
 
-- the privacy links on solstone.app and in the services portal now open the privacy policy in the language you're reading, where there is a translation: German, Latin American Spanish, French, Hindi, Indonesian, Italian, Japanese and Simplified Chinese so far. pages in those languages no longer say the policy is in English.
+- the privacy links on solstone.app and in the services portal now open the privacy policy in the language you're reading, where there is a translation: German, Latin American Spanish, French, Hindi, Indonesian, Italian, Japanese, Korean, Burmese, Brazilian Portuguese, Telugu, Thai and Simplified Chinese. pages in those languages no longer say the policy is in English.
 - the confidential processing page and the services terms describe speech transcription on the service more accurately.
 - solstone.app now shows the solstone app icon as the logo on flat cream, and the transparent version has an open center. the downloads and the app icon sticker on solstone.app/brand, the icon on the mac download page, and the site's home screen icon all use it.
 - solstone.app and the services portal read more naturally in Spanish, French, German and Italian. some lines in Telugu are corrected too.
