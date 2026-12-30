@@ -64,6 +64,7 @@ sequence by `npm test` (`vitest.config.js` for worker tests,
 `vitest.static.config.js` for the static-asset checks). The suite is large
 and includes per-migration tests — keep it green and add coverage
 for new routes/migrations.
+Do not write tests that enforce design choices such as copy, casing, punctuation or color.
 
 ## 3. Build / test / deploy
 
