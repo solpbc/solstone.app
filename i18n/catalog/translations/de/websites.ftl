@@ -4601,7 +4601,7 @@ site.brand.w1.animsvg = animiertes SVG
 
 site.brand.w1.appiconheading = das { $slot-1 }-App-Symbol
 
-site.brand.w1.appiconintro = jedes { $slot-1 }-App-Symbol nutzt das flache Logo (Strahlen in #FFCC33 und Ring in #E8913A) ohne eingebettete innere Verläufe oder Schlagschatten. nimm für Folien und Dokumente vorrangig das Squircle; nutze das randfüllende helle Quadrat, wo das Betriebssystem seine eigene Maske anlegt (iOS, macOS, watchOS und Google Play); nutze die dunkle und die transparente Vorlage auf ihren passenden Untergründen.
+site.brand.w1.appiconintro = jedes { $slot-1 }-App-Symbol nutzt das flache Logo (Strahlen in #FFCC33 und Ring in #E8913A) ohne eingebettete innere Verläufe oder Schlagschatten. nimm für Folien und Dokumente vorrangig das Squircle; nutze das randfüllende helle Quadrat, wo das Betriebssystem seine eigene Maske anwendet (iOS, macOS, watchOS und Google Play); nutze die dunkle und die transparente Vorlage auf ihren passenden Untergründen.
 
 site.brand.w1.auroraexc = die einzige Ausnahme in der Markenpalette sind das Grün (#6CF0A8) und das Violett (#A27CFF) der Nordlichter des dayground, die nur bei echter Dunkelheit erscheinen.
 

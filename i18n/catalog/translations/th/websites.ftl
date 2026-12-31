@@ -4805,7 +4805,7 @@ site.brand.w1.icondarknote = สี่เหลี่ยมสี #221C19 เต
 
 site.brand.w1.iconlight = สี่เหลี่ยมสีสว่าง
 
-site.brand.w1.iconlightnote = สี่เหลี่ยมครีมสำหรับไทล์ #FCF3E4 เต็มพื้นที่ที่ขนาด 97% สำหรับ ios, macos, watchos, Google Play และ apple-touch-icon (ระบบปฏิบัติการครอบมุมให้เอง; wear os ใช้พื้นสี #FCF3E4 เดียวกัน)
+site.brand.w1.iconlightnote = สี่เหลี่ยมสีครีมสำหรับไทล์ #FCF3E4 เต็มพื้นที่ที่ขนาด 97% สำหรับ ios, macos, watchos, Google Play และ apple-touch-icon (ระบบปฏิบัติการครอบมุมให้เอง; wear os ใช้พื้นสี #FCF3E4 เดียวกัน)
 
 site.brand.w1.iconsquircle = สี่เหลี่ยมมุมโค้งแบบ squircle
 

@@ -4805,7 +4805,7 @@ site.brand.w1.icondarknote = အစွန်းအထိ ဖြည့်ထာ�
 
 site.brand.w1.iconlight = အလင်း စတုရန်း
 
-site.brand.w1.iconlightnote = အစွန်းအထိ ဖြည့်ထားသည့် ပြားသုံး နို့နှစ်ရောင် #FCF3E4 စတုရန်း (97% အရွယ်အစား)။ ios၊ macos၊ watchos၊ Google Play နှင့် apple-touch-icon အတွက် (OS က ထောင့်များကို အနားသတ်ဖြတ်ပြသည်၊ wear os တွင်လည်း တူညီသည့် #FCF3E4 နောက်ခံကို သုံးသည်)။
+site.brand.w1.iconlightnote = အစွန်းအထိ ဖြည့်ထားသည့် ပြားသုံး နို့နှစ်ရောင် #FCF3E4 စတုရန်း (97% အရွယ်အစား)။ ios၊ macos၊ watchos၊ Google Play နှင့် apple-touch-icon အတွက် (OS က ပုံစံကို အနားသတ်ဖြတ်ပြသည်၊ wear os တွင်လည်း တူညီသည့် #FCF3E4 နောက်ခံကို သုံးသည်)။
 
 site.brand.w1.iconsquircle = ထောင့်ဝိုင်းစတုရန်း
 

@@ -107,7 +107,7 @@ site.brand.w1.animsvg = svg động
 
 site.brand.w1.appiconheading = biểu tượng ứng dụng { $slot-1 }
 
-site.brand.w1.appiconintro = mọi biểu tượng ứng dụng { $slot-1 } đều dùng logo phẳng (tia #FFCC33 và vòng #E8913A), không có dải chuyển màu hay bóng đổ gắn sẵn bên trong. ưu tiên squircle cho bản trình chiếu và tài liệu; dùng hình vuông sáng tràn viền nơi hệ điều hành tự cắt viền (ios, macos, watchos và Google Play); dùng bản tối và nền trong suốt cho bề mặt tương ứng.
+site.brand.w1.appiconintro = mọi biểu tượng ứng dụng { $slot-1 } đều dùng logo phẳng (tia #FFCC33 và vòng #E8913A), không có dải chuyển màu hay bóng đổ gắn sẵn bên trong. ưu tiên squircle cho bản trình chiếu và tài liệu; dùng hình vuông sáng tràn viền nơi hệ điều hành tự áp dụng mặt nạ (ios, macos, watchos và Google Play); dùng bản tối và bản trong suốt cho bề mặt tương ứng.
 
 site.brand.w1.auroraexc = ngoại lệ duy nhất của bảng màu thương hiệu là sắc xanh lá (#6CF0A8) và tím (#A27CFF) của cực quang trên dayground, chỉ xuất hiện ở chế độ tối hoàn toàn.
 
@@ -311,7 +311,7 @@ site.brand.w1.icondarknote = hình vuông tràn viền #221C19 ở tỷ lệ 97%
 
 site.brand.w1.iconlight = hình vuông sáng
 
-site.brand.w1.iconlightnote = hình vuông tràn viền tile cream #FCF3E4 ở tỷ lệ 97%. cho ios, macos, watchos, Google Play và apple-touch-icon (hệ điều hành tự cắt góc; wear os dùng cùng nền #FCF3E4).
+site.brand.w1.iconlightnote = hình vuông tràn viền tile cream #FCF3E4 ở tỷ lệ 97%. cho ios, macos, watchos, Google Play và apple-touch-icon (hệ điều hành áp dụng mặt nạ cho hình; wear os dùng cùng nền #FCF3E4).
 
 site.brand.w1.iconsquircle = squircle
 

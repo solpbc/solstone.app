@@ -311,7 +311,7 @@ site.brand.w1.icondarknote = 97% आकारात संपूर्ण #221C1
 
 site.brand.w1.iconlight = हलका चौरस
 
-site.brand.w1.iconlightnote = 97% आकारात संपूर्ण tile cream #FCF3E4 चौरस. ios, macos, watchos, Google Play आणि apple-touch-icon साठी (OS आकार कापतो; wear os साठीही हीच #FCF3E4 पार्श्वभूमी वापरली जाते).
+site.brand.w1.iconlightnote = 97% स्केलवर संपूर्ण tile cream #FCF3E4 चौरस. ios, macos, watchos, Google Play आणि apple-touch-icon साठी (OS आकार कापतो; wear os साठीही हीच #FCF3E4 पार्श्वभूमी वापरली जाते).
 
 site.brand.w1.iconsquircle = स्क्विर्कल
 
