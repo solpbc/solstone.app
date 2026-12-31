@@ -4602,7 +4602,7 @@ site.brand.w1.animsvg = svg animado
 
 site.brand.w1.appiconheading = el ícono de la app de { $slot-1 }
 
-site.brand.w1.appiconintro = cada ícono de la app de { $slot-1 } usa el logo plano (rayos #FFCC33 y anillo #E8913A), sin degradados internos ni sombras paralelas integradas. prioriza el squircle para diapositivas y documentos; usa el cuadrado a sangre completa para ios y Google Play, donde el sistema operativo aplica su propia máscara; usa el original oscuro, el de reloj y el transparente en sus superficies correspondientes.
+site.brand.w1.appiconintro = cada ícono de la app de { $slot-1 } usa el logo plano (rayos #FFCC33 y anillo #E8913A), sin degradados internos ni sombras paralelas integradas. prioriza el squircle para diapositivas y documentos; usa el cuadrado claro a sangre completa donde el sistema operativo aplica su propia máscara (ios, macos, watchos y Google Play); usa el original oscuro y el transparente en sus superficies correspondientes.
 
 site.brand.w1.auroraexc = la única excepción de la paleta de marca es el verde (#6CF0A8) y el violeta (#A27CFF) de la aurora boreal del dayground, que aparecen solo en oscuridad real.
 
@@ -4806,7 +4806,7 @@ site.brand.w1.icondarknote = cuadrado #221C19 a sangre completa al 97% de escala
 
 site.brand.w1.iconlight = cuadrado claro
 
-site.brand.w1.iconlightnote = cuadrado crema de mosaico #FCF3E4 a sangre completa al 97% de escala. para ios, Google Play y apple-touch-icon (el sistema operativo aplica la máscara en las esquinas).
+site.brand.w1.iconlightnote = cuadrado crema de mosaico #FCF3E4 a sangre completa al 97% de escala. para ios, macos, watchos, Google Play y apple-touch-icon (el sistema operativo aplica la máscara a la forma; wear os usa el mismo fondo #FCF3E4).
 
 site.brand.w1.iconsquircle = squircle
 
@@ -5475,4 +5475,3 @@ site.llmstxt.brandmd = [Marca (texto plano)]({ $slot-1 } la guía de marca de { 
 site.features.entitiesbody = cada uno tiene sus propias notas en tu diario, incluidas las organizaciones. un lugar cuenta incluso si solo leíste sobre él u oíste hablar de él. tu diario puede agregar una etiqueta, una o dos palabras como amigo, gato o banco, y nunca cambia una etiqueta que tú escribiste.
 
 site.features.entitieshead = las personas, los lugares y los proyectos que siguen apareciendo
-

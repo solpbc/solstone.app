@@ -4602,7 +4602,7 @@ site.brand.w1.animsvg = svg animato
 
 site.brand.w1.appiconheading = l'icona dell'app di { $slot-1 }
 
-site.brand.w1.appiconintro = ogni icona dell'app di { $slot-1 } usa il logo piatto (raggi #FFCC33 e anello #E8913A) senza sfumature interne incorporate né ombre esterne. parti dallo squircle per slide e documenti; usa il quadrato a tutta superficie per ios e Google Play dove il sistema operativo applica la propria maschera; usa le versioni scura, per orologio e trasparente sulle superfici corrispondenti.
+site.brand.w1.appiconintro = ogni icona dell'app di { $slot-1 } usa il logo piatto (raggi #FFCC33 e anello #E8913A) senza sfumature interne incorporate né ombre esterne. parti dallo squircle per slide e documenti; usa il quadrato chiaro a tutta superficie dove il sistema operativo applica la propria maschera (ios, macos, watchos e Google Play); usa le versioni scura e trasparente sulle superfici corrispondenti.
 
 site.brand.w1.auroraexc = l'unica eccezione della palette del brand sono il verde (#6CF0A8) e il viola (#A27CFF) dell'aurora boreale del dayground, che compaiono solo nel vero buio.
 
@@ -4806,7 +4806,7 @@ site.brand.w1.icondarknote = quadrato #221C19 a tutta superficie in scala 97%. p
 
 site.brand.w1.iconlight = quadrato chiaro
 
-site.brand.w1.iconlightnote = quadrato crema dei riquadri #FCF3E4 a tutta superficie in scala 97%. per ios, Google Play e apple-touch-icon (il sistema maschera gli angoli).
+site.brand.w1.iconlightnote = quadrato crema dei riquadri #FCF3E4 a tutta superficie in scala 97%. per ios, macos, watchos, Google Play e apple-touch-icon (il sistema operativo maschera la forma; wear os usa lo stesso sfondo #FCF3E4).
 
 site.brand.w1.iconsquircle = squircle
 
@@ -5475,4 +5475,3 @@ site.llmstxt.brandmd = [Brand (testo semplice)]({ $slot-1 } la guida del brand d
 site.features.entitiesbody = ognuno ha le proprie note nel tuo diario, organizzazioni incluse. un luogo conta anche se ne hai solo letto o sentito parlare. il tuo diario può aggiungere un'etichetta, una parola o due come amico, gatto o banca, e non modifica mai un'etichetta che hai digitato tu.
 
 site.features.entitieshead = le persone, i luoghi e i progetti che tornano spesso
-

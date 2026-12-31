@@ -2293,7 +2293,7 @@ site.brand.w1.animsvg = svg animado
 
 site.brand.w1.appiconheading = o ícone de app { $slot-1 }
 
-site.brand.w1.appiconintro = todo ícone de app { $slot-1 } usa o logo plano (raios #FFCC33 e anel #E8913A) sem gradientes internos nem sombras projetadas. use o squircle como principal em slides e documentos; use o quadrado de ponta a ponta para ios e Google Play, onde o sistema aplica a própria máscara; use o original escuro, o de relógio e o transparente nas superfícies correspondentes.
+site.brand.w1.appiconintro = todo ícone de app { $slot-1 } usa o logo plano (raios #FFCC33 e anel #E8913A) sem gradientes internos nem sombras projetadas. use o squircle como principal em slides e documentos; use o quadrado claro de ponta a ponta onde o sistema aplica a própria máscara (ios, macos, watchos e Google Play); use o original escuro e o transparente nas superfícies correspondentes.
 
 site.brand.w1.auroraexc = a única exceção da paleta da marca são o verde (#6CF0A8) e o violeta (#A27CFF) da aurora boreal do fundo do dia, que aparecem apenas no escuro pleno.
 
@@ -2497,7 +2497,7 @@ site.brand.w1.icondarknote = quadrado #221C19 de ponta a ponta em escala de 97%.
 
 site.brand.w1.iconlight = quadrado claro
 
-site.brand.w1.iconlightnote = quadrado creme do tile #FCF3E4 de ponta a ponta em escala de 97%. para ios, Google Play e apple-touch-icon (o sistema mascara os cantos).
+site.brand.w1.iconlightnote = quadrado creme do tile #FCF3E4 de ponta a ponta em escala de 97%. para ios, macos, watchos, Google Play e apple-touch-icon (o sistema mascara o formato; o wear os usa o mesmo fundo #FCF3E4).
 
 site.brand.w1.iconsquircle = squircle
 

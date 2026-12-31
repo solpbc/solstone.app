@@ -107,7 +107,7 @@ site.brand.w1.animsvg = ॲनिमेटेड svg
 
 site.brand.w1.appiconheading = { $slot-1 } ॲप आयकन
 
-site.brand.w1.appiconintro = प्रत्येक { $slot-1 } ॲप आयकनमध्ये सपाट लोगो (#FFCC33 किरण आणि #E8913A रिंग) असतो, आत कोणतेही ग्रेडियंट किंवा सावल्या नसतात. स्लाइड आणि दस्तऐवजांसाठी आधी स्क्विर्कल वापरा; ios आणि Google Play, जिथे OS स्वतःचा आकार कापतो, तिथे पूर्ण चौरस वापरा; आणि जुळणाऱ्या पृष्ठभागांवर गडद, वॉच आणि पारदर्शक मूळ फाइल वापरा.
+site.brand.w1.appiconintro = प्रत्येक { $slot-1 } ॲप आयकनमध्ये सपाट लोगो (#FFCC33 किरण आणि #E8913A रिंग) असतो, आत कोणतेही ग्रेडियंट किंवा सावल्या नसतात. स्लाइड आणि दस्तऐवजांसाठी आधी स्क्विर्कल वापरा; जिथे OS स्वतःचा आकार कापतो (ios, macos, watchos आणि Google Play), तिथे पूर्ण हलका चौरस वापरा; आणि जुळणाऱ्या पृष्ठभागांवर गडद आणि पारदर्शक मूळ फाइल वापरा.
 
 site.brand.w1.auroraexc = ब्रँड रंगसंगतीला एकच अपवाद आहे: dayground मधील ध्रुवीय प्रकाशातील हिरवा (#6CF0A8) आणि जांभळा (#A27CFF) रंग, जे फक्त संपूर्ण गडद कालावधीत दिसतात.
 
@@ -311,7 +311,7 @@ site.brand.w1.icondarknote = 97% आकारात संपूर्ण #221C1
 
 site.brand.w1.iconlight = हलका चौरस
 
-site.brand.w1.iconlightnote = 97% आकारात संपूर्ण tile cream #FCF3E4 चौरस. ios, Google Play आणि apple-touch-icon साठी (OS कोपरे कापतो).
+site.brand.w1.iconlightnote = 97% आकारात संपूर्ण tile cream #FCF3E4 चौरस. ios, macos, watchos, Google Play आणि apple-touch-icon साठी (OS आकार कापतो; wear os साठीही हीच #FCF3E4 पार्श्वभूमी वापरली जाते).
 
 site.brand.w1.iconsquircle = स्क्विर्कल
 

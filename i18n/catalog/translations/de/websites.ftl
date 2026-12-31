@@ -4601,7 +4601,7 @@ site.brand.w1.animsvg = animiertes SVG
 
 site.brand.w1.appiconheading = das { $slot-1 }-App-Symbol
 
-site.brand.w1.appiconintro = jedes { $slot-1 }-App-Symbol nutzt das flache Logo (Strahlen in #FFCC33 und Ring in #E8913A) ohne eingebettete innere Verläufe oder Schlagschatten. nimm für Folien und Dokumente vorrangig das Squircle; nutze das randfüllende Quadrat für iOS und Google Play, wo das Betriebssystem seine eigene Maske anlegt; nutze die dunkle, die Uhren- und die transparente Vorlage auf ihren passenden Untergründen.
+site.brand.w1.appiconintro = jedes { $slot-1 }-App-Symbol nutzt das flache Logo (Strahlen in #FFCC33 und Ring in #E8913A) ohne eingebettete innere Verläufe oder Schlagschatten. nimm für Folien und Dokumente vorrangig das Squircle; nutze das randfüllende helle Quadrat, wo das Betriebssystem seine eigene Maske anlegt (iOS, macOS, watchOS und Google Play); nutze die dunkle und die transparente Vorlage auf ihren passenden Untergründen.
 
 site.brand.w1.auroraexc = die einzige Ausnahme in der Markenpalette sind das Grün (#6CF0A8) und das Violett (#A27CFF) der Nordlichter des dayground, die nur bei echter Dunkelheit erscheinen.
 
@@ -4805,7 +4805,7 @@ site.brand.w1.icondarknote = randfüllendes Quadrat in #221C19 mit 97 % Skalieru
 
 site.brand.w1.iconlight = helles Quadrat
 
-site.brand.w1.iconlightnote = randfüllendes Quadrat in Kachel-Creme #FCF3E4 mit 97 % Skalierung. für iOS, Google Play und apple-touch-icon (das Betriebssystem maskiert die Ecken).
+site.brand.w1.iconlightnote = randfüllendes Quadrat in Kachel-Creme #FCF3E4 mit 97 % Skalierung. für iOS, macOS, watchOS, Google Play und apple-touch-icon (das Betriebssystem maskiert die Form; Wear OS nutzt denselben Untergrund #FCF3E4).
 
 site.brand.w1.iconsquircle = Squircle
 
@@ -5474,4 +5474,3 @@ site.llmstxt.brandmd = [Marke (reiner Text)]({ $slot-1 } der { $slot-2 }-Markenl
 site.features.entitiesbody = jeder Eintrag bekommt eigene Notizen in deinem Journal, auch Organisationen. ein Ort zählt selbst dann, wenn du nur davon gelesen oder gehört hast. dein Journal fügt eventuell eine Bezeichnung hinzu, ein oder zwei Wörter wie Freund, Katze oder Bank, und ändert nie eine Bezeichnung, die du selbst eingegeben hast.
 
 site.features.entitieshead = die Menschen, Orte und Projekte, die immer wieder vorkommen
-

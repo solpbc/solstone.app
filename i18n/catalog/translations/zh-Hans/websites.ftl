@@ -4601,7 +4601,7 @@ site.brand.w1.animsvg = 动态 SVG
 
 site.brand.w1.appiconheading = { $slot-1 } 应用图标
 
-site.brand.w1.appiconintro = 每个 { $slot-1 } 应用图标都使用扁平标志（#FFCC33 光束和 #E8913A 圆环），内部不带渐变或投影。幻灯片和文档优先使用超椭圆版；在 ios 和 Google Play 上使用满版方形，由系统自行加上蒙版；深色、手表和透明母版分别用于对应表面。
+site.brand.w1.appiconintro = 每个 { $slot-1 } 应用图标都使用扁平标志（#FFCC33 光束和 #E8913A 圆环），内部不带渐变或投影。幻灯片和文档优先使用超椭圆版；在由系统自行加上蒙版的地方（ios、macos、watchos 和 Google Play）使用满版浅色方形；深色和透明母版分别用于对应表面。
 
 site.brand.w1.auroraexc = 品牌调色板的唯一例外是 dayground 北极光的绿色（#6CF0A8）和紫色（#A27CFF），它们只在真夜出现。
 
@@ -4805,7 +4805,7 @@ site.brand.w1.icondarknote = 满版 #221C19 方形，97% 比例。用于 ios、m
 
 site.brand.w1.iconlight = 浅色方形
 
-site.brand.w1.iconlightnote = 满版卡片奶油色 #FCF3E4 方形，97% 比例。用于 ios、Google Play 和 apple-touch-icon（圆角由系统蒙版裁剪）。
+site.brand.w1.iconlightnote = 满版卡片奶油色 #FCF3E4 方形，97% 比例。用于 ios、macos、watchos、Google Play 和 apple-touch-icon（由系统加上蒙版确定形状；wear os 使用相同的 #FCF3E4 底色）。
 
 site.brand.w1.iconsquircle = 超椭圆
 
@@ -5474,4 +5474,3 @@ site.llmstxt.brandmd = [品牌（纯文本）]({ $slot-1 } 面向编程智能体
 site.features.entitiesbody = 包括组织在内，每一项在你的 journal 里都有自己的笔记。即使你只是读到或听到过某个地方，它也会算在内。你的 journal 可能会加上一两个词的文字标签，比如朋友、猫或银行，但绝不会更改你输入的文字标签。
 
 site.features.entitieshead = 反复出现的人、地点和项目
-

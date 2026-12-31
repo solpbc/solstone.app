@@ -4601,7 +4601,7 @@ site.brand.w1.animsvg = svg animé
 
 site.brand.w1.appiconheading = l’icône d’app { $slot-1 }
 
-site.brand.w1.appiconintro = chaque icône d’app { $slot-1 } utilise le logo plat (rayons #FFCC33 et anneau #E8913A) sans dégradé interne ni ombre portée intégrés. privilégie le carré aux courbes continues pour les présentations et documents ; utilise le carré à fond perdu pour ios et Google Play où l’OS applique son propre masque ; utilise les fichiers maîtres sombre, montre et transparent sur leurs surfaces correspondantes.
+site.brand.w1.appiconintro = chaque icône d’app { $slot-1 } utilise le logo plat (rayons #FFCC33 et anneau #E8913A) sans dégradé interne ni ombre portée intégrés. privilégie le carré aux courbes continues pour les présentations et documents ; utilise le carré clair à fond perdu là où l’OS applique son propre masque (ios, macos, watchos et Google Play) ; utilise les fichiers maîtres sombre et transparent sur leurs surfaces correspondantes.
 
 site.brand.w1.auroraexc = la seule exception à la palette de la marque est le vert (#6CF0A8) et le violet (#A27CFF) des aurores boréales du fond de jour, qui n’apparaissent qu’en nuit profonde.
 
@@ -4805,7 +4805,7 @@ site.brand.w1.icondarknote = carré #221C19 à fond perdu à 97 % d’échelle.
 
 site.brand.w1.iconlight = carré clair
 
-site.brand.w1.iconlightnote = carré crème de l’icône #FCF3E4 à fond perdu à 97 % d’échelle. pour ios, Google Play et apple-touch-icon (l’OS masque les coins).
+site.brand.w1.iconlightnote = carré crème de l’icône #FCF3E4 à fond perdu à 97 % d’échelle. pour ios, macos, watchos, Google Play et apple-touch-icon (l’OS masque la forme ; wear os utilise le même fond #FCF3E4).
 
 site.brand.w1.iconsquircle = carré aux courbes continues
 
@@ -5474,4 +5474,3 @@ site.llmstxt.brandmd = [Marque (texte brut)]({ $slot-1 } le guide de marque { $s
 site.features.entitiesbody = chacun a ses propres notes dans ton journal, y compris les organisations. un lieu compte même si tu n’as fait que lire à son sujet ou en entendre parler. ton journal peut ajouter un libellé, un mot ou deux comme ami, chat ou banque, et ne modifie jamais un libellé que tu as saisi.
 
 site.features.entitieshead = les personnes, lieux et projets qui reviennent souvent
-

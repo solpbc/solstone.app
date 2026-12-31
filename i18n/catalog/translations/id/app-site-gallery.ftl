@@ -2326,7 +2326,7 @@ site.brand.w1.animsvg = SVG animasi
 
 site.brand.w1.appiconheading = ikon aplikasi { $slot-1 }
 
-site.brand.w1.appiconintro = setiap ikon aplikasi { $slot-1 } memakai logo datar (sinar #FFCC33 dan cincin #E8913A) tanpa gradien internal bawaan atau bayangan jatuh bawaan. utamakan squircle untuk slide dan dokumen; gunakan persegi penuh sampai tepi untuk ios dan Google Play tempat OS menerapkan mask-nya sendiri; gunakan master gelap, jam tangan, dan transparan pada permukaan yang sesuai.
+site.brand.w1.appiconintro = setiap ikon aplikasi { $slot-1 } memakai logo datar (sinar #FFCC33 dan cincin #E8913A) tanpa gradien internal bawaan atau bayangan jatuh bawaan. utamakan squircle untuk slide dan dokumen; gunakan persegi terang penuh sampai tepi untuk ios, macos, watchos, dan Google Play tempat OS menerapkan mask-nya sendiri; gunakan master gelap dan transparan pada permukaan yang sesuai.
 
 site.brand.w1.auroraexc = satu-satunya pengecualian pada palet merek adalah hijau (#6CF0A8) dan ungu (#A27CFF) pada cahaya utara latar hari, yang muncul hanya di gelap murni.
 
@@ -2384,7 +2384,7 @@ site.brand.w1.chipaction = perlu tindakan Anda
 
 site.brand.w1.chipactiondesc = oranye merek (--orange-wash #FBEFDD dengan teks tinta #1A1A1A di mode terang, karena #A15F17 terukur 4,44:1 di atas sapuan tersebut; #F2A451 di atas #493524 di mode gelap, lolos 5,6:1)
 
-site.brand.w1.chipcaution = hati-hati / menunggu
+site.brand.w1.chipcaution = hati-hati / tertunda
 
 site.brand.w1.chipcautiondesc = kuning emas-amber (--warn #C99A2E, tinta #7C4A0C di atas #FBF1D6 mode terang; #CEA245 di atas #443622 mode gelap)
 
@@ -2530,7 +2530,7 @@ site.brand.w1.icondarknote = persegi #221C19 penuh sampai tepi pada skala 97%. u
 
 site.brand.w1.iconlight = persegi terang
 
-site.brand.w1.iconlightnote = persegi krem petak #FCF3E4 penuh sampai tepi pada skala 97%. untuk ios, Google Play, dan apple-touch-icon (OS memotong sudutnya).
+site.brand.w1.iconlightnote = persegi krem petak #FCF3E4 penuh sampai tepi pada skala 97%. untuk ios, macos, watchos, Google Play, dan apple-touch-icon (OS menerapkan mask pada bentuknya; wear os memakai dasar #FCF3E4 yang sama).
 
 site.brand.w1.iconsquircle = squircle
 
