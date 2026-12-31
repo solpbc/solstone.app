@@ -109,7 +109,7 @@ site.brand.w1.animsvg = アニメーションSVG
 
 site.brand.w1.appiconheading = { $slot-1 }のアプリアイコン
 
-site.brand.w1.appiconintro = { $slot-1 }のアプリアイコンはすべて、平面的なロゴ（#FFCC33の光線と#E8913Aの輪）を使い、内側のグラデーションも影も焼き込みません。スライドと文書では、まずスクワークルを使ってください。OSが独自のマスクを掛けるiosとGoogle Playでは、余白のない正方形を使います。ダーク、スマートウォッチ、透明の原版は、対応する面で使ってください。
+site.brand.w1.appiconintro = { $slot-1 }のアプリアイコンはすべて、平面的なロゴ（#FFCC33の光線と#E8913Aの輪）を使い、内側のグラデーションも影も焼き込みません。スライドと文書では、まずスクワークルを使ってください。OSが独自のマスクを掛けるところ（ios、macos、watchos、Google Play）では、余白のないライトの正方形を使います。ダークと透明の原版は、対応する面で使ってください。
 
 site.brand.w1.auroraexc = ブランドのパレットで唯一の例外は、daygroundのオーロラの緑（#6CF0A8）と紫（#A27CFF）で、深夜にだけ現れます。
 
@@ -313,7 +313,7 @@ site.brand.w1.icondarknote = 余白のない#221C19の正方形、縮尺97%。io
 
 site.brand.w1.iconlight = ライトの正方形
 
-site.brand.w1.iconlightnote = 余白のない、タイルのクリーム色#FCF3E4の正方形、縮尺97%。ios、Google Play、apple-touch-icon用です（角はOSがマスクします）。
+site.brand.w1.iconlightnote = 余白のない、タイルのクリーム色#FCF3E4の正方形、縮尺97%。ios、macos、watchos、Google Play、apple-touch-icon用です（形はOSがマスクします。wear osも同じ#FCF3E4の地色を使います）。
 
 site.brand.w1.iconsquircle = スクワークル
 
