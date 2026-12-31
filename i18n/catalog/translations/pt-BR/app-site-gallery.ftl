@@ -2497,7 +2497,7 @@ site.brand.w1.icondarknote = quadrado #221C19 de ponta a ponta em escala de 97%.
 
 site.brand.w1.iconlight = quadrado claro
 
-site.brand.w1.iconlightnote = quadrado creme do tile #FCF3E4 de ponta a ponta em escala de 97%. para ios, macos, watchos, Google Play e apple-touch-icon (o sistema mascara o formato; o wear os usa o mesmo fundo #FCF3E4).
+site.brand.w1.iconlightnote = quadrado creme do tile #FCF3E4 de ponta a ponta em escala de 97%. para ios, macos, watchos, Google Play e apple-touch-icon (o sistema mascara o formato; no wear os, o fundo é o mesmo #FCF3E4).
 
 site.brand.w1.iconsquircle = squircle
 
