@@ -662,7 +662,7 @@ account.enable.turnonprivatenetwork = プライベートネットワークをオ
 
 account.enable.turnonsolstoneme = { $slot-1 }をオンにする
 
-account.enable.turntheaudioswitchoffanytime = 音声のスイッチは、ジャーナルの思考画面にあるコンフィデンシャル処理の項目で、いつでもオフにできます。オフにすると、発話は代わりにデバイス上でテキストになります。ジャーナルそのものが、動いているデバイスの外に出ることは決してありません。サービス上で声紋も話者のプロフィールも作成されることは決してありません。処理は{ $slot-1 }が自ら運営するモデルで行われ、第三者のAIプロバイダーが経路に入ることはありません。
+account.enable.turntheaudioswitchoffanytime = 音声のスイッチは、ジャーナルの思考ページにあるコンフィデンシャル処理の項目で、いつでもオフにできます。オフにすると、発話は代わりにデバイス上でテキストになります。ジャーナルそのものが、動いているデバイスの外に出ることは決してありません。サービス上で声紋も話者のプロフィールも作成されることは決してありません。処理は{ $slot-1 }が自ら運営するモデルで行われ、第三者のAIプロバイダーが経路に入ることはありません。
 
 account.enable.whatanagentgets = エージェントに渡るもの
 
@@ -1718,9 +1718,9 @@ account.services.thinkoffyourdeviceonconfidentialhardware = デバイスの外�
 
 account.services.torequestaccess = のページを開いてください。
 
-account.services.transcribeaudioonserviceswitchlivesin = 「サービス上で音声を文字起こし」のスイッチは、ジャーナルの思考画面の、コンフィデンシャル処理のオプションにあります。コンフィデンシャル処理を使っている間はオンで、いつでもオフにできます。すでに進行中の文字起こしが終わると、変更が反映されます。
+account.services.transcribeaudioonserviceswitchlivesin = 「サービス上で音声を文字起こし」のスイッチは、ジャーナルの思考ページの、コンフィデンシャル処理のオプションにあります。コンフィデンシャル処理を使っている間はオンで、いつでもオフにできます。すでに進行中の文字起こしが終わると、変更が反映されます。
 
-account.services.transcribeaudioonserviceswitchlivesin2 = 「サービス上で音声を文字起こし」のスイッチは、ジャーナルの思考画面にあります。
+account.services.transcribeaudioonserviceswitchlivesin2 = 「サービス上で音声を文字起こし」のスイッチは、ジャーナルの思考ページにあります。
 
 account.services.turnitonfromyourjournal = ジャーナルからオンにする
 
