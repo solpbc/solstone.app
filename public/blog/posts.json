@@ -1,5 +1,34 @@
 [
   {
+    "title": "look back on the year you actually lived",
+    "slug": "look-back-at-your-year",
+    "date": "2026-12-31",
+    "author": "jer & extro",
+    "description": "day 18 of 24 days of solstone: see your whole year in squares and weekly threads, open any note or photo straight from the items view, and reach into a candlelit jar Claude built out of William Shakespeare's sample journal.",
+    "tags": [
+      "solstone",
+      "year",
+      "items",
+      "looking-back",
+      "gallery",
+      "holiday-series"
+    ],
+    "word_count": 2118,
+    "reading_time": 11,
+    "unlisted": false,
+    "inline_images": [
+      "105a788c1869db1534efd34dd1666103451ff96f024883aa85cb1b51500645f6.webp",
+      "3a58209dcff0bb5aecdeff05486e9952fe7218a6a3a3763a87ca7323148b8979.webp",
+      "4dfe1a1bb905859e96c8828da7180df154d138babf26b6e70e0a1611b293c3c4.webp",
+      "961a7209b5f2d9eb9083334c9ae05e8415dde7d8fb997474da090a2a2a19570c.webp",
+      "975c914b5187bed2df92b04966751f6caa2870d2a6689e481c35be6539b07831.webp",
+      "d9180f23af77550a5358f4f96a61437a0161d3ff2915df5c331784d2d6293318.webp",
+      "ef9e297abffac1cccb13bd363800c6503cb911692cd3406f33aec1d0d6ee1f39.webp"
+    ],
+    "atproto_rkey": "3n5y2fdamsbg7",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n5y2fdamsbg7"
+  },
+  {
     "title": "fit your journal's thinking around your day",
     "slug": "manage-your-thinking",
     "date": "2026-12-30",
