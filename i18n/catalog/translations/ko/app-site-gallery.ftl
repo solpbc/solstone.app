@@ -109,7 +109,7 @@ site.brand.w1.animsvg = 애니메이션 SVG
 
 site.brand.w1.appiconheading = { $slot-1 } 앱 아이콘
 
-site.brand.w1.appiconintro = 모든 { $slot-1 } 앱 아이콘은 평면 로고(#FFCC33 빛살과 #E8913A 고리)를 쓰고, 안에 그라데이션이나 그림자를 미리 넣지 않아요. 슬라이드와 문서에는 squircle을 먼저 쓰세요. OS가 자체 마스크를 적용하는 ios와 Google Play에는 가장자리까지 꽉 찬 정사각형을 쓰세요. 어두운 버전, 워치 버전, 투명 버전은 각각 맞는 표면에 쓰세요.
+site.brand.w1.appiconintro = 모든 { $slot-1 } 앱 아이콘은 평면 로고(#FFCC33 빛살과 #E8913A 고리)를 쓰고, 안에 그라데이션이나 그림자를 미리 넣지 않아요. 슬라이드와 문서에는 squircle을 먼저 쓰세요. OS가 자체 마스크를 적용하는 곳(ios, macos, watchos, Google Play)에는 가장자리까지 꽉 찬 밝은 정사각형을 쓰세요. 어두운 버전과 투명 버전은 각각 맞는 표면에 쓰세요.
 
 site.brand.w1.auroraexc = 브랜드 팔레트의 유일한 예외는 dayground의 오로라에 쓰는 초록색(#6CF0A8)과 보라색(#A27CFF)이고, 한밤에만 나타나요.
 
@@ -313,7 +313,7 @@ site.brand.w1.icondarknote = 가장자리까지 꽉 찬 #221C19 정사각형, 97
 
 site.brand.w1.iconlight = 밝은 정사각형
 
-site.brand.w1.iconlightnote = 가장자리까지 꽉 찬 tile cream #FCF3E4 정사각형, 97% 배율. ios, Google Play, apple-touch-icon용(모서리는 OS가 마스킹해요).
+site.brand.w1.iconlightnote = 가장자리까지 꽉 찬 tile cream #FCF3E4 정사각형, 97% 배율. ios, macos, watchos, Google Play, apple-touch-icon용(모양은 OS가 마스킹해요. wear os도 같은 #FCF3E4 바탕을 써요).
 
 site.brand.w1.iconsquircle = squircle
 

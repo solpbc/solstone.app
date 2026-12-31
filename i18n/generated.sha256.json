@@ -4515,7 +4515,7 @@
   "catalog/meta/site.worker.macbothjournal.json": "5cb6807ad2abe57bd3e4dff6060faded8e7246f2f6334dc4607983b53e0816ed",
   "catalog/meta/site.worker.mb.json": "2e768d3a0315e1cd8494e82d832abf09e32b200da4486814eae1d6b8c9fcdd7b",
   "catalog/meta/site.worker.sizelead.json": "902e00158525d1629edb8440950862dc183932aafed5224df49a85d80e51ac89",
-  "catalog/source-lock.json": "2dceec30f1612274c2222fd39276e96964b66c121846f846666bddf0d6989521",
+  "catalog/source-lock.json": "972a408860fd9c50ad5c9a1395be043f8a1aab74affcedb02e5fb2208455479c",
   "catalog/source/en-US.ftl": "73a1bd7ddab2b933d004981e07c0d6cf4fcfdaa40a5320e1f6f4c588616f13c2",
   "catalog/translations/de/app-agreements.ftl": "8015d8cb53eca3a29db33b891c7f736e03e40d04a3a31e8016b2527a8c002497",
   "catalog/translations/de/app-cancel.ftl": "b8c91b76f68e1492445857fbe2499ea26d4d2084992e6d38379993aa368ae0ef",
@@ -4604,7 +4604,7 @@
   "catalog/translations/ko/app-notices.ftl": "c5c4e6fb51105e3cd8251f920040b2fce3dc155f83eec0cb62cb484a1e5edbbb",
   "catalog/translations/ko/app-renewal.ftl": "c704807982bc09f654929fbb8d267fcd4a67cece2d06c0c980d064818706b2b4",
   "catalog/translations/ko/app-site-features.ftl": "fcdc21159283dff1a6f3872934c838067bc4f177aeeefc5eae66856721a789da",
-  "catalog/translations/ko/app-site-gallery.ftl": "f71951502905c5810c9d225dc324b08e1d4c9fc7739a4e70217e60ed8eb65286",
+  "catalog/translations/ko/app-site-gallery.ftl": "ae541f51f13329d3d7af8e77985e267cb5fbe40472fa263e24d24d82aed76f67",
   "catalog/translations/ko/app-terms.ftl": "302bf6bb4e849d38af8c023e8f6b360b47027afda9a73f0aa6ec08794b34ba2c",
   "catalog/translations/ko/app-withdrawal.ftl": "9216d8a7712143ae7f2e8ae28f18d64ac5829a296d129b28b281410b7d9c4804",
   "catalog/translations/mr/app-account-tail.ftl": "eb3b6294c1d5d81f89ef120fba8babc9d30de505304ccafb00dbc2fd9ed32dce",
@@ -4704,6 +4704,6 @@
   "generated/esm/vendor/fluent-bundle/types.d.ts": "7dbe22a95e01379ba39df2bdafcedf70abd890f211078431baa51559d408944b",
   "generated/esm/vendor/fluent-bundle/types.js": "908ee4ad996d552cf7a8eefa56f7b8048002a82456c2fdd842c5a4bc8a1866e4",
   "generated/esm/website/api.mjs": "9cee9027aca56db46e67cf5e0ad6d2745d1f50b9be88f3dae1c3cc739622d0c3",
-  "generated/esm/website/catalogs.mjs": "bdfe6d6c4a2450adbabb8e5e47ad23aca8e52bb02e38556aca0c3b49db734fa1",
+  "generated/esm/website/catalogs.mjs": "5b460684d78ace093ad648dcb84f145c84c64fffe999591e04486ad179148a37",
   "generated/terms-locales.mjs": "c1b1aea0933d076328f50534a25d861baa3d8c7e96c74e5d9cfb4906677e3209"
 }
