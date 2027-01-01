@@ -3659,7 +3659,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }o il tuo:{ $slot-2 } il tuo 
 
 site.pageindex.pairanagentwithacodefrom = abbina un agente con un codice dall'app agenti del tuo diario.
 
-
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation dedicata all'autodeterminazione digitale
 
 site.pageindex.reachyourjournalfromyourphonefrom = connettiti al tuo diario dal tuo telefono, da ovunque.
@@ -3869,8 +3868,6 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = il programma di installaz
 site.pageinstall.themicrophoneandyourlocationeachwhen = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di abbinamento del tuo diario; la tua rete locale, per connetterti al tuo diario; e le notifiche, se le attivi. l'app chiede la tua posizione precisa; puoi scegliere quella approssimativa quando la chiede, o più tardi nelle impostazioni. lo schermo va nel tuo diario solo mentre lo trasmetti: lo avvii dall'app, { $slot-1 } mostra il proprio pannello di trasmissione dello schermo, e lo fermi lì o dalla barra rossa in cima al tuo schermo.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = il microfono e la tua posizione, ognuno quando attivi la fonte che ne ha bisogno; la fotocamera, per scansionare il codice di abbinamento del tuo diario o quando la attivi come fonte; e le notifiche la prima volta che inizi a condividere.
-
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = il microfono per l'audio, e { $slot-1 }Registrazione schermo e audio di sistema{ $slot-2 } per il tuo schermo e il suono che il tuo mac riproduce. chiede anche di trovare i dispositivi sulla tua rete locale, così l'app di { $slot-3 } può trovare il tuo diario.
 
 site.pageinstall.thentypemcpinclaudecodechoose = poi digita { $slot-1 } in { $slot-2 }, scegli { $slot-3 }journal{ $slot-4 } e autenticati.
 
@@ -4591,7 +4588,6 @@ site.brand.w1.alterror = logo di stato di { $slot-1 }: errore
 
 site.brand.w1.alticondark = icona dell'app di { $slot-1 }, quadrato scuro
 
-
 site.brand.w1.altjournalicon = icona dell'app del diario, riquadro in attesa
 
 site.brand.w1.altoffline = logo di stato di { $slot-1 }: non in linea
@@ -4815,8 +4811,6 @@ site.brand.w1.iconsquirclenote = l'aspetto dell'icona installata: squircle crema
 site.brand.w1.icontransparent = trasparente
 
 site.brand.w1.icontransparentnote = centro aperto, 100% da bordo a bordo su sfondo trasparente. per windows, linux, estensioni per browser, favicon e Garmin.
-
-
 
 site.brand.w1.idheading = identità e testo arancione
 

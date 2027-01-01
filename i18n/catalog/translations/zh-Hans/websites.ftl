@@ -3659,7 +3659,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }或你自己的：{ $slot-2 
 
 site.pageindex.pairanagentwithacodefrom = 用你的 journal 的智能体应用给出的配对码来配对智能体。
 
-
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation，致力于数字自决
 
 site.pageindex.reachyourjournalfromyourphonefrom = 从你的手机、从任何地方连上你的 journal。
@@ -3869,8 +3868,6 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = 安装程序会在你的�
 site.pageinstall.themicrophoneandyourlocationeachwhen = 麦克风和你的位置，各自在你打开需要它的来源时；相机，用来扫描你的 journal 的配对码；本地网络，用来连上你的 journal；以及通知，如果你打开它们。应用会请求你的精确位置；你可以在它询问时选择大致位置，或以后在设置里选择。你的屏幕只有在你广播它时才会进入你的 journal：你从应用里开始，{ $slot-1 } 会显示它自己的屏幕广播面板，你可以在那里停止，或从屏幕顶部的红条停止。
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = 麦克风和你的位置，各自在你打开需要它的来源时；相机，用来扫描你的 journal 的配对码，或在你把它作为来源打开时；以及通知，在你第一次开始分享时。
-
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = 麦克风用于音频，{ $slot-1 }录屏与系统录音{ $slot-2 }用于你的屏幕和你的 mac 播放的声音。它还会请求查找本地网络上的设备，这样 { $slot-3 } 应用才能找到你的 journal。
 
 site.pageinstall.thentypemcpinclaudecodechoose = 然后在 { $slot-2 } 里输入 { $slot-1 }，选择 { $slot-3 }journal{ $slot-4 }，并进行身份验证。
 
@@ -4590,7 +4587,6 @@ site.brand.w1.alterror = { $slot-1 } 状态标志：错误
 
 site.brand.w1.alticondark = { $slot-1 } 应用图标，深色方形
 
-
 site.brand.w1.altjournalicon = journal 应用图标，等待卡片
 
 site.brand.w1.altoffline = { $slot-1 } 状态标志：离线
@@ -4814,8 +4810,6 @@ site.brand.w1.iconsquirclenote = 安装后的图标外观：卡片奶油色 #FCF
 site.brand.w1.icontransparent = 透明
 
 site.brand.w1.icontransparentnote = 中心镂空，100% 满版透明背景。用于 windows、linux、浏览器扩展、网站图标和 Garmin。
-
-
 
 site.brand.w1.idheading = 识别色与橙色文字
 

@@ -3659,7 +3659,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }ou le tien :{ $slot-2 } ton
 
 site.pageindex.pairanagentwithacodefrom = associe un agent avec un code de l’app agents de ton journal.
 
-
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation vouée à l’autodétermination numérique
 
 site.pageindex.reachyourjournalfromyourphonefrom = accède à ton journal depuis ton téléphone, d’où tu veux.
@@ -3869,8 +3868,6 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = le programme d’installa
 site.pageinstall.themicrophoneandyourlocationeachwhen = le micro et ta localisation, chacun quand tu actives la source qui en a besoin ; l’appareil photo, pour lire le code d’association de ton journal ; ton réseau local, pour joindre ton journal ; et les notifications, si tu les actives. l’app demande ta localisation précise. tu peux choisir une localisation approximative lors de la demande ou plus tard dans les paramètres. ton écran ne va dans ton journal que pendant sa diffusion. tu la lances dans l’app, l’{ $slot-1 } affiche son propre panneau de diffusion d’écran, et tu l’arrêtes dans ce panneau ou depuis la barre rouge en haut de l’écran.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = le microphone et ta localisation, chacun quand tu actives la source qui en a besoin ; l’appareil photo, pour scanner le code d’association de ton journal ou quand tu l’actives comme source ; et les notifications au premier partage.
-
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = le microphone pour l’audio, et { $slot-1 }Enregistrement de l’écran et des sons du système{ $slot-2 } pour l’écran et le son joué par ton mac. l’app { $slot-3 } demande aussi à trouver des appareils sur ton réseau local pour repérer ton journal.
 
 site.pageinstall.thentypemcpinclaudecodechoose = saisis ensuite { $slot-1 } dans { $slot-2 }, choisis { $slot-3 }journal{ $slot-4 } et authentifie-toi.
 
@@ -4590,7 +4587,6 @@ site.brand.w1.alterror = logo d’état { $slot-1 } : erreur
 
 site.brand.w1.alticondark = icône d’app { $slot-1 }, carré sombre
 
-
 site.brand.w1.altjournalicon = icône d’app journal, tuile d’attente
 
 site.brand.w1.altoffline = logo d’état { $slot-1 } : hors ligne
@@ -4814,8 +4810,6 @@ site.brand.w1.iconsquirclenote = l’aspect de l’icône installée : carré a
 site.brand.w1.icontransparent = transparent
 
 site.brand.w1.icontransparentnote = centre ouvert, à 100 % bord à bord sur fond transparent. pour windows, linux, extensions de navigateur, favicons et Garmin.
-
-
 
 site.brand.w1.idheading = identité et texte orange
 

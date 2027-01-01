@@ -3080,7 +3080,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }หรือใช้ขอ�
 
 site.pageindex.pairanagentwithacodefrom = จับคู่เอเจนต์ด้วยรหัสจากแอปเอเจนต์ใน journal ของคุณ
 
-
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation ที่มุ่งส่งเสริมการกำหนดวิถีชีวิตดิจิทัลด้วยตนเอง
 
 site.pageindex.reachyourjournalfromyourphonefrom = เชื่อมต่อกับ journal ของคุณจากโทรศัพท์ได้ทุกที่
@@ -3290,8 +3289,6 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = ตัวติดตั�
 site.pageinstall.themicrophoneandyourlocationeachwhen = ขอไมโครโฟนและตำแหน่งเมื่อเปิดแหล่งข้อมูลที่ต้องใช้ ขอใช้กล้องเพื่อสแกนรหัสจับคู่ของ journal ขอใช้เครือข่ายภายในเพื่อเชื่อมถึง journal และขอการแจ้งเตือนหากเปิดใช้ แอปขอตำแหน่งที่แน่นอน คุณเลือกให้โดยประมาณได้เมื่อถูกถามหรือในภายหลังที่การตั้งค่า หน้าจอจะเข้า journal เฉพาะระหว่างถ่ายทอด เริ่มจากแอป แล้ว { $slot-1 } จะแสดงแผงถ่ายทอดหน้าจอของระบบ คุณหยุดได้ที่แผงนั้นหรือจากแถบแดงด้านบนจอ
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = ขอไมโครโฟนและตำแหน่งเมื่อเปิดแหล่งข้อมูลที่ต้องใช้ ขอใช้กล้องเมื่อสแกนรหัสจับคู่จาก journal หรือเมื่อเปิดเป็นแหล่งข้อมูล และขอการแจ้งเตือนเมื่อเริ่มแชร์ครั้งแรก
-
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ขอไมโครโฟนสำหรับเสียง และขอ{ $slot-1 }การบันทึกหน้าจอและเสียงระบบ{ $slot-2 } สำหรับหน้าจอและเสียงจาก mac นอกจากนี้ยังขอค้นหาอุปกรณ์ในเครือข่ายภายในเพื่อให้แอป { $slot-3 } หา journal ของคุณได้
 
 site.pageinstall.thentypemcpinclaudecodechoose = จากนั้นพิมพ์ { $slot-1 } ใน { $slot-2 } เลือก { $slot-3 }journal{ $slot-4 } แล้วยืนยันตัวตน
 
@@ -4590,7 +4587,6 @@ site.brand.w1.alterror = โลโก้สถานะ { $slot-1 }: ข้อ�
 
 site.brand.w1.alticondark = ไอคอนแอป { $slot-1 } สี่เหลี่ยมสีเข้ม
 
-
 site.brand.w1.altjournalicon = ไอคอนแอป journal ไทล์รอตั้งค่า
 
 site.brand.w1.altoffline = โลโก้สถานะ { $slot-1 }: ออฟไลน์
@@ -4814,8 +4810,6 @@ site.brand.w1.iconsquirclenote = หน้าตาแบบไอคอนท�
 site.brand.w1.icontransparent = โปร่งใส
 
 site.brand.w1.icontransparentnote = วงแหวนเปิดตรงกลาง ขนาด 100% เต็มขอบบนพื้นโปร่งใส สำหรับ windows, linux, ส่วนขยายเบราว์เซอร์, favicon และ Garmin
-
-
 
 site.brand.w1.idheading = อัตลักษณ์ & ข้อความสีส้ม
 

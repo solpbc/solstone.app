@@ -1880,8 +1880,6 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = micrô và vị trí c�
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = micrô và vị trí của bạn, mỗi quyền được hỏi khi bạn bật nguồn cần đến quyền đó; camera để quét mã ghép nối từ nhật ký hoặc khi bật làm nguồn; và thông báo lần đầu bạn bắt đầu chia sẻ.
 
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = micrô cho âm thanh, và { $slot-1 }Bản ghi âm thanh hệ thống & màn hình{ $slot-2 } cho màn hình cùng âm thanh máy mac phát ra. ứng dụng cũng xin quyền tìm thiết bị trên mạng cục bộ để ứng dụng { $slot-3 } tìm thấy nhật ký của bạn.
-
 site.pageinstall.thentypemcpinclaudecodechoose = rồi gõ { $slot-1 } trong { $slot-2 }, chọn { $slot-3 }journal{ $slot-4 } và xác thực.
 
 site.pageinstall.thesolstoneapptakesinwhatyou = ứng dụng { $slot-1 } nhận những gì bạn chia sẻ từ màn hình nền, và tất cả đi vào nhật ký của bạn. chạy cùng lệnh đó và chọn desktop, hoặc chạy lệnh này:

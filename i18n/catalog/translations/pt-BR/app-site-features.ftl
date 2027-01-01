@@ -1826,8 +1826,6 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = o microfone e a sua loca
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = o microfone e a sua localização, cada um quando você ativa a fonte que precisa; a câmera, para escanear o código de pareamento do seu diário ou quando você a ativa como fonte; e as notificações, na primeira vez que você começa a compartilhar.
 
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = o microfone para o áudio, e { $slot-1 }Gravação do Áudio do Sistema e da Tela{ $slot-2 } para a sua tela e o som que o seu mac toca. também pede para achar dispositivos na sua rede local, para o app { $slot-3 } achar o seu diário.
-
 site.pageinstall.thentypemcpinclaudecodechoose = depois digite { $slot-1 } no { $slot-2 }, escolha { $slot-3 }journal{ $slot-4 }, e autentique-se.
 
 site.pageinstall.thesolstoneapptakesinwhatyou = o app { $slot-1 } recebe o que você compartilha a partir da sua área de trabalho, e tudo isso vai para o seu diário. rode o mesmo comando e escolha desktop, ou rode este:

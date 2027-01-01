@@ -1880,8 +1880,6 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = मायक्रोफ
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = मायक्रोफोन आणि तुमचे स्थान, त्याची गरज असलेला स्रोत तुम्ही चालू करता तेव्हा; कॅमेरा, तुमच्या जर्नलचा पेअरिंग कोड स्कॅन करण्यासाठी किंवा स्रोत म्हणून चालू करता तेव्हा; आणि नोटिफिकेशन पहिल्यांदा शेअरिंग सुरू करता तेव्हा.
 
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ऑडिओसाठी मायक्रोफोन, आणि तुमची स्क्रीन आणि तुमच्या mac वर वाजणाऱ्या आवाजासाठी { $slot-1 }Screen & System Audio Recording{ $slot-2 }. { $slot-3 } ॲपला तुमचे जर्नल सापडण्यासाठी ते तुमच्या लोकल नेटवर्कवरील डिव्हाइस शोधण्याची परवानगीही मागते.
-
 site.pageinstall.thentypemcpinclaudecodechoose = नंतर { $slot-2 } मध्ये { $slot-1 } टाइप करा, { $slot-3 }journal{ $slot-4 } निवडा आणि ओळख पडताळून घ्या.
 
 site.pageinstall.thesolstoneapptakesinwhatyou = { $slot-1 } ॲप तुम्ही तुमच्या डेस्कटॉपवरून जे शेअर करता ते घेते, आणि ते सर्व तुमच्या जर्नलमध्ये जाते. तीच कमांड चालवा आणि desktop निवडा, किंवा ही कमांड चालवा:

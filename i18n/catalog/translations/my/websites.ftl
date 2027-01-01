@@ -3659,7 +3659,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }သို့မဟုတ် 
 
 site.pageindex.pairanagentwithacodefrom = သင့်ဂျာနယ်၏ အေးဂျင့်အက်ပ်မှ ကုဒ်ဖြင့် အေးဂျင့်ကို တွဲချိတ်ပါ။
 
-
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = မိမိ၏ ဒစ်ဂျစ်တယ်အချက်အလက်ကို မိမိဆုံးဖြတ်ခွင့်ရရေး ဆောင်ရွက်သည့် public benefit corporation
 
 site.pageindex.reachyourjournalfromyourphonefrom = မည်သည့်နေရာမှမဆို သင့်ဖုန်းမှတစ်ဆင့် သင့်ဂျာနယ်ကို ဆက်သွယ်ပါ။
@@ -3869,8 +3868,6 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = ထည့်သွင်�
 site.pageinstall.themicrophoneandyourlocationeachwhen = လိုအပ်သော ရင်းမြစ် တစ်ခုစီကို ဖွင့်ချိန်တွင် မိုက်ခရိုဖုန်းနှင့် တည်နေရာအတွက် မေးမြန်းသည်။ သင့်ဂျာနယ်၏ တွဲချိတ်ကုဒ်ကို စကင်ဖတ်ရန် ကင်မရာ၊ သင့်ဂျာနယ်သို့ ဆက်သွယ်ရန် စက်တွင်းကွန်ရက်နှင့် ဖွင့်ထားလျှင် အသိပေးချက်များအတွက်လည်း မေးမြန်းသည်။ အက်ပ်က တိကျသော တည်နေရာကို တောင်းဆိုသည်။ မေးမြန်းချိန်တွင်ဖြစ်စေ၊ နောက်မှ ဆက်တင်များထဲတွင်ဖြစ်စေ အနီးစပ်ဆုံး တည်နေရာကို ရွေးချယ်နိုင်သည်။ သင့်မျက်နှာပြင်ကို ထုတ်လွှင့်နေစဉ်အတွင်းသာ မျက်နှာပြင်သည် သင့်ဂျာနယ်ထဲသို့ ဝင်ရောက်သည်။ အက်ပ်မှ စတင်ပြီး { $slot-1 } က ၎င်း၏ ကိုယ်ပိုင် မျက်နှာပြင်ထုတ်လွှင့် အကွက်ကို ပြသသည်။ ထိုနေရာတွင်ဖြစ်စေ၊ မျက်နှာပြင် အပေါ်ဘက်ရှိ အနီဘားမှဖြစ်စေ ရပ်တန့်နိုင်သည်။
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = လိုအပ်သော ရင်းမြစ် တစ်ခုစီကို ဖွင့်ချိန်တွင် မိုက်ခရိုဖုန်းနှင့် တည်နေရာကို မေးမြန်းသည်။ သင့်ဂျာနယ်၏ တွဲချိတ်ကုဒ်ကို စကင်ဖတ်ရန် သို့မဟုတ် ကင်မရာကို ရင်းမြစ်အဖြစ် ဖွင့်ချိန်တွင် ကင်မရာအတွက် မေးမြန်းသည်။ မျှဝေမှု ပထမဆုံး စတင်ချိန်တွင် အသိပေးချက်များအတွက် မေးမြန်းသည်။
-
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = အသံအတွက် မိုက်ခရိုဖုန်းနှင့် သင့်မျက်နှာပြင်နှင့် mac ဖွင့်သော အသံအတွက် { $slot-1 }Screen & System Audio Recording{ $slot-2 } ကို တောင်းဆိုသည်။ { $slot-3 } အက်ပ်က သင့်ဂျာနယ်ကို ရှာဖွေနိုင်ရန် စက်တွင်း ကွန်ရက်ရှိ စက်များ ရှာခွင့်ကိုလည်း မေးမြန်းသည်။
 
 site.pageinstall.thentypemcpinclaudecodechoose = ထို့နောက် { $slot-2 } တွင် { $slot-1 } ကို ရိုက်ထည့်ပါ။ { $slot-3 }journal{ $slot-4 } ကို ရွေးပြီး အထောက်အထား စစ်ဆေးအတည်ပြုပါ။
 
@@ -4590,7 +4587,6 @@ site.brand.w1.alterror = { $slot-1 } အခြေအနေပြ လိုဂိ
 
 site.brand.w1.alticondark = { $slot-1 } အက်ပ်အိုင်ကွန်၊ အမှောင် စတုရန်း
 
-
 site.brand.w1.altjournalicon = ဂျာနယ်အက်ပ် အိုင်ကွန်၊ စောင့်နေသည့် tile
 
 site.brand.w1.altoffline = { $slot-1 } အခြေအနေပြ လိုဂို: အော့ဖ်လိုင်း
@@ -4814,8 +4810,6 @@ site.brand.w1.iconsquirclenote = ထည့်သွင်းပြီး အိ�
 site.brand.w1.icontransparent = ဖောက်မြင်ရ
 
 site.brand.w1.icontransparentnote = ဖောက်မြင်ရသည့် နောက်ခံပေါ်တွင် အလယ်အပွင့်နှင့် အစွန်းအထိ 100% ပုံစံ။ windows၊ linux၊ ဘရောက်ဇာ အက်ပ်တိုးချဲ့ချက်များ၊ favicon များနှင့် Garmin အတွက်။
-
-
 
 site.brand.w1.idheading = အမှတ်လက္ခဏာနှင့် လိမ္မော်ရောင် စာသား
 

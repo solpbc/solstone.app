@@ -3659,7 +3659,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }లేదా మీ సొ�
 
 site.pageindex.pairanagentwithacodefrom = మీ జర్నల్ ఏజెంట్‌ల యాప్ నుండి వచ్చిన కోడ్‌తో ఒక ఏజెంట్‌ను పెయిరింగ్ చేయండి.
 
-
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = డిజిటల్ స్వీయ-నిర్ణయానికి అంకితమైన public benefit corporation
 
 site.pageindex.reachyourjournalfromyourphonefrom = మీ ఫోన్ నుండి, ఎక్కడి నుండైనా, మీ జర్నల్‌తో కనెక్ట్ అవ్వండి.
@@ -3869,8 +3868,6 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = ఇన్‌స్టా�
 site.pageinstall.themicrophoneandyourlocationeachwhen = మైక్రోఫోన్ మరియు మీ లొకేషన్, వాటి అవసరం ఉన్న మూలాన్ని మీరు ఆన్ చేసినప్పుడు ఒక్కొక్కటి; కెమెరా, మీ జర్నల్ పెయిరింగ్ కోడ్‌ను స్కాన్ చేయడానికి; మీ లోకల్ నెట్‌వర్క్, మీ జర్నల్‌తో కనెక్ట్ కావడానికి; మరియు నోటిఫికేషన్‌లు, మీరు వాటిని ఆన్ చేస్తే. యాప్ మీ ఖచ్చితమైన లొకేషన్ అడుగుతుంది; అది అడిగినప్పుడు సుమారు లొకేషన్ ఎంచుకోవచ్చు, లేదా తర్వాత సెట్టింగ్‌లలో. మీరు ప్రసారం చేస్తున్నప్పుడు మాత్రమే మీ స్క్రీన్ మీ జర్నల్‌లోకి వెళ్తుంది: మీరు యాప్ నుండి ప్రారంభిస్తారు, { $slot-1 } తన సొంత స్క్రీన్ ప్రసార షీట్‌ను చూపిస్తుంది, మీరు అక్కడ ఆపుతారు లేదా మీ స్క్రీన్ పైన ఉన్న ఎరుపు బార్ నుండి.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = మైక్రోఫోన్ మరియు మీ లొకేషన్, వాటి అవసరం ఉన్న మూలాన్ని మీరు ఆన్ చేసినప్పుడు ఒక్కొక్కటి; కెమెరా, మీ జర్నల్ పెయిరింగ్ కోడ్‌ను స్కాన్ చేయడానికి లేదా దాన్ని మూలంగా ఆన్ చేసినప్పుడు; మరియు మీరు పంచుకోవడం మొదలుపెట్టిన మొదటిసారి నోటిఫికేషన్‌లు.
-
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ఆడియో కోసం మైక్రోఫోన్, మరియు మీ స్క్రీన్‌కు మరియు మీ mac ప్లే చేసే ధ్వనికి { $slot-1 }Screen & System Audio Recording{ $slot-2 }. { $slot-3 } యాప్ మీ జర్నల్‌ను కనుగొనడానికి మీ లోకల్ నెట్‌వర్క్‌లోని పరికరాలను గుర్తించే అనుమతి కూడా అడుగుతుంది.
 
 site.pageinstall.thentypemcpinclaudecodechoose = తర్వాత { $slot-2 } లో { $slot-1 } టైప్ చేసి, { $slot-3 }journal{ $slot-4 } ఎంచుకుని, ఆథెంటికేట్ చేయండి.
 
@@ -4591,7 +4588,6 @@ site.brand.w1.alterror = { $slot-1 } స్థితి లోగో: లోప�
 
 site.brand.w1.alticondark = { $slot-1 } యాప్ ఐకాన్, ముదురు చదరం
 
-
 site.brand.w1.altjournalicon = జర్నల్ యాప్ ఐకాన్, వేచి ఉండే టైల్
 
 site.brand.w1.altoffline = { $slot-1 } స్థితి లోగో: ఆఫ్‌లైన్
@@ -4815,8 +4811,6 @@ site.brand.w1.iconsquirclenote = ఇన్‌స్టాల్ చేసిన 
 site.brand.w1.icontransparent = పారదర్శకం
 
 site.brand.w1.icontransparentnote = తెరిచిన మధ్యభాగం, పారదర్శక నేపథ్యంపై 100% అంచు నుండి అంచు వరకు. windows, linux, బ్రౌజర్ ఎక్స్‌టెన్షన్‌లు, ఫేవికాన్‌లు, Garmin కోసం.
-
-
 
 site.brand.w1.idheading = గుర్తింపు, నారింజ వచనం
 

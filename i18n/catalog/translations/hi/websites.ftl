@@ -3659,7 +3659,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }या आपका अप�
 
 site.pageindex.pairanagentwithacodefrom = अपने जर्नल के एजेंट ऐप से कोड लें और उससे एजेंट की जोड़ी बनाएँ।
 
-
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = अपने डिजिटल जीवन पर अपना अधिकार बढ़ाने के लिए काम करने वाली public benefit corporation
 
 site.pageindex.reachyourjournalfromyourphonefrom = अपने फ़ोन से, कहीं से भी अपने जर्नल तक पहुँचें।
@@ -3869,8 +3868,6 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = इंस्टॉलर 
 site.pageinstall.themicrophoneandyourlocationeachwhen = माइक्रोफ़ोन और आपका स्थान, हर एक तब जब आप उसे इस्तेमाल करने वाला डेटा स्रोत चालू करें। कैमरा आपके जर्नल का जोड़ी बनाने का कोड स्कैन करने के लिए। लोकल नेटवर्क जर्नल तक पहुँचने के लिए। सूचनाएँ अगर आप उन्हें चालू करें। ऐप सटीक स्थान माँगता है। पूछे जाने पर या बाद में सेटिंग में अनुमानित स्थान चुन सकते हैं। आपकी स्क्रीन सिर्फ़ तब जर्नल में जाती है जब आप उसे ब्रॉडकास्ट करें। ऐप से शुरू करें। { $slot-1 } अपना स्क्रीन ब्रॉडकास्ट पैनल दिखाता है। वहीं से या स्क्रीन के ऊपर लाल पट्टी से उसे रोकें।
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = माइक्रोफ़ोन और आपका स्थान, हर एक तब जब आप उसे इस्तेमाल करने वाला डेटा स्रोत चालू करें। कैमरा जर्नल का जोड़ी बनाने का कोड स्कैन करने के लिए, या जब आप कैमरा डेटा स्रोत चालू करें। सूचनाएँ पहली बार साझा करना शुरू करने पर।
-
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = ऑडियो के लिए माइक्रोफ़ोन और स्क्रीन व Mac की अपनी आवाज़ के लिए { $slot-1 }स्क्रीन और सिस्टम ऑडियो रिकॉर्डिंग{ $slot-2 }। ऐप लोकल नेटवर्क पर डिवाइस ढूँढने की अनुमति भी माँगता है, ताकि { $slot-3 } ऐप आपका जर्नल ढूँढ सके।
 
 site.pageinstall.thentypemcpinclaudecodechoose = फिर { $slot-2 } में { $slot-1 } टाइप करें, { $slot-3 }journal{ $slot-4 } चुनें और पहचान की पुष्टि करें।
 
@@ -4590,7 +4587,6 @@ site.brand.w1.alterror = { $slot-1 } स्थिति लोगो: त्र�
 
 site.brand.w1.alticondark = { $slot-1 } ऐप आइकन, गहरा चौकोर
 
-
 site.brand.w1.altjournalicon = जर्नल ऐप आइकन, प्रतीक्षा टाइल
 
 site.brand.w1.altoffline = { $slot-1 } स्थिति लोगो: ऑफ़लाइन
@@ -4814,8 +4810,6 @@ site.brand.w1.iconsquirclenote = इंस्टॉल किए गए आइ�
 site.brand.w1.icontransparent = पारदर्शी
 
 site.brand.w1.icontransparentnote = खुला केंद्र, पारदर्शी पृष्ठभूमि पर 100% किनारे तक। windows, linux, ब्राउज़र एक्सटेंशन, फ़ेविकॉन और Garmin के लिए।
-
-
 
 site.brand.w1.idheading = पहचान और नारंगी टेक्स्ट
 

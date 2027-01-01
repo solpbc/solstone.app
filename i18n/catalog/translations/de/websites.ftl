@@ -3080,7 +3080,6 @@ site.pageindex.oryourownyourwifioryour = { $slot-1 }oder deins:{ $slot-2 } dein 
 
 site.pageindex.pairanagentwithacodefrom = kopple einen Agenten mit einem Code aus der Agenten-App deines Journals.
 
-
 site.pageindex.publicbenefitcorporationdedicatedtodigitalself = Public benefit corporation, der digitalen Selbstbestimmung gewidmet
 
 site.pageindex.reachyourjournalfromyourphonefrom = erreiche dein Journal von deinem Telefon aus, von überall.
@@ -3290,8 +3289,6 @@ site.pageinstall.theinstalleropenssetupinyourbrowser = das Installationsprogramm
 site.pageinstall.themicrophoneandyourlocationeachwhen = das Mikrofon und dein Standort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen; dein lokales Netzwerk, um dein Journal zu erreichen; und Benachrichtigungen, wenn du sie einschaltest. die App fragt nach deinem genauen Standort; du kannst den ungefähren Standort wählen, wenn sie fragt, oder später in den Einstellungen. dein Bildschirm geht nur in dein Journal, während du ihn überträgst: du startest die Übertragung aus der App, { $slot-1 } zeigt seinen eigenen Dialog für die Bildschirmübertragung, und du beendest sie dort oder über den roten Balken oben auf deinem Bildschirm.
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = das Mikrofon und dein Standort, jeweils wenn du die Quelle einschaltest, die das braucht; die Kamera, um den Kopplungscode deines Journals zu scannen oder wenn du sie als Quelle einschaltest; und Benachrichtigungen beim ersten Mal, wenn du zu teilen anfängst.
-
-site.pageinstall.themicrophoneforaudioandscreensystem.v2 = das Mikrofon für Audio und { $slot-1 }Aufnahme von Bildschirm & Systemaudio{ $slot-2 } für deinen Bildschirm und den Ton, den dein Mac abspielt. außerdem fragt sie danach, Geräte in deinem lokalen Netzwerk zu finden, damit die { $slot-3 }-App dein Journal finden kann.
 
 site.pageinstall.thentypemcpinclaudecodechoose = tippe dann { $slot-1 } in { $slot-2 }, wähle { $slot-3 }journal{ $slot-4 } und authentifiziere dich.
 
@@ -4590,7 +4587,6 @@ site.brand.w1.alterror = { $slot-1 }-Statuslogo: Fehler
 
 site.brand.w1.alticondark = { $slot-1 }-App-Symbol, dunkles Quadrat
 
-
 site.brand.w1.altjournalicon = Journal-App-Symbol, Wartekachel
 
 site.brand.w1.altoffline = { $slot-1 }-Statuslogo: offline
@@ -4814,8 +4810,6 @@ site.brand.w1.iconsquirclenote = wie das installierte Symbol aussieht: Squircle 
 site.brand.w1.icontransparent = transparent
 
 site.brand.w1.icontransparentnote = offene Mitte, 100 % von Rand zu Rand auf Transparenz. für Windows, Linux, Browser-Erweiterungen, Favicons und Garmin.
-
-
 
 site.brand.w1.idheading = Identität & Orangetext
 
