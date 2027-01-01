@@ -1,5 +1,34 @@
 [
   {
+    "title": "bring your sleep, steps, and workouts back into your days",
+    "slug": "your-body-in-your-journal",
+    "date": "2027-01-01",
+    "author": "jer & extro",
+    "description": "day 19 of 24 days of solstone: keep your nights, workouts, and movement right beside the photos, people, and conversations from those exact dates.",
+    "tags": [
+      "solstone",
+      "body",
+      "sleep",
+      "steps",
+      "workouts",
+      "gallery",
+      "holiday-series"
+    ],
+    "word_count": 2051,
+    "reading_time": 11,
+    "unlisted": false,
+    "inline_images": [
+      "3d5fb2b46f6a4b71d6a72df2c8d0b0b84fa4038543c25e29b384a9c8d115e75c.webp",
+      "488db60a70a8ed228f85c417bb1fa212b9bb5f59ba16b087e167806a402552e3.webp",
+      "4f74fca0667f174a97359b196a846dca9e7a9318eebf175d9c23e52dd2debc8d.webp",
+      "4f955e7432dd6bba4e23235af44c5cd761edcc3dd2a91716a044deb464b8573b.webp",
+      "7f8036b945966150419ae1c3982c87331704db9d70eab57145516bd564543cb8.webp",
+      "ac5d7f606c04fefbb51016c971b7d8b60b410a444c325bb3e913de029f4aaf69.webp"
+    ],
+    "atproto_rkey": "3n62kubasc7m6",
+    "atproto_uri": "at://did:plc:3xjxhc4iwdtw6mulvb35kfl3/site.standard.document/3n62kubasc7m6"
+  },
+  {
     "title": "look back on the year you actually lived",
     "slug": "look-back-at-your-year",
     "date": "2026-12-31",
