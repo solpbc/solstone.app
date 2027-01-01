@@ -999,7 +999,7 @@ describe('AC2 & AC5: per-request isolation across modules and English contract-p
 
 describe('the services Terms in the reader\'s language', () => {
   const HEADING_NOTICE = /\n<p class="disclosure english-notice"[^>]*>([\s\S]*?)<\/p>/;
-  const CONTENTS_SUMMARY = /(<details class="terms-links"><summary>)[\s\S]*?(<\/summary>)/;
+  const CONTENTS_SUMMARY = /(<details class="terms-links fold"><summary>)[\s\S]*?(<\/summary>)/;
   const read = (locale) => withRequestLocale({ locale }, () => {
     const page = renderServicesTerms();
     const [, main, footer] = page.match(/<main[^>]*>([\s\S]*)(<footer[\s\S]*<\/footer>)/);

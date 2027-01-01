@@ -78,13 +78,10 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
         }
         .ss-lead { font-size: 14px; color: var(--ink-soft); margin-right: 4px; }
         .ss-pill {
-            display: inline-flex; align-items: center; min-height: 36px;
+            display: inline-flex; align-items: center; min-height: 44px;
             font-size: 15px; font-weight: 500; line-height: 1;
             text-decoration: none; padding: 0 12px; border-radius: 999px;
             color: var(--ink); border: 1.5px solid transparent;
-        }
-        @media (max-width: 1080px), (pointer: coarse) {
-            .ss-pill { min-height: 44px; }
         }
         a.ss-pill:hover { border-color: var(--hairline-2); }
         .ss-active { background: var(--ink); color: var(--cream); font-weight: 600; }
@@ -92,7 +89,7 @@ const RAW_PAGE_TEMPLATE = `<!DOCTYPE html>
         .releases .band-inner { max-width: calc(760px + 2 * clamp(22px, 4vw, 44px)); }
         .release { padding: 26px 0; border-top: 1px solid var(--hairline); }
         .release:first-of-type { border-top: none; padding-top: 0; }
-        .release h2 { margin-bottom: 2px; scroll-margin-top: 124px; overflow-wrap: anywhere; }
+        .release h2 { margin-bottom: 2px; scroll-margin-top: 140px; overflow-wrap: anywhere; }
         .release .rel-date { font-size: 15px; color: var(--ink-soft); margin-bottom: 14px; }
         .release h3.rel-section { font-size: 15px; font-weight: 600; color: var(--ink-soft); margin: 18px 0 6px; text-transform: lowercase; }
         .release p { margin: 8px 0; }

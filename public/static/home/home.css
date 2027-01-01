@@ -415,5 +415,5 @@
   .hero .lede { margin-top: 10px; }
   .makes { margin-top: 14px; padding-top: 14px; gap: 10px; }
   .makes-tabs { display: grid; width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
-  .makes-tab { white-space: normal; overflow-wrap: anywhere; padding: 6px 3px; height: auto; min-height: 40px; }
+  .makes-tab { white-space: normal; overflow-wrap: anywhere; padding: 6px 3px; height: auto; min-height: 44px; }
 }

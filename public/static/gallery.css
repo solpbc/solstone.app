@@ -75,8 +75,7 @@
   color: var(--ink-on-brand);
   font-weight: 600;
 }
-.gal-tab-n { font-size: 12px; opacity: 0.78; font-variant-numeric: tabular-nums; }
-.gal-tab[aria-pressed="true"] .gal-tab-n { opacity: 0.88; }
+.gal-tab-n { font-size: 12px; font-variant-numeric: tabular-nums; }
 .gal-status-count {
   font-size: 14px;
   color: var(--ink-faint);
@@ -143,7 +142,7 @@
   color: var(--ink-faint);
   margin-bottom: 6px;
 }
-.gal-builder { color: var(--orange-text-aa); font-weight: 600; }
+.gal-builder { color: var(--ink); font-weight: 600; }
 .gal-card-title {
   font-family: var(--font-display);
   font-size: 20px;
@@ -208,8 +207,6 @@
 .gal-prompt-label {
   font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
   color: var(--ink-faint);
 }
 .gal-prompt-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
@@ -253,7 +250,7 @@
 }
 .gal-prompt-box { background: var(--cream); border-radius: 8px; padding: 10px 12px; }
 .gal-prompt-preview {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-family: var(--font-mono);
   font-size: 12.5px;
   line-height: 1.5;
   color: var(--ink-soft);
@@ -315,7 +312,7 @@
   margin: 0 0 18px;
 }
 .gal-close-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-.gal-colophon {
+.gal-close .gal-colophon {
   font-size: 13.5px;
   line-height: 1.55;
   color: var(--ink-faint);

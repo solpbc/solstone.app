@@ -59,6 +59,8 @@
         .rows li { display: grid; grid-template-columns: 40px 1fr auto; align-items: center; gap: 14px; padding: 14px 16px; }
         .rows li + li { border-top: 1px solid var(--hairline); }
         .rows img, .rows .glyph { width: 40px; height: 40px; display: block; }
+        /* icon-app.svg fills its box; icon-journal.svg keeps the macOS margin. Match the drawn tiles. */
+        .part img[src*="icon-app.svg"], .rows img[src*="icon-app.svg"] { transform: scale(.805); }
         .rows .glyph { border-radius: 9px; background: var(--surface-dark); color: var(--gold); font-family: var(--font-mono); font-size: 14px; display: flex; align-items: center; justify-content: center; }
         .rows .when { font-size: 15px; color: var(--ink-soft); }
         .rows .what { font-weight: 600; color: var(--ink); }

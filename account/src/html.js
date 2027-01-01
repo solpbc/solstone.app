@@ -3932,7 +3932,7 @@ export function renderServicesTerms({ deletionActive = false } = {}) {
   const back = deletionActive ? '/account/delete' : '/';
   const nav = `<a class="back" href="${back}">${BACK_SVG} ${htmlText(deletionActive ? 'account.deletion.closingyoursignin' : 'account.billing.yourservices')}</a>
 ${languagePicker()}${notice}`;
-  const contents = `<details class="terms-links"><summary>${htmlText('account.checkout.onthispage')}</summary>
+  const contents = `<details class="terms-links fold"><summary>${htmlText('account.checkout.onthispage')}</summary>
 <nav${translated ? '' : ' lang="en"'}>${links.join('')}</nav></details>`;
   return layout({ title, mainClass: 'terms', showPicker: false, deletionActive,
     body: `${brandbar()}${nav}<div${translated ? '' : ' lang="en"'}>${sections.replace('</h1>', () => '</h1>' + contents)}</div>` });

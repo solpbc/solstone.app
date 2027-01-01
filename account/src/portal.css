@@ -306,7 +306,6 @@ a.row:hover { background: var(--row-hover); text-decoration: none; }
 .error a, .error a:hover, .error a:focus { color: var(--ink); text-decoration: underline; }
 .page-jump { position: fixed; z-index: 100; inset: 8px auto auto 8px; padding: 12px; color: var(--ink); background: var(--paper); }
 .page-jump:not(:focus) { transform: translateY(-160%); }
-.terms-links summary { cursor: pointer; padding: 12px 0; font-weight: 600; }
 .terms-links a { display: flex; }
 .terms-links { margin: 12px 0; }
 form[data-support-form] input[type=file] { display: block; width: 100%; min-height: 44px; margin-bottom: 16px; font: inherit; }
@@ -402,6 +401,7 @@ input[type=email], input[type=text], input.code, textarea, select {
   background: var(--cream-bright); font: inherit; color: var(--ink); margin-bottom: 14px;
 }
 input:focus, textarea:focus, select:focus { outline: 2px solid var(--focus); outline-offset: 1px; border-color: var(--orange-ink); }
+::placeholder { color: var(--ink-faint); opacity: 1; }
 button:focus-visible, a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 /* acknowledgement row — a real, touch-sized consent target */
 .ack { display: flex; align-items: center; gap: 10px; min-height: 46px; margin-bottom: 14px; color: var(--ink); cursor: pointer; }

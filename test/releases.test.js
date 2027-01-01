@@ -430,7 +430,7 @@ test("renderReleasesPage renders sticky stream switcher across streams", () => {
     assert.ok(leadIndex < firstPillIndex);
     assert.ok(introCloseIndex < switcherIndex);
     assert.ok(switcherIndex < sectionIndex);
-    assert.match(html, /scroll-margin-top: 124px;/);
+    assert.match(html, /scroll-margin-top: 140px;/);
     assert.match(html, new RegExp(iosPill.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
     assert.doesNotMatch(html, /iOS soon/);
     assert.doesNotMatch(html, /stream-links/);

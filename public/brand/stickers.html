@@ -81,7 +81,7 @@
         /* downloads and copy buttons: small, flat, one look (as on /brand) */
         .stks .dl { display: flex; flex-wrap: wrap; gap: 6px; }
         .stks .dl a, .stks .copy-btn {
-            display: inline-flex; align-items: center; justify-content: center; min-height: 36px; min-width: 44px; padding: 0 12px;
+            display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 12px;
             border: 1px solid var(--hairline-2); border-radius: 8px; background: transparent;
             font: 500 14px/1 var(--font-body); color: var(--ink); text-decoration: none; white-space: nowrap; cursor: pointer;
         }
@@ -117,9 +117,6 @@
         }
         @media (max-width: 420px) {
             .stk-grid.other { grid-template-columns: 1fr; }
-        }
-        @media (max-width: 760px), (pointer: coarse) {
-            .stks .dl a, .stks .copy-btn { min-height: 44px; }
         }
     </style>
 </head>
