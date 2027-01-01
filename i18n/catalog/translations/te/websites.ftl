@@ -3860,7 +3860,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = మీ కంప్య�
 
 site.pageinstall.setupyourjournal = మీ జర్నల్‌ను సెటప్ చేయండి
 
-site.pageinstall.thedailybriefingforday1is = రోజు 1 రోజువారీ బ్రీఫింగ్ మీ జర్నల్‌లో వేచి ఉంది, మీరు ఎంచుకున్న మోడల్ మీ సొంత సమాచారం నుండి రాసింది. మీ ఏజెంట్‌లు కూడా దాన్ని చదవగలవు.
+site.pageinstall.thedailybriefingforday1is = రోజు 1 రోజువారీ బ్రీఫింగ్ మీ జర్నల్‌లో వేచి ఉంది, మీరు ఎంచుకున్న మోడల్ మీ సొంత సమాచారం నుండి రాసింది.
 
 site.pageinstall.thefullreferenceforconnectinganagent = ఒక ఏజెంట్‌ను కనెక్ట్ చేయడానికి లేదా మీ జర్నల్‌పై బిల్డ్ చేయడానికి పూర్తి రిఫరెన్స్ →
 

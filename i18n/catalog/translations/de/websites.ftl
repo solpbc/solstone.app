@@ -3281,7 +3281,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = die Ersteinrichtung bie
 
 site.pageinstall.setupyourjournal = dein Journal einrichten
 
-site.pageinstall.thedailybriefingforday1is = das tägliche Briefing für Tag 1 wartet in deinem Journal, aus deinem eigenen Material geschrieben, von dem Modell, das du gewählt hast. deine Agenten können es auch lesen.
+site.pageinstall.thedailybriefingforday1is = das tägliche Briefing für Tag 1 wartet in deinem Journal, aus deinem eigenen Material geschrieben, von dem Modell, das du gewählt hast.
 
 site.pageinstall.thefullreferenceforconnectinganagent = die vollständige Referenz, um einen Agenten zu verbinden oder auf deinem Journal aufzubauen →
 

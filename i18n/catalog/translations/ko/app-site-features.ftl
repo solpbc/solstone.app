@@ -1870,7 +1870,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = 내 컴퓨터에서 실
 
 site.pageinstall.setupyourjournal = 내 저널 설정하기
 
-site.pageinstall.thedailybriefingforday1is = 1일 차의 일일 브리핑이 내 저널에서 기다리고 있어요. 직접 고른 모델이 내 자료를 바탕으로 쓴 글이에요. 에이전트도 읽을 수 있어요.
+site.pageinstall.thedailybriefingforday1is = 1일 차의 일일 브리핑이 내 저널에서 기다리고 있어요. 직접 고른 모델이 내 자료를 바탕으로 쓴 글이에요.
 
 site.pageinstall.thefullreferenceforconnectinganagent = 에이전트를 연결하거나 내 저널 위에 무언가를 만드는 방법 전체 보기 →
 

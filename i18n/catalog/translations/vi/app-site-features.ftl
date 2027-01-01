@@ -1870,7 +1870,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = khi máy tính của b�
 
 site.pageinstall.setupyourjournal = thiết lập nhật ký của bạn
 
-site.pageinstall.thedailybriefingforday1is = bản tóm tắt hàng ngày cho ngày 1 đang chờ trong nhật ký của bạn, được viết từ nội dung của chính bạn bởi mô hình bạn chọn. tác nhân của bạn cũng đọc được.
+site.pageinstall.thedailybriefingforday1is = bản tóm tắt hàng ngày cho ngày 1 đang chờ trong nhật ký của bạn, được viết từ nội dung của chính bạn bởi mô hình bạn chọn.
 
 site.pageinstall.thefullreferenceforconnectinganagent = tài liệu đầy đủ về cách kết nối tác nhân hoặc xây dựng tích hợp trên nhật ký →
 

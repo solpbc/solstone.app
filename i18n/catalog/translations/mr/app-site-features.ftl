@@ -1870,7 +1870,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = तुमचा कॉ�
 
 site.pageinstall.setupyourjournal = तुमचे जर्नल सेट अप करा
 
-site.pageinstall.thedailybriefingforday1is = दिवस 1 चा दिवसाचा गोषवारा तुमच्या जर्नलमध्ये तयार आहे, तुम्ही निवडलेल्या मॉडेलने तुमच्या स्वतःच्या माहितीतून लिहिलेला. तुमचे एजंटही तो वाचू शकतात.
+site.pageinstall.thedailybriefingforday1is = दिवस 1 चा दिवसाचा गोषवारा तुमच्या जर्नलमध्ये तयार आहे, तुम्ही निवडलेल्या मॉडेलने तुमच्या स्वतःच्या माहितीतून लिहिलेला.
 
 site.pageinstall.thefullreferenceforconnectinganagent = एजंट कनेक्ट करण्यासाठी किंवा तुमच्या जर्नलवर बिल्ड करण्यासाठी संपूर्ण संदर्भ →
 

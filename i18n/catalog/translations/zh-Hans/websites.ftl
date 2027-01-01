@@ -3860,7 +3860,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = 当你的电脑能够�
 
 site.pageinstall.setupyourjournal = 设置你的 journal
 
-site.pageinstall.thedailybriefingforday1is = 第 1 天的每日简报在你的 journal 里等着，由你选择的模型根据你自己的材料写成。你的智能体也可以阅读它。
+site.pageinstall.thedailybriefingforday1is = 第 1 天的每日简报在你的 journal 里等着，由你选择的模型根据你自己的材料写成。
 
 site.pageinstall.thefullreferenceforconnectinganagent = 连接智能体或基于你的 journal 进行构建的完整参考 →
 

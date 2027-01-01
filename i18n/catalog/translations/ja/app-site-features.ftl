@@ -1866,7 +1866,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = コンピューター�
 
 site.pageinstall.setupyourjournal = ジャーナルをセットアップ
 
-site.pageinstall.thedailybriefingforday1is = 1日目の1日のまとめが、ジャーナルで待っています。自分のデータをもとに、自分で選んだモデルが書いたものです。エージェントも読めます。
+site.pageinstall.thedailybriefingforday1is = 1日目の1日のまとめが、ジャーナルで待っています。自分のデータをもとに、自分で選んだモデルが書いたものです。
 
 site.pageinstall.thefullreferenceforconnectinganagent = エージェントの接続と、ジャーナルを使った開発についての詳しい資料 →
 

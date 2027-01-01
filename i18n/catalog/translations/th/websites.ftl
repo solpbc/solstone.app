@@ -3281,7 +3281,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = ระบบจะเ�
 
 site.pageinstall.setupyourjournal = ตั้งค่า journal ของคุณ
 
-site.pageinstall.thedailybriefingforday1is = สรุปรายวันสำหรับวันที่ 1 รออยู่ใน journal ของคุณ โมเดลที่คุณเลือกเขียนจากข้อมูลของคุณเอง เอเจนต์ของคุณก็อ่านได้
+site.pageinstall.thedailybriefingforday1is = สรุปรายวันสำหรับวันที่ 1 รออยู่ใน journal ของคุณ โมเดลที่คุณเลือกเขียนจากข้อมูลของคุณเอง
 
 site.pageinstall.thefullreferenceforconnectinganagent = คู่มือฉบับเต็มสำหรับเชื่อมต่อเอเจนต์หรือสร้างงานจาก journal ของคุณ →
 

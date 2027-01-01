@@ -3860,7 +3860,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = သင့်ကွန�
 
 site.pageinstall.setupyourjournal = သင့်ဂျာနယ်ကို စီစဉ်သတ်မှတ်ပါ
 
-site.pageinstall.thedailybriefingforday1is = နေ့ 1 အတွက် နေ့စဉ် အနှစ်ချုပ်သည် သင့်ဂျာနယ်ထဲတွင် စောင့်ကြိုနေသည်။ သင် ရွေးချယ်ထားသည့် မော်ဒယ်က သင့်ကိုယ်ပိုင် အကြောင်းအရာများမှ ရေးသားထားခြင်း ဖြစ်သည်။ သင့်အေးဂျင့်များကလည်း ၎င်းကို ဖတ်ရှုနိုင်သည်။
+site.pageinstall.thedailybriefingforday1is = နေ့ 1 အတွက် နေ့စဉ် အနှစ်ချုပ်သည် သင့်ဂျာနယ်ထဲတွင် စောင့်ကြိုနေသည်။ သင် ရွေးချယ်ထားသည့် မော်ဒယ်က သင့်ကိုယ်ပိုင် အကြောင်းအရာများမှ ရေးသားထားခြင်း ဖြစ်သည်။
 
 site.pageinstall.thefullreferenceforconnectinganagent = အေးဂျင့် ချိတ်ဆက်ရန် သို့မဟုတ် သင့်ဂျာနယ်ကို အခြေခံ၍ တည်ဆောက်ရန် ကိုးကားချက် အပြည့်အစုံ →
 

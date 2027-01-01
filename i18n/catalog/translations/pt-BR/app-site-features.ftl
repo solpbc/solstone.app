@@ -1816,7 +1816,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = a configuração oferec
 
 site.pageinstall.setupyourjournal = configurar o seu diário
 
-site.pageinstall.thedailybriefingforday1is = o resumo do dia 1 está esperando no seu diário, escrito a partir do seu próprio material pelo modelo que você escolheu. os seus agentes também podem lê-lo.
+site.pageinstall.thedailybriefingforday1is = o resumo do dia 1 está esperando no seu diário, escrito a partir do seu próprio material pelo modelo que você escolheu.
 
 site.pageinstall.thefullreferenceforconnectinganagent = a referência completa para conectar um agente ou desenvolver com o seu diário →
 

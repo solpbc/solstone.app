@@ -1868,7 +1868,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = penyiapan menawarkan pe
 
 site.pageinstall.setupyourjournal = siapkan jurnal Anda
 
-site.pageinstall.thedailybriefingforday1is = ringkasan harian untuk hari ke-1 menunggu di jurnal Anda, ditulis dari materi Anda sendiri oleh model yang Anda pilih. agen Anda juga dapat membacanya.
+site.pageinstall.thedailybriefingforday1is = ringkasan harian untuk hari ke-1 menunggu di jurnal Anda, ditulis dari materi Anda sendiri oleh model yang Anda pilih.
 
 site.pageinstall.thefullreferenceforconnectinganagent = referensi lengkap untuk menghubungkan agen atau membangun di atas jurnal Anda →
 

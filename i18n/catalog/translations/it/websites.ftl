@@ -3860,7 +3860,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = la configurazione inizi
 
 site.pageinstall.setupyourjournal = configura il tuo diario
 
-site.pageinstall.thedailybriefingforday1is = il riepilogo quotidiano del giorno 1 ti aspetta nel tuo diario. il modello che hai scelto lo ha scritto a partire dal tuo materiale. anche i tuoi agenti possono leggerlo.
+site.pageinstall.thedailybriefingforday1is = il riepilogo quotidiano del giorno 1 ti aspetta nel tuo diario. il modello che hai scelto lo ha scritto a partire dal tuo materiale.
 
 site.pageinstall.thefullreferenceforconnectinganagent = il riferimento completo per connettere un agente o costruire sul tuo diario →
 

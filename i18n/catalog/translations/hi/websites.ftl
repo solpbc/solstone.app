@@ -3860,7 +3860,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = अगर आपका 
 
 site.pageinstall.setupyourjournal = अपना जर्नल सेट अप करें
 
-site.pageinstall.thedailybriefingforday1is = पहले दिन का सार आपके जर्नल में है। आपके चुने मॉडल ने उसे आपकी अपनी सामग्री से लिखा है। आपके एजेंट उसे भी पढ़ सकते हैं।
+site.pageinstall.thedailybriefingforday1is = पहले दिन का सार आपके जर्नल में है। आपके चुने मॉडल ने उसे आपकी अपनी सामग्री से लिखा है।
 
 site.pageinstall.thefullreferenceforconnectinganagent = एजेंट कनेक्ट करने या अपने जर्नल पर कुछ बनाने का पूरा संदर्भ →
 
