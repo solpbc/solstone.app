@@ -1738,7 +1738,7 @@ export async function upsertSpbBinding(db, { accountId, instanceId, tokenHash, n
        AND NOT EXISTS (SELECT 1 FROM spb_erasures WHERE account_id = ?1 AND instance_id = ?2 AND verified_at IS NULL)
        AND NOT EXISTS (SELECT 1 FROM account_deletions WHERE account_id = ?1 AND phase IN ('requested','frozen','purging'))
      ON CONFLICT(account_id, instance_id) DO UPDATE SET
-       token_hash = excluded.token_hash, last_seen_at = excluded.last_seen_at,
+       token_hash = excluded.token_hash, pending_token_hash = NULL, last_seen_at = excluded.last_seen_at,
        lapsed_at = CASE WHEN ?12 THEN NULL ELSE spb_bindings.lapsed_at END
      WHERE ?11`
   ).bind(
@@ -1916,6 +1916,27 @@ export async function findSpbBindingByTokenHash(db, tokenHash) {
     .bind(tokenHash)
     .first();
   return row || null;
+}
+
+// Atomic fallback when the active-token fast path misses: a concurrent first-use
+// promotion cannot slip between an active lookup and a pending lookup inside one
+// D1 batch.
+export async function findSpbBindingPendingOrPromoted(db, tokenHash) {
+  const [active, pending] = await db.batch([
+    db.prepare(
+      `SELECT b.account_id, b.instance_id, b.lapsed_at, b.token_hash, b.created_at, e.repository_generation
+       FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
+       WHERE b.token_hash = ? AND b.token_hash IS NOT NULL`
+    ).bind(tokenHash),
+    db.prepare(
+      `SELECT b.account_id, b.instance_id, b.lapsed_at, b.token_hash, b.created_at, e.repository_generation
+       FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
+       WHERE b.pending_token_hash = ? AND b.pending_token_hash IS NOT NULL`
+    ).bind(tokenHash),
+  ]);
+  if (active.results?.length) return { binding: active.results[0], matchedPending: false };
+  if (pending.results?.length) return { binding: pending.results[0], matchedPending: true };
+  return { binding: null, matchedPending: false };
 }
 
 export async function findRetiredSpbToken(db, tokenHash) {

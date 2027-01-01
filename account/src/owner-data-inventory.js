@@ -321,6 +321,7 @@ function buildTables() {
     omitted('verifier_revision', t('account.transparency.transientproofstate')),
     omitted('recovery_verifier', t('account.transparency.transientproofstate')),
     omitted('token_hash', t('account.transparency.brokerauthenticationhash')),
+    omitted('pending_token_hash', t('account.transparency.brokerauthenticationhash')),
     exported('lapsed_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
   ], { deletionOrder: 130, description: t('account.transparency.journalsconnectedencryptedbackup') }),
   table('spb_reconnected_roots', 'account_id', 'direct_owner_purge', 'deletion_machinery', [

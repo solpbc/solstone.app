@@ -63,6 +63,7 @@ const DENIED_COORDINATES = new Set([
   'spb_mint_audit.prefix',
   'spb_sweep_audit.prefix',
   'spb_bindings.token_hash',
+  'spb_bindings.pending_token_hash',
   'spp_bindings.token_hash',
   'spb_retired_tokens.token_hash',
   // transient / auth / proofs
@@ -99,6 +100,7 @@ const DENIED_PUBLIC_NAMES = new Set([
   'actor_principal',
   'prefix',
   'token_hash',
+  'pending_token_hash',
   'code_hash',
   'email_lower_hash',
   'challenge',

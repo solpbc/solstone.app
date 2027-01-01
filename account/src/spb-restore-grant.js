@@ -75,7 +75,7 @@ export async function promoteRestore(env, ticket, grant, body, nowMs) {
       SELECT token_hash, account_id, instance_id, ? FROM spb_bindings
       WHERE ${allowed} AND token_hash = ? ON CONFLICT(token_hash) DO NOTHING`)
       .bind(nowMs, ...eligibility, grant.previousHash),
-    env.DB.prepare(`UPDATE spb_bindings SET token_hash = ?, last_seen_at = ?, lapsed_at = NULL
+    env.DB.prepare(`UPDATE spb_bindings SET token_hash = ?, pending_token_hash = NULL, last_seen_at = ?, lapsed_at = NULL
       WHERE ${allowed} AND token_hash IS ?`).bind(nextHash, nowMs, ...eligibility, grant.previousHash),
     env.DB.prepare(`SELECT 1 AS current_writer FROM spb_bindings WHERE ${allowed} AND token_hash = ?`)
       .bind(...eligibility, nextHash),

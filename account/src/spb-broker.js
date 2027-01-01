@@ -1,9 +1,11 @@
 import { manageBackupVerifier } from './spb-verifier.js';
+import { confirmBackupToken, promotePendingSpbToken, rotateBackupToken } from './spb-rotate.js';
 import { isRestoreGrant, openRestoreGrant, promoteRestore } from './spb-restore-grant.js';
 import { hashWithPepper } from './crypto.js';
 import {
   findRetiredSpbToken,
   findSpbBindingByTokenHash,
+  findSpbBindingPendingOrPromoted,
   finalizeSpbMintReservation,
   getEntitlement,
   insertSpbMintAudit,
@@ -35,13 +37,19 @@ export async function handleBackupCredentials(req, env, ctx) {
     const grant = provisional ? await openRestoreGrant(token, env) : null;
     if (provisional && !grant) return json({ error: 'restore_expired' }, { status: 401 });
     const tokenHash = provisional ? null : await hashWithPepper(token, env);
-    const binding = provisional
+    let matchedPending = false;
+    let binding = provisional
       ? await env.DB.prepare(
         `SELECT b.account_id, b.instance_id, b.token_hash, b.created_at, e.repository_generation
          FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
          WHERE b.account_id = ? AND b.instance_id = ?`
       ).bind(grant.accountId, grant.instanceId).first()
       : await findSpbBindingByTokenHash(env.DB, tokenHash);
+    if (!provisional && !binding) {
+      const fallback = await findSpbBindingPendingOrPromoted(env.DB, tokenHash);
+      binding = fallback.binding;
+      matchedPending = fallback.matchedPending;
+    }
     if (provisional && (!binding || binding.created_at !== grant.createdAt || binding.repository_generation !== grant.repositoryGeneration)) {
       return json({ error: 'restore_changed' }, { status: 409 });
     }
@@ -87,15 +95,56 @@ export async function handleBackupCredentials(req, env, ctx) {
         return json({ error: 'restore_changed' }, { status: 409 });
       }
     }
+    const promoteIfPending = async () => {
+      if (!matchedPending) return null;
+      const promotion = await promotePendingSpbToken(env.DB, {
+        accountId,
+        instanceId,
+        pendingTokenHash: tokenHash,
+        nowMs,
+      });
+      if (promotion.outcome === 'promoted') {
+        binding.token_hash = tokenHash;
+        matchedPending = false;
+        return null;
+      }
+      if (promotion.outcome === 'blocked') {
+        return { status: 409, body: { error: 'deletion_in_progress' } };
+      }
+      return { status: 401, body: { error: 'invalid_token' }, refusePreIdentity: true };
+    };
+    if (!provisional && scope === 'rotate-token') {
+      const result = await rotateBackupToken(env, binding, token, body, {
+        promotePending: matchedPending ? promoteIfPending : null,
+      });
+      return finishNoStore(env, ctx, result);
+    }
+    if (!provisional && scope === 'rotate-confirm') {
+      if (matchedPending) {
+        const refusal = await promoteIfPending();
+        if (refusal) return finishNoStore(env, ctx, refusal);
+        return json({ confirmed: true }, { status: 200, headers: { 'Cache-Control': 'no-store' } });
+      }
+      const result = await confirmBackupToken(env, binding);
+      return finishNoStore(env, ctx, result);
+    }
     if (!provisional && (scope === 'verifier-state' || scope === 'verifier-set')) {
-      const result = await manageBackupVerifier(env, binding, token, body);
-      return json(result.body, { status: result.status, headers: { 'Cache-Control': 'no-store' } });
+      const result = await manageBackupVerifier(env, binding, token, body, {
+        matchedPending,
+        pendingTokenHash: tokenHash,
+        promotePending: matchedPending ? promoteIfPending : null,
+      });
+      return finishNoStore(env, ctx, result);
     }
     const scopeConfig = scopeConfigFor(scope);
     if (!scopeConfig) {
       await audit(env, { accountId, instanceId, prefix, scope: null, ttl: null, outcome: 'refused_scope', ts: nowMs });
       await alertRefusal(env, ctx, 'refused_scope', accountId, instanceId);
       return json({ error: 'invalid_scope' }, { status: 400 });
+    }
+    if (matchedPending) {
+      const refusal = await promoteIfPending();
+      if (refusal) return finishNoStore(env, ctx, refusal);
     }
     const reservationId = crypto.randomUUID();
     const reserved = await reserveSpbMint(env.DB, {
@@ -154,6 +203,14 @@ export async function handleBackupCredentials(req, env, ctx) {
     console.error('spb_mint_failed');
     return json({ error: 'internal_error' }, { status: 500 });
   }
+}
+
+function finishNoStore(env, ctx, result) {
+  if (result.refusePreIdentity) {
+    void alertRefusal(env, ctx, 'refused_binding', null, null);
+    console.warn(JSON.stringify({ event: 'spb_mint_refused', outcome: 'refused_binding' }));
+  }
+  return json(result.body, { status: result.status, headers: { 'Cache-Control': 'no-store' } });
 }
 
 function refusePreIdentity(env, ctx, outcome, body, status) {

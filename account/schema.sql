@@ -300,6 +300,7 @@ CREATE TABLE IF NOT EXISTS spb_bindings (
   recovery_verifier TEXT,
   verifier_revision TEXT,
   recovery_key_object TEXT,
+  pending_token_hash TEXT,
   PRIMARY KEY (account_id, instance_id),
   FOREIGN KEY (account_id) REFERENCES accounts(id) ON DELETE CASCADE
 );
@@ -312,6 +313,10 @@ CREATE INDEX IF NOT EXISTS idx_spb_bindings_account_id ON spb_bindings(account_i
 CREATE UNIQUE INDEX IF NOT EXISTS idx_spb_bindings_token_hash
   ON spb_bindings(token_hash)
   WHERE token_hash IS NOT NULL;
+
+CREATE UNIQUE INDEX IF NOT EXISTS idx_spb_bindings_pending_token_hash
+  ON spb_bindings(pending_token_hash)
+  WHERE pending_token_hash IS NOT NULL;
 
 CREATE TABLE IF NOT EXISTS spb_enrollments (
   account_id TEXT NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,

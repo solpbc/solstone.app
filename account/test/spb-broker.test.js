@@ -2,12 +2,14 @@ import { env as workerEnv } from 'cloudflare:test';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import worker from '../src/index.js';
 import { createRestoreGrant, restoreChallenge } from '../src/spb-restore-grant.js';
+import { rotateTokenNonce } from '../src/spb-rotate.js';
 import { generateReachKeyPair, mintHomeReachAssertion } from './reach-helper.js';
-import { hashWithPepper } from '../src/crypto.js';
+import { base64UrlEncode, hashWithPepper } from '../src/crypto.js';
 import { findRetiredSpbToken, upsertSpbBinding } from '../src/db.js';
 import {
   fetchWithCtx,
   installConsoleSpy,
+  installS3FetchMock,
   makeTestEnv,
   resetDb,
   rowCount,
@@ -508,6 +510,565 @@ describe('spb credential broker', () => {
       refused.testEnv.R2_PARENT_SECRET_ACCESS_KEY,
       'bogus-secret-scope',
     ], await auditRows());
+  });
+
+  describe('storage-pass rotation (rotate-token and rotate-confirm)', () => {
+    async function seedRotatable({ token = 'spb-writer-t1', entitlement = { status: 'active' } } = {}) {
+      const testEnv = makeTestEnv({
+        HUB_WEBHOOK_URL: HUB_URL,
+        HUB_WEBHOOK_SECRET: 'hub-secret-test',
+      });
+      const account = await seedAccount({ email: 'rotate@example.com', testEnv });
+      if (entitlement) {
+        await seedEntitlement({ accountId: account.accountId, service: SPB_SERVICE, ...entitlement });
+      }
+      const journal = await generateReachKeyPair();
+      const createdAt = Date.now() - 60_000;
+      const tokenHash = await hashWithPepper(token, testEnv);
+      expect(await upsertSpbBinding(testEnv.DB, {
+        accountId: account.accountId,
+        instanceId: journal.instanceId,
+        tokenHash,
+        nowMs: createdAt,
+      })).toBe(true);
+      const state = () => testEnv.DB.prepare(
+        `SELECT b.*, e.first_enrolled_at, e.repository_generation
+         FROM spb_bindings b LEFT JOIN spb_enrollments e USING(account_id, instance_id)
+         WHERE b.account_id = ? AND b.instance_id = ?`
+      ).bind(account.accountId, journal.instanceId).first();
+      const call = async (body, bearer, envOverride = testEnv) => {
+        const { response } = await fetchWithCtx(worker, credentialsRequest(body, bearer), envOverride);
+        return response;
+      };
+      const signRotate = async (bearerToken, requestId, overrides = {}) => {
+        const nonce = overrides.nonce ?? await rotateTokenNonce({
+          accountId: overrides.accountId ?? account.accountId,
+          instanceId: overrides.instanceId ?? journal.instanceId,
+          token: overrides.token ?? bearerToken,
+          requestId: overrides.requestId ?? requestId,
+        });
+        const signer = overrides.signer ?? journal;
+        const assertion = await mintHomeReachAssertion({
+          instanceId: signer.instanceId,
+          privateKey: signer.privateKey,
+          claims: {
+            scope: 'services.enable',
+            service: overrides.service ?? 'spb',
+            nonce,
+          },
+        });
+        return {
+          scope: 'rotate-token',
+          request_id: requestId,
+          assertion,
+          ca_pubkey: signer.publicKeyPem,
+        };
+      };
+      return {
+        testEnv,
+        account,
+        accountId: account.accountId,
+        journal,
+        instanceId: journal.instanceId,
+        token,
+        tokenHash,
+        createdAt,
+        state,
+        call,
+        signRotate,
+      };
+    }
+
+    it('matches the canonical cross-repo nonce vector and rejects 1-char perturbations', async () => {
+      const vector = {
+        accountId: 'acct-test-vector',
+        instanceId: '11111111-1111-1111-1111-111111111111',
+        token: 'spb-rotate-vector-token',
+        requestId: '0123456789abcdef0123456789abcdef',
+      };
+      const expected = 'spb-rotate-v1/dc7cc40d195fbdc388c79d415cc84eee8ffc2c3e0530abbfa7485fdaaf166a01';
+      expect(await rotateTokenNonce(vector)).toBe(expected);
+      for (const [key, perturbed] of [
+        ['accountId', 'acct-test-vectos'],
+        ['instanceId', '11111111-1111-1111-1111-111111111112'],
+        ['token', 'spb-rotate-vector-tokem'],
+        ['requestId', '0123456789abcdef0123456789abcdee'],
+      ]) {
+        expect(await rotateTokenNonce({ ...vector, [key]: perturbed })).not.toBe(expected);
+      }
+
+      const { accountId, instanceId, token, call, signRotate } = await seedRotatable();
+      const requestId = '0123456789abcdef0123456789abcdef';
+      for (const overrides of [
+        { accountId: `${accountId.slice(0, -1)}x` },
+        { instanceId: `${instanceId.slice(0, -1)}${instanceId.endsWith('a') ? 'b' : 'a'}` },
+        { token: `${token.slice(0, -1)}x` },
+        { requestId: '0123456789abcdef0123456789abcdee' },
+      ]) {
+        const badBody = await signRotate(token, requestId, overrides);
+        const badResp = await call(badBody, token);
+        await expectError(badResp, 403, 'journal_proof_required');
+      }
+      const okResp = await call(await signRotate(token, requestId), token);
+      expect(okResp.status).toBe(200);
+    });
+
+    it.each(['operated', 'maintenance'])('rotates cleanly and promotes on first %s mint without retiring into binding_superseded', async (mintScope) => {
+      const hubCalls = [];
+      installHubStub(hubCalls);
+      const consoleSpy = installConsoleSpy();
+      const { testEnv, accountId, instanceId, token, tokenHash, state, call, signRotate } = await seedRotatable();
+      const before = await state();
+
+      const rotateResp = await call(await signRotate(token, 'req-rotate-happy-01'), token);
+      expect(rotateResp.status).toBe(200);
+      expect(rotateResp.headers.get('Cache-Control')).toBe('no-store');
+      const { broker_token: nextToken } = await rotateResp.json();
+      expect(typeof nextToken).toBe('string');
+      expect(nextToken).not.toBe(token);
+      expect(nextToken.startsWith('restore1.')).toBe(false);
+
+      const nextHash = await hashWithPepper(nextToken, testEnv);
+      expect(await state()).toMatchObject({ token_hash: tokenHash, pending_token_hash: nextHash });
+      expect(await rowCount('spb_retired_tokens')).toBe(0);
+      expect(await rowCount('spb_mint_audit')).toBe(0);
+
+      const mintResp = await call({ scope: mintScope }, nextToken);
+      expect(mintResp.status).toBe(200);
+      const mintBody = await mintResp.json();
+      expect(Object.keys(mintBody)).toEqual([
+        'access_key_id',
+        'secret_access_key',
+        'session_token',
+        'endpoint',
+        'bucket',
+        'prefix',
+        'expires_at',
+      ]);
+      expect(mintBody.prefix).toBe(`users/${accountId}/${instanceId}/`);
+
+      const after = await state();
+      expect(after.token_hash).toBe(nextHash);
+      expect(after.pending_token_hash).toBeNull();
+      expect(after.last_seen_at).toBeGreaterThanOrEqual(before.last_seen_at);
+      expect(await rowCount('spb_retired_tokens')).toBe(0);
+
+      const oldResp = await call({ scope: 'operated' }, token);
+      expect(oldResp.status).toBe(401);
+      const oldBody = await oldResp.json();
+      expect(oldBody).toEqual({ error: 'invalid_token' });
+      expect(oldBody.error).not.toBe('binding_superseded');
+      expect(hubCalls).toEqual(expect.arrayContaining([
+        expect.objectContaining({
+          url: HUB_URL,
+          body: expect.objectContaining({ outcome: 'refused_binding' }),
+        }),
+      ]));
+
+      consoleSpy.assertNoSecrets([token, nextToken, tokenHash, nextHash]);
+      assertAuditHasNoSecrets([token, nextToken, tokenHash, nextHash], await auditRows());
+      assertAuditHasNoSecrets([token, nextToken, tokenHash, nextHash], hubCalls);
+    });
+
+    it('confirms via rotate-confirm idempotently, rejects provisional grants, and returns unified 409 under deletion/erasure', async () => {
+      const consoleSpy = installConsoleSpy();
+      const hubCalls = [];
+      installHubStub(hubCalls);
+      const { testEnv, accountId, instanceId, token, tokenHash, createdAt, state, call, signRotate } = await seedRotatable();
+
+      const grant = await createRestoreGrant(testEnv, {
+        accountId, instanceId, previousHash: tokenHash, createdAt, nowMs: Date.now(),
+      });
+      await expectError(await call({ scope: 'rotate-confirm' }, grant), 403, 'restore_proof_required');
+      await expectError(await call(await signRotate(token, 'req-provisional-01'), grant), 403, 'restore_proof_required');
+
+      const rotate1 = await call(await signRotate(token, 'req-confirm-000001'), token);
+      expect(rotate1.status).toBe(200);
+      const { broker_token: t2 } = await rotate1.json();
+      const firstConfirm = await call({ scope: 'rotate-confirm' }, t2);
+      expect(firstConfirm.status).toBe(200);
+      expect(firstConfirm.headers.get('Cache-Control')).toBe('no-store');
+      expect(await firstConfirm.json()).toEqual({ confirmed: true });
+
+      const secondConfirm = await call({ scope: 'rotate-confirm' }, t2);
+      expect(secondConfirm.status).toBe(200);
+      expect(await secondConfirm.json()).toEqual({ confirmed: true });
+      expect(await rowCount('spb_mint_audit')).toBe(0);
+      expect(await rowCount('spb_retired_tokens')).toBe(0);
+      await expectError(await call({ scope: 'operated' }, token), 401, 'invalid_token');
+
+      // Stage t3 and test unified 409 deletion_in_progress both while pending and while active.
+      const rotate2 = await call(await signRotate(t2, 'req-confirm-000002'), t2);
+      expect(rotate2.status).toBe(200);
+      const { broker_token: t3 } = await rotate2.json();
+      await testEnv.DB.prepare(
+        `INSERT INTO spb_erasures (id, account_id, instance_id, binding_created_at, method, accepted_at, safe_after)
+         VALUES ('erase-1', ?, ?, ?, 'passkey', ?, ?)`
+      ).bind(accountId, instanceId, createdAt, Date.now(), Date.now() + 60_000).run();
+      await expectError(await call({ scope: 'rotate-confirm' }, t3), 409, 'deletion_in_progress');
+      await expectError(await call({ scope: 'rotate-confirm' }, t2), 409, 'deletion_in_progress');
+      expect((await state()).pending_token_hash).toBe(await hashWithPepper(t3, testEnv));
+
+      consoleSpy.assertNoSecrets([token, t2, t3]);
+      assertAuditHasNoSecrets([token, t2, t3], hubCalls);
+    });
+
+    it('handles crash-before-save overwrite, in-flight T1 mint, concurrent T2 operated mint, losing stale race, and pending T2 rotate-token retry', async () => {
+      const hubCalls = [];
+      installHubStub(hubCalls);
+      const { testEnv, accountId, instanceId, token: t1, tokenHash: h1, state, call, signRotate } = await seedRotatable();
+
+      // Crash before save: calling rotate-token twice with T1 overwrites pending_token_hash.
+      const { broker_token: t2 } = await (await call(await signRotate(t1, 'req-crash-000001'), t1)).json();
+      // Ordinary operated mint with T1 leaves pending_token_hash intact.
+      expect((await call({ scope: 'operated' }, t1)).status).toBe(200);
+      expect((await state()).pending_token_hash).toBe(await hashWithPepper(t2, testEnv));
+
+      const { broker_token: t3 } = await (await call(await signRotate(t1, 'req-crash-000002'), t1)).json();
+      await expectError(await call({ scope: 'operated' }, t2), 401, 'invalid_token');
+
+      // Concurrent first use of T3: (a) simulate promotion slipping between the active
+      // lookup and the atomic pending/active fallback batch (TOCTOU closed by batch).
+      const h3 = await hashWithPepper(t3, testEnv);
+      const db = testEnv.DB;
+      let promotedBeforeFallback = false;
+      const toctouDb = {
+        prepare: (sql) => db.prepare(sql),
+        async batch(statements) {
+          if (!promotedBeforeFallback) {
+            promotedBeforeFallback = true;
+            await db.prepare(
+              'UPDATE spb_bindings SET token_hash = pending_token_hash, pending_token_hash = NULL, last_seen_at = ? WHERE account_id = ? AND instance_id = ? AND pending_token_hash = ?'
+            ).bind(Date.now(), accountId, instanceId, h3).run();
+          }
+          return db.batch(statements);
+        },
+      };
+      const toctouResp = await call({ scope: 'operated' }, t3, { ...testEnv, DB: toctouDb });
+      expect(toctouResp.status).toBe(200);
+      expect((await state()).token_hash).toBe(h3);
+      expect((await state()).pending_token_hash).toBeNull();
+      await expectError(await call({ scope: 'operated' }, t1), 401, 'invalid_token');
+
+      // (b) Simulate promotion between fallback lookup (matchedPending=true) and
+      // promotePendingSpbToken batch, verifying scope: "operated" updates in-memory
+      // binding.token_hash before reserveSpbMint.
+      const { broker_token: t3b } = await (await call(await signRotate(t3, 'req-conc-0000001'), t3)).json();
+      const h3b = await hashWithPepper(t3b, testEnv);
+      let batchCalls = 0;
+      const concurrentDb = {
+        prepare: (sql) => db.prepare(sql),
+        async batch(statements) {
+          batchCalls++;
+          if (batchCalls === 2) {
+            await db.prepare(
+              'UPDATE spb_bindings SET token_hash = pending_token_hash, pending_token_hash = NULL, last_seen_at = ? WHERE account_id = ? AND instance_id = ? AND pending_token_hash = ?'
+            ).bind(Date.now(), accountId, instanceId, h3b).run();
+          }
+          return db.batch(statements);
+        },
+      };
+      const concurrentResp = await call({ scope: 'operated' }, t3b, { ...testEnv, DB: concurrentDb });
+      expect(concurrentResp.status).toBe(200);
+      expect((await state()).token_hash).toBe(h3b);
+      expect((await state()).pending_token_hash).toBeNull();
+      await expectError(await call({ scope: 'operated' }, t3), 401, 'invalid_token');
+
+      // Pending-token rotate-token retry: stage T4, then call rotate-token with Bearer T4.
+      const { broker_token: t4 } = await (await call(await signRotate(t3b, 'req-retry-000001'), t3b)).json();
+      const t4RetryResp = await call(await signRotate(t4, 'req-retry-000002'), t4);
+      expect(t4RetryResp.status).toBe(200);
+      const { broker_token: t5 } = await t4RetryResp.json();
+      expect((await state()).token_hash).toBe(await hashWithPepper(t4, testEnv));
+      expect((await state()).pending_token_hash).toBe(await hashWithPepper(t5, testEnv));
+      await expectError(await call({ scope: 'operated' }, t3b), 401, 'invalid_token');
+
+      // Losing-race stale pending promotion (blocked === 0): portal replaces token between lookup and batch.
+      const portalHash = await hashWithPepper('portal-replacement-token', testEnv);
+      let losingBatchCalls = 0;
+      const losingRaceDb = {
+        prepare: (sql) => db.prepare(sql),
+        async batch(statements) {
+          losingBatchCalls++;
+          if (losingBatchCalls === 2) {
+            await upsertSpbBinding(db, {
+              accountId,
+              instanceId,
+              tokenHash: portalHash,
+              nowMs: Date.now(),
+              allowReplacement: true,
+            });
+          }
+          return db.batch(statements);
+        },
+      };
+      const lostResp = await call({ scope: 'operated' }, t5, { ...testEnv, DB: losingRaceDb });
+      expect(lostResp.status).toBe(401);
+      expect(lostResp.headers.get('Cache-Control')).toBe('no-store');
+      expect(await lostResp.json()).toEqual({ error: 'invalid_token' });
+      expect((await state()).token_hash).toBe(portalHash);
+      expect((await state()).pending_token_hash).toBeNull();
+      expect(hubCalls.at(-1)?.body?.outcome).toBe('refused_binding');
+      expect(h1).toBeTruthy();
+    });
+
+    it('returns 409 backup_changed when token_hash changes concurrently in rotate-token or active rotate-confirm', async () => {
+      const { testEnv, accountId, instanceId, token: t1, call, signRotate } = await seedRotatable();
+      const db = testEnv.DB;
+      const otherHash = await hashWithPepper('other-writer-token', testEnv);
+      const wrapChange = () => {
+        let changed = false;
+        return {
+          prepare: (sql) => db.prepare(sql),
+          async batch(statements) {
+            if (!changed) {
+              changed = true;
+              await db.prepare('UPDATE spb_bindings SET token_hash = ? WHERE account_id = ? AND instance_id = ?')
+                .bind(otherHash, accountId, instanceId).run();
+            }
+            return db.batch(statements);
+          },
+        };
+      };
+      const rotateChanged = await call(await signRotate(t1, 'req-changed-00001'), t1, { ...testEnv, DB: wrapChange() });
+      expect(rotateChanged.headers.get('Cache-Control')).toBe('no-store');
+      await expectError(rotateChanged, 409, 'backup_changed');
+
+      const confirmChanged = await call({ scope: 'rotate-confirm' }, 'other-writer-token', {
+        ...testEnv,
+        DB: {
+          prepare: (sql) => db.prepare(sql),
+          async batch(statements) {
+            await db.prepare('UPDATE spb_bindings SET token_hash = ? WHERE account_id = ? AND instance_id = ?')
+              .bind(await hashWithPepper('third-writer-token', testEnv), accountId, instanceId).run();
+            return db.batch(statements);
+          },
+        },
+      });
+      expect(confirmChanged.headers.get('Cache-Control')).toBe('no-store');
+      await expectError(confirmChanged, 409, 'backup_changed');
+    });
+
+    it('never promotes pending_token_hash on 400/403/402 refusals, supports pending verifier-set/state, and allows historical deletion/erasure rows', async () => {
+      const { testEnv, accountId, instanceId, journal, token: t1, tokenHash: h1, createdAt, state, call, signRotate } = await seedRotatable();
+      const { broker_token: t2 } = await (await call(await signRotate(t1, 'req-nopromote-001'), t1)).json();
+      const h2 = await hashWithPepper(t2, testEnv);
+
+      // Invalid request_id (400) and invalid CA proof (403) on rotate-token must NOT promote T2.
+      await expectError(await call({ scope: 'rotate-token', request_id: 'short' }, t2), 400, 'invalid_request');
+      await expectError(await call({ scope: 'rotate-token', request_id: 'valid-request-id-1234', assertion: 'bad', ca_pubkey: journal.publicKeyPem }, t2), 403, 'journal_proof_required');
+      // Unknown scope (400) must NOT promote T2.
+      await expectError(await call({ scope: 'unknown-scope' }, t2), 400, 'invalid_scope');
+      // Invalid verifier-set proof (403) must NOT promote T2.
+      const verifier = 'tmny16pJpgB6OZG3sg_ahGRmPm72RokbOI22Ro-_3J4';
+      const keyObject = 'b'.repeat(64);
+      await expectError(await call({
+        scope: 'verifier-set',
+        revision: null,
+        verifier,
+        key_object: keyObject,
+        assertion: 'bad-assertion',
+        ca_pubkey: journal.publicKeyPem,
+      }, t2), 403, 'journal_proof_required');
+      // Inactive entitlement (402) must NOT promote T2.
+      await testEnv.DB.prepare("UPDATE entitlements SET status = 'canceled' WHERE account_id = ?").bind(accountId).run();
+      await expectError(await call({ scope: 'operated' }, t2), 402, 'needs_subscription');
+      await testEnv.DB.prepare("UPDATE entitlements SET status = 'active' WHERE account_id = ?").bind(accountId).run();
+
+      // Confirm T1 is still active and T2 is still pending.
+      expect(await state()).toMatchObject({ token_hash: h1, pending_token_hash: h2 });
+      expect((await call({ scope: 'operated' }, t1)).status).toBe(200);
+
+      // Positive twin: valid pending verifier-set promotes T2, persists verifier, and kills T1.
+      const vNonce = 'spb-verifier-v1/' + await sha256Hex(JSON.stringify([
+        accountId, instanceId, await sha256Hex(t2), null, verifier, keyObject,
+      ]));
+      const vAssertion = await mintHomeReachAssertion({
+        instanceId,
+        privateKey: journal.privateKey,
+        claims: { scope: 'services.enable', service: 'spb', nonce: vNonce },
+      });
+      const vResp = await call({
+        scope: 'verifier-set',
+        revision: null,
+        verifier,
+        key_object: keyObject,
+        assertion: vAssertion,
+        ca_pubkey: journal.publicKeyPem,
+      }, t2);
+      expect(vResp.status).toBe(200);
+      const { revision } = await vResp.json();
+      expect(await state()).toMatchObject({
+        token_hash: h2,
+        pending_token_hash: null,
+        recovery_verifier: verifier,
+        verifier_revision: revision,
+        recovery_key_object: keyObject,
+      });
+      await expectError(await call({ scope: 'operated' }, t1), 401, 'invalid_token');
+
+      // Replaying T1's signed rotate-token assertion fails with 401 (with T1) and 403 (with T2).
+      const t1Proof = await signRotate(t1, 'req-replay-000001');
+      await expectError(await call(t1Proof, t1), 401, 'invalid_token');
+      await expectError(await call(t1Proof, t2), 403, 'journal_proof_required');
+      // Wrong instance / wrong service CA proofs fail 403.
+      const otherJournal = await generateReachKeyPair();
+      await expectError(await call(await signRotate(t2, 'req-wrong-inst-01', { signer: otherJournal }), t2), 403, 'journal_proof_required');
+      await expectError(await call(await signRotate(t2, 'req-wrong-svc-001', { service: 'spp' }), t2), 403, 'journal_proof_required');
+
+      // Pending verifier-state promotes cleanly too.
+      const { broker_token: t3 } = await (await call(await signRotate(t2, 'req-vstate-000001'), t2)).json();
+      const vStateResp = await call({ scope: 'verifier-state' }, t3);
+      expect(vStateResp.status).toBe(200);
+      expect(await vStateResp.json()).toEqual({ revision, verifier, key_object: keyObject });
+      expect((await state()).token_hash).toBe(await hashWithPepper(t3, testEnv));
+      expect((await state()).pending_token_hash).toBeNull();
+
+      // Historical rows negative twin: cancelled deletion + verified erasure do NOT block rotation/promotion/confirm.
+      const now = Date.now();
+      await testEnv.DB.prepare(
+        `INSERT INTO account_deletions (operation_id, account_id, phase, requested_at, cancellation_deadline_at, cancelled_at)
+         VALUES ('del-cancelled', ?, 'cancelled', ?, ?, ?)`
+      ).bind(accountId, now - 10_000, now + 10_000, now - 5_000).run();
+      await testEnv.DB.prepare(
+        `INSERT INTO spb_erasures (id, account_id, instance_id, binding_created_at, method, accepted_at, safe_after, verified_at)
+         VALUES ('erase-done', ?, ?, ?, 'passkey', ?, ?, ?)`
+      ).bind(accountId, instanceId, createdAt, now - 10_000, now - 5_000, now - 1_000).run();
+
+      const { broker_token: t4 } = await (await call(await signRotate(t3, 'req-history-00001'), t3)).json();
+      expect((await call({ scope: 'operated' }, t4)).status).toBe(200);
+      expect((await call({ scope: 'rotate-confirm' }, t4)).status).toBe(200);
+
+      // Active deletion blocks rotate-token with 409 deletion_in_progress, and an
+      // unvalidated pending verifier-set under a deletion cancelled mid-flight
+      // must NEVER promote pending_token_hash.
+      const { broker_token: t5 } = await (await call(await signRotate(t4, 'req-ver-del-00001'), t4)).json();
+      const h4 = await hashWithPepper(t4, testEnv);
+      const h5 = await hashWithPepper(t5, testEnv);
+      await testEnv.DB.prepare(
+        `INSERT INTO account_deletions (operation_id, account_id, phase, requested_at, cancellation_deadline_at)
+         VALUES ('del-active', ?, 'requested', ?, ?)`
+      ).bind(accountId, now, now + 86_400_000).run();
+      await expectError(await call(await signRotate(t4, 'req-del-active-01'), t4), 409, 'deletion_in_progress');
+      const db = testEnv.DB;
+      const cancelMidFlightDb = {
+        prepare(sql) {
+          const stmt = db.prepare(sql);
+          if (sql.includes('still_bound')) {
+            return {
+              bind(...args) {
+                const bound = stmt.bind(...args);
+                return {
+                  async first() {
+                    await db.prepare("UPDATE account_deletions SET phase = 'cancelled', cancelled_at = ? WHERE operation_id = 'del-active'")
+                      .bind(now + 1000).run();
+                    return bound.first();
+                  },
+                };
+              },
+            };
+          }
+          return stmt;
+        },
+        batch: (statements) => db.batch(statements),
+      };
+      const midFlightRefusal = await call({
+        scope: 'verifier-set',
+        revision: null,
+        verifier,
+        key_object: keyObject,
+        assertion: 'invalid-proof',
+        ca_pubkey: journal.publicKeyPem,
+      }, t5, { ...testEnv, DB: cancelMidFlightDb });
+      await expectError(midFlightRefusal, 409, 'backup_changed');
+      expect(await state()).toMatchObject({ token_hash: h4, pending_token_hash: h5 });
+    });
+
+    it('invalidates pending restore grants and erase challenges on promotion, and clears pending_token_hash on portal reconnect or restore', async () => {
+      const { testEnv, accountId, instanceId, journal, token: t1, tokenHash: h1, createdAt, state, call, signRotate } = await seedRotatable();
+
+      // Create a restore1. grant and a real /services/backup/erase/start challenge bound to T1.
+      const grant = await createRestoreGrant(testEnv, {
+        accountId, instanceId, previousHash: h1, createdAt, nowMs: Date.now(),
+      });
+      const restoreAssertion = await mintHomeReachAssertion({
+        instanceId,
+        privateKey: journal.privateKey,
+        claims: { scope: 'services.enable', service: 'spb', nonce: await restoreChallenge(grant) },
+      });
+      const pair = await crypto.subtle.generateKey('Ed25519', true, ['sign', 'verify']);
+      const verifier = base64UrlEncode(new Uint8Array(await crypto.subtle.exportKey('raw', pair.publicKey)));
+      const keyId = 'c'.repeat(64);
+      await testEnv.DB.prepare('UPDATE spb_bindings SET recovery_verifier = ?, recovery_key_object = ? WHERE account_id = ? AND instance_id = ?')
+        .bind(verifier, keyId, accountId, instanceId).run();
+      const { cookie } = await seedSession(accountId, { testEnv });
+      const eraseEnv = makeTestEnv({ SPB_SWEEP_ENABLED: 'true' });
+      installS3FetchMock(eraseEnv, {
+        default: () => new Response(null, { status: 200 }),
+      });
+      const sendErase = (step, data) => worker.fetch(new Request(`https://services.solstone.app/services/backup/erase/${step}`, {
+        method: 'POST',
+        headers: { Cookie: cookie, Origin: 'https://services.solstone.app', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ instance_id: instanceId, ...data }),
+      }), eraseEnv);
+      const eraseStart = await sendErase('start', { method: 'recovery_key', ack_sole_copy: true });
+      expect(eraseStart.status).toBe(200);
+      const { id: challengeId, challenge } = await eraseStart.json();
+      const eraseSignature = base64UrlEncode(new Uint8Array(await crypto.subtle.sign(
+        'Ed25519',
+        pair.privateKey,
+        new TextEncoder().encode(challenge),
+      )));
+
+      // Rotate and promote T2.
+      const { broker_token: t2 } = await (await call(await signRotate(t1, 'req-inval-0000001'), t1)).json();
+      expect((await call({ scope: 'rotate-confirm' }, t2)).status).toBe(200);
+
+      // Both restore read and restore-confirm immediately return 409 restore_changed.
+      await expectError(await call({ scope: 'restore' }, grant), 409, 'restore_changed');
+      await expectError(await call({
+        scope: 'restore-confirm',
+        assertion: restoreAssertion,
+        ca_pubkey: journal.publicKeyPem,
+      }, grant), 409, 'restore_changed');
+
+      // Real /services/backup/erase/finish bound to T1's writer_hash immediately returns 409 backup_changed with 0 erasures.
+      await expectError(await sendErase('finish', { id: challengeId, signature: eraseSignature }), 409, 'backup_changed');
+      expect(await rowCount('spb_erasures')).toBe(0);
+
+      // Portal replacement clears pending_token_hash = NULL.
+      const { broker_token: t3 } = await (await call(await signRotate(t2, 'req-inval-0000002'), t2)).json();
+      const portalToken = 'portal-new-pass';
+      expect(await upsertSpbBinding(testEnv.DB, {
+        accountId,
+        instanceId,
+        tokenHash: await hashWithPepper(portalToken, testEnv),
+        nowMs: Date.now(),
+        allowReplacement: true,
+      })).toBe(true);
+      expect((await state()).pending_token_hash).toBeNull();
+      await expectError(await call({ scope: 'operated' }, t3), 401, 'invalid_token');
+
+      // promoteRestore also clears pending_token_hash = NULL.
+      const { broker_token: t4 } = await (await call(await signRotate(portalToken, 'req-inval-0000003'), portalToken)).json();
+      const portalHash = await hashWithPepper(portalToken, testEnv);
+      const grant2 = await createRestoreGrant(testEnv, {
+        accountId, instanceId, previousHash: portalHash, createdAt, nowMs: Date.now(),
+      });
+      const restoreAssertion2 = await mintHomeReachAssertion({
+        instanceId,
+        privateKey: journal.privateKey,
+        claims: { scope: 'services.enable', service: 'spb', nonce: await restoreChallenge(grant2) },
+      });
+      const promoted = await call({
+        scope: 'restore-confirm',
+        assertion: restoreAssertion2,
+        ca_pubkey: journal.publicKeyPem,
+      }, grant2);
+      expect(promoted.status).toBe(200);
+      expect((await state()).pending_token_hash).toBeNull();
+      await expectError(await call({ scope: 'operated' }, t4), 401, 'invalid_token');
+    });
   });
 });
 

@@ -133,6 +133,7 @@ describe('owner local export collector (AC1–3)', () => {
         { table: 'spb_mint_audit', col: 'prefix' },
         { table: 'spb_sweep_audit', col: 'prefix' },
         { table: 'spb_bindings', col: 'token_hash' },
+        { table: 'spb_bindings', col: 'pending_token_hash' },
         { table: 'spp_bindings', col: 'token_hash' },
         { table: 'spb_retired_tokens', col: 'token_hash' },
         { table: 'otp_tokens', col: 'code_hash' },
@@ -187,6 +188,22 @@ describe('owner local export collector (AC1–3)', () => {
           expect(JSON.stringify(result)).not.toContain(sentinelVal);
         }
       }
+
+      // Independently falsify DENIED_COORDINATES for spb_bindings.pending_token_hash
+      // using a non-denied publicName so DENIED_PUBLIC_NAMES cannot mask it.
+      const aliasedInventory = structuredClone(OWNER_DATA_INVENTORY);
+      const spbTable = aliasedInventory.find((t) => t.name === 'spb_bindings');
+      const pendingCol = spbTable.columns.find((c) => c.name === 'pending_token_hash');
+      pendingCol.treatment = 'exported';
+      pendingCol.publicName = 'pending_hash_alias';
+      pendingCol.transform = 'identity';
+      const aliasedResult = await collectOwnerLocalExport({
+        db: workerEnv.DB,
+        env,
+        accountId: owner.accountId,
+        inventory: aliasedInventory,
+      });
+      expect(aliasedResult).toEqual({ ok: false, error: 'deny_coordinate' });
 
       consoleSpy.assertNoSecrets(denyCoordinates.map((c) => c.col));
     });
@@ -653,6 +670,7 @@ async function seedAllWithSentinels(env, account, tag, instanceId) {
     enableIpHash: `sensitive-enable-ip-hash-${tag}`,
     spbRetiredTokenHash: `sensitive-retired-token-hash-${tag}`,
     spbBindingTokenHash: `sensitive-spb-token-hash-${tag}`,
+    spbBindingPendingTokenHash: `sensitive-spb-pending-token-hash-${tag}`,
     sppBindingTokenHash: `sensitive-spp-token-hash-${tag}`,
     reservationId: `sensitive-reservation-id-${tag}`,
     deletionProofTokenHash: `sensitive-proof-token-hash-${tag}`,
@@ -777,9 +795,9 @@ async function seedAllWithSentinels(env, account, tag, instanceId) {
   // 12. spb_bindings
   await workerEnv.DB.prepare(
     `INSERT INTO spb_bindings (
-       account_id, instance_id, created_at, last_seen_at, token_hash
-     ) VALUES (?, ?, ?, ?, ?)`
-  ).bind(account.accountId, instanceId, NOW, NOW, sensitiveSentinels.spbBindingTokenHash).run();
+       account_id, instance_id, created_at, last_seen_at, token_hash, pending_token_hash
+     ) VALUES (?, ?, ?, ?, ?, ?)`
+  ).bind(account.accountId, instanceId, NOW, NOW, sensitiveSentinels.spbBindingTokenHash, sensitiveSentinels.spbBindingPendingTokenHash).run();
 
   // 13. spp_bindings
   await upsertSppBinding(workerEnv.DB, {

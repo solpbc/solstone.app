@@ -94,6 +94,7 @@ describe('static source checks', () => {
       'spb-reclaim-page.js',
       'spb-recovery-proof.js',
       'spb-restore-grant.js',
+      'spb-rotate.js',
       'spb-sweep.js',
       'spb-verifier.js',
       'spl-reach-issuer.js',
