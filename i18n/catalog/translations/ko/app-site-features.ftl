@@ -800,7 +800,7 @@ site.features.saidbyyoutheweekof30 = 11월 30일이 포함된 주에 내가 한 
 
 site.features.samecomputeronepress = 같은 컴퓨터라면 버튼 한 번으로{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = 누가 말했는지, 실제로 무슨 일이 있었는지, 또는 동영상이 재생되고 있었다고 알려 주세요. 그날의 브리핑과 사람, { $slot-1 }그 주{ $slot-2 }의 내용이 따라 바뀌고, 나중에 수정을 되돌릴 수 있어요.
+site.features.saywhospokewhatactuallyhappenedor = 누가 말했는지, 실제로 무슨 일이 있었는지, 또는 동영상이 재생되고 있었다고 알려 주세요. 그날의 요약과 사람, { $slot-1 }그 주{ $slot-2 }의 내용이 따라 바뀌고, 나중에 수정을 되돌릴 수 있어요.
 
 site.features.searchresultsforromeointhedemo = 데모 저널에서 로미오를 검색한 결과
 
@@ -1870,7 +1870,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = 내 컴퓨터에서 실
 
 site.pageinstall.setupyourjournal = 내 저널 설정하기
 
-site.pageinstall.thedailybriefingforday1is = 1일 차의 일일 브리핑이 내 저널에서 기다리고 있어요. 직접 고른 모델이 내 자료를 바탕으로 쓴 글이에요.
+site.pageinstall.thedailybriefingforday1is = 1일 차의 일일 요약이 내 저널에서 기다리고 있어요. 직접 고른 모델이 내 자료를 바탕으로 쓴 글이에요.
 
 site.pageinstall.thefullreferenceforconnectinganagent = 에이전트를 연결하거나 내 저널 위에 무언가를 만드는 방법 전체 보기 →
 

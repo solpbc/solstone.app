@@ -2089,7 +2089,7 @@ site.pagegallery.title = feito a partir de um diário · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = uma cópia do seu diário, criptografada antes de sair, que só você pode ler.
 
-site.pageindex.adailybriefing = um resumo do dia
+site.pageindex.adailybriefing = um resumo diário
 
 site.pageindex.alocalconnectionforanyagentthat = uma conexão local para qualquer agente que fale MCP. no { $slot-1 }, o seu diário também acrescenta uma skill { $slot-2 } para { $slot-3 }, { $slot-4 } e { $slot-5 }.
 

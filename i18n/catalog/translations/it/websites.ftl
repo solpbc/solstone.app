@@ -1684,7 +1684,7 @@ site.features.saidbyyoutheweekof30 = dette da te, la settimana del 30 novembre.
 
 site.features.samecomputeronepress = stesso computer, una pressione{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = di' chi ha parlato, cos'è successo davvero, o che era un video in riproduzione. il riepilogo del giorno, le persone e { $slot-1 }la settimana{ $slot-2 } seguono, e puoi rimuovere la correzione più tardi.
+site.features.saywhospokewhatactuallyhappenedor = di' chi ha parlato, cos'è successo davvero, o che era un video in riproduzione. il riepilogo del giorno, le persone e { $slot-1 }la settimana{ $slot-2 } si aggiornano di conseguenza, e puoi rimuovere la correzione più tardi.
 
 site.features.searchresultsforromeointhedemo = risultati di ricerca per Romeo nel diario demo
 
@@ -3619,7 +3619,7 @@ site.pagegallery.title = tratto da un diario · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = una copia del tuo diario, cifrata prima di uscire, che solo tu puoi leggere.
 
-site.pageindex.adailybriefing = un riepilogo quotidiano
+site.pageindex.adailybriefing = un riepilogo del giorno
 
 site.pageindex.alocalconnectionforanyagentthat = una connessione in locale per qualsiasi agente che parla MCP. su { $slot-1 }, il tuo diario aggiunge anche una skill { $slot-2 } per { $slot-3 }, { $slot-4 } e { $slot-5 }.
 
@@ -3859,7 +3859,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = la configurazione inizi
 
 site.pageinstall.setupyourjournal = configura il tuo diario
 
-site.pageinstall.thedailybriefingforday1is = il riepilogo quotidiano del giorno 1 ti aspetta nel tuo diario. il modello che hai scelto lo ha scritto a partire dal tuo materiale.
+site.pageinstall.thedailybriefingforday1is = il riepilogo del giorno 1 ti aspetta nel tuo diario. il modello che hai scelto lo ha scritto a partire dal tuo materiale.
 
 site.pageinstall.thefullreferenceforconnectinganagent = il riferimento completo per connettere un agente o costruire sul tuo diario →
 

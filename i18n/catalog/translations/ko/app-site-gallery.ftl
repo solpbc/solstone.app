@@ -3041,7 +3041,7 @@ site.pagegallery.title = 저널로 만든 것 · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = 내 컴퓨터를 떠나기 전에 암호화되고, 본인만 읽을 수 있는 내 저널의 사본이에요.
 
-site.pageindex.adailybriefing = 일일 브리핑
+site.pageindex.adailybriefing = 일일 요약
 
 site.pageindex.alocalconnectionforanyagentthat = MCP로 통신하는 모든 에이전트를 위한 로컬 연결이에요. { $slot-1 }에서는 내 저널이 { $slot-3 }, { $slot-4 }, { $slot-5 }용 { $slot-2 } 스킬도 추가해요.
 

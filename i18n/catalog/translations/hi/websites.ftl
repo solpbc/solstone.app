@@ -3619,7 +3619,7 @@ site.pagegallery.title = जर्नल से बनी रचनाएँ · 
 
 site.pageindex.acopyofyourjournalencryptedbefore = आपके जर्नल की एक प्रति, भेजने से पहले एन्क्रिप्ट की गई, जिसे सिर्फ़ आप पढ़ सकते हैं।
 
-site.pageindex.adailybriefing = रोज़ का सार
+site.pageindex.adailybriefing = दैनिक सार
 
 site.pageindex.alocalconnectionforanyagentthat = MCP इस्तेमाल करने वाले किसी भी एजेंट के लिए लोकल कनेक्शन। { $slot-1 } पर आपका जर्नल { $slot-3 }, { $slot-4 } और { $slot-5 } के लिए { $slot-2 } skill भी जोड़ता है।
 

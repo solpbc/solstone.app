@@ -3040,7 +3040,7 @@ site.pagedownloadwindows.windows1022h2or11x64 = { $slot-1 } 10 (22H2) oder 11 ·
 
 site.pageindex.acopyofyourjournalencryptedbefore = eine Kopie deines Journals, die vor der Übertragung verschlüsselt wird und die nur du lesen kannst.
 
-site.pageindex.adailybriefing = ein tägliches Briefing
+site.pageindex.adailybriefing = eine Tagesübersicht
 
 site.pageindex.alocalconnectionforanyagentthat = eine lokale Verbindung für jeden Agenten, der MCP spricht. auf { $slot-1 } fügt dein Journal außerdem einen { $slot-2 }-skill für { $slot-3 }, { $slot-4 } und { $slot-5 } hinzu.
 
@@ -3280,7 +3280,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = die Ersteinrichtung bie
 
 site.pageinstall.setupyourjournal = dein Journal einrichten
 
-site.pageinstall.thedailybriefingforday1is = das tägliche Briefing für Tag 1 wartet in deinem Journal, aus deinem eigenen Material geschrieben, von dem Modell, das du gewählt hast.
+site.pageinstall.thedailybriefingforday1is = die Tagesübersicht für Tag 1 wartet in deinem Journal, aus deinem eigenen Material geschrieben, von dem Modell, das du gewählt hast.
 
 site.pageinstall.thefullreferenceforconnectinganagent = die vollständige Referenz, um einen Agenten zu verbinden oder auf deinem Journal aufzubauen →
 

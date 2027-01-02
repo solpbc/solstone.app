@@ -1684,7 +1684,7 @@ site.features.saidbyyoutheweekof30 = 你说的，11月30日那一周。
 
 site.features.samecomputeronepress = 同一台电脑，按一下{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = 说明是谁说的、实际上发生了什么，或者那是在播放一段视频。这一天的简报、相关的人，以及{ $slot-1 }那一周{ $slot-2 }都会跟着变，而且你以后可以移除这次更正。
+site.features.saywhospokewhatactuallyhappenedor = 说明是谁说的、实际上发生了什么，或者那是在播放一段视频。这一天的摘要、相关的人，以及{ $slot-1 }那一周{ $slot-2 }都会跟着变，而且你以后可以移除这次更正。
 
 site.features.searchresultsforromeointhedemo = 演示 journal 里 Romeo 的搜索结果
 
@@ -3619,7 +3619,7 @@ site.pagegallery.title = 从一份 journal 诞生 · solstone
 
 site.pageindex.acopyofyourjournalencryptedbefore = journal 的副本会在发出前加密，只有你能读取。
 
-site.pageindex.adailybriefing = 每日简报
+site.pageindex.adailybriefing = 每日摘要
 
 site.pageindex.alocalconnectionforanyagentthat = 任何一个会讲 MCP 的智能体都能用的本机连接。在 { $slot-1 } 上，你的 journal 还会为 { $slot-3 }、{ $slot-4 } 和 { $slot-5 } 添加一个 { $slot-2 } skill。
 
@@ -3859,7 +3859,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = 当你的电脑能够�
 
 site.pageinstall.setupyourjournal = 设置你的 journal
 
-site.pageinstall.thedailybriefingforday1is = 第 1 天的每日简报在你的 journal 里等着，由你选择的模型根据你自己的材料写成。
+site.pageinstall.thedailybriefingforday1is = 第 1 天的每日摘要在你的 journal 里等着，由你选择的模型根据你自己的材料写成。
 
 site.pageinstall.thefullreferenceforconnectinganagent = 连接智能体或基于你的 journal 进行构建的完整参考 →
 

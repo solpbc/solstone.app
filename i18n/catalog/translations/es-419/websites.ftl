@@ -1488,7 +1488,7 @@ site.features.saidbyyoutheweekof30 = dichas por ti, la semana del 30 de noviembr
 
 site.features.samecomputeronepress = misma computadora, una pulsación{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = di quién habló, qué pasó en realidad, o que era un video en reproducción. el informe del día, las personas y { $slot-1 }la semana{ $slot-2 } siguen, y puedes quitar la corrección después.
+site.features.saywhospokewhatactuallyhappenedor = di quién habló, qué pasó en realidad, o que era un video en reproducción. el resumen del día, las personas y { $slot-1 }la semana{ $slot-2 } se actualizan en consecuencia, y puedes quitar la corrección después.
 
 site.features.searchresultsforromeointhedemo = resultados de búsqueda de Romeo en el diario de demostración
 

@@ -3859,7 +3859,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = la configuration propos
 
 site.pageinstall.setupyourjournal = configurer ton journal
 
-site.pageinstall.thedailybriefingforday1is = le résumé du matin pour le jour 1 t’attend dans ton journal, rédigé par le modèle de ton choix à partir de tes propres éléments.
+site.pageinstall.thedailybriefingforday1is = le résumé quotidien pour le jour 1 t’attend dans ton journal, rédigé par le modèle de ton choix à partir de tes propres éléments.
 
 site.pageinstall.thefullreferenceforconnectinganagent = la référence complète pour connecter un agent ou créer à partir de ton journal →
 

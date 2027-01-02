@@ -1684,7 +1684,7 @@ site.features.saidbyyoutheweekof30 = మీరు చెప్పింది, 3
 
 site.features.samecomputeronepress = అదే కంప్యూటర్‌లో ఒక్క బటన్‌తో{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = ఎవరు మాట్లాడారో, నిజంగా ఏం జరిగిందో, లేదా వీడియో ప్లే అవుతోందో చెప్పండి. ఆ రోజు బ్రీఫింగ్‌లో, వ్యక్తుల వివరాల్లో, { $slot-1 }వారం పేజీలో{ $slot-2 } సవరణ కనిపిస్తుంది. తర్వాత సవరణను తీసివేయవచ్చు.
+site.features.saywhospokewhatactuallyhappenedor = ఎవరు మాట్లాడారో, నిజంగా ఏం జరిగిందో, లేదా వీడియో ప్లే అవుతోందో చెప్పండి. ఆ రోజు సారాంశంలో, వ్యక్తుల వివరాల్లో, { $slot-1 }వారం పేజీలో{ $slot-2 } సవరణ కనిపిస్తుంది. తర్వాత సవరణను తీసివేయవచ్చు.
 
 site.features.searchresultsforromeointhedemo = డెమో జర్నల్‌లో Romeo కోసం వెతికిన ఫలితాలు
 
@@ -3619,7 +3619,7 @@ site.pagegallery.title = జర్నల్ నుంచి తయారైన�
 
 site.pageindex.acopyofyourjournalencryptedbefore = మీ జర్నల్ కాపీ, బయటకు వెళ్లే ముందు ఎన్‌క్రిప్ట్ అయింది, దాన్ని మీరు మాత్రమే చదవగలరు.
 
-site.pageindex.adailybriefing = రోజువారీ బ్రీఫింగ్
+site.pageindex.adailybriefing = రోజువారీ సారాంశం
 
 site.pageindex.alocalconnectionforanyagentthat = MCP మాట్లాడగల ఏ ఏజెంట్‌కైనా లోకల్ కనెక్షన్. { $slot-1 } పై, మీ జర్నల్ { $slot-3 }, { $slot-4 } మరియు { $slot-5 } కోసం { $slot-2 } skillను కూడా జోడిస్తుంది.
 
@@ -3859,7 +3859,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = మీ కంప్య�
 
 site.pageinstall.setupyourjournal = మీ జర్నల్‌ను సెటప్ చేయండి
 
-site.pageinstall.thedailybriefingforday1is = రోజు 1 రోజువారీ బ్రీఫింగ్ మీ జర్నల్‌లో వేచి ఉంది, మీరు ఎంచుకున్న మోడల్ మీ సొంత సమాచారం నుండి రాసింది.
+site.pageinstall.thedailybriefingforday1is = రోజు 1 రోజువారీ సారాంశం మీ జర్నల్‌లో వేచి ఉంది, మీరు ఎంచుకున్న మోడల్ మీ సొంత సమాచారం నుండి రాసింది.
 
 site.pageinstall.thefullreferenceforconnectinganagent = ఒక ఏజెంట్‌ను కనెక్ట్ చేయడానికి లేదా మీ జర్నల్‌పై బిల్డ్ చేయడానికి పూర్తి రిఫరెన్స్ →
 
