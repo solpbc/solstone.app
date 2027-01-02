@@ -1,0 +1,16 @@
+{
+  "description": "Label on the data transparency page, with a date right after it: the removal date that the email sent the day before was about.",
+  "context": "html.js: transparencyFieldLabels",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 100,
+  "source_revision": "f677d1e2c306c838b31f378009a88bf2b55c0a525c8b0dd7972679009c90d621",
+  "risk": "account",
+  "auto_merge": true
+}

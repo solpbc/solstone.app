@@ -138,6 +138,30 @@ describe('POST /account/export route integration', () => {
     consoleSpy.assertNoSecrets(['r2_key']);
   });
 
+  it.each([
+    ['off with none held', undefined, false, null],
+    ['off with one held', undefined, true, 1],
+    ['on with none held', 'on', false, 0],
+  ])('lists lost-passkey requests when one is held or the feature is on: %s', async (_, on, held, records) => {
+    const env = makeTestEnv({ OWNER_EXPORT_ENABLED: 'true', SUPPORT_WORKER: defaultSupport, PASSKEY_REMOVAL: on });
+    const account = await seedAccount({ testEnv: env });
+    const session = await seedSession(account.accountId, { testEnv: env });
+    await seedVerifiedProof(account.accountId, session.idHash, 'otp', 'export-otp');
+    if (held) {
+      await workerEnv.DB.prepare(`INSERT INTO passkey_removals (account_id, requested_at, removes_at, told, locale)
+        VALUES (?, 1, 2, '{"internal-email-id":2}', 'de')`).bind(account.accountId).run();
+    }
+    const { local } = await (await worker.fetch(makeExportRequest(session), env)).json();
+    const listed = local.classes.find(({ name }) => name === 'passkey_removals');
+    expect(listed?.records.length ?? null).toBe(records);
+    expect(local.completeness.class_count).toBe(local.classes.length);
+    if (held) {
+      expect(listed.records[0]).toEqual({
+        requested_at: '1970-01-01T00:00:00.001Z', removes_at: '1970-01-01T00:00:00.002Z', told_all_for: null, locale: 'de',
+      });
+    }
+  });
+
   it('refuses export when feature gate is disabled, origin is bad, or signed out', async () => {
     const envGateOff = makeTestEnv({ OWNER_EXPORT_ENABLED: 'false', SUPPORT_WORKER: defaultSupport });
     const account = await seedAccount({ testEnv: envGateOff });

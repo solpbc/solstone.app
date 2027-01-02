@@ -407,8 +407,9 @@ export async function deleteOtp(db, { emailLowerHash, codeHash }) {
     .run();
 }
 
+// Returns this call's own count, so callers that arrive together each get a different one.
 export async function bumpRateBucket(db, key, windowMs, nowMs) {
-  await db
+  const row = await db
     .prepare(
       `INSERT INTO rate_buckets (key, count, window_start) VALUES (?, 1, ?)
        ON CONFLICT(key) DO UPDATE SET
@@ -419,11 +420,11 @@ export async function bumpRateBucket(db, key, windowMs, nowMs) {
          window_start = CASE
            WHEN rate_buckets.window_start + ? > ? THEN rate_buckets.window_start
            ELSE ?
-         END`
+         END
+       RETURNING count`
     )
     .bind(key, nowMs, windowMs, nowMs, windowMs, nowMs, nowMs)
-    .run();
-  const row = await db.prepare('SELECT count FROM rate_buckets WHERE key = ?').bind(key).first();
+    .first();
   return row?.count || 0;
 }
 

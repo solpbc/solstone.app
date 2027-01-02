@@ -1,0 +1,28 @@
+{
+  "description": "An owner who can no longer use any passkey reads this. [1] and [2] go around the link.",
+  "context": "html.js: lostPasskeyPointer, under the passkey step on the three pages that ask for a passkey",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 244,
+  "source_revision": "5eeef91f878a39fc4cca1ac43925ece9dfa982ea6a2a6a7b7975b4123ca6c797",
+  "risk": "account",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "flag",
+      "value": "[1]"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[2]"
+    }
+  ]
+}

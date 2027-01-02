@@ -236,6 +236,7 @@ const accountTables = [
   'account_dispatch_tokens',
   'sessions',
   'passkey_challenges',
+  'passkey_removals',
   'passkey_credentials',
   'spb_retired_tokens',
   'spb_mint_audit',
@@ -268,6 +269,8 @@ async function seedRepresentative(env, account, tag, instanceId) {
     `INSERT INTO passkey_challenges (challenge, account_id, purpose, created_at, expires_at)
      VALUES (?, ?, 'register', ?, ?)`
   ).bind(`${tag}-challenge`, account.accountId, NOW, NOW + 1).run();
+  await workerEnv.DB.prepare('INSERT INTO passkey_removals (account_id, requested_at, removes_at, locale) VALUES (?, ?, ?, ?)')
+    .bind(account.accountId, NOW, NOW + 1, 'en-US').run();
   await insertDispatchToken(workerEnv.DB, { tokenHash: `${tag}-dispatch`, accountId: account.accountId, nowMs: NOW });
   await insertServiceHandoff(workerEnv.DB, {
     handoffHash: `${tag}-handoff`, accountId: account.accountId, service: 'scout',
@@ -334,6 +337,7 @@ async function seedRepresentative(env, account, tag, instanceId) {
   rateBucketKeys.push(...await Promise.all([
     'passkey_register_account',
     'add_email_per_day',
+    'passkey_removal_account',
     'delete_proof_otp_account',
     'delete_proof_passkey_account',
   ].map((scope) => hashKey(scope, account.accountId, env))));

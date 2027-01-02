@@ -94,6 +94,16 @@ CREATE INDEX IF NOT EXISTS idx_passkey_credentials_account
   ON passkey_credentials(account_id)
   WHERE revoked_at IS NULL;
 
+-- A lost-passkey request. told and told_all_for count only while they equal removes_at.
+CREATE TABLE IF NOT EXISTS passkey_removals (
+  account_id TEXT PRIMARY KEY REFERENCES accounts(id) ON DELETE CASCADE,
+  requested_at INTEGER NOT NULL,
+  removes_at INTEGER NOT NULL,
+  told TEXT NOT NULL DEFAULT '{}',
+  told_all_for INTEGER,
+  locale TEXT NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS passkey_challenges (
   challenge TEXT PRIMARY KEY,
   account_id TEXT REFERENCES accounts(id) ON DELETE CASCADE,

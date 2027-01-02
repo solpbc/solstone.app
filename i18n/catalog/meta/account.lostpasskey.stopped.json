@@ -1,0 +1,28 @@
+{
+  "description": "[1] and [2] go around the link. \"either\" is the asking or the passkey use.",
+  "context": "html.js: passkeyRemovalNotice, one line at the top of every signed-in page",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 432,
+  "source_revision": "f9906e5193e5d0d8a457a38ca26c17c431fb1c6014f26dd25331306c43c1bd0b",
+  "risk": "account",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "flag",
+      "value": "[1]"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[2]"
+    }
+  ]
+}

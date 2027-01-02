@@ -115,6 +115,14 @@ function buildTables() {
     exported('last_used_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
     exported('revoked_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
   ], { deletionOrder: 80, description: t('account.transparency.passkeysincludingrevokedpasskeys') }),
+  table('passkey_removals', 'account_id', 'direct_owner_purge', 'exportable', [
+    omitted('account_id', t('account.transparency.internalownerrelation')),
+    exported('requested_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
+    exported('removes_at', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
+    omitted('told', t('account.transparency.internalownerrelation')),
+    exported('told_all_for', 'epoch_ms_to_iso', t('account.transparency.millisecondssinceunixepoch')),
+    exported('locale'),
+  ], { deletionOrder: 75, description: t('account.lostpasskey.recordclass') }),
   table('passkey_challenges', 'account_id', 'direct_owner_purge', 'transient_auth_rate', [
     omitted('challenge', t('account.transparency.authenticationchallenge')), omitted('account_id', t('account.transparency.internalownerrelation')),
     omitted('purpose', t('account.transparency.transientauthenticationstate'), 'transient_deletion'),
@@ -452,6 +460,7 @@ export const RATE_BUCKET_FAMILIES = deepFreeze([
   { scope: 'passkey_auth_ip', association: 'transient_unassociated', deletion: 'transient_cleanup' },
   { scope: 'passkey_register_ip', association: 'transient_unassociated', deletion: 'transient_cleanup' },
   { scope: 'passkey_register_account', association: 'account_id', deletion: 'derived_key_purge' },
+  { scope: 'passkey_removal_account', association: 'account_id', deletion: 'derived_key_purge' },
   { scope: 'backup_erasure_proof_account', association: 'account_id', deletion: 'derived_key_purge' },
   { scope: 'backup_erasure_proof_ip', association: 'transient_unassociated', deletion: 'transient_cleanup' },
   ...['delete_proof', 'export_proof', 'credential_change_proof'].flatMap((purpose) => ['otp', 'passkey'].flatMap((method) => [

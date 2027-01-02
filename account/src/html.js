@@ -64,7 +64,7 @@ const IC_PUSH_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="cur
 const IC_SUPPORT_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16v10H8.5L4 19z"/><path d="M8 9.5h8M8 12.5h5"/></svg>';
 const IC_NEWS_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h7l5 5V20a.5.5 0 0 1-.5.5h-11a.5.5 0 0 1-.5-.5V4a.5.5 0 0 1 .5-.5Z"/><path d="M13 3.5V8.5h5"/><path d="M9 13h6M9 16h4"/></svg>';
 const IC_SESSION_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20c0-3.4 3-6 6.5-6s6.5 2.6 6.5 6"/></svg>';
-const IC_PASSKEY_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="14" r="3.4"/><path d="M10.6 11.4 19 3M16 6l2 2M14 8l1.6 1.6"/></svg>';
+export const IC_PASSKEY_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="14" r="3.4"/><path d="M10.6 11.4 19 3M16 6l2 2M14 8l1.6 1.6"/></svg>';
 const IC_EMAIL_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7.5 12 13l8.5-5.5"/></svg>';
 const IC_EMPTY_DATA_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="6.5" ry="3"/><path d="M5.5 6v8c0 1.7 2.9 3 6.5 3 .9 0 1.8-.1 2.6-.3"/><path d="M18.5 6v5.5"/><path d="M5.5 10c0 1.7 2.9 3 6.5 3 1.7 0 3.2-.3 4.4-.8"/><path d="M17 15l4 4M21 15l-4 4"/></svg>';
 const IC_BILLING_SVG = '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h12v17l-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4-2 1.4z"/><path d="M9 8.5h6M9 11.5h6M9 14.5h3.5"/></svg>';
@@ -158,7 +158,9 @@ function footer({ terms = false, deletionActive = false, showPicker = true, pick
 // the account has an active deletion. The menu then offers only what that
 // confined session can still open, and the wordmark is not a link to /, which
 // would end the session.
-export function topbar({ email = null, lastSignInAt = null, now = null, deletion = null } = {}) {
+// `passkeyRemoval` is what getPasskeyRemoval returns. While a request to remove every passkey is
+// open, or a passkey has just stopped one, every signed-in page says so here.
+export function topbar({ email = null, lastSignInAt = null, now = null, deletion = null, passkeyRemoval = null } = {}) {
   const trimmedEmail = typeof email === 'string' ? email.trim() : '';
   const hasEmail = trimmedEmail.length > 0;
   const avatar = hasEmail ? esc(trimmedEmail[0] || '·') : '·';
@@ -186,7 +188,34 @@ export function topbar({ email = null, lastSignInAt = null, now = null, deletion
     </div>
   </details>
   <script>(function(){var m=document.currentScript.previousElementSibling;document.addEventListener('pointerdown',function(e){if(m.open&&!m.contains(e.target))m.open=false});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.open){m.open=false;m.querySelector('summary').focus()}})})();</script>
-</div>`;
+</div>${deletion ? '' : passkeyRemovalNotice(passkeyRemoval)}`;
+}
+
+export const LOST_PASSKEY_PATH = '/sign-in/lost-passkey';
+
+// A message with markup. [1], [2] and so on in it stand for the tags given; its values are plain text.
+export function markedText(id, tags, values) {
+  return esc(tPlain(id, values)).replaceAll(/\[(\d)\]/g, (_, index) => tags[index - 1] ?? '');
+}
+
+const LOST_PASSKEY_LINK = [`<a href="${LOST_PASSKEY_PATH}">`, '</a>'];
+
+function passkeyRemovalNotice(removal) {
+  if (removal?.state === 'open') {
+    const when = formatMomentUtc(removal.removesAt / 1000, accountLocale());
+    return `\n<p class="notice" data-passkey-removal style="margin-bottom:24px">${markedText('account.lostpasskey.banner', ['<strong>', '</strong>', ...LOST_PASSKEY_LINK], { when })}</p>`;
+  }
+  if (removal?.state === 'stopped') {
+    return `\n<p class="notice" data-passkey-removal role="status" style="margin-bottom:24px">${markedText('account.lostpasskey.stopped', LOST_PASSKEY_LINK)}</p>`;
+  }
+  return '';
+}
+
+// The way in for an owner who can't use any passkey, under each step that asks for one.
+function lostPasskeyPointer(menu) {
+  return menu?.passkeyRemoval?.canAsk && !menu.deletion
+    ? `<p class="hint" data-lost-passkey style="margin-top:14px">${markedText('account.lostpasskey.pointer', LOST_PASSKEY_LINK)}</p>\n`
+    : '';
 }
 
 function brandlock() {
@@ -2790,6 +2819,9 @@ function transparencyFieldLabels() {
     acknowledged_at: t('account.transparency.acknowledged'),
     purchased_at: t('account.transparency.purchased'),
     requested_at: t('account.transparency.requested'),
+    removes_at: t('account.lostpasskey.recordremoves'),
+    told_all_for: t('account.lostpasskey.recordtold'),
+    locale: t('account.portal.language.label'),
     first_enrolled_at: t('account.transparency.firstenrolled'),
     id: t('account.transparency.id'),
     subject: t('account.transparency.subject'),
@@ -2810,6 +2842,8 @@ function transparencyFieldValue(className, name, value, field, record = {}) {
   if (transform === 'sqlite_boolean' && (value === 0 || value === 1)) return value === 1 ? t('account.portal.yes') : t('account.portal.no');
   if (transform === 'epoch_ms_to_iso' || transform === 'epoch_s_to_iso' || (className === 'relay' && (name.endsWith('_at') || name === 'entitled_until'))) {
     const ms = typeof value === 'number' ? value : Date.parse(value);
+    // The hour matters here, and the owner's other notices all give it.
+    if (className === 'passkey_removals') return formatMomentUtc(ms / 1000, accountLocale());
     return formatDate(ms);
   }
   if (name === 'renewal_at') return typeof value === 'number' && value > 0 ? formatDate(value * 1000) : null;
@@ -3097,7 +3131,7 @@ ${renderDeletionForm({
   extra: `<button class="btn secondary" type="button" data-deletion-passkey data-purpose="${escAttr(purpose)}">${htmlText('account.deletion.useyourpasskey')}</button>`,
   method: purpose === 'cancel' ? 'post' : 'get',
 })}
-${deletionPasskeyScript()}`,
+${purpose === 'cancel' ? '' : lostPasskeyPointer(menu)}${deletionPasskeyScript()}`,
   });
 }
 
@@ -3152,7 +3186,7 @@ ${renderDeletionForm({
   intro: t('account.portal.ifyouhaveanactivepasskeyyou'),
   extra: '<button class="btn secondary" type="button" data-export-passkey>' + htmlText('account.portal.verifywithpasskey') + '</button>',
 })}
-${exportPasskeyScript()}`,
+${lostPasskeyPointer(menu)}${exportPasskeyScript()}`,
   });
 }
 
@@ -3479,11 +3513,12 @@ ${passkeyRequired ? `<h2 style="margin-top:24px">${htmlText('account.portal.pass
 <button class="btn secondary" type="submit">${htmlText('account.portal.continue')}</button>
 </div>
 </form></div>
-${credentialChangePasskeyScript()}` : ''}`,
+${lostPasskeyPointer(menu)}${credentialChangePasskeyScript()}` : ''}`,
   });
 }
 
-function credentialChangePasskeyScript() {
+// A button with data-passkey-enough goes on once the passkey is verified, with no emailed code.
+export function credentialChangePasskeyScript() {
   return `<script>
 document.querySelectorAll('[data-credential-change-passkey]').forEach((button) => button.addEventListener('click', async () => {
   const status = document.getElementById('credential-change-passkey-status');
@@ -3501,7 +3536,7 @@ document.querySelectorAll('[data-credential-change-passkey]').forEach((button) =
     const finish = await fetch(${JSON.stringify(appendExplicitLang('/account/credential-change/proof/passkey/finish'))}, {method:'POST',headers:{'Content-Type':'application/json','Origin':location.origin},body:JSON.stringify({response})});
     const finishBody = await finish.json().catch(() => ({}));
     if (!finish.ok) { status.textContent = typeof finishBody.error === 'string' && finishBody.error ? finishBody.error : ${scriptText('account.credentialchange.passkeycouldntbeverified', "'")}; return; }
-    if (finishBody.ready) { window.location.href = next; return; }
+    if (finishBody.ready || 'passkeyEnough' in button.dataset) { window.location.href = next; return; }
     status.textContent = ${scriptText('account.portal.passkeyverified', "'")};
   } catch (_) { status.textContent = ${scriptText('account.credentialchange.passkeycouldntbeverified', "'")}; }
 }));

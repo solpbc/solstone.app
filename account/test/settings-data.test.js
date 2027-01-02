@@ -4,6 +4,7 @@ import worker from '../src/index.js';
 import { encryptEmail } from '../src/crypto.js';
 import { renderTransparencyRecords } from '../src/html.js';
 import { ownerDataInventory } from '../src/owner-data-inventory.js';
+import { formatMomentUtc } from '../src/withdrawal-rules.js';
 import {
   makeTestEnv,
   resetDb,
@@ -159,7 +160,8 @@ describe('settings transparency data view', () => {
   });
 
   it('shows every class the download carries, even when a class is empty', async () => {
-    const testEnv = makeTestEnv();
+    // Lost-passkey requests are the one class that waits for its switch: see the next test.
+    const testEnv = makeTestEnv({ PASSKEY_REMOVAL: 'on' });
     const account = await seedAccount({ testEnv });
     const session = await seedSession(account.accountId, { testEnv });
 
@@ -175,6 +177,28 @@ describe('settings transparency data view', () => {
     }
     expect(body).toContain('href="/support"');
     expect(body).not.toContain("couldn't be loaded just now");
+  });
+
+  it('mentions a lost-passkey request while the feature is off only when one is held', async () => {
+    const testEnv = makeTestEnv();
+    const account = await seedAccount({ testEnv });
+    const session = await seedSession(account.accountId, { testEnv });
+    const { description, columns } = ownerDataInventory().find(({ name }) => name === 'passkey_removals');
+    const page = async () => (await worker.fetch(settingsRequest('/transparency', { cookie: session.cookie }), testEnv)).text();
+
+    const without = await page();
+    expect(without).not.toContain(description);
+    expect(without).not.toContain("couldn't be loaded just now");
+    const due = Date.UTC(2027, 2, 9, 14, 5);
+    await workerEnv.DB.prepare(`INSERT INTO passkey_removals (account_id, requested_at, removes_at, told_all_for, locale)
+      VALUES (?, ?, ?, ?, 'en-US')`).bind(account.accountId, Date.UTC(2027, 2, 2, 14, 5), due, due).run();
+    const held = await page();
+    expect(held).toContain(`<h3 class="section-label">${description}</h3>`);
+    expect(held).toContain(formatMomentUtc(due / 1000));
+    // No field shows under its column name.
+    for (const { publicName, treatment } of columns) {
+      if (treatment === 'exported') expect(held).not.toContain(`<span>${publicName.replaceAll('_', ' ')} `);
+    }
   });
 
   it('renders a journal binding with the relay record read live, and discloses a relay miss', async () => {

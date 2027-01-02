@@ -1,0 +1,16 @@
+{
+  "description": "Label on the data transparency page, with a date right after it: when the passkeys come off. Also shown once a passkey has stopped it, so keep \"set to\".",
+  "context": "html.js: transparencyFieldLabels",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "d748254eacbee5990bba0d04cd4baacdc7841b8abb97b0d8cefe5e239c97beee",
+  "risk": "account",
+  "auto_merge": true
+}

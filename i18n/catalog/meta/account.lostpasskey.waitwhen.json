@@ -1,0 +1,33 @@
+{
+  "description": "Follows the heading \"every passkey is coming off\". [1] and [2] go around the date and time. Keep \"after\", not \"on\".",
+  "context": "lost-passkey-page.js",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "when",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 184,
+  "source_revision": "82341f3e10ed6fb93d6f15769ad7026a6cf06ce74150953e9f54c8ab3f41e826",
+  "risk": "account",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "flag",
+      "value": "[1]"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[2]"
+    }
+  ]
+}

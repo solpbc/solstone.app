@@ -1,0 +1,16 @@
+{
+  "description": "A kind of record, as a heading on the data transparency page and in the download.",
+  "context": "owner-data-inventory.js: the name of a kind of record",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 132,
+  "source_revision": "3924b1315fbdcaf6af36a14aeb1589718d0df2ef0340d264bedf61c3daf6bdbd",
+  "risk": "account",
+  "auto_merge": true
+}

@@ -1961,6 +1961,7 @@ async function readForm(req) {
 
 const PORTAL_RETURN_PATHS = new Set([
   '/sign-in', '/sign-in/sessions', '/sign-in/passkeys', '/sign-in/emails',
+  '/sign-in/lost-passkey', '/sign-in/lost-passkey/ask',
   '/transparency', '/billing', '/private-network', '/confidential-processing', '/scout',
   '/services/backup', '/services/solstone-me',
 ]);

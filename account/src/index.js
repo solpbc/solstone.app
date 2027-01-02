@@ -123,6 +123,8 @@ import {
 import { backupReclaimForm, handleBackupReclaimPage } from './spb-reclaim-page.js';
 import { handleCredentialChangeRoute, seedCredentialChangeProofFromSignIn } from './credential-change.js';
 import { handleOwnerExportRoute } from './owner-export.js';
+import { handleLostPasskeyRoute, LOST_PASSKEY_ASK_PATH } from './lost-passkey-page.js';
+import { passkeyRemovalOn, runPasskeyRemovals } from './passkey-removal.js';
 import { isOwnerExportPath, ownerExportNotFound } from './owner-export-path.js';
 import {
   renderConfidentialProcessingData,
@@ -790,7 +792,9 @@ async function routeRequest(req, env, ctx) {
           const idHash = await hashWithPepper(token, env);
           await deleteSession(db, idHash);
         }
-        return redirect('/goodbye', 303, { 'Set-Cookie': clearSessionCookie(), 'Cache-Control': 'no-store' });
+        // "sign in with another email" comes straight back to the page it was on, by way of sign-in.
+        const back = passkeyRemovalOn(env) && (await readForm(req)).get('next') === LOST_PASSKEY_ASK_PATH;
+        return redirect(back ? LOST_PASSKEY_ASK_PATH : '/goodbye', 303, { 'Set-Cookie': clearSessionCookie(), 'Cache-Control': 'no-store' });
       }
 
       if (url.pathname === '/goodbye' && req.method === 'GET') {
@@ -930,6 +934,9 @@ async function routeRequest(req, env, ctx) {
         const credentialChangeResponse = await handleCredentialChangeRoute(req, env, url);
         if (credentialChangeResponse) return credentialChangeResponse;
       }
+
+      const lostPasskeyResponse = await handleLostPasskeyRoute(req, env, url);
+      if (lostPasskeyResponse) return lostPasskeyResponse;
 
       if (req.method === 'GET' && url.pathname === '/services/backup/erase/options') {
         return handleBackupErasure(req, env, 'options', ctx);
@@ -1376,6 +1383,11 @@ export default {
             await sweepGuestPurchases(env, { ctx });
           } catch (error) {
             console.error(JSON.stringify({ event: 'guest_purchase_sweep_failed', error_type: error?.name || 'Error' }));
+          }
+          try {
+            await runPasskeyRemovals(env);
+          } catch (error) {
+            console.error(JSON.stringify({ event: 'passkey_removal', step: 'run_failed', error_type: error?.name || 'Error' }));
           }
           await sweepClosureBackups(env);
         }

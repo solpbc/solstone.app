@@ -1,0 +1,16 @@
+{
+  "description": "Account portal message, for an owner who lost every passkey and has them removed by email after 7 days.",
+  "context": "lost-passkey-page.js",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 432,
+  "source_revision": "75b8e981ddb2fd4e961d27f45d12127a3ef87bac9a65b3536d811a9b08c5afe6",
+  "risk": "account",
+  "auto_merge": true
+}

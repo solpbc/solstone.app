@@ -57,6 +57,8 @@ const DENIED_COORDINATES = new Set([
   'passkey_credentials.counter',
   'passkey_credentials.aaguid',
   'passkey_credentials.transports',
+  // passkey_removals
+  'passkey_removals.told',
   // scout_lifecycle_events
   'scout_lifecycle_events.actor_principal',
   // spb / spp

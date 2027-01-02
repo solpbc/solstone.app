@@ -7,7 +7,8 @@ import { accountLocale, english, htmlLang, htmlText, nextSentence, t, tPlain } f
 // The operator alert alone stays on services@ (no inbound route): support triage keys its
 // never-dropped withdrawal rule on that sender, which mail from support@ to itself would lose.
 
-import { closeTimingLine } from './html.js';
+import { closeTimingLine, markedText } from './html.js';
+import { formatMomentUtc } from './withdrawal-rules.js';
 
 const FROM_ADDRESS = 'support@solstone.app';
 const ALERT_FROM_ADDRESS = 'services@solstone.app';
@@ -36,6 +37,60 @@ async function deliver({ env, address, subject, text, html }, sender = FROM_ADDR
     html,
   });
   return { sent: true, messageId: response?.messageId };
+}
+
+// kind is 'asked' (the request was just made), 'day_before', or 'stopped' (a passkey stopped it, and
+// the times are not given). moved says the date is later than the one first given. Called in the
+// language the request was made in, and another language carries the English below it.
+export async function sendPasskeyRemovalNotice({ env, address, kind, requestedAt, removesAt, moved }) {
+  const write = () => passkeyRemovalMail({ kind, requestedAt, removesAt, moved });
+  const mail = write();
+  const inEnglish = english(write);
+  // An untranslated mail is the English one, once, and says so.
+  if (mail.subject === inEnglish.subject) return english(() => deliver({ env, address, ...wrapMail(inEnglish) }));
+  return deliver({ env, address, ...wrapMail({
+    subject: mail.subject,
+    text: `${mail.text}\n\n----\n\n${inEnglish.text}`,
+    html: `${mail.html}
+  <hr style="border: 0; border-top: 1px solid #ddd; margin: 32px 0;">
+  <div lang="en">
+${inEnglish.html}
+  </div>`,
+  }) });
+}
+
+function wrapMail({ subject, text, html }) {
+  return { subject, text, html: `<!DOCTYPE html>\n${mailOpen()}\n${html}\n</body></html>` };
+}
+
+function passkeyRemovalMail({ kind, requestedAt, removesAt, moved }) {
+  const id = (name) => `account.lostpasskey.${name}`;
+  const moment = (ms) => formatMomentUtc(ms / 1000, accountLocale());
+  const values = kind === 'stopped' ? {} : {
+    mail1open: { when: moment(removesAt) },
+    mail2open: { when: moment(removesAt), asked: moment(requestedAt) },
+  };
+  const numbered = ['mailstop', 'mailpassword'];
+  const [subject, blocks] = {
+    asked: ['mail1subject', ['mail1open', 'mailyou', 'mailnotyou', numbered, 'mailnokey', 'mail1close']],
+    day_before: [moved ? 'mail2movedsubject' : 'mail2subject',
+      [...(moved ? ['mail2moved'] : []), 'mail2open', 'mailyou', 'mailnotyou', numbered, 'mailnokey', 'mail2close']],
+    stopped: ['mail3subject', ['mail3open', 'mail3you', 'mail3not', ['mail3used', 'mail3asked', 'mail3either'], 'mail3again', 'mail2close']],
+  }[kind];
+  const plain = (name) => tPlain(id(name), values[name]).replaceAll(/\[\d\]/g, '');
+  const rich = (name) => markedText(id(name), ['<strong>', '</strong>'], values[name]);
+  const list = (names) => {
+    const tag = names === numbered ? 'ol' : 'ul';
+    return `  <${tag}>${names.map((name) => `<li style="margin-bottom: 8px;">${rich(name)}</li>`).join('')}</${tag}>`;
+  };
+  return {
+    subject: tPlain(id(subject)),
+    text: [...blocks, 'mailwhy'].map((block) => (Array.isArray(block)
+      ? block.map((name, index) => `${block === numbered ? `${index + 1}.` : '-'} ${plain(name)}`).join('\n')
+      : plain(block))).join('\n\n'),
+    html: `${blocks.map((block) => (Array.isArray(block) ? list(block) : `  <p>${rich(block)}</p>`)).join('\n')}
+  <p style="color: #666; font-size: 14px;">${rich('mailwhy')}</p>`,
+  };
 }
 
 export async function sendOtpEmail({ env, address, code }) {

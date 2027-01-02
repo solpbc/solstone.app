@@ -1,0 +1,16 @@
+{
+  "description": "A button. It starts the 7 days.",
+  "context": "lost-passkey-page.js",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 120,
+  "source_revision": "19261a7b405272110b9c983a0a916aba7c2c549db2798690de36b0dc251484b8",
+  "risk": "consent",
+  "auto_merge": false
+}

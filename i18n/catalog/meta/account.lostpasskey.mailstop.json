@@ -1,0 +1,23 @@
+{
+  "description": "\"select sign in, then the email box\" describes the sign-in page. Use the words that page uses.",
+  "context": "email.js: passkeyRemovalMail",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 788,
+  "source_revision": "63f6fed27fb231a0ed0f03a5d4b67bd766f063d7d02f7a49ac7bc7d3c4ef0eb7",
+  "risk": "account",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "url",
+      "value": "services.solstone.app"
+    }
+  ]
+}

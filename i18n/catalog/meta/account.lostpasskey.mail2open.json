@@ -1,0 +1,42 @@
+{
+  "description": "First line of the email sent the day before. [1] and [2] go around the date and time. Keep \"after\", not \"on\".",
+  "context": "email.js: passkeyRemovalMail",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "when",
+      "type": "string"
+    },
+    {
+      "name": "asked",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 548,
+  "source_revision": "49d04063f3b98b2796f082654dd72d4fd50c5bb723a229565a37b7256c33f851",
+  "risk": "account",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "url",
+      "value": "services.solstone.app"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[1]"
+    },
+    {
+      "name": "slot-3",
+      "kind": "flag",
+      "value": "[2]"
+    }
+  ]
+}

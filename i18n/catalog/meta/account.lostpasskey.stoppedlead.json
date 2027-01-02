@@ -1,0 +1,16 @@
+{
+  "description": "Shown after the sentence that gives the date, and sometimes on its own.",
+  "context": "lost-passkey-page.js",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [],
+  "format_intent": "text",
+  "max_length": 196,
+  "source_revision": "fbd079ff07aff68eb9abbe1082afa30508aaa8255e4bc127acfa79a4b9135796",
+  "risk": "account",
+  "auto_merge": true
+}

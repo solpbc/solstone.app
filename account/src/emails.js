@@ -9,10 +9,11 @@ import {
   hashWithPepper,
   normalizeCode,
 } from './crypto.js';
-import { ownerDataInventory, rateBucketFamily } from './owner-data-inventory.js';
+import { rateBucketFamily } from './owner-data-inventory.js';
 import { collectOwnerLocalExport } from './owner-export-local.js';
 import { smeOnSale } from './sme-service.js';
 import { collectOwnerRelayExport, relayExpectedInstanceIds } from './owner-export-relay.js';
+import { ownerRecordInventory } from './passkey-removal.js';
 import {
   bumpAccountEmailVerificationAttempts,
   bumpRateBucket,
@@ -331,8 +332,8 @@ export async function handleTransparency(req, env) {
 // download's own collector, one class per call and all at once, so one unreadable class is
 // named on the page instead of hiding the rest.
 const TRANSPARENCY_SIGN_IN_CLASSES = new Set(['accounts', 'account_emails', 'sessions', 'passkey_credentials']);
-function transparencyRecordInventory() {
-  return ownerDataInventory()
+async function transparencyRecordInventory(env, accountId) {
+  return (await ownerRecordInventory(env, accountId))
     .filter((entry) => entry.exportTreatment === 'exportable' && !TRANSPARENCY_SIGN_IN_CLASSES.has(entry.name));
 }
 const RELAY_SOURCE_CLASSES = new Set(['spl_bindings', 'spp_bindings']);
@@ -340,7 +341,7 @@ const RELAY_SOURCE_CLASSES = new Set(['spl_bindings', 'spp_bindings']);
 const TRANSPARENCY_RELAY_DEADLINE_MS = 3_000;
 
 async function collectTransparencyRecords(env, accountId) {
-  const inventory = transparencyRecordInventory();
+  const inventory = await transparencyRecordInventory(env, accountId);
   const results = await Promise.all(inventory.map(async (entry) => {
     const one = await collectOwnerLocalExport({ db: env.DB, env, accountId, inventory: [entry] });
     return one.ok ? { cls: one.classes[0] } : { failed: entry.name, error: one.error };

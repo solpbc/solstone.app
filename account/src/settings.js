@@ -31,6 +31,7 @@ import {
 } from './html.js';
 import { forbidden, html, json, originAllowed, redirect } from './index.js';
 import { normalizeFriendlyName } from './passkey.js';
+import { getPasskeyRemoval } from './passkey-removal.js';
 import { clearSessionCookie, getValidSession } from './session.js';
 import { sppOnSale } from './spp-service.js';
 
@@ -221,7 +222,10 @@ export async function requireSignedInSession(req, env) {
 }
 
 export async function loadMenuContext(env, accountId, nowMs) {
-  const data = await getDashboardData(env.DB, accountId);
+  const [data, passkeyRemoval] = await Promise.all([
+    getDashboardData(env.DB, accountId),
+    getPasskeyRemoval(env, accountId),
+  ]);
   let email = null;
   let decryptOk = false;
   if (data?.addressEncrypted) {
@@ -232,7 +236,7 @@ export async function loadMenuContext(env, accountId, nowMs) {
       console.error('menu_decrypt_failed');
     }
   }
-  return { email, lastSignInAt: data?.lastSigninAt ?? null, now: nowMs, decryptOk, exportEnabled: env?.OWNER_EXPORT_ENABLED === 'true' };
+  return { email, lastSignInAt: data?.lastSigninAt ?? null, now: nowMs, decryptOk, exportEnabled: env?.OWNER_EXPORT_ENABLED === 'true', passkeyRemoval };
 }
 
 export function signedInHtml(body, init = {}) {
@@ -297,7 +301,7 @@ async function sessionViewRow(row, env) {
   };
 }
 
-function passkeyViewRow(row, nowMs) {
+export function passkeyViewRow(row, nowMs) {
   return {
     credential_id: row.credential_id,
     name: passkeyLabel(row.friendly_name, row.aaguid),

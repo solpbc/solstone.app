@@ -7244,6 +7244,1073 @@
       "selector": null
     },
     {
+      "id": "account.lostpasskey.askbutton",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e61736b627574746f6e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.asksafe",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e61736b73616665",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.asktitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e61736b7469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.askwhat",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e61736b77686174",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.banner",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e62616e6e6572",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "when",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[3]"
+        },
+        {
+          "name": "slot-4",
+          "kind": "flag",
+          "value": "[4]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.checkfirst",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e636865636b6669727374",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.codeagain",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e636f6465616761696e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.codeenter",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e636f6465656e746572",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "email",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.codeintro",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e636f6465696e74726f",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "email",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.lead",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6c656164",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail1close",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c31636c6f7365",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail1open",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c316f70656e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "when",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail1subject",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c317375626a656374",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail2close",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c32636c6f7365",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail2moved",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c326d6f766564",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail2movedsubject",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c326d6f7665647375626a656374",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail2open",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c326f70656e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "when",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        },
+        {
+          "name": "asked",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-3",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail2subject",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c327375626a656374",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail3again",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c33616761696e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail3asked",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c3361736b6564",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail3either",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c33656974686572",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail3not",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c336e6f74",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail3open",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c336f70656e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail3subject",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c337375626a656374",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail3used",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c3375736564",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mail3you",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c33796f75",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mailnokey",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c6e6f6b6579",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "mark-word",
+          "value": "sol pbc"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mailnotyou",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c6e6f74796f75",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mailpassword",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c70617373776f7264",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mailstop",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c73746f70",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "services.solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mailwhy",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c776879",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.mailyou",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6d61696c796f75",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.none",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6e6f6e65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "email",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.nothinghelp",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e6768656c70",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "url",
+          "value": "support@solstone.app"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.nothinglimit",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e676c696d6974",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.nothingsave",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e6773617665",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.nothingsend",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e6773656e64",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.nothingtitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e677469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.otheremail",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6f74686572656d61696c",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.otheremailbutton",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6f74686572656d61696c627574746f6e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.otheremailtitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e6f74686572656d61696c7469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.pointer",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e706f696e746572",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.recordclass",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e7265636f7264636c617373",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.recordremoves",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e7265636f726472656d6f766573",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.recordtold",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e7265636f7264746f6c64",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stopped",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f70706564",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedagain",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f70706564616761696e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedagainbutton",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f70706564616761696e627574746f6e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedagaintitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f70706564616761696e7469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedasked",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f7070656461736b6564",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedeither",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f70706564656974686572",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedlead",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f707065646c656164",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppednotyoutitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f707065646e6f74796f757469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedtitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f707065647469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedused",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f7070656475736564",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.stoppedwas",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e73746f70706564776173",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "when",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.title",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e7469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.toomanytries",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e746f6f6d616e797472696573",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waitasked",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e7761697461736b6564",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "asked",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waitlate",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e776169746c617465",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waitsessions",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e7761697473657373696f6e73",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waitstranger",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e77616974737472616e676572",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waitstrangernokey",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e77616974737472616e6765726e6f6b6579",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waitstrangertitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e77616974737472616e6765727469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waittitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e776169747469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waituse",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e77616974757365",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waitusetitle",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e776169747573657469746c65",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [],
+      "protected_slots": [],
+      "selector": null
+    },
+    {
+      "id": "account.lostpasskey.waitwhen",
+      "resource": "m6163636f756e742e6c6f7374706173736b65792e776169747768656e",
+      "namespace": "account.lostpasskey",
+      "owner": "account",
+      "tombstone": false,
+      "replacement": null,
+      "format_intent": "text",
+      "arguments": [
+        {
+          "name": "when",
+          "type": "string",
+          "numeric_style": null,
+          "min": null,
+          "max": null
+        }
+      ],
+      "protected_slots": [
+        {
+          "name": "slot-1",
+          "kind": "flag",
+          "value": "[1]"
+        },
+        {
+          "name": "slot-2",
+          "kind": "flag",
+          "value": "[2]"
+        }
+      ],
+      "selector": null
+    },
+    {
       "id": "account.mail.closing",
       "resource": "m6163636f756e742e6d61696c2e636c6f73696e67",
       "namespace": "account.mail",

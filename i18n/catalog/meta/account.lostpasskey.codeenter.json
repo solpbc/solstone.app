@@ -1,0 +1,33 @@
+{
+  "description": "[1] and [2] go around the email address.",
+  "context": "lost-passkey-page.js",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "email",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 148,
+  "source_revision": "33a6ec4f5b8feab89a2b07fb1e305b44ce85772e7281f2ae628d72d12d889a85",
+  "risk": "account",
+  "auto_merge": true,
+  "protected_slots": [
+    {
+      "name": "slot-1",
+      "kind": "flag",
+      "value": "[1]"
+    },
+    {
+      "name": "slot-2",
+      "kind": "flag",
+      "value": "[2]"
+    }
+  ]
+}

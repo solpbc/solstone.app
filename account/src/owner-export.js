@@ -16,6 +16,7 @@ import { collectOwnerLocalExport } from './owner-export-local.js';
 import { ownerExportNotFound } from './owner-export-path.js';
 import { collectOwnerRelayExport, relayExpectedInstanceIds } from './owner-export-relay.js';
 import { collectOwnerSupportExport } from './owner-export-support.js';
+import { ownerRecordInventory } from './passkey-removal.js';
 import { requireSignedInSession, signedInHtml } from './settings.js';
 
 const PURPOSE = 'export';
@@ -61,6 +62,7 @@ export async function handleOwnerExportRoute(req, env, url = new URL(req.url)) {
       db: env.DB,
       env,
       accountId: guard.session.account_id,
+      inventory: await ownerRecordInventory(env, guard.session.account_id),
     });
     if (!local.ok) {
       return exportError(req, env, guard, 503, exportServiceUnavailable());

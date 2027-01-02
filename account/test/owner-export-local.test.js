@@ -138,6 +138,7 @@ describe('owner local export collector (AC1–3)', () => {
         { table: 'spb_retired_tokens', col: 'token_hash' },
         { table: 'otp_tokens', col: 'code_hash' },
         { table: 'otp_tokens', col: 'email_lower_hash' },
+        { table: 'passkey_removals', col: 'told' },
         { table: 'passkey_challenges', col: 'challenge' },
         { table: 'account_dispatch_tokens', col: 'token_hash' },
         { table: 'service_handoffs', col: 'handoff_hash' },
@@ -652,6 +653,7 @@ describe('owner local export collector (AC1–3)', () => {
 async function seedAllWithSentinels(env, account, tag, instanceId) {
   const sensitiveSentinels = {
     passkeyUserHandle: `sensitive-handle-${tag}`,
+    toldEmailId: `sensitive-told-email-${tag}`,
     addressLowerHash: `sensitive-addr-hash-${tag}`,
     verificationCodeHash: `sensitive-verify-hash-${tag}`,
     rawUserAgent: `SensitiveRawUserAgent-${tag}`,
@@ -742,6 +744,10 @@ async function seedAllWithSentinels(env, account, tag, instanceId) {
     NOW,
     NOW
   ).run();
+
+  await workerEnv.DB.prepare(
+    'INSERT INTO passkey_removals (account_id, requested_at, removes_at, told, locale) VALUES (?, ?, ?, ?, ?)'
+  ).bind(account.accountId, NOW, NOW, JSON.stringify({ [sensitiveSentinels.toldEmailId]: NOW }), 'en-US').run();
 
   // 6. scout_applications
   await seedScoutApplication({

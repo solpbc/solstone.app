@@ -2730,6 +2730,424 @@ const MESSAGES = {
     arguments: [
     ],
   },
+  "account.lostpasskey.askbutton": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e61736b627574746f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.asksafe": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e61736b73616665",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.asktitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e61736b7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.askwhat": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e61736b77686174",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.banner": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e62616e6e6572",
+    formatIntent: "text",
+    arguments: [
+      { name: "when", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.lostpasskey.checkfirst": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e636865636b6669727374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.codeagain": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e636f6465616761696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.codeenter": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e636f6465656e746572",
+    formatIntent: "text",
+    arguments: [
+      { name: "email", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.lostpasskey.codeintro": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e636f6465696e74726f",
+    formatIntent: "text",
+    arguments: [
+      { name: "email", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.lostpasskey.lead": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail1close": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c31636c6f7365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail1open": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c316f70656e",
+    formatIntent: "text",
+    arguments: [
+      { name: "when", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.lostpasskey.mail1subject": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c317375626a656374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail2close": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c32636c6f7365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail2moved": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c326d6f766564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail2movedsubject": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c326d6f7665647375626a656374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail2open": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c326f70656e",
+    formatIntent: "text",
+    arguments: [
+      { name: "when", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+      { name: "asked", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.lostpasskey.mail2subject": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c327375626a656374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail3again": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c33616761696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail3asked": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c3361736b6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail3either": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c33656974686572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail3not": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c336e6f74",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail3open": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c336f70656e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail3subject": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c337375626a656374",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail3used": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c3375736564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mail3you": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c33796f75",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mailnokey": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c6e6f6b6579",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mailnotyou": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c6e6f74796f75",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mailpassword": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c70617373776f7264",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mailstop": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c73746f70",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mailwhy": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c776879",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.mailyou": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6d61696c796f75",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.none": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6e6f6e65",
+    formatIntent: "text",
+    arguments: [
+      { name: "email", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.lostpasskey.nothinghelp": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e6768656c70",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.nothinglimit": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e676c696d6974",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.nothingsave": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e6773617665",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.nothingsend": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e6773656e64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.nothingtitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6e6f7468696e677469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.otheremail": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6f74686572656d61696c",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.otheremailbutton": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6f74686572656d61696c627574746f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.otheremailtitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e6f74686572656d61696c7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.pointer": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e706f696e746572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.recordclass": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e7265636f7264636c617373",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.recordremoves": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e7265636f726472656d6f766573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.recordtold": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e7265636f7264746f6c64",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stopped": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f70706564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedagain": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f70706564616761696e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedagainbutton": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f70706564616761696e627574746f6e",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedagaintitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f70706564616761696e7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedasked": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f7070656461736b6564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedeither": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f70706564656974686572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedlead": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f707065646c656164",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppednotyoutitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f707065646e6f74796f757469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedtitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f707065647469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedused": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f7070656475736564",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.stoppedwas": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e73746f70706564776173",
+    formatIntent: "text",
+    arguments: [
+      { name: "when", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.lostpasskey.title": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e7469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.toomanytries": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e746f6f6d616e797472696573",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waitasked": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e7761697461736b6564",
+    formatIntent: "text",
+    arguments: [
+      { name: "asked", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
+  "account.lostpasskey.waitlate": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e776169746c617465",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waitsessions": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e7761697473657373696f6e73",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waitstranger": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e77616974737472616e676572",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waitstrangernokey": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e77616974737472616e6765726e6f6b6579",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waitstrangertitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e77616974737472616e6765727469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waittitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e776169747469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waituse": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e77616974757365",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waitusetitle": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e776169747573657469746c65",
+    formatIntent: "text",
+    arguments: [
+    ],
+  },
+  "account.lostpasskey.waitwhen": {
+    resourceKey: "m6163636f756e742e6c6f7374706173736b65792e776169747768656e",
+    formatIntent: "text",
+    arguments: [
+      { name: "when", type: "string", min: null, max: null, numericStyle: "ungrouped" },
+    ],
+  },
   "account.mail.closing": {
     resourceKey: "m6163636f756e742e6d61696c2e636c6f73696e67",
     formatIntent: "text",

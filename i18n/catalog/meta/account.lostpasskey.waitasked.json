@@ -1,0 +1,21 @@
+{
+  "description": "A date and time.",
+  "context": "lost-passkey-page.js",
+  "surfaces": [
+    "account"
+  ],
+  "bundles": [
+    "account"
+  ],
+  "arguments": [
+    {
+      "name": "asked",
+      "type": "string"
+    }
+  ],
+  "format_intent": "text",
+  "max_length": 100,
+  "source_revision": "b0a2fbffc9efe4e1d3a1484479b14d62270e2900732cdce2ba26c440adbba1fc",
+  "risk": "account",
+  "auto_merge": true
+}
