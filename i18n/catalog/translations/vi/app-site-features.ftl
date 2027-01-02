@@ -2406,3 +2406,4 @@ site.features.entitiesbody = mỗi mục đều có ghi chú riêng trong nhật
 
 site.features.entitieshead = những người, địa điểm và dự án xuất hiện lặp lại
 
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = với âm thanh: micrô, và { $slot-1 }Chỉ bản ghi âm thanh hệ thống{ $slot-2 } cho âm thanh máy mac của bạn phát ra. với màn hình: { $slot-3 }Bản ghi âm thanh hệ thống & màn hình{ $slot-4 }. máy mac của bạn cũng hỏi quyền tìm thiết bị trên mạng cục bộ để ứng dụng { $slot-5 } tìm thấy nhật ký của bạn.

@@ -5468,3 +5468,5 @@ site.llmstxt.brandmd = [Marke (reiner Text)]({ $slot-1 } der { $slot-2 }-Markenl
 site.features.entitiesbody = jeder Eintrag bekommt eigene Notizen in deinem Journal, auch Organisationen. ein Ort zählt selbst dann, wenn du nur davon gelesen oder gehört hast. dein Journal fügt eventuell eine Bezeichnung hinzu, ein oder zwei Wörter wie Freund, Katze oder Bank, und ändert nie eine Bezeichnung, die du selbst eingegeben hast.
 
 site.features.entitieshead = die Menschen, Orte und Projekte, die immer wieder vorkommen
+
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = für Audio das Mikrofon und für den Ton deines Macs { $slot-1 }Nur Aufnahme von Systemaudio{ $slot-2 }. für deinen Bildschirm { $slot-3 }Aufnahme von Bildschirm & Systemaudio{ $slot-4 }. dein Mac fragt außerdem, ob er Geräte in deinem lokalen Netzwerk finden darf, damit die { $slot-5 }-App dein Journal finden kann.

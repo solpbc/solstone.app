@@ -5469,3 +5469,5 @@ site.llmstxt.brandmd = [Marca (texto plano)]({ $slot-1 } la guía de marca de { 
 site.features.entitiesbody = cada uno tiene sus propias notas en tu diario, incluidas las organizaciones. un lugar cuenta incluso si solo leíste sobre él u oíste hablar de él. tu diario puede agregar una etiqueta, una o dos palabras como amigo, gato o banco, y nunca cambia una etiqueta que tú escribiste.
 
 site.features.entitieshead = las personas, los lugares y los proyectos que siguen apareciendo
+
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = para el audio, el micrófono y, para el sonido que reproduce tu mac, { $slot-1 }Sólo grabación de audio del sistema{ $slot-2 }. para tu pantalla, { $slot-3 }Grabación de audio del sistema y pantalla{ $slot-4 }. tu mac también pide permiso para buscar dispositivos en tu red local, así la app de { $slot-5 } puede encontrar tu diario.

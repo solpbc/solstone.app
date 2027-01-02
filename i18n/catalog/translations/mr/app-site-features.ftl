@@ -2406,3 +2406,4 @@ site.features.entitiesbody = संस्थांसह प्रत्ये�
 
 site.features.entitieshead = वारंवार येणारे लोक, ठिकाणे आणि प्रकल्प
 
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = ऑडिओसाठी मायक्रोफोन आणि तुमच्या mac वर वाजणाऱ्या आवाजासाठी { $slot-1 }System Audio Recording Only{ $slot-2 } ही परवानगी लागते. तुमच्या स्क्रीनसाठी { $slot-3 }Screen & System Audio Recording{ $slot-4 } लागते. { $slot-5 } ॲप तुमचे जर्नल शोधू शकेल यासाठी तुमचा mac तुमच्या लोकल नेटवर्कवरील डिव्हाइस शोधण्याची परवानगीही मागतो.

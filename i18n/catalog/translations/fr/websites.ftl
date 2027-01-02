@@ -5468,3 +5468,5 @@ site.llmstxt.brandmd = [Marque (texte brut)]({ $slot-1 } le guide de marque { $s
 site.features.entitiesbody = chacun a ses propres notes dans ton journal, y compris les organisations. un lieu compte même si tu n’as fait que lire à son sujet ou en entendre parler. ton journal peut ajouter un libellé, un mot ou deux comme ami, chat ou banque, et ne modifie jamais un libellé que tu as saisi.
 
 site.features.entitieshead = les personnes, lieux et projets qui reviennent souvent
+
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = pour l’audio, le microphone et, pour le son diffusé par ton mac, { $slot-1 }Enregistrement des sons du système uniquement{ $slot-2 }. pour ton écran, { $slot-3 }Enregistrement de l’écran et des sons du système{ $slot-4 }. ton mac demande aussi à trouver des appareils sur ton réseau local, pour que l’app { $slot-5 } puisse trouver ton journal.

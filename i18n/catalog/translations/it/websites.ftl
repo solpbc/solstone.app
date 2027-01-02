@@ -5469,3 +5469,5 @@ site.llmstxt.brandmd = [Brand (testo semplice)]({ $slot-1 } la guida del brand d
 site.features.entitiesbody = ognuno ha le proprie note nel tuo diario, organizzazioni incluse. un luogo conta anche se ne hai solo letto o sentito parlare. il tuo diario può aggiungere un'etichetta, una parola o due come amico, gatto o banca, e non modifica mai un'etichetta che hai digitato tu.
 
 site.features.entitieshead = le persone, i luoghi e i progetti che tornano spesso
+
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = per l'audio, il microfono e, per il suono riprodotto dal tuo mac, { $slot-1 }Solo registrazione audio di sistema{ $slot-2 }. per lo schermo, { $slot-3 }Registrazione schermo e audio di sistema{ $slot-4 }. il tuo mac chiede anche di trovare i dispositivi sulla rete locale, in modo che l'app di { $slot-5 } possa trovare il tuo diario.

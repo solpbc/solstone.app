@@ -2372,3 +2372,4 @@ site.features.entitiesbody = cada um ganha as próprias notas no seu diário, in
 
 site.features.entitieshead = as pessoas, os lugares e os projetos que continuam aparecendo
 
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = para áudio, o microfone e, para o som que seu mac reproduz, { $slot-1 }Apenas Gravação do Áudio do Sistema{ $slot-2 }. para a sua tela, { $slot-3 }Gravação do Áudio do Sistema e da Tela{ $slot-4 }. seu mac também pede para encontrar dispositivos na sua rede local, para que o app { $slot-5 } possa encontrar seu diário.

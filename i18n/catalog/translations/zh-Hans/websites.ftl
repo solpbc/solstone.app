@@ -5468,3 +5468,5 @@ site.llmstxt.brandmd = [品牌（纯文本）]({ $slot-1 } 面向编程智能体
 site.features.entitiesbody = 包括组织在内，每一项在你的 journal 里都有自己的笔记。即使你只是读到或听到过某个地方，它也会算在内。你的 journal 可能会加上一两个词的文字标签，比如朋友、猫或银行，但绝不会更改你输入的文字标签。
 
 site.features.entitieshead = 反复出现的人、地点和项目
+
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = 音频方面，需要麦克风，以及 mac 播放声音所需的{ $slot-1 }仅系统录音{ $slot-2 }。屏幕方面，需要{ $slot-3 }录屏与系统录音{ $slot-4 }。你的 mac 还会请求查找本地网络上的设备，让 { $slot-5 } 应用能找到你的 journal。

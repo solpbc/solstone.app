@@ -2404,3 +2404,4 @@ site.features.entitiesbody = masing-masing memiliki catatannya sendiri di jurnal
 
 site.features.entitieshead = orang, tempat, dan proyek yang terus muncul
 
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = untuk audio, mikrofon serta { $slot-1 }Hanya Rekaman Audio Sistem{ $slot-2 } untuk suara yang diputar mac Anda. untuk layar Anda, { $slot-3 }Rekaman Layar & Audio Sistem{ $slot-4 }. mac Anda juga meminta izin untuk mencari perangkat di jaringan lokal Anda, sehingga aplikasi { $slot-5 } dapat menemukan jurnal Anda.
