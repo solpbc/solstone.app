@@ -2403,3 +2403,5 @@ site.worker.mb = { $size } MB
 site.worker.sizelead = { $size },
 
 site.brandsystem.onanobjectthewordcomesfrom.v2 = 물건에서 단어는 두 가지 로고 조합 중 하나를 윤곽선으로 가져와요. 글꼴로 입력하지 않아요. 언제나 소문자이고, 태그라인이나 다른 글꼴을 함께 쓰지 않아요. 어느 로고 조합을 어디에 쓰는지와 파일은 { $slot-1 }로고{ $slot-2 } 섹션에 있어요.
+
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = 오디오에는 마이크와, mac에서 재생되는 소리를 위한 { $slot-1 }"시스템 오디오 녹음만"{ $slot-2 } 권한. 화면에는 { $slot-3 }화면 및 시스템 오디오 녹음{ $slot-4 } 권한. mac은 { $slot-5 } 앱이 내 저널을 찾을 수 있도록 로컬 네트워크의 기기를 찾아도 되는지도 물어봐요.
