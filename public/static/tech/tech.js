@@ -1604,7 +1604,7 @@
       out.innerHTML = '<span class="ev-label calc">real FireRedVAD scores:</span> <strong>' + keptSec.toFixed(1) + ' s of ' + totalSec.toFixed(1) + ' s</strong> retained (' + filteredSec.toFixed(1) + ' s below ' + thr.toFixed(2) + ', ' + keptBuckets + '/' + buckets.length + ' buckets). raising above <code>0.50</code> starts cutting mid-word consonant dips inside active speech.';
     } else {
       out.className = "status-banner ok";
-      out.innerHTML = '<span class="ev-label calc">real FireRedVAD scores:</span> <strong>' + keptSec.toFixed(1) + ' s of ' + totalSec.toFixed(1) + ' s</strong> retained (' + filteredSec.toFixed(1) + ' s of short breath pauses below ' + thr.toFixed(2) + '; no gap exceeds <code>reduce.rs</code>\'s 2.0 s trim floor, so all 5 turns pass intact to Parakeet).';
+      out.innerHTML = '<span class="ev-label calc">real FireRedVAD scores:</span> <strong>' + keptSec.toFixed(1) + ' s of ' + totalSec.toFixed(1) + ' s</strong> retained (' + filteredSec.toFixed(1) + ' s of short breath pauses below ' + thr.toFixed(2) + '; no gap exceeds <code>reduce.rs</code>\'s 2.0 s trim floor, so all 5 turns pass intact to transcription).';
     }
   }
 
