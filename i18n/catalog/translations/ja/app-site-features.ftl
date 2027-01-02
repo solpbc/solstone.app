@@ -1876,6 +1876,8 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = マイクと位置情報
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = マイクと位置情報は、それを必要とするソースをオンにしたときに、それぞれ確認します。カメラは、ジャーナルのペアリングコードを読み取るとき、またはソースとしてオンにしたときに確認します。通知は、初めて共有を始めるときに確認します。
 
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = 音声にはマイクと、macで再生する音のための{ $slot-1 }システムオーディオ録音のみ{ $slot-2 }を、画面には{ $slot-3 }画面収録とシステムオーディオ録音{ $slot-4 }を確認します。また、{ $slot-5 }アプリがジャーナルを見つけられるように、ローカルネットワーク上のデバイスを探す許可も求めます。
+
 site.pageinstall.thentypemcpinclaudecodechoose = 次に、{ $slot-2 }で{ $slot-1 }と入力し、{ $slot-3 }journal{ $slot-4 }を選んで認証してください。
 
 site.pageinstall.thesolstoneapptakesinwhatyou = デスクトップで共有したものを{ $slot-1 }アプリが受け取り、そのすべてがジャーナルに入ります。同じコマンドを実行してdesktopを選ぶか、次のコマンドを実行してください:
