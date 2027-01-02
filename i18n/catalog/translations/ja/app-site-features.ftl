@@ -796,7 +796,7 @@ site.features.saidbyyoutheweekof30 = 11月30日の週に、自分が話した言
 
 site.features.samecomputeronepress = 同じコンピューターなら、1回押すだけ{ $slot-1 }#{ $slot-2 }
 
-site.features.saywhospokewhatactuallyhappenedor = 誰が話したか、実際に何が起きたか、または流れていた動画だったことを伝えてください。1日のまとめ、人、{ $slot-1 }週の内容{ $slot-2 }もそれに従い、修正はあとから取り消せます。
+site.features.saywhospokewhatactuallyhappenedor = 誰が話したか、実際に何が起きたか、または流れていた動画だったことを伝えてください。修正は1日のまとめ、人の情報、{ $slot-1 }週の内容{ $slot-2 }にも反映され、あとから取り消せます。
 
 site.features.searchresultsforromeointhedemo = デモジャーナルでの「Romeo」の検索結果
 
@@ -1866,7 +1866,7 @@ site.pageinstall.setupofferslocalthinkingfirstwhenyour = コンピューター�
 
 site.pageinstall.setupyourjournal = ジャーナルをセットアップ
 
-site.pageinstall.thedailybriefingforday1is = 1日目の1日のまとめが、ジャーナルで待っています。自分のデータをもとに、自分で選んだモデルが書いたものです。
+site.pageinstall.thedailybriefingforday1is = 1日目の「1日のまとめ」が、ジャーナルで待っています。自分のデータをもとに、自分で選んだモデルが書いたものです。
 
 site.pageinstall.thefullreferenceforconnectinganagent = エージェントの接続と、ジャーナルを使った開発についての詳しい資料 →
 
@@ -1876,7 +1876,7 @@ site.pageinstall.themicrophoneandyourlocationeachwhen = マイクと位置情報
 
 site.pageinstall.themicrophoneandyourlocationeachwhen2 = マイクと位置情報は、それを必要とするソースをオンにしたときに、それぞれ確認します。カメラは、ジャーナルのペアリングコードを読み取るとき、またはソースとしてオンにしたときに確認します。通知は、初めて共有を始めるときに確認します。
 
-site.pageinstall.themicrophoneforaudioandscreensystem.v3 = 音声にはマイクと、macで再生する音のための{ $slot-1 }システムオーディオ録音のみ{ $slot-2 }を、画面には{ $slot-3 }画面収録とシステムオーディオ録音{ $slot-4 }を確認します。また、{ $slot-5 }アプリがジャーナルを見つけられるように、ローカルネットワーク上のデバイスを探す許可も求めます。
+site.pageinstall.themicrophoneforaudioandscreensystem.v3 = 音声の場合、macはマイクへのアクセス許可を求めます。macで再生する音には{ $slot-1 }システムオーディオ録音のみ{ $slot-2 }、画面には{ $slot-3 }画面収録とシステムオーディオ録音{ $slot-4 }の許可を求めます。また、{ $slot-5 }アプリがジャーナルを見つけられるように、ローカルネットワーク上のデバイスを探す許可も求めます。
 
 site.pageinstall.thentypemcpinclaudecodechoose = 次に、{ $slot-2 }で{ $slot-1 }と入力し、{ $slot-3 }journal{ $slot-4 }を選んで認証してください。
 
