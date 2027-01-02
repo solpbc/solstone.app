@@ -316,7 +316,8 @@ ${codeRequestScripts()}<script>${landingJs()}</script>`,
   });
 }
 
-const codePattern = '[0-9０-９]*';
+// The space is there because the emails show a code as "123 456", and owners paste it like that.
+export const codePattern = '[0-9０-９\\s]*';
 const filterCode = `<script>
 (() => {
   const field = document.getElementById('code');
